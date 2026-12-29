@@ -1,0 +1,74 @@
+name: Publish Three Kingdoms volume 01
+# One explicitly requested release only. Exact tag trigger; one narrowly scoped
+# bootstrap commit also creates this tag because the connected GitHub API has
+# a branch-write endpoint but no tag-create endpoint. The built-in Actions token
+# intentionally does not trigger a second workflow on its own tag creation.
+on:
+  push:
+    tags: ['sanguo-vol-01']
+    branches: [main]
+    paths: ['.github/workflows/publish-sanguo-vol-01.yml']
+permissions:
+  contents: write
+concurrency:
+  group: sanguo-vol-01-release
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: >-
+      github.repository == 'limingxinleo/comic-book' &&
+      (github.ref == 'refs/tags/sanguo-vol-01' ||
+      (github.ref == 'refs/heads/main' &&
+      github.event.head_commit.message == 'Publish verified volume one (sanguo-vol-01)'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned rendering dependencies and verified font
+        run: |
+          python -m pip install Pillow==13.0.0 PyMuPDF==1.26.6
+          curl --fail --silent --show-error --location --retry 2 'https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/OTC/NotoSansCJK-Regular.ttc' -o "$RUNNER_TEMP/NotoSansCJK-Regular.ttc"
+          echo "b76b0433203017ca80401b2ee0dd69350349871c4b19d504c34dbdd80541690a  $RUNNER_TEMP/NotoSansCJK-Regular.ttc" | sha256sum --check
+      - name: Rebuild and verify all 120 print pages
+        run: python '三国演义/scripts/prepare_volume01_release.py' --font "$RUNNER_TEMP/NotoSansCJK-Regular.ttc" --output "$RUNNER_TEMP/volume01/release"
+      - name: Create or verify the user-requested release tag
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          if gh release view sanguo-vol-01 >/dev/null 2>&1; then
+            echo "Release exists; refusing to replace or overwrite any assets."
+            exit 1
+          fi
+          if existing=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/sanguo-vol-01" --jq '.object.sha' 2>/dev/null); then
+            test "$existing" = "$GITHUB_SHA"
+          elif [ "$GITHUB_REF" = 'refs/heads/main' ]; then
+            gh api --method POST "repos/$GITHUB_REPOSITORY/git/refs" -f ref=refs/tags/sanguo-vol-01 -f sha="$GITHUB_SHA" >/dev/null
+          else
+            echo "Expected tag not found."
+            exit 1
+          fi
+      - name: Publish only the verified first-volume PDF assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/volume01/release"
+          gh release create sanguo-vol-01 ./*.pdf --draft --verify-tag --title "三国演义 · 第一卷 乱世初起" --notes-file release-notes.md
+          gh release view sanguo-vol-01 --json assets > uploaded.json
+          python - <<'PY'
+          import json
+          expected={a['name']:a['bytes'] for a in json.load(open('manifest.json'))}
+          actual={a['name']:a['size'] for a in json.load(open('uploaded.json'))['assets']}
+          assert expected==actual, (expected, actual)
+          assert len(actual)==11
+          PY
+          gh release edit sanguo-vol-01 --draft=false
+          gh release view sanguo-vol-01 --json url,assets,isDraft
