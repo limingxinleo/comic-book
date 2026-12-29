@@ -1,0 +1,123 @@
+#!/usr/bin/env python3
+"""Archive an already rendered/visually reviewed episode and maintain reading navigation."""
+import argparse
+import io
+from pathlib import Path
+import re
+import shutil
+import tempfile
+
+import fitz
+from PIL import Image
+
+W, H = 595.276, 841.89
+PAGES = 12
+
+
+def check_pdf(path, expected=PAGES):
+    with fitz.open(path) as doc:
+        if len(doc) != expected or any(abs(p.rect.width-W) > .02 or abs(p.rect.height-H) > .02 for p in doc):
+            raise ValueError(f"{path}: expected {expected} A4 pages")
+
+
+def compressed_pdf(original, out):
+    check_pdf(original)
+    with fitz.open(original) as src, fitz.open() as pdf:
+        for page in src:
+            pix = page.get_pixmap(matrix=fitz.Matrix(180/72,180/72), alpha=False)
+            image = Image.frombytes("RGB", (pix.width,pix.height), pix.samples)
+            data = io.BytesIO()
+            image.save(data, format="JPEG", quality=84, subsampling=2, optimize=True)
+            target = pdf.new_page(width=W,height=H)
+            target.insert_image(target.rect, stream=data.getvalue())
+        pdf.set_metadata({"title":out.stem, "subject":"A4彩色漫画，12页"})
+        pdf.save(out, garbage=4, deflate=True)
+    check_pdf(out)
+
+
+def valid_name(s):
+    if not s or s in {".",".."} or "/" in s or "\\" in s:
+        raise ValueError("Unsafe path name")
+    return s
+
+
+def archive(root, volume, episode, title):
+    valid_name(volume);valid_name(episode);valid_name(title)
+    work=root/episode
+    original=work/"tmp/build/pdf"/(title+".pdf")
+    source=work/"tmp/build/reading"/title/"pages"
+    check_pdf(original)
+    expected=[f"{i:02}.jpg" for i in range(1,PAGES+1)]
+    if sorted(p.name for p in source.glob("*.jpg")) != expected:
+        raise ValueError("Incomplete rendered reading images")
+    vd=root/"output"/volume
+    md=vd/(episode+".md")
+    pages=vd/episode/"pages"
+    pd=vd/"pdf"/(episode+".pdf")
+    if any(p.exists() for p in (md,pages,pd)):
+        raise FileExistsError("Existing archived episode: do not overwrite")
+    vd.mkdir(parents=True,exist_ok=True)
+    with tempfile.TemporaryDirectory(prefix="archive-",dir=work/"tmp") as name:
+        stage=Path(name)
+        (stage/"pages").mkdir()
+        for filename in expected:
+            with Image.open(source/filename) as im:
+                im.convert("RGB").save(stage/"pages"/filename,quality=88,subsampling=0,optimize=True)
+        compressed_pdf(original,stage/"episode.pdf")
+        pages.parent.mkdir(parents=True,exist_ok=True)
+        pd.parent.mkdir(parents=True,exist_ok=True)
+        (stage/"pages").rename(pages)
+        (stage/"episode.pdf").rename(pd)
+    md.write_text("# 水浒传 · "+episode.replace("-", " ",1)+"\n\n"+
+        "[返回全集阅读目录](../README.md) · [A4打印PDF](pdf/"+episode+".pdf)\n\n"+
+        "".join(f"![第{i}页]({episode}/pages/{i:02}.jpg)\n\n" for i in range(1,PAGES+1)),encoding="utf-8")
+    master=root/"tmp"/"print-masters"/volume/(episode+".pdf")
+    master.parent.mkdir(parents=True,exist_ok=True)
+    if master.exists():
+        raise FileExistsError("Print master already exists")
+    shutil.copy2(original,master)
+    check_pdf(master)
+    refresh_navigation(root)
+    if md.stat().st_size >=10_000_000: raise ValueError("Markdown exceeds size cap")
+    print(md,md.stat().st_size,pd,pd.stat().st_size)
+
+
+def refresh_navigation(root):
+    out=root/"output"
+    entries=sorted((p for p in out.glob("[0-9][0-9]-*/[0-9][0-9][0-9]-*.md")),key=lambda p:p.name)
+    def rel_path(p,folder):
+        import os
+        return os.path.relpath(p,folder).replace(os.sep,"/")
+    index=["# 水浒传 · 全集阅读目录","","[全集规划](../全集目录.md)",""]
+    last=None
+    for i,md in enumerate(entries):
+        nav=["[返回全集阅读目录](../README.md)",f"[A4打印PDF](pdf/{md.stem}.pdf)"]
+        # Link only adjacent numbered episodes (don't skip a hole).
+        number=int(md.name[:3])
+        if i and int(entries[i-1].name[:3])==number-1:
+            nav.append(f"[上一集]({rel_path(entries[i-1],md.parent)})")
+        if i+1<len(entries) and int(entries[i+1].name[:3])==number+1:
+            nav.append(f"[下一集]({rel_path(entries[i+1],md.parent)})")
+        text=md.read_text(encoding="utf-8")
+        text,n=re.subn(r"^\[返回全集阅读目录\].*$"," · ".join(nav),text,count=1,flags=re.M)
+        if n!=1: raise ValueError(f"Unrecognized Markdown navigation: {md}")
+        for link in re.findall(r"\]\(([^)]+)\)",text):
+            if not (md.parent/link).is_file(): raise ValueError(f"Broken link: {md}: {link}")
+        if len(text.encode("utf-8"))>=10_000_000:raise ValueError("Markdown too large")
+        md.write_text(text,encoding="utf-8")
+        if md.parent!=last:
+            last=md.parent
+            index.extend(["",f"## 第{last.name[:2]}卷 {last.name[3:]}",""])
+        index.append(f"- [{md.stem.replace('-', ' ',1)}]({rel_path(md,out)}) · [A4 PDF]({rel_path(md.parent/'pdf'/(md.stem+'.pdf'),out)})")
+    index.extend(["","后续各集制作并验收后逐集添加。",""])
+    (out/"README.md").write_text("\n".join(index),encoding="utf-8")
+
+
+if __name__=="__main__":
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--root",type=Path,required=True)
+    p.add_argument("--volume",required=True)
+    p.add_argument("--episode",required=True)
+    p.add_argument("--title",required=True)
+    a=p.parse_args()
+    archive(a.root.resolve(),a.volume,a.episode,a.title)
