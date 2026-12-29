@@ -25,7 +25,7 @@ description: 将剧情 PV、视频、截图或故事素材制作成中文漫画 
 
 ## 日漫分镜与原画
 
-参考《黑神话·悟空》的整页构图和[《火烧连营》全册预览](../../../三国/火烧连营/output/日漫分镜预览.jpg)。先做整册小草图，再逐页准备原画。逐页记录「页码与场景｜主格与情绪｜按阅读顺序的景别和动作｜视线与文字留位｜页尾问题或落点」。
+已有作品若提供整页构图或全册预览，优先实际查看并沿用合适的版式；新作或没有可用参考时，按下述规则制作，不假定历史示例已入库。先做整册小草图，再逐页准备原画。逐页记录「页码与场景｜主格与情绪｜按阅读顺序的景别和动作｜视线与文字留位｜页尾问题或落点」。
 
 - **先抓主格。** 每页挑出最值得停留的一瞬，围绕它安排铺垫和反应。远景定空间，中景看互动，眼神、手和物件特写揭示动机。保持人物站位和运动方向，越轴前用全景重新交代位置。
 - **用格幅控制速度。** 追逐用连续窄格加速，纵深或落差用跨行竖格，冲击用顺势斜切、局部破框或叠格。关键选择和揭晓给半页或整页，静场用水平格、留白和无字格。速度线顺着发力方向，集中线指向落点。避免固定三行、等高截图堆叠或反复放大同一动作。
@@ -37,7 +37,12 @@ description: 将剧情 PV、视频、截图或故事素材制作成中文漫画 
 
 对白放进画内气泡，尖角朝向说话者，按中文阅读顺序排列，避免交叉指向。短旁白框只补时空和必要背景，拟声字贴近动作。别遮住脸、手、武器落点或关键线索。文字拥挤先精简、分句或调整构图，正文至少 11 pt。除非用户指定，避免图下对白条和角色签。
 
-已有工程按本书脚本构建。新建逐格 JPEG 工程时，在 macOS 将 [Swift 模板](assets/comic.swift) 复制到作品 scripts/，复制 [示例](assets/分镜.txt) 到作品根目录后替换全部示例并补齐各页，勿沿用示例人物和台词。原画用 原画/编号.jpg。保留 scripts/render.sh 作为重建入口，进入作品目录执行 `swift -module-cache-path /tmp/a4-comic-modules scripts/comic.swift`。输出到 tmp/build/pdf，逐页预览在 tmp/预览。
+已有工程按本书脚本构建。新建逐格 JPEG 工程默认使用 Linux/macOS 通用的 [Python 模板](assets/comic.py)，原有 [macOS Swift 模板](assets/comic.swift) 保留供旧工程使用。
+
+1. 将 `comic.py`、[render.sh](assets/render.sh) 和 [requirements.txt](assets/requirements.txt) 复制到作品 `scripts/`，复制 [示例](assets/分镜.txt) 到作品根目录后替换全部示例并补齐各页，勿沿用示例人物和台词。原画用 `原画/编号.jpg`。
+2. 进入作品目录，在 Python 3.10+ 环境（建议虚拟环境）安装依赖：`python3 -m pip install -r scripts/requirements.txt`。Linux 需安装 Noto Sans CJK SC 中文字体（Debian/Ubuntu 为 `fonts-noto-cjk`），macOS 可使用系统中文字体；也可显式指定 `--font /path/to/font.otf`，TTC 字体用 `--font-index` 选择字体面。
+3. 执行 `sh scripts/render.sh`（默认 300 DPI）。生成 PDF 至 `tmp/build/pdf/书名.pdf`、逐页 PNG 至 `tmp/预览/`，草稿 Markdown 与相对路径配图至 `tmp/build/reading/书名/`。先按下文验收，再整组保持相对路径复制到正式 output/，不得只移动 Markdown。需要低成本试印时可加 `--dpi 150`。
+4. 保留旧 Swift 工程时，仅在 macOS 运行 `swift -module-cache-path /tmp/a4-comic-modules scripts/comic.swift`；Linux 不使用 AppKit/PDFKit。新模板通过 [构建测试](assets/test_comic.py) 用合成占位图验证全部分镜指令、12 页 A4 PDF、Markdown 和错误处理，不需要正式原画；在仓库根执行 `python3 .agents/skills/a4-story-comic/assets/test_comic.py -v`。
 
 A4 竖版 595.276 × 841.89 pt，左上角为原点。正文建议 x=28 至 567，y=46 至 797。分镜.txt 每行一条指令，用半角空格分隔字段，字段内不用半角空格，文字中用 / 换行，图号不带扩展名。模板按书写顺序叠放，自带页眉、页码和封面。
 
