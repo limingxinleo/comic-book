@@ -69,7 +69,7 @@ def archive(root, volume, episode, title):
         (stage/"pages").rename(pages)
         (stage/"episode.pdf").rename(pd)
     md.write_text("# 三国演义 · "+episode.replace("-", " ",1)+"\n\n"+
-        "[返回全集阅读目录](../README.md) · [A4打印PDF](pdf/"+episode+".pdf)\n\n"+
+        "[返回全集阅读目录](../README.md) · [阅读版 PDF（180 DPI）](pdf/"+episode+".pdf)\n\n"+
         "".join(f"![第{i}页]({episode}/pages/{i:02}.jpg)\n\n" for i in range(1,PAGES+1)),encoding="utf-8")
     master=root/"tmp"/"print-masters"/volume/(episode+".pdf")
     master.parent.mkdir(parents=True,exist_ok=True)
@@ -89,9 +89,18 @@ def refresh_navigation(root):
         import os
         return os.path.relpath(p,folder).replace(os.sep,"/")
     index=["# 三国演义 · 全集阅读目录","","[全集规划](../全集目录.md)",""]
+    # A print guide is created only after the release PDFs have been downloaded and verified.
+    volume_names = ("一", "二", "三", "四", "五", "六", "七", "八", "九", "十", "十一", "十二")
+    def verified_print_guide(folder):
+        number = int(folder.name[:2])
+        guide = root / f"第{volume_names[number - 1]}卷打印下载.md"
+        return guide if guide.is_file() else None
     last=None
     for i,md in enumerate(entries):
-        nav=["[返回全集阅读目录](../README.md)",f"[A4打印PDF](pdf/{md.stem}.pdf)"]
+        nav=["[返回全集阅读目录](../README.md)",f"[阅读版 PDF（180 DPI）](pdf/{md.stem}.pdf)"]
+        guide = verified_print_guide(md.parent)
+        if guide:
+            nav.append(f"[高清打印（300 DPI）]({rel_path(guide, md.parent)})")
         # Link only adjacent numbered episodes (don't skip a hole).
         number=int(md.name[:3])
         if i and int(entries[i-1].name[:3])==number-1:
@@ -108,7 +117,11 @@ def refresh_navigation(root):
         if md.parent!=last:
             last=md.parent
             index.extend(["",f"## 第{last.name[:2]}卷 {last.name[3:]}",""])
-        index.append(f"- [{md.stem.replace('-', ' ',1)}]({rel_path(md,out)}) · [A4 PDF]({rel_path(md.parent/'pdf'/(md.stem+'.pdf'),out)})")
+            if guide:
+                index.extend([f"[高清打印（300 DPI）：合订本及十个分集]({rel_path(guide,out)})", ""])
+            else:
+                index.extend(["高清打印版待整卷发布。", ""])
+        index.append(f"- [{md.stem.replace('-', ' ',1)}]({rel_path(md,out)}) · [阅读版 PDF（180 DPI）]({rel_path(md.parent/'pdf'/(md.stem+'.pdf'),out)})")
     index.extend(["","后续各集制作并验收后逐集添加。",""])
     (out/"README.md").write_text("\n".join(index),encoding="utf-8")
 
