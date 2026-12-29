@@ -1,0 +1,6 @@
+interface:
+  display_name: "A4 剧情漫画"
+  short_description: "用日漫分镜和画内对白制作 A4 中文漫画，支持系列规划、续集与合订"
+  default_prompt: "请用 $a4-story-comic 将素材做成 A4 彩色中文漫画，采用日漫分镜和画内气泡，系列作品沿用人物设定并衔接前后集。"
+policy:
+  allow_implicit_invocation: true
