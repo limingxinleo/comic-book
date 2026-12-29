@@ -1,0 +1,67 @@
+name: Publish verified Water Margin volumes 01–12
+# A release request is a single, explicit commit after the ten episodes have
+# passed QA. When the connected API lacks tag creation, the same authorized
+# job makes the lightweight tag and publishes. A tag made with GITHUB_TOKEN
+# intentionally does not trigger a second workflow.
+on:
+  push:
+    tags: ['shuihu-vol-0[1-9]', 'shuihu-vol-1[0-2]']
+    branches: [main]
+    paths: ['水浒传/scripts/release-requests/volume*.json']
+permissions:
+  contents: write
+concurrency:
+  group: shuihu-volume-release
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.repository == 'limingxinleo/comic-book'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Validate exact release request and verified source
+        id: request
+        run: |
+          set -euo pipefail
+          python '水浒传/scripts/validate_volume_release_request.py'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned rendering dependencies and verified font
+        run: |
+          python -m pip install Pillow==13.0.0 PyMuPDF==1.26.6
+          curl --fail --silent --show-error --location --retry 2 'https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/OTC/NotoSansCJK-Regular.ttc' -o "$RUNNER_TEMP/NotoSansCJK-Regular.ttc"
+          echo "b76b0433203017ca80401b2ee0dd69350349871c4b19d504c34dbdd80541690a  $RUNNER_TEMP/NotoSansCJK-Regular.ttc" | sha256sum --check
+      - name: Rebuild all 120 pages and compare accepted rasters
+        env:
+          VOLUME: ${{ steps.request.outputs.volume }}
+        run: |
+          set -euo pipefail
+          python '水浒传/scripts/prepare_volume_release.py' --volume "$VOLUME" --font "$RUNNER_TEMP/NotoSansCJK-Regular.ttc" --output "$RUNNER_TEMP/volume-$VOLUME/release"
+      - name: Create or verify the exact tag
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ steps.request.outputs.tag }}
+        run: |
+          set -euo pipefail
+          commit=$(git rev-parse HEAD)
+          if existing=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/$TAG" --jq '.object.sha' 2>/dev/null); then
+            test "$existing" = "$commit"
+          elif [ "$GITHUB_REF" = 'refs/heads/main' ]; then
+            gh api --method POST "repos/$GITHUB_REPOSITORY/git/refs" -f ref="refs/tags/$TAG" -f sha="$commit" >/dev/null
+          else
+            echo "Expected tag not found; refusing to publish."
+            exit 1
+          fi
+      - name: Publish exactly 11 verified PDFs without overwriting
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VOLUME: ${{ steps.request.outputs.volume }}
+        run: |
+          set -euo pipefail
+          python '水浒传/scripts/publish_volume_assets.py' --volume "$VOLUME" --folder "$RUNNER_TEMP/volume-$VOLUME/release"
