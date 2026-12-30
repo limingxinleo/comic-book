@@ -95,11 +95,31 @@ def refresh_navigation(root):
         number = int(folder.name[:2])
         guide = root / f"第{volume_names[number - 1]}卷打印下载.md"
         return guide if guide.is_file() else None
+    def verified_episode_asset(guide, md):
+        """Use only the exact 12-page row in a verified release guide; never invent a slug."""
+        if not guide:
+            return None
+        volume = md.parent.name[:2]
+        episode = md.name[:3]
+        title = md.stem[4:]
+        prefix = f"https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-{volume}/shuihu-{episode}-"
+        pattern = re.compile(re.escape(prefix) + r"[a-z0-9]+(?:-[a-z0-9]+)*-a4-300dpi\.pdf")
+        matches = []
+        for line in guide.read_text(encoding="utf-8").splitlines():
+            cells = [c.strip() for c in line.split("|")]
+            if len(cells) >= 6 and cells[1] == episode and cells[3] == "12":
+                match = re.fullmatch(r"\[([^\]]+)\]\(([^)]+)\)", cells[2])
+                if match and match.group(1) == title and pattern.fullmatch(match.group(2)):
+                    matches.append(match.group(2))
+        return matches[0] if len(matches) == 1 else None
     last=None
     for i,md in enumerate(entries):
         nav=["[返回全集阅读目录](../README.md)",f"[阅读版 PDF（180 DPI）](pdf/{md.stem}.pdf)"]
         guide = verified_print_guide(md.parent)
-        if guide:
+        direct_print = verified_episode_asset(guide, md)
+        if direct_print:
+            nav.append(f"[本集高清打印PDF（300 DPI）]({direct_print})")
+        elif guide:
             nav.append(f"[高清打印（300 DPI）]({rel_path(guide, md.parent)})")
         # Link only adjacent numbered episodes (don't skip a hole).
         number=int(md.name[:3])
@@ -111,6 +131,8 @@ def refresh_navigation(root):
         text,n=re.subn(r"^\[返回全集阅读目录\].*$"," · ".join(nav),text,count=1,flags=re.M)
         if n!=1: raise ValueError(f"Unrecognized Markdown navigation: {md}")
         for link in re.findall(r"\]\(([^)]+)\)",text):
+            if link == direct_print:
+                continue  # exact, validated release-guide asset; other links must be local files
             if not (md.parent/link).is_file(): raise ValueError(f"Broken link: {md}: {link}")
         if len(text.encode("utf-8"))>=10_000_000:raise ValueError("Markdown too large")
         md.write_text(text,encoding="utf-8")
