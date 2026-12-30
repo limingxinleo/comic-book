@@ -1,0 +1,53 @@
+name: Publish validated V2 standalone episode 095
+on:
+  push:
+    branches: [main]
+    tags: ['sanguo-v2-ep-095']
+    paths: ['三国演义/修订/scripts/release-requests/episode095.json']
+permissions:
+  contents: write
+concurrency:
+  group: sanguo-v2-095-release
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.repository == 'limingxinleo/comic-book'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned renderer and font
+        run: |
+          set -euo pipefail
+          python -m pip install Pillow==13.0.0 PyMuPDF==1.26.6
+          curl --fail --silent --show-error --location --retry 2 'https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/OTC/NotoSansCJK-Regular.ttc' -o "$RUNNER_TEMP/NotoSansCJK-Regular.ttc"
+          echo "b76b0433203017ca80401b2ee0dd69350349871c4b19d504c34dbdd80541690a  $RUNNER_TEMP/NotoSansCJK-Regular.ttc" | sha256sum --check
+      - name: Validate the exact request and build verified 12-page V2 master
+        run: |
+          set -euo pipefail
+          python '三国演义/修订/scripts/publish_episode_095.py' --validate-request
+          python '三国演义/修订/scripts/publish_episode_095.py' --font "$RUNNER_TEMP/NotoSansCJK-Regular.ttc" --folder "$RUNNER_TEMP/v2-095"
+      - name: Create or verify the exact V2 tag
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag=sanguo-v2-ep-095
+          commit=$(git rev-parse HEAD)
+          if existing=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/$tag" --jq '.object.sha' 2>/dev/null); then
+            test "$existing" = "$commit"
+          elif [ "$GITHUB_REF" = 'refs/heads/main' ]; then
+            gh api --method POST "repos/$GITHUB_REPOSITORY/git/refs" -f ref="refs/tags/$tag" -f sha="$commit" >/dev/null
+          else
+            exit 1
+          fi
+      - name: Publish exact V2 PDF without overwriting
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python '三国演义/修订/scripts/publish_episode_095.py' --publish --folder "$RUNNER_TEMP/v2-095"
