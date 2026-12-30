@@ -121,7 +121,15 @@ def refresh_navigation(root):
                 index.extend([f"[高清打印（300 DPI）：合订本及十个分集]({rel_path(guide,out)})", ""])
             else:
                 index.extend(["高清打印版待整卷发布。", ""])
-        index.append(f"- [{md.stem.replace('-', ' ',1)}]({rel_path(md,out)}) · [阅读版 PDF（180 DPI）]({rel_path(md.parent/'pdf'/(md.stem+'.pdf'),out)})")
+        story_aliases = {
+            "027-千里单骑": "（过五关斩六将）",
+            "039-博望坡": "（火烧博望坡）",
+            "041-长坂救主": "（长坂坡、赵云单骑救主）",
+            "042-长坂桥": "（张飞大闹长坂桥）",
+            "049-赤壁火起": "（火烧赤壁）",
+        }
+        alias = story_aliases.get(md.stem, "")
+        index.append(f"- [{md.stem.replace('-', ' ',1)}]({rel_path(md,out)}){alias} · [阅读版 PDF（180 DPI）]({rel_path(md.parent/'pdf'/(md.stem+'.pdf'),out)})")
     index.extend(["","后续各集制作并验收后逐集添加。",""])
     (out/"README.md").write_text("\n".join(index),encoding="utf-8")
 
