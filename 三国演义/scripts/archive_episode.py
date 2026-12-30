@@ -197,6 +197,7 @@ def refresh_navigation(root):
             "116-钟会入汉中": "（阳平失守、定军山武侯梦）",
             "117-偷渡阴平": "（江油失守、诸葛瞻战死绵竹）",
             "118-蜀汉归降": "（北地王之恸、二士争功）",
+            "119-魏晋易代": "（姜维之死、乐不思蜀、晋代魏）",
         }
         alias = story_aliases.get(md.stem, "")
         index.append(f"- [{md.stem.replace('-', ' ',1)}]({rel_path(md,out)}){alias} · [阅读版 PDF（180 DPI）]({rel_path(md.parent/'pdf'/(md.stem+'.pdf'),out)})")
