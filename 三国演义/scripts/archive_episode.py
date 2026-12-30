@@ -179,6 +179,7 @@ def refresh_navigation(root):
             "097-再出祁山": "（后出师表、赵云之死）",
             "098-陈仓攻守": "（王双之死、孙权称帝）",
             "099-魏军入蜀": "（孔明复任丞相、张苞之死）",
+            "100-斗阵仲达": "（武侯斗阵、曹真之死）",
         }
         alias = story_aliases.get(md.stem, "")
         index.append(f"- [{md.stem.replace('-', ' ',1)}]({rel_path(md,out)}){alias} · [阅读版 PDF（180 DPI）]({rel_path(md.parent/'pdf'/(md.stem+'.pdf'),out)})")
