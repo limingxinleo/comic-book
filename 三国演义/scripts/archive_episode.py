@@ -184,6 +184,7 @@ def refresh_navigation(root):
             "103-上方谷与禳星": "（火烧上方谷、五丈原禳星）",
             "104-五丈原陨星": "（诸葛亮之死、死诸葛走生仲达）",
             "105-锦囊余计": "（魏延之死、承露盘）",
+            "106-高平陵之变": "（公孙渊兵败襄平、司马懿诈病）",
         }
         alias = story_aliases.get(md.stem, "")
         index.append(f"- [{md.stem.replace('-', ' ',1)}]({rel_path(md,out)}){alias} · [阅读版 PDF（180 DPI）]({rel_path(md.parent/'pdf'/(md.stem+'.pdf'),out)})")
