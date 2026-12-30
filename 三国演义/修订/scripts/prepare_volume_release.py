@@ -111,12 +111,12 @@ def main(number, font, destination):
         validate_story(ep, rasters)
         archive_reading_check(ep, volume)
         raster_sequence.extend(rasters)
-        dest = destination / f"sanguo-v2-{int(ep.name[:3]):03d}-{slug}-a4-300dpi.pdf"
+        dest = destination / f"sanguo-{int(ep.name[:3]):03d}-{slug}-a4-300dpi.pdf"
         shutil.copy2(source, dest)
         shutil.copy2(source, masters / (ep.name + ".pdf"))
         items.append({"name": dest.name, "title": ep.name, "pages": 12, "bytes": dest.stat().st_size, "sha256": sha(dest)})
         print(f"Validated {ep.name}: 12 A4 pages and exact raster/reading hashes", flush=True)
-    combined = destination / f"sanguo-v2-vol-{n}-a4-300dpi.pdf"
+    combined = destination / f"sanguo-vol-{n}-a4-300dpi.pdf"
     subprocess.run(["python3", str(ROOT / "scripts/combine_volume.py"), "--root", str(ROOT),
                     "--volume", volume, "--masters", str(masters), "--output", str(combined)], check=True)
     with fitz.open(combined) as doc:
@@ -128,7 +128,7 @@ def main(number, font, destination):
     items.insert(0, {"name": combined.name, "title": title, "pages": 120, "bytes": combined.stat().st_size, "sha256": sha(combined)})
     (destination / "manifest.json").write_text(json.dumps(items, ensure_ascii=False, indent=2) + "\n")
     notes = [f"# 三国演义漫画V2 · {title}", "",
-             "重制版全10集，共120页。日漫叙事及实际逐页300 DPI栅格均通过V2门槛；保留旧版Release。A4竖版彩色，300 DPI（2480×3508像素），合订本含10处书签。分集每份12页。",
+             "重制版全10集，共120页。日漫叙事及实际逐页300 DPI栅格均通过V2门槛；本卷以原Tag同名替换；未重制卷保留旧版。A4竖版彩色，300 DPI（2480×3508像素），合订本含10处书签。分集每份12页。",
              "", "打印：A4、实际大小（100%）、双面长边翻转；每集6张纸，整卷60张纸。",
              "", "| 内容 | 文件名 | 页数 |", "| --- | --- | --- |"]
     for item in items:

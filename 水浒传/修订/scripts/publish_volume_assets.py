@@ -25,9 +25,9 @@ def expected_assets(number):
     concatenated = []
     for ep, slug in zip(episodes, slugs):
         hashes = expected[ep.name]
-        assets[f"shuihu-v2-{int(ep.name[:3]):03d}-{slug}-a4-300dpi.pdf"] = hashes
+        assets[f"shuihu-{int(ep.name[:3]):03d}-{slug}-a4-300dpi.pdf"] = hashes
         concatenated.extend(hashes)
-    assets[f"shuihu-v2-vol-{n}-a4-300dpi.pdf"] = concatenated
+    assets[f"shuihu-vol-{n}-a4-300dpi.pdf"] = concatenated
     return assets
 
 def verify_pdf(path, hashes):
@@ -71,7 +71,7 @@ def verify_remote_assets(tag, data, expected, require_all):
         raise ValueError("Refusing unexpected or duplicate existing assets")
     if require_all and set(names) != set(expected):
         raise ValueError("Release asset set is incomplete")
-    with tempfile.TemporaryDirectory(prefix="shuihu-v2-asset-qa-") as directory:
+    with tempfile.TemporaryDirectory(prefix="shuihu-asset-qa-") as directory:
         for name, asset in names.items():
             digest = asset.get("digest")
             if asset.get("state") != "uploaded" or not isinstance(digest, str) or not re.fullmatch(r"sha256:[0-9a-f]{64}", digest):
@@ -85,40 +85,6 @@ def verify_remote_assets(tag, data, expected, require_all):
             p.unlink()
     return names
 
-def publish(number, folder):
-    if not 1 <= number <= 12 or os.environ.get("GITHUB_REPOSITORY") != REPO:
-        raise ValueError("Publishing allowed only for volumes 01–12 in the authorized repository")
-    tag = f"shuihu-v2-vol-{number:02}"
-    expected, manifest = verify_local(number, folder)
-    data = fetch_release(tag)
-    if data is None:
-        run_gh("release", "create", tag, "--draft", "--verify-tag",
-               "--title", f"水浒传 V2 · 第{number:02}卷 {VOLUMES[number-1]}",
-               "--notes-file", str(folder / "release-notes.md"))
-        data = fetch_release(tag)
-        if data is None:
-            raise RuntimeError("Release was not verified after draft creation")
-    existing = verify_remote_assets(tag, data, expected, require_all=not data["isDraft"])
-    if not data["isDraft"]:
-        print(f"Already published and verified: {data['url']}")
-        return
-    missing = [str(folder / name) for name in expected if name not in existing]
-    if missing:
-        run_gh("release", "upload", tag, *missing)  # Deliberately never use --clobber.
-    final_draft = fetch_release(tag)
-    if final_draft is None or not final_draft["isDraft"]:
-        raise RuntimeError("Expected an existing draft before publishing")
-    uploaded = verify_remote_assets(tag, final_draft, expected, require_all=True)
-    for name in set(uploaded) - set(existing):
-        a = uploaded[name]
-        if a["size"] != manifest[name]["bytes"] or a["digest"] != "sha256:" + manifest[name]["sha256"]:
-            raise ValueError(f"Newly uploaded asset does not match local source: {name}")
-    run_gh("release", "edit", tag, "--draft=false")
-    published = fetch_release(tag)
-    if published is None or published["isDraft"] or {a["name"] for a in published["assets"]} != set(expected):
-        raise RuntimeError("Published release could not be verified")
-    print(f"Published {published['url']} with exactly 11 verified PDFs")
-
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--volume", type=int, required=True)
@@ -129,4 +95,4 @@ if __name__ == "__main__":
         verify_local(a.volume, a.folder.resolve())
         print("All 11 local PDFs match exact raster source and manifest.")
     else:
-        publish(a.volume, a.folder.resolve())
+        p.error("Direct publication disabled; use root scripts/replace_v2_volume_release.py with verified staging.")

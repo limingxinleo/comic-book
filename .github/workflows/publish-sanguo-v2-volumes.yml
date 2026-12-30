@@ -1,11 +1,10 @@
-name: Publish verified Three Kingdoms V2 volumes 01–12
+name: Replace same-name Three Kingdoms V2 volumes 01–12
 # A release request is a single, explicit commit after the ten episodes have
 # passed QA. When the connected API lacks tag creation, the same authorized
 # job makes the lightweight tag and publishes. A tag made with GITHUB_TOKEN
 # intentionally does not trigger a second workflow.
 on:
   push:
-    tags: ['sanguo-v2-vol-0[1-9]', 'sanguo-v2-vol-1[0-2]']
     branches: [main]
     paths: ['三国演义/修订/scripts/release-requests/volume*.json']
 permissions:
@@ -42,26 +41,10 @@ jobs:
         run: |
           set -euo pipefail
           python '三国演义/修订/scripts/prepare_volume_release.py' --volume "$VOLUME" --font "$RUNNER_TEMP/NotoSansCJK-Regular.ttc" --output "$RUNNER_TEMP/volume-$VOLUME/release"
-      - name: Create or verify the exact tag
-        env:
-          GH_TOKEN: ${{ github.token }}
-          GH_REPO: ${{ github.repository }}
-          TAG: ${{ steps.request.outputs.tag }}
-        run: |
-          set -euo pipefail
-          commit=$(git rev-parse HEAD)
-          if existing=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/$TAG" --jq '.object.sha' 2>/dev/null); then
-            test "$existing" = "$commit"
-          elif [ "$GITHUB_REF" = 'refs/heads/main' ]; then
-            gh api --method POST "repos/$GITHUB_REPOSITORY/git/refs" -f ref="refs/tags/$TAG" -f sha="$commit" >/dev/null
-          else
-            echo "Expected tag not found; refusing to publish."
-            exit 1
-          fi
-      - name: Publish exactly 11 verified PDFs without overwriting
+      - name: Stage and verify all 11 new PDFs before authorized same-name replacement
         env:
           GH_TOKEN: ${{ github.token }}
           VOLUME: ${{ steps.request.outputs.volume }}
         run: |
           set -euo pipefail
-          python '三国演义/修订/scripts/publish_volume_assets.py' --volume "$VOLUME" --folder "$RUNNER_TEMP/volume-$VOLUME/release"
+          python scripts/replace_v2_volume_release.py --series sanguo --volume "$VOLUME" --folder "$RUNNER_TEMP/volume-$VOLUME/release"
