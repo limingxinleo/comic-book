@@ -6,4 +6,4 @@
 - [原画提示词](提示词.md)
 - 12页原画、[分镜排字](分镜.txt)，均经逐页视觉验收、独立300 DPI重建，逐页栅格和阅读JPEG哈希一致。
 - [Markdown 阅读版](../output/11-五丈星陨/110-姜维背水.md) · [180 DPI阅读PDF](../output/11-五丈星陨/pdf/110-姜维背水.pdf)
-- 高清打印PDF随第十一卷统一发布。
+- [本集高清打印PDF（300 DPI）](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-11/sanguo-110-jiangwei-beishui-a4-300dpi.pdf) · [第十一卷高清打印下载](../第十一卷打印下载.md)。
