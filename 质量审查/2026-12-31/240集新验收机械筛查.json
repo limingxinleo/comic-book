@@ -1,0 +1,4443 @@
+[
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 16,
+    "narrations": 24,
+    "pages_with_dialogue": 10,
+    "dialogue_chars": 147,
+    "narration_chars": 360,
+    "failures": [
+      "only 16 dialogue bubbles (minimum 22)",
+      "24 narration boxes (maximum 11)",
+      "spoken vs narration characters 147:360 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "001-桃园结义"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 15,
+    "narrations": 23,
+    "pages_with_dialogue": 7,
+    "dialogue_chars": 138,
+    "narration_chars": 322,
+    "failures": [
+      "dialogue on only 7/11 body pages",
+      "only 15 dialogue bubbles (minimum 22)",
+      "23 narration boxes (maximum 11)",
+      "spoken vs narration characters 138:322 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "002-鞭督邮与宫廷之争"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 23,
+    "narrations": 18,
+    "pages_with_dialogue": 10,
+    "dialogue_chars": 226,
+    "narration_chars": 242,
+    "failures": [
+      "18 narration boxes (maximum 11)",
+      "spoken vs narration characters 226:242 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "003-董卓入京"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 15,
+    "narrations": 21,
+    "pages_with_dialogue": 9,
+    "dialogue_chars": 157,
+    "narration_chars": 275,
+    "failures": [
+      "only 15 dialogue bubbles (minimum 22)",
+      "21 narration boxes (maximum 11)",
+      "spoken vs narration characters 157:275 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "004-孟德献刀"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 13,
+    "narrations": 25,
+    "pages_with_dialogue": 9,
+    "dialogue_chars": 129,
+    "narration_chars": 334,
+    "failures": [
+      "only 13 dialogue bubbles (minimum 22)",
+      "25 narration boxes (maximum 11)",
+      "spoken vs narration characters 129:334 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "005-三英战吕布"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 14,
+    "narrations": 24,
+    "pages_with_dialogue": 10,
+    "dialogue_chars": 154,
+    "narration_chars": 342,
+    "failures": [
+      "only 14 dialogue bubbles (minimum 22)",
+      "24 narration boxes (maximum 11)",
+      "spoken vs narration characters 154:342 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "006-洛阳烽火"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 15,
+    "narrations": 23,
+    "pages_with_dialogue": 10,
+    "dialogue_chars": 181,
+    "narration_chars": 353,
+    "failures": [
+      "only 15 dialogue bubbles (minimum 22)",
+      "23 narration boxes (maximum 11)",
+      "spoken vs narration characters 181:353 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "007-孙坚征荆州"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 15,
+    "narrations": 20,
+    "pages_with_dialogue": 9,
+    "dialogue_chars": 188,
+    "narration_chars": 301,
+    "failures": [
+      "only 15 dialogue bubbles (minimum 22)",
+      "20 narration boxes (maximum 11)",
+      "spoken vs narration characters 188:301 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "008-连环计"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 9,
+    "narrations": 26,
+    "pages_with_dialogue": 7,
+    "dialogue_chars": 124,
+    "narration_chars": 383,
+    "failures": [
+      "dialogue on only 7/11 body pages",
+      "only 9 dialogue bubbles (minimum 22)",
+      "26 narration boxes (maximum 11)",
+      "spoken vs narration characters 124:383 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "009-长安之变"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 12,
+    "narrations": 25,
+    "pages_with_dialogue": 8,
+    "dialogue_chars": 131,
+    "narration_chars": 380,
+    "failures": [
+      "only 12 dialogue bubbles (minimum 22)",
+      "25 narration boxes (maximum 11)",
+      "spoken vs narration characters 131:380 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "010-曹操兴兵"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 17,
+    "narrations": 33,
+    "pages_with_dialogue": 9,
+    "dialogue_chars": 179,
+    "narration_chars": 360,
+    "failures": [
+      "only 17 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 179:360 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "011-北海解围"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 18,
+    "narrations": 36,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 171,
+    "narration_chars": 430,
+    "failures": [
+      "only 18 dialogue bubbles (minimum 22)",
+      "36 narration boxes (maximum 11)",
+      "spoken vs narration characters 171:430 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "012-三让徐州"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 14,
+    "narrations": 53,
+    "pages_with_dialogue": 8,
+    "dialogue_chars": 152,
+    "narration_chars": 578,
+    "failures": [
+      "only 14 dialogue bubbles (minimum 22)",
+      "53 narration boxes (maximum 11)",
+      "spoken vs narration characters 152:578 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "013-献帝出逃"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 18,
+    "narrations": 47,
+    "pages_with_dialogue": 9,
+    "dialogue_chars": 188,
+    "narration_chars": 510,
+    "failures": [
+      "only 18 dialogue bubbles (minimum 22)",
+      "47 narration boxes (maximum 11)",
+      "spoken vs narration characters 188:510 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "014-迁都许昌"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 10,
+    "narrations": 36,
+    "pages_with_dialogue": 9,
+    "dialogue_chars": 87,
+    "narration_chars": 405,
+    "failures": [
+      "only 10 dialogue bubbles (minimum 22)",
+      "36 narration boxes (maximum 11)",
+      "spoken vs narration characters 87:405 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "015-小霸王渡江"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 13,
+    "narrations": 39,
+    "pages_with_dialogue": 9,
+    "dialogue_chars": 149,
+    "narration_chars": 477,
+    "failures": [
+      "only 13 dialogue bubbles (minimum 22)",
+      "39 narration boxes (maximum 11)",
+      "spoken vs narration characters 149:477 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "016-辕门射戟"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 12,
+    "narrations": 36,
+    "pages_with_dialogue": 9,
+    "dialogue_chars": 119,
+    "narration_chars": 444,
+    "failures": [
+      "only 12 dialogue bubbles (minimum 22)",
+      "36 narration boxes (maximum 11)",
+      "spoken vs narration characters 119:444 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "017-袁术称帝"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 15,
+    "narrations": 39,
+    "pages_with_dialogue": 9,
+    "dialogue_chars": 167,
+    "narration_chars": 473,
+    "failures": [
+      "only 15 dialogue bubbles (minimum 22)",
+      "39 narration boxes (maximum 11)",
+      "spoken vs narration characters 167:473 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "018-夏侯惇奋战"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 18,
+    "narrations": 34,
+    "pages_with_dialogue": 10,
+    "dialogue_chars": 207,
+    "narration_chars": 466,
+    "failures": [
+      "only 18 dialogue bubbles (minimum 22)",
+      "34 narration boxes (maximum 11)",
+      "spoken vs narration characters 207:466 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "019-白门楼"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 19,
+    "narrations": 36,
+    "pages_with_dialogue": 10,
+    "dialogue_chars": 185,
+    "narration_chars": 453,
+    "failures": [
+      "only 19 dialogue bubbles (minimum 22)",
+      "36 narration boxes (maximum 11)",
+      "spoken vs narration characters 185:453 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "020-衣带诏"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 24,
+    "narrations": 43,
+    "pages_with_dialogue": 10,
+    "dialogue_chars": 196,
+    "narration_chars": 383,
+    "failures": [
+      "43 narration boxes (maximum 11)",
+      "spoken vs narration characters 196:383 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "021-煮酒论英雄"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 28,
+    "narrations": 47,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 268,
+    "narration_chars": 385,
+    "failures": [
+      "47 narration boxes (maximum 11)",
+      "spoken vs narration characters 268:385 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "022-袁曹举兵"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 27,
+    "narrations": 54,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 280,
+    "narration_chars": 529,
+    "failures": [
+      "54 narration boxes (maximum 11)",
+      "spoken vs narration characters 280:529 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "023-祢衡骂曹"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 23,
+    "narrations": 48,
+    "pages_with_dialogue": 10,
+    "dialogue_chars": 231,
+    "narration_chars": 430,
+    "failures": [
+      "48 narration boxes (maximum 11)",
+      "spoken vs narration characters 231:430 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "024-刘备投袁绍"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 28,
+    "narrations": 52,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 305,
+    "narration_chars": 507,
+    "failures": [
+      "52 narration boxes (maximum 11)",
+      "spoken vs narration characters 305:507 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "025-土山三约"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 19,
+    "narrations": 51,
+    "pages_with_dialogue": 9,
+    "dialogue_chars": 198,
+    "narration_chars": 478,
+    "failures": [
+      "only 19 dialogue bubbles (minimum 22)",
+      "51 narration boxes (maximum 11)",
+      "spoken vs narration characters 198:478 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "026-挂印封金"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 21,
+    "narrations": 49,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 236,
+    "narration_chars": 459,
+    "failures": [
+      "only 21 dialogue bubbles (minimum 22)",
+      "49 narration boxes (maximum 11)",
+      "spoken vs narration characters 236:459 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "027-千里单骑"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 25,
+    "narrations": 54,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 261,
+    "narration_chars": 542,
+    "failures": [
+      "54 narration boxes (maximum 11)",
+      "spoken vs narration characters 261:542 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "028-古城相会"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 24,
+    "narrations": 45,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 217,
+    "narration_chars": 489,
+    "failures": [
+      "45 narration boxes (maximum 11)",
+      "spoken vs narration characters 217:489 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "029-江东易主"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 25,
+    "narrations": 50,
+    "pages_with_dialogue": 10,
+    "dialogue_chars": 209,
+    "narration_chars": 549,
+    "failures": [
+      "50 narration boxes (maximum 11)",
+      "spoken vs narration characters 209:549 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "030-官渡决胜"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 24,
+    "narrations": 52,
+    "pages_with_dialogue": 10,
+    "dialogue_chars": 214,
+    "narration_chars": 549,
+    "failures": [
+      "52 narration boxes (maximum 11)",
+      "spoken vs narration characters 214:549 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "031-仓亭败袁"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 22,
+    "narrations": 51,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 189,
+    "narration_chars": 543,
+    "failures": [
+      "51 narration boxes (maximum 11)",
+      "spoken vs narration characters 189:543 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "032-冀州易主"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 15,
+    "narrations": 54,
+    "pages_with_dialogue": 10,
+    "dialogue_chars": 146,
+    "narration_chars": 592,
+    "failures": [
+      "only 15 dialogue bubbles (minimum 22)",
+      "54 narration boxes (maximum 11)",
+      "spoken vs narration characters 146:592 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "033-平辽东"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 23,
+    "narrations": 49,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 203,
+    "narration_chars": 554,
+    "failures": [
+      "49 narration boxes (maximum 11)",
+      "spoken vs narration characters 203:554 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "034-跃马檀溪"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 24,
+    "narrations": 46,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 212,
+    "narration_chars": 509,
+    "failures": [
+      "46 narration boxes (maximum 11)",
+      "spoken vs narration characters 212:509 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "035-新野逢贤"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 33,
+    "narrations": 42,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 260,
+    "narration_chars": 445,
+    "failures": [
+      "42 narration boxes (maximum 11)",
+      "spoken vs narration characters 260:445 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "036-徐庶荐孔明"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 34,
+    "narrations": 35,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 312,
+    "narration_chars": 312,
+    "failures": [
+      "35 narration boxes (maximum 11)",
+      "spoken vs narration characters 312:312 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "037-三顾茅庐"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 30,
+    "narrations": 37,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 323,
+    "narration_chars": 328,
+    "failures": [
+      "37 narration boxes (maximum 11)",
+      "spoken vs narration characters 323:328 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "038-隆中对"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 36,
+    "narrations": 35,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 355,
+    "narration_chars": 305,
+    "failures": [
+      "35 narration boxes (maximum 11)",
+      "spoken vs narration characters 355:305 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "039-博望坡"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 26,
+    "narrations": 43,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 262,
+    "narration_chars": 391,
+    "failures": [
+      "43 narration boxes (maximum 11)",
+      "spoken vs narration characters 262:391 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "040-火烧新野"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 27,
+    "narrations": 43,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 258,
+    "narration_chars": 454,
+    "failures": [
+      "43 narration boxes (maximum 11)",
+      "spoken vs narration characters 258:454 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "041-长坂救主"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 31,
+    "narrations": 38,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 278,
+    "narration_chars": 362,
+    "failures": [
+      "38 narration boxes (maximum 11)",
+      "spoken vs narration characters 278:362 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "042-长坂桥"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 35,
+    "narrations": 24,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 379,
+    "narration_chars": 179,
+    "failures": [
+      "24 narration boxes (maximum 11)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "043-舌战群儒"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 30,
+    "narrations": 29,
+    "pages_with_dialogue": 10,
+    "dialogue_chars": 335,
+    "narration_chars": 264,
+    "failures": [
+      "29 narration boxes (maximum 11)",
+      "spoken vs narration characters 335:264 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "044-孙刘结盟"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 26,
+    "narrations": 35,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 253,
+    "narration_chars": 321,
+    "failures": [
+      "35 narration boxes (maximum 11)",
+      "spoken vs narration characters 253:321 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "045-群英会"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 22,
+    "narrations": 38,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 201,
+    "narration_chars": 334,
+    "failures": [
+      "38 narration boxes (maximum 11)",
+      "spoken vs narration characters 201:334 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "046-草船借箭"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 20,
+    "narrations": 34,
+    "pages_with_dialogue": 10,
+    "dialogue_chars": 203,
+    "narration_chars": 302,
+    "failures": [
+      "only 20 dialogue bubbles (minimum 22)",
+      "34 narration boxes (maximum 11)",
+      "spoken vs narration characters 203:302 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "047-连环战船"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 18,
+    "narrations": 40,
+    "pages_with_dialogue": 10,
+    "dialogue_chars": 160,
+    "narration_chars": 344,
+    "failures": [
+      "only 18 dialogue bubbles (minimum 22)",
+      "40 narration boxes (maximum 11)",
+      "spoken vs narration characters 160:344 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "048-横槊赋诗"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 18,
+    "narrations": 44,
+    "pages_with_dialogue": 10,
+    "dialogue_chars": 166,
+    "narration_chars": 366,
+    "failures": [
+      "only 18 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 166:366 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "049-赤壁火起"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 16,
+    "narrations": 28,
+    "pages_with_dialogue": 10,
+    "dialogue_chars": 143,
+    "narration_chars": 271,
+    "failures": [
+      "only 16 dialogue bubbles (minimum 22)",
+      "28 narration boxes (maximum 11)",
+      "spoken vs narration characters 143:271 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "050-华容道"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 14,
+    "narrations": 30,
+    "pages_with_dialogue": 9,
+    "dialogue_chars": 151,
+    "narration_chars": 307,
+    "failures": [
+      "only 14 dialogue bubbles (minimum 22)",
+      "30 narration boxes (maximum 11)",
+      "spoken vs narration characters 151:307 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "051-南郡之争"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 19,
+    "narrations": 26,
+    "pages_with_dialogue": 9,
+    "dialogue_chars": 226,
+    "narration_chars": 291,
+    "failures": [
+      "only 19 dialogue bubbles (minimum 22)",
+      "26 narration boxes (maximum 11)",
+      "spoken vs narration characters 226:291 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "052-孔明辞鲁肃"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 11,
+    "narrations": 33,
+    "pages_with_dialogue": 7,
+    "dialogue_chars": 131,
+    "narration_chars": 373,
+    "failures": [
+      "dialogue on only 7/11 body pages",
+      "only 11 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 131:373 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "053-关羽与黄忠"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 18,
+    "narrations": 26,
+    "pages_with_dialogue": 10,
+    "dialogue_chars": 226,
+    "narration_chars": 274,
+    "failures": [
+      "only 18 dialogue bubbles (minimum 22)",
+      "26 narration boxes (maximum 11)",
+      "spoken vs narration characters 226:274 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "054-甘露寺相亲"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 9,
+    "narrations": 35,
+    "pages_with_dialogue": 6,
+    "dialogue_chars": 114,
+    "narration_chars": 372,
+    "failures": [
+      "dialogue on only 6/11 body pages",
+      "only 9 dialogue bubbles (minimum 22)",
+      "35 narration boxes (maximum 11)",
+      "spoken vs narration characters 114:372 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "055-刘备归荆州"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 22,
+    "narrations": 34,
+    "pages_with_dialogue": 10,
+    "dialogue_chars": 217,
+    "narration_chars": 380,
+    "failures": [
+      "34 narration boxes (maximum 11)",
+      "spoken vs narration characters 217:380 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "056-铜雀台宴"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 23,
+    "narrations": 29,
+    "pages_with_dialogue": 10,
+    "dialogue_chars": 224,
+    "narration_chars": 326,
+    "failures": [
+      "29 narration boxes (maximum 11)",
+      "spoken vs narration characters 224:326 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "057-凤雏治耒阳"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 13,
+    "narrations": 37,
+    "pages_with_dialogue": 7,
+    "dialogue_chars": 145,
+    "narration_chars": 409,
+    "failures": [
+      "dialogue on only 7/11 body pages",
+      "only 13 dialogue bubbles (minimum 22)",
+      "37 narration boxes (maximum 11)",
+      "spoken vs narration characters 145:409 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "058-马超复仇"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 8,
+    "narrations": 39,
+    "pages_with_dialogue": 7,
+    "dialogue_chars": 81,
+    "narration_chars": 459,
+    "failures": [
+      "dialogue on only 7/11 body pages",
+      "only 8 dialogue bubbles (minimum 22)",
+      "39 narration boxes (maximum 11)",
+      "spoken vs narration characters 81:459 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "059-曹操离间韩马"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 19,
+    "narrations": 31,
+    "pages_with_dialogue": 10,
+    "dialogue_chars": 212,
+    "narration_chars": 333,
+    "failures": [
+      "only 19 dialogue bubbles (minimum 22)",
+      "31 narration boxes (maximum 11)",
+      "spoken vs narration characters 212:333 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "060-西蜀之谋"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 4,
+    "narrations": 43,
+    "pages_with_dialogue": 4,
+    "dialogue_chars": 49,
+    "narration_chars": 454,
+    "failures": [
+      "dialogue on only 4/11 body pages",
+      "only 4 dialogue bubbles (minimum 22)",
+      "43 narration boxes (maximum 11)",
+      "spoken vs narration characters 49:454 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "061-截江夺阿斗"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 6,
+    "narrations": 39,
+    "pages_with_dialogue": 4,
+    "dialogue_chars": 62,
+    "narration_chars": 372,
+    "failures": [
+      "dialogue on only 4/11 body pages",
+      "only 6 dialogue bubbles (minimum 22)",
+      "39 narration boxes (maximum 11)",
+      "spoken vs narration characters 62:372 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "062-进取涪关"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 6,
+    "narrations": 40,
+    "pages_with_dialogue": 5,
+    "dialogue_chars": 52,
+    "narration_chars": 369,
+    "failures": [
+      "dialogue on only 5/11 body pages",
+      "only 6 dialogue bubbles (minimum 22)",
+      "40 narration boxes (maximum 11)",
+      "spoken vs narration characters 52:369 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "063-落凤坡"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 3,
+    "narrations": 45,
+    "pages_with_dialogue": 3,
+    "dialogue_chars": 34,
+    "narration_chars": 432,
+    "failures": [
+      "dialogue on only 3/11 body pages",
+      "only 3 dialogue bubbles (minimum 22)",
+      "45 narration boxes (maximum 11)",
+      "spoken vs narration characters 34:432 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "064-智擒张任"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 7,
+    "narrations": 37,
+    "pages_with_dialogue": 7,
+    "dialogue_chars": 69,
+    "narration_chars": 399,
+    "failures": [
+      "dialogue on only 7/11 body pages",
+      "only 7 dialogue bubbles (minimum 22)",
+      "37 narration boxes (maximum 11)",
+      "spoken vs narration characters 69:399 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "065-马超归刘"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 4,
+    "narrations": 41,
+    "pages_with_dialogue": 3,
+    "dialogue_chars": 39,
+    "narration_chars": 440,
+    "failures": [
+      "dialogue on only 3/11 body pages",
+      "only 4 dialogue bubbles (minimum 22)",
+      "41 narration boxes (maximum 11)",
+      "spoken vs narration characters 39:440 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "066-单刀赴会"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 3,
+    "narrations": 41,
+    "pages_with_dialogue": 3,
+    "dialogue_chars": 33,
+    "narration_chars": 429,
+    "failures": [
+      "dialogue on only 3/11 body pages",
+      "only 3 dialogue bubbles (minimum 22)",
+      "41 narration boxes (maximum 11)",
+      "spoken vs narration characters 33:429 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "067-逍遥津"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 426,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:426 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "068-甘宁夜袭"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 2,
+    "narrations": 42,
+    "pages_with_dialogue": 2,
+    "dialogue_chars": 18,
+    "narration_chars": 453,
+    "failures": [
+      "dialogue on only 2/11 body pages",
+      "only 2 dialogue bubbles (minimum 22)",
+      "42 narration boxes (maximum 11)",
+      "spoken vs narration characters 18:453 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "069-许都密谋"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 4,
+    "narrations": 40,
+    "pages_with_dialogue": 4,
+    "dialogue_chars": 43,
+    "narration_chars": 445,
+    "failures": [
+      "dialogue on only 4/11 body pages",
+      "only 4 dialogue bubbles (minimum 22)",
+      "40 narration boxes (maximum 11)",
+      "spoken vs narration characters 43:445 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "070-天荡山"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 2,
+    "narrations": 42,
+    "pages_with_dialogue": 2,
+    "dialogue_chars": 16,
+    "narration_chars": 494,
+    "failures": [
+      "dialogue on only 2/11 body pages",
+      "only 2 dialogue bubbles (minimum 22)",
+      "42 narration boxes (maximum 11)",
+      "spoken vs narration characters 16:494 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "071-定军山"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 1,
+    "narrations": 43,
+    "pages_with_dialogue": 1,
+    "dialogue_chars": 11,
+    "narration_chars": 490,
+    "failures": [
+      "dialogue on only 1/11 body pages",
+      "only 1 dialogue bubbles (minimum 22)",
+      "43 narration boxes (maximum 11)",
+      "spoken vs narration characters 11:490 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "072-争汉中"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 1,
+    "narrations": 43,
+    "pages_with_dialogue": 1,
+    "dialogue_chars": 17,
+    "narration_chars": 537,
+    "failures": [
+      "dialogue on only 1/11 body pages",
+      "only 1 dialogue bubbles (minimum 22)",
+      "43 narration boxes (maximum 11)",
+      "spoken vs narration characters 17:537 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "073-汉中王"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 421,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:421 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "074-水淹七军"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 456,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:456 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "075-刮骨与渡江"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 505,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:505 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "076-败走麦城"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 559,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:559 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "077-关公身后"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 545,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:545 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "078-曹操终章"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 45,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 553,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "45 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:553 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "079-七步成诗"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 512,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:512 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "080-汉魏更迭"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 557,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:557 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "081-先主征吴"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 542,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:542 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "082-吴魏权衡"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 603,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:603 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "083-陆逊拜将"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 45,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 545,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "45 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:545 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "084-火烧连营"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 46,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 624,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "46 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:624 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "085-白帝托孤"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 45,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 558,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "45 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:558 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "086-吴魏交锋"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 521,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:521 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "087-初擒孟获"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 532,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:532 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "088-再入南中"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 573,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:573 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "089-五纵五擒"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 576,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:576 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "090-七擒孟获"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 578,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:578 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "091-出师表"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 535,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:535 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "092-赵云出阵"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 527,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:527 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "093-姜维归蜀"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 570,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:570 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "094-雪战与孟达"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 505,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:505 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "095-街亭失守"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 594,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:594 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "096-挥泪斩马谡"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 530,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:530 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "097-再出祁山"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 516,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:516 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "098-陈仓攻守"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 526,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:526 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "099-魏军入蜀"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 532,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:532 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "100-斗阵仲达"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 543,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:543 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "101-陇上神计"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 574,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:574 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "102-木牛流马"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 573,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:573 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "103-上方谷与禳星"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 599,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:599 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "104-五丈原陨星"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 568,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:568 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "105-锦囊余计"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 494,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:494 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "106-高平陵之变"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 524,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:524 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "107-司马氏掌权"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 517,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:517 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "108-东吴雪战"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 510,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:510 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "109-魏帝被废"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 517,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:517 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "110-姜维背水"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 475,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:475 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "111-邓艾与姜维"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 490,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:490 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "112-寿春之战"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 472,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:472 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "113-东吴内变"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 486,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:486 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "114-曹髦之死"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 476,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:476 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "115-姜维屯田"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 523,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:523 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "116-钟会入汉中"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 496,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:496 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "117-偷渡阴平"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 507,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:507 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "118-蜀汉归降"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 525,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:525 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "119-魏晋易代"
+  },
+  {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 44,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 537,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "44 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:537 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "三国演义",
+    "episode": "120-三分归一"
+  },
+  {
+    "storyboard": "001-洪太尉误走妖魔.txt",
+    "body_pages": 11,
+    "bubbles": 25,
+    "narrations": 13,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 201,
+    "narration_chars": 145,
+    "failures": [
+      "13 narration boxes (maximum 11)",
+      "spoken vs narration characters 201:145 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "001-洪太尉误走妖魔"
+  },
+  {
+    "storyboard": "002-九纹龙闹史家村.txt",
+    "body_pages": 11,
+    "bubbles": 24,
+    "narrations": 27,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 235,
+    "narration_chars": 310,
+    "failures": [
+      "27 narration boxes (maximum 11)",
+      "spoken vs narration characters 235:310 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "002-九纹龙闹史家村"
+  },
+  {
+    "storyboard": "003-鲁提辖拳打镇关西.txt",
+    "body_pages": 11,
+    "bubbles": 29,
+    "narrations": 18,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 279,
+    "narration_chars": 182,
+    "failures": [
+      "18 narration boxes (maximum 11)",
+      "spoken vs narration characters 279:182 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "003-鲁提辖拳打镇关西"
+  },
+  {
+    "storyboard": "004-鲁智深大闹五台山.txt",
+    "body_pages": 11,
+    "bubbles": 32,
+    "narrations": 16,
+    "pages_with_dialogue": 10,
+    "dialogue_chars": 309,
+    "narration_chars": 181,
+    "failures": [
+      "16 narration boxes (maximum 11)",
+      "spoken vs narration characters 309:181 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "004-鲁智深大闹五台山"
+  },
+  {
+    "storyboard": "005-花和尚闹桃花村.txt",
+    "body_pages": 11,
+    "bubbles": 28,
+    "narrations": 21,
+    "pages_with_dialogue": 10,
+    "dialogue_chars": 278,
+    "narration_chars": 210,
+    "failures": [
+      "21 narration boxes (maximum 11)",
+      "spoken vs narration characters 278:210 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "005-花和尚闹桃花村"
+  },
+  {
+    "storyboard": "006-瓦罐寺风波.txt",
+    "body_pages": 11,
+    "bubbles": 24,
+    "narrations": 21,
+    "pages_with_dialogue": 9,
+    "dialogue_chars": 228,
+    "narration_chars": 208,
+    "failures": [
+      "21 narration boxes (maximum 11)",
+      "spoken vs narration characters 228:208 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "006-瓦罐寺风波"
+  },
+  {
+    "storyboard": "007-倒拔垂杨柳与白虎堂.txt",
+    "body_pages": 11,
+    "bubbles": 20,
+    "narrations": 23,
+    "pages_with_dialogue": 10,
+    "dialogue_chars": 187,
+    "narration_chars": 253,
+    "failures": [
+      "only 20 dialogue bubbles (minimum 22)",
+      "23 narration boxes (maximum 11)",
+      "spoken vs narration characters 187:253 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "007-倒拔垂杨柳与白虎堂"
+  },
+  {
+    "storyboard": "008-鲁智深救林冲.txt",
+    "body_pages": 11,
+    "bubbles": 14,
+    "narrations": 23,
+    "pages_with_dialogue": 8,
+    "dialogue_chars": 158,
+    "narration_chars": 214,
+    "failures": [
+      "only 14 dialogue bubbles (minimum 22)",
+      "23 narration boxes (maximum 11)",
+      "spoken vs narration characters 158:214 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "008-鲁智深救林冲"
+  },
+  {
+    "storyboard": "009-林冲棒打洪教头.txt",
+    "body_pages": 11,
+    "bubbles": 19,
+    "narrations": 27,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 215,
+    "narration_chars": 266,
+    "failures": [
+      "only 19 dialogue bubbles (minimum 22)",
+      "27 narration boxes (maximum 11)",
+      "spoken vs narration characters 215:266 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "009-林冲棒打洪教头"
+  },
+  {
+    "storyboard": "010-风雪山神庙.txt",
+    "body_pages": 11,
+    "bubbles": 17,
+    "narrations": 23,
+    "pages_with_dialogue": 9,
+    "dialogue_chars": 195,
+    "narration_chars": 228,
+    "failures": [
+      "only 17 dialogue bubbles (minimum 22)",
+      "23 narration boxes (maximum 11)",
+      "spoken vs narration characters 195:228 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "010-风雪山神庙"
+  },
+  {
+    "storyboard": "011-林冲雪夜上梁山.txt",
+    "body_pages": 11,
+    "bubbles": 18,
+    "narrations": 26,
+    "pages_with_dialogue": 9,
+    "dialogue_chars": 191,
+    "narration_chars": 313,
+    "failures": [
+      "only 18 dialogue bubbles (minimum 22)",
+      "26 narration boxes (maximum 11)",
+      "spoken vs narration characters 191:313 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "011-林冲雪夜上梁山"
+  },
+  {
+    "storyboard": "012-杨志汴京卖刀.txt",
+    "body_pages": 11,
+    "bubbles": 15,
+    "narrations": 24,
+    "pages_with_dialogue": 10,
+    "dialogue_chars": 153,
+    "narration_chars": 278,
+    "failures": [
+      "only 15 dialogue bubbles (minimum 22)",
+      "24 narration boxes (maximum 11)",
+      "spoken vs narration characters 153:278 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "012-杨志汴京卖刀"
+  },
+  {
+    "storyboard": "013-杨志北京斗武.txt",
+    "body_pages": 11,
+    "bubbles": 22,
+    "narrations": 27,
+    "pages_with_dialogue": 10,
+    "dialogue_chars": 229,
+    "narration_chars": 329,
+    "failures": [
+      "27 narration boxes (maximum 11)",
+      "spoken vs narration characters 229:329 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "013-杨志北京斗武"
+  },
+  {
+    "storyboard": "014-晁盖认义东溪村.txt",
+    "body_pages": 11,
+    "bubbles": 24,
+    "narrations": 23,
+    "pages_with_dialogue": 10,
+    "dialogue_chars": 321,
+    "narration_chars": 299,
+    "failures": [
+      "23 narration boxes (maximum 11)",
+      "spoken vs narration characters 321:299 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "014-晁盖认义东溪村"
+  },
+  {
+    "storyboard": "015-七星聚义.txt",
+    "body_pages": 11,
+    "bubbles": 24,
+    "narrations": 23,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 383,
+    "narration_chars": 293,
+    "failures": [
+      "23 narration boxes (maximum 11)",
+      "spoken vs narration characters 383:293 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "015-七星聚义"
+  },
+  {
+    "storyboard": "016-智取生辰纲.txt",
+    "body_pages": 11,
+    "bubbles": 18,
+    "narrations": 25,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 262,
+    "narration_chars": 299,
+    "failures": [
+      "only 18 dialogue bubbles (minimum 22)",
+      "25 narration boxes (maximum 11)",
+      "spoken vs narration characters 262:299 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "016-智取生辰纲"
+  },
+  {
+    "storyboard": "017-二龙山夺寺.txt",
+    "body_pages": 11,
+    "bubbles": 20,
+    "narrations": 27,
+    "pages_with_dialogue": 10,
+    "dialogue_chars": 304,
+    "narration_chars": 366,
+    "failures": [
+      "only 20 dialogue bubbles (minimum 22)",
+      "27 narration boxes (maximum 11)",
+      "spoken vs narration characters 304:366 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "017-二龙山夺寺"
+  },
+  {
+    "storyboard": "018-宋江私放晁盖.txt",
+    "body_pages": 11,
+    "bubbles": 21,
+    "narrations": 28,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 290,
+    "narration_chars": 351,
+    "failures": [
+      "only 21 dialogue bubbles (minimum 22)",
+      "28 narration boxes (maximum 11)",
+      "spoken vs narration characters 290:351 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "018-宋江私放晁盖"
+  },
+  {
+    "storyboard": "019-晁盖上梁山.txt",
+    "body_pages": 11,
+    "bubbles": 23,
+    "narrations": 23,
+    "pages_with_dialogue": 9,
+    "dialogue_chars": 279,
+    "narration_chars": 255,
+    "failures": [
+      "23 narration boxes (maximum 11)",
+      "spoken vs narration characters 279:255 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "019-晁盖上梁山"
+  },
+  {
+    "storyboard": "020-义士尊晁盖.txt",
+    "body_pages": 11,
+    "bubbles": 21,
+    "narrations": 34,
+    "pages_with_dialogue": 10,
+    "dialogue_chars": 296,
+    "narration_chars": 344,
+    "failures": [
+      "only 21 dialogue bubbles (minimum 22)",
+      "34 narration boxes (maximum 11)",
+      "spoken vs narration characters 296:344 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "020-义士尊晁盖"
+  },
+  {
+    "storyboard": "021-宋江与阎婆惜.txt",
+    "body_pages": 11,
+    "bubbles": 14,
+    "narrations": 29,
+    "pages_with_dialogue": 9,
+    "dialogue_chars": 170,
+    "narration_chars": 353,
+    "failures": [
+      "only 14 dialogue bubbles (minimum 22)",
+      "29 narration boxes (maximum 11)",
+      "spoken vs narration characters 170:353 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "021-宋江与阎婆惜"
+  },
+  {
+    "storyboard": "022-朱仝义释宋江.txt",
+    "body_pages": 11,
+    "bubbles": 22,
+    "narrations": 23,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 279,
+    "narration_chars": 265,
+    "failures": [
+      "23 narration boxes (maximum 11)",
+      "spoken vs narration characters 279:265 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "022-朱仝义释宋江"
+  },
+  {
+    "storyboard": "023-景阳冈打虎.txt",
+    "body_pages": 11,
+    "bubbles": 17,
+    "narrations": 25,
+    "pages_with_dialogue": 9,
+    "dialogue_chars": 255,
+    "narration_chars": 346,
+    "failures": [
+      "only 17 dialogue bubbles (minimum 22)",
+      "25 narration boxes (maximum 11)",
+      "spoken vs narration characters 255:346 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "023-景阳冈打虎"
+  },
+  {
+    "storyboard": "024-郓哥闹茶肆.txt",
+    "body_pages": 11,
+    "bubbles": 16,
+    "narrations": 29,
+    "pages_with_dialogue": 9,
+    "dialogue_chars": 171,
+    "narration_chars": 351,
+    "failures": [
+      "only 16 dialogue bubbles (minimum 22)",
+      "29 narration boxes (maximum 11)",
+      "spoken vs narration characters 171:351 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "024-郓哥闹茶肆"
+  },
+  {
+    "storyboard": "025-武大郎遇害.txt",
+    "body_pages": 11,
+    "bubbles": 5,
+    "narrations": 32,
+    "pages_with_dialogue": 4,
+    "dialogue_chars": 42,
+    "narration_chars": 366,
+    "failures": [
+      "dialogue on only 4/11 body pages",
+      "only 5 dialogue bubbles (minimum 22)",
+      "32 narration boxes (maximum 11)",
+      "spoken vs narration characters 42:366 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "025-武大郎遇害"
+  },
+  {
+    "storyboard": "026-武松设祭.txt",
+    "body_pages": 11,
+    "bubbles": 8,
+    "narrations": 28,
+    "pages_with_dialogue": 7,
+    "dialogue_chars": 89,
+    "narration_chars": 377,
+    "failures": [
+      "dialogue on only 7/11 body pages",
+      "only 8 dialogue bubbles (minimum 22)",
+      "28 narration boxes (maximum 11)",
+      "spoken vs narration characters 89:377 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "026-武松设祭"
+  },
+  {
+    "storyboard": "027-十字坡遇张青.txt",
+    "body_pages": 11,
+    "bubbles": 4,
+    "narrations": 32,
+    "pages_with_dialogue": 4,
+    "dialogue_chars": 45,
+    "narration_chars": 393,
+    "failures": [
+      "dialogue on only 4/11 body pages",
+      "only 4 dialogue bubbles (minimum 22)",
+      "32 narration boxes (maximum 11)",
+      "spoken vs narration characters 45:393 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "027-十字坡遇张青"
+  },
+  {
+    "storyboard": "028-施恩说快活林.txt",
+    "body_pages": 11,
+    "bubbles": 3,
+    "narrations": 31,
+    "pages_with_dialogue": 2,
+    "dialogue_chars": 43,
+    "narration_chars": 396,
+    "failures": [
+      "dialogue on only 2/11 body pages",
+      "only 3 dialogue bubbles (minimum 22)",
+      "31 narration boxes (maximum 11)",
+      "spoken vs narration characters 43:396 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "028-施恩说快活林"
+  },
+  {
+    "storyboard": "029-武松醉打蒋门神.txt",
+    "body_pages": 11,
+    "bubbles": 3,
+    "narrations": 30,
+    "pages_with_dialogue": 3,
+    "dialogue_chars": 33,
+    "narration_chars": 354,
+    "failures": [
+      "dialogue on only 3/11 body pages",
+      "only 3 dialogue bubbles (minimum 22)",
+      "30 narration boxes (maximum 11)",
+      "spoken vs narration characters 33:354 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "029-武松醉打蒋门神"
+  },
+  {
+    "storyboard": "030-武松大闹飞云浦.txt",
+    "body_pages": 11,
+    "bubbles": 3,
+    "narrations": 32,
+    "pages_with_dialogue": 3,
+    "dialogue_chars": 41,
+    "narration_chars": 391,
+    "failures": [
+      "dialogue on only 3/11 body pages",
+      "only 3 dialogue bubbles (minimum 22)",
+      "32 narration boxes (maximum 11)",
+      "spoken vs narration characters 41:391 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "030-武松大闹飞云浦"
+  },
+  {
+    "storyboard": "031-武行者夜走蜈蚣岭.txt",
+    "body_pages": 11,
+    "bubbles": 3,
+    "narrations": 31,
+    "pages_with_dialogue": 3,
+    "dialogue_chars": 38,
+    "narration_chars": 376,
+    "failures": [
+      "dialogue on only 3/11 body pages",
+      "only 3 dialogue bubbles (minimum 22)",
+      "31 narration boxes (maximum 11)",
+      "spoken vs narration characters 38:376 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "031-武行者夜走蜈蚣岭"
+  },
+  {
+    "storyboard": "032-锦毛虎义释宋江.txt",
+    "body_pages": 11,
+    "bubbles": 6,
+    "narrations": 28,
+    "pages_with_dialogue": 4,
+    "dialogue_chars": 52,
+    "narration_chars": 417,
+    "failures": [
+      "dialogue on only 4/11 body pages",
+      "only 6 dialogue bubbles (minimum 22)",
+      "28 narration boxes (maximum 11)",
+      "spoken vs narration characters 52:417 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "032-锦毛虎义释宋江"
+  },
+  {
+    "storyboard": "033-花荣大闹清风寨.txt",
+    "body_pages": 11,
+    "bubbles": 8,
+    "narrations": 27,
+    "pages_with_dialogue": 6,
+    "dialogue_chars": 88,
+    "narration_chars": 357,
+    "failures": [
+      "dialogue on only 6/11 body pages",
+      "only 8 dialogue bubbles (minimum 22)",
+      "27 narration boxes (maximum 11)",
+      "spoken vs narration characters 88:357 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "033-花荣大闹清风寨"
+  },
+  {
+    "storyboard": "034-秦明夜走瓦砾场.txt",
+    "body_pages": 11,
+    "bubbles": 5,
+    "narrations": 33,
+    "pages_with_dialogue": 5,
+    "dialogue_chars": 66,
+    "narration_chars": 476,
+    "failures": [
+      "dialogue on only 5/11 body pages",
+      "only 5 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 66:476 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "034-秦明夜走瓦砾场"
+  },
+  {
+    "storyboard": "035-小李广梁山射雁.txt",
+    "body_pages": 11,
+    "bubbles": 4,
+    "narrations": 31,
+    "pages_with_dialogue": 3,
+    "dialogue_chars": 53,
+    "narration_chars": 430,
+    "failures": [
+      "dialogue on only 3/11 body pages",
+      "only 4 dialogue bubbles (minimum 22)",
+      "31 narration boxes (maximum 11)",
+      "spoken vs narration characters 53:430 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "035-小李广梁山射雁"
+  },
+  {
+    "storyboard": "036-揭阳岭逢李俊.txt",
+    "body_pages": 11,
+    "bubbles": 9,
+    "narrations": 24,
+    "pages_with_dialogue": 7,
+    "dialogue_chars": 132,
+    "narration_chars": 331,
+    "failures": [
+      "dialogue on only 7/11 body pages",
+      "only 9 dialogue bubbles (minimum 22)",
+      "24 narration boxes (maximum 11)",
+      "spoken vs narration characters 132:331 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "036-揭阳岭逢李俊"
+  },
+  {
+    "storyboard": "037-浔阳江风波.txt",
+    "body_pages": 11,
+    "bubbles": 10,
+    "narrations": 24,
+    "pages_with_dialogue": 7,
+    "dialogue_chars": 124,
+    "narration_chars": 339,
+    "failures": [
+      "dialogue on only 7/11 body pages",
+      "only 10 dialogue bubbles (minimum 22)",
+      "24 narration boxes (maximum 11)",
+      "spoken vs narration characters 124:339 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "037-浔阳江风波"
+  },
+  {
+    "storyboard": "038-神行太保与黑旋风.txt",
+    "body_pages": 11,
+    "bubbles": 9,
+    "narrations": 24,
+    "pages_with_dialogue": 7,
+    "dialogue_chars": 125,
+    "narration_chars": 322,
+    "failures": [
+      "dialogue on only 7/11 body pages",
+      "only 9 dialogue bubbles (minimum 22)",
+      "24 narration boxes (maximum 11)",
+      "spoken vs narration characters 125:322 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "038-神行太保与黑旋风"
+  },
+  {
+    "storyboard": "039-浔阳楼题诗.txt",
+    "body_pages": 11,
+    "bubbles": 7,
+    "narrations": 27,
+    "pages_with_dialogue": 7,
+    "dialogue_chars": 103,
+    "narration_chars": 358,
+    "failures": [
+      "dialogue on only 7/11 body pages",
+      "only 7 dialogue bubbles (minimum 22)",
+      "27 narration boxes (maximum 11)",
+      "spoken vs narration characters 103:358 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "039-浔阳楼题诗"
+  },
+  {
+    "storyboard": "040-白龙庙小聚义.txt",
+    "body_pages": 11,
+    "bubbles": 6,
+    "narrations": 27,
+    "pages_with_dialogue": 6,
+    "dialogue_chars": 68,
+    "narration_chars": 357,
+    "failures": [
+      "dialogue on only 6/11 body pages",
+      "only 6 dialogue bubbles (minimum 22)",
+      "27 narration boxes (maximum 11)",
+      "spoken vs narration characters 68:357 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "040-白龙庙小聚义"
+  },
+  {
+    "storyboard": "041-攻取无为军.txt",
+    "body_pages": 11,
+    "bubbles": 8,
+    "narrations": 27,
+    "pages_with_dialogue": 7,
+    "dialogue_chars": 105,
+    "narration_chars": 391,
+    "failures": [
+      "dialogue on only 7/11 body pages",
+      "only 8 dialogue bubbles (minimum 22)",
+      "27 narration boxes (maximum 11)",
+      "spoken vs narration characters 105:391 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "041-攻取无为军"
+  },
+  {
+    "storyboard": "042-宋江遇九天玄女.txt",
+    "body_pages": 11,
+    "bubbles": 11,
+    "narrations": 23,
+    "pages_with_dialogue": 9,
+    "dialogue_chars": 152,
+    "narration_chars": 289,
+    "failures": [
+      "only 11 dialogue bubbles (minimum 22)",
+      "23 narration boxes (maximum 11)",
+      "spoken vs narration characters 152:289 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "042-宋江遇九天玄女"
+  },
+  {
+    "storyboard": "043-李逵沂岭逢虎.txt",
+    "body_pages": 11,
+    "bubbles": 12,
+    "narrations": 23,
+    "pages_with_dialogue": 9,
+    "dialogue_chars": 155,
+    "narration_chars": 358,
+    "failures": [
+      "only 12 dialogue bubbles (minimum 22)",
+      "23 narration boxes (maximum 11)",
+      "spoken vs narration characters 155:358 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "043-李逵沂岭逢虎"
+  },
+  {
+    "storyboard": "044-杨雄长街遇石秀.txt",
+    "body_pages": 11,
+    "bubbles": 13,
+    "narrations": 25,
+    "pages_with_dialogue": 9,
+    "dialogue_chars": 175,
+    "narration_chars": 403,
+    "failures": [
+      "only 13 dialogue bubbles (minimum 22)",
+      "25 narration boxes (maximum 11)",
+      "spoken vs narration characters 175:403 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "044-杨雄长街遇石秀"
+  },
+  {
+    "storyboard": "045-石秀识破裴如海.txt",
+    "body_pages": 11,
+    "bubbles": 6,
+    "narrations": 27,
+    "pages_with_dialogue": 4,
+    "dialogue_chars": 90,
+    "narration_chars": 390,
+    "failures": [
+      "dialogue on only 4/11 body pages",
+      "only 6 dialogue bubbles (minimum 22)",
+      "27 narration boxes (maximum 11)",
+      "spoken vs narration characters 90:390 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "045-石秀识破裴如海"
+  },
+  {
+    "storyboard": "046-翠屏山风波.txt",
+    "body_pages": 11,
+    "bubbles": 7,
+    "narrations": 26,
+    "pages_with_dialogue": 6,
+    "dialogue_chars": 90,
+    "narration_chars": 399,
+    "failures": [
+      "dialogue on only 6/11 body pages",
+      "only 7 dialogue bubbles (minimum 22)",
+      "26 narration boxes (maximum 11)",
+      "spoken vs narration characters 90:399 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "046-翠屏山风波"
+  },
+  {
+    "storyboard": "047-一打祝家庄.txt",
+    "body_pages": 11,
+    "bubbles": 9,
+    "narrations": 25,
+    "pages_with_dialogue": 6,
+    "dialogue_chars": 146,
+    "narration_chars": 368,
+    "failures": [
+      "dialogue on only 6/11 body pages",
+      "only 9 dialogue bubbles (minimum 22)",
+      "25 narration boxes (maximum 11)",
+      "spoken vs narration characters 146:368 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "047-一打祝家庄"
+  },
+  {
+    "storyboard": "048-二打祝家庄.txt",
+    "body_pages": 11,
+    "bubbles": 4,
+    "narrations": 29,
+    "pages_with_dialogue": 4,
+    "dialogue_chars": 63,
+    "narration_chars": 433,
+    "failures": [
+      "dialogue on only 4/11 body pages",
+      "only 4 dialogue bubbles (minimum 22)",
+      "29 narration boxes (maximum 11)",
+      "spoken vs narration characters 63:433 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "048-二打祝家庄"
+  },
+  {
+    "storyboard": "049-孙立孙新救亲.txt",
+    "body_pages": 11,
+    "bubbles": 3,
+    "narrations": 30,
+    "pages_with_dialogue": 3,
+    "dialogue_chars": 37,
+    "narration_chars": 462,
+    "failures": [
+      "dialogue on only 3/11 body pages",
+      "only 3 dialogue bubbles (minimum 22)",
+      "30 narration boxes (maximum 11)",
+      "spoken vs narration characters 37:462 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "049-孙立孙新救亲"
+  },
+  {
+    "storyboard": "050-三打祝家庄.txt",
+    "body_pages": 11,
+    "bubbles": 4,
+    "narrations": 29,
+    "pages_with_dialogue": 4,
+    "dialogue_chars": 52,
+    "narration_chars": 488,
+    "failures": [
+      "dialogue on only 4/11 body pages",
+      "only 4 dialogue bubbles (minimum 22)",
+      "29 narration boxes (maximum 11)",
+      "spoken vs narration characters 52:488 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "050-三打祝家庄"
+  },
+  {
+    "storyboard": "051-朱仝误失小衙内.txt",
+    "body_pages": 11,
+    "bubbles": 4,
+    "narrations": 29,
+    "pages_with_dialogue": 4,
+    "dialogue_chars": 53,
+    "narration_chars": 447,
+    "failures": [
+      "dialogue on only 4/11 body pages",
+      "only 4 dialogue bubbles (minimum 22)",
+      "29 narration boxes (maximum 11)",
+      "spoken vs narration characters 53:447 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "051-朱仝误失小衙内"
+  },
+  {
+    "storyboard": "052-柴进失陷高唐州.txt",
+    "body_pages": 11,
+    "bubbles": 2,
+    "narrations": 31,
+    "pages_with_dialogue": 2,
+    "dialogue_chars": 27,
+    "narration_chars": 499,
+    "failures": [
+      "dialogue on only 2/11 body pages",
+      "only 2 dialogue bubbles (minimum 22)",
+      "31 narration boxes (maximum 11)",
+      "spoken vs narration characters 27:499 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "052-柴进失陷高唐州"
+  },
+  {
+    "storyboard": "053-戴宗再请公孙胜.txt",
+    "body_pages": 11,
+    "bubbles": 2,
+    "narrations": 31,
+    "pages_with_dialogue": 2,
+    "dialogue_chars": 22,
+    "narration_chars": 427,
+    "failures": [
+      "dialogue on only 2/11 body pages",
+      "only 2 dialogue bubbles (minimum 22)",
+      "31 narration boxes (maximum 11)",
+      "spoken vs narration characters 22:427 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "053-戴宗再请公孙胜"
+  },
+  {
+    "storyboard": "054-下井救柴进.txt",
+    "body_pages": 11,
+    "bubbles": 3,
+    "narrations": 30,
+    "pages_with_dialogue": 3,
+    "dialogue_chars": 28,
+    "narration_chars": 360,
+    "failures": [
+      "dialogue on only 3/11 body pages",
+      "only 3 dialogue bubbles (minimum 22)",
+      "30 narration boxes (maximum 11)",
+      "spoken vs narration characters 28:360 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "054-下井救柴进"
+  },
+  {
+    "storyboard": "055-呼延灼来征梁山.txt",
+    "body_pages": 11,
+    "bubbles": 1,
+    "narrations": 32,
+    "pages_with_dialogue": 1,
+    "dialogue_chars": 12,
+    "narration_chars": 366,
+    "failures": [
+      "dialogue on only 1/11 body pages",
+      "only 1 dialogue bubbles (minimum 22)",
+      "32 narration boxes (maximum 11)",
+      "spoken vs narration characters 12:366 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "055-呼延灼来征梁山"
+  },
+  {
+    "storyboard": "056-徐宁上梁山.txt",
+    "body_pages": 11,
+    "bubbles": 1,
+    "narrations": 32,
+    "pages_with_dialogue": 1,
+    "dialogue_chars": 8,
+    "narration_chars": 363,
+    "failures": [
+      "dialogue on only 1/11 body pages",
+      "only 1 dialogue bubbles (minimum 22)",
+      "32 narration boxes (maximum 11)",
+      "spoken vs narration characters 8:363 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "056-徐宁上梁山"
+  },
+  {
+    "storyboard": "057-大破连环马.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 360,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:360 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "057-大破连环马"
+  },
+  {
+    "storyboard": "058-三山聚义.txt",
+    "body_pages": 11,
+    "bubbles": 1,
+    "narrations": 32,
+    "pages_with_dialogue": 1,
+    "dialogue_chars": 11,
+    "narration_chars": 429,
+    "failures": [
+      "dialogue on only 1/11 body pages",
+      "only 1 dialogue bubbles (minimum 22)",
+      "32 narration boxes (maximum 11)",
+      "spoken vs narration characters 11:429 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "058-三山聚义"
+  },
+  {
+    "storyboard": "059-宋江闹华山.txt",
+    "body_pages": 11,
+    "bubbles": 1,
+    "narrations": 32,
+    "pages_with_dialogue": 1,
+    "dialogue_chars": 7,
+    "narration_chars": 368,
+    "failures": [
+      "dialogue on only 1/11 body pages",
+      "only 1 dialogue bubbles (minimum 22)",
+      "32 narration boxes (maximum 11)",
+      "spoken vs narration characters 7:368 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "059-宋江闹华山"
+  },
+  {
+    "storyboard": "060-曾头市变故.txt",
+    "body_pages": 11,
+    "bubbles": 1,
+    "narrations": 32,
+    "pages_with_dialogue": 1,
+    "dialogue_chars": 7,
+    "narration_chars": 369,
+    "failures": [
+      "dialogue on only 1/11 body pages",
+      "only 1 dialogue bubbles (minimum 22)",
+      "32 narration boxes (maximum 11)",
+      "spoken vs narration characters 7:369 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "060-曾头市变故"
+  },
+  {
+    "storyboard": "061-吴用智赚玉麒麟.txt",
+    "body_pages": 11,
+    "bubbles": 1,
+    "narrations": 32,
+    "pages_with_dialogue": 1,
+    "dialogue_chars": 8,
+    "narration_chars": 357,
+    "failures": [
+      "dialogue on only 1/11 body pages",
+      "only 1 dialogue bubbles (minimum 22)",
+      "32 narration boxes (maximum 11)",
+      "spoken vs narration characters 8:357 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "061-吴用智赚玉麒麟"
+  },
+  {
+    "storyboard": "062-燕青救主与石秀跳楼.txt",
+    "body_pages": 11,
+    "bubbles": 1,
+    "narrations": 32,
+    "pages_with_dialogue": 1,
+    "dialogue_chars": 7,
+    "narration_chars": 397,
+    "failures": [
+      "dialogue on only 1/11 body pages",
+      "only 1 dialogue bubbles (minimum 22)",
+      "32 narration boxes (maximum 11)",
+      "spoken vs narration characters 7:397 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "062-燕青救主与石秀跳楼"
+  },
+  {
+    "storyboard": "063-关胜议取梁山.txt",
+    "body_pages": 11,
+    "bubbles": 1,
+    "narrations": 32,
+    "pages_with_dialogue": 1,
+    "dialogue_chars": 8,
+    "narration_chars": 383,
+    "failures": [
+      "dialogue on only 1/11 body pages",
+      "only 1 dialogue bubbles (minimum 22)",
+      "32 narration boxes (maximum 11)",
+      "spoken vs narration characters 8:383 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "063-关胜议取梁山"
+  },
+  {
+    "storyboard": "064-雪天擒索超.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 385,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:385 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "064-雪天擒索超"
+  },
+  {
+    "storyboard": "065-张顺水上报冤.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 426,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:426 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "065-张顺水上报冤"
+  },
+  {
+    "storyboard": "066-智取大名府.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 376,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:376 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "066-智取大名府"
+  },
+  {
+    "storyboard": "067-关胜降水火二将.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 435,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:435 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "067-关胜降水火二将"
+  },
+  {
+    "storyboard": "068-卢俊义擒史文恭.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 426,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:426 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "068-卢俊义擒史文恭"
+  },
+  {
+    "storyboard": "069-义释双枪将.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 456,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:456 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "069-义释双枪将"
+  },
+  {
+    "storyboard": "070-宋江弃粮擒壮士.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 389,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:389 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "070-宋江弃粮擒壮士"
+  },
+  {
+    "storyboard": "071-梁山英雄排座次.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 659,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:659 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "071-梁山英雄排座次"
+  },
+  {
+    "storyboard": "072-李逵元夜闹东京.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 453,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:453 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "072-李逵元夜闹东京"
+  },
+  {
+    "storyboard": "073-黑旋风乔捉鬼.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 480,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:480 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "073-黑旋风乔捉鬼"
+  },
+  {
+    "storyboard": "074-燕青智扑擎天柱.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 445,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:445 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "074-燕青智扑擎天柱"
+  },
+  {
+    "storyboard": "075-黑旋风扯诏.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 466,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:466 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "075-黑旋风扯诏"
+  },
+  {
+    "storyboard": "076-梁山排阵.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 416,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:416 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "076-梁山排阵"
+  },
+  {
+    "storyboard": "077-宋江两赢童贯.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 372,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:372 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "077-宋江两赢童贯"
+  },
+  {
+    "storyboard": "078-一败高太尉.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 407,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:407 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "078-一败高太尉"
+  },
+  {
+    "storyboard": "079-两败高太尉.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 441,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:441 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "079-两败高太尉"
+  },
+  {
+    "storyboard": "080-三败高太尉.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 442,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:442 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "080-三败高太尉"
+  },
+  {
+    "storyboard": "081-燕青月夜见道君.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 402,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:402 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "081-燕青月夜见道君"
+  },
+  {
+    "storyboard": "082-梁山全伙受招安.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 476,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:476 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "082-梁山全伙受招安"
+  },
+  {
+    "storyboard": "083-奉诏破大辽.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 456,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:456 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "083-奉诏破大辽"
+  },
+  {
+    "storyboard": "084-蓟州城之战.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 452,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:452 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "084-蓟州城之战"
+  },
+  {
+    "storyboard": "085-宋江夜渡益津关.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 455,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:455 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "085-宋江夜渡益津关"
+  },
+  {
+    "storyboard": "086-大战独鹿山.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 453,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:453 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "086-大战独鹿山"
+  },
+  {
+    "storyboard": "087-宋江大战幽州.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 480,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:480 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "087-宋江大战幽州"
+  },
+  {
+    "storyboard": "088-玄女梦授破阵法.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 462,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:462 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "088-玄女梦授破阵法"
+  },
+  {
+    "storyboard": "089-宋江破阵成功.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 457,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:457 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "089-宋江破阵成功"
+  },
+  {
+    "storyboard": "090-五台山参禅.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 484,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:484 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "090-五台山参禅"
+  },
+  {
+    "storyboard": "091-宋江兵渡黄河.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 439,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:439 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "091-宋江兵渡黄河"
+  },
+  {
+    "storyboard": "092-盖郡筹谋.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 450,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:450 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "092-盖郡筹谋"
+  },
+  {
+    "storyboard": "093-李逵梦闹天池.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 506,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:506 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "093-李逵梦闹天池"
+  },
+  {
+    "storyboard": "094-关胜义降三将.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 432,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:432 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "094-关胜义降三将"
+  },
+  {
+    "storyboard": "095-乔道清术败宋兵.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 475,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:475 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "095-乔道清术败宋兵"
+  },
+  {
+    "storyboard": "096-入云龙战乔道清.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 453,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:453 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "096-入云龙战乔道清"
+  },
+  {
+    "storyboard": "097-琼英出场.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 448,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:448 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "097-琼英出场"
+  },
+  {
+    "storyboard": "098-张清缘配琼英.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 502,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:502 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "098-张清缘配琼英"
+  },
+  {
+    "storyboard": "099-太原城风云.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 491,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:491 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "099-太原城风云"
+  },
+  {
+    "storyboard": "100-宋江奏捷.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 444,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:444 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "100-宋江奏捷"
+  },
+  {
+    "storyboard": "101-王庆故事开端.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 465,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:465 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "101-王庆故事开端"
+  },
+  {
+    "storyboard": "102-王庆吃官司.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 492,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:492 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "102-王庆吃官司"
+  },
+  {
+    "storyboard": "103-范节级救亲.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 439,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:439 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "103-范节级救亲"
+  },
+  {
+    "storyboard": "104-段家庄风波.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 382,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:382 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "104-段家庄风波"
+  },
+  {
+    "storyboard": "105-宋江避暑疗军.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 419,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:419 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "105-宋江避暑疗军"
+  },
+  {
+    "storyboard": "106-书生退敌.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 374,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:374 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "106-书生退敌"
+  },
+  {
+    "storyboard": "107-纪山军之战.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 387,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:387 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "107-纪山军之战"
+  },
+  {
+    "storyboard": "108-乔道清兴雾取城.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 441,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:441 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "108-乔道清兴雾取城"
+  },
+  {
+    "storyboard": "109-王庆被擒.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 396,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:396 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "109-王庆被擒"
+  },
+  {
+    "storyboard": "110-东京献俘.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 523,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:523 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "110-东京献俘"
+  },
+  {
+    "storyboard": "111-智取润州城.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 463,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:463 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "111-智取润州城"
+  },
+  {
+    "storyboard": "112-大战毗陵郡.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 480,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:480 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "112-大战毗陵郡"
+  },
+  {
+    "storyboard": "113-太湖小结义.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 469,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:469 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "113-太湖小结义"
+  },
+  {
+    "storyboard": "114-张顺归神.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 503,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:503 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "114-张顺归神"
+  },
+  {
+    "storyboard": "115-智取宁海军.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 499,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:499 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "115-智取宁海军"
+  },
+  {
+    "storyboard": "116-大战乌龙岭.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 496,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:496 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "116-大战乌龙岭"
+  },
+  {
+    "storyboard": "117-乌龙岭神助宋江.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 510,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:510 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "117-乌龙岭神助宋江"
+  },
+  {
+    "storyboard": "118-智取清溪洞.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 481,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:481 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "118-智取清溪洞"
+  },
+  {
+    "storyboard": "119-鲁智深坐化.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 537,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:537 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "119-鲁智深坐化"
+  },
+  {
+    "storyboard": "120-徽宗梦游梁山泊.txt",
+    "body_pages": 11,
+    "bubbles": 0,
+    "narrations": 33,
+    "pages_with_dialogue": 0,
+    "dialogue_chars": 0,
+    "narration_chars": 547,
+    "failures": [
+      "dialogue on only 0/11 body pages",
+      "only 0 dialogue bubbles (minimum 22)",
+      "33 narration boxes (maximum 11)",
+      "spoken vs narration characters 0:547 (minimum 2:1)"
+    ],
+    "mechanical_pass": false,
+    "manual_visual_review_required": true,
+    "series": "水浒传",
+    "episode": "120-徽宗梦游梁山泊"
+  }
+]
