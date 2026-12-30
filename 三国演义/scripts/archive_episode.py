@@ -189,6 +189,7 @@ def refresh_navigation(root):
             "108-东吴雪战": "（丁奉东兴雪战、孙权之死、诸葛恪之死）",
             "109-魏帝被废": "（铁笼山受困、曹芳退位）",
             "110-姜维背水": "（文鸯单骑退雄兵、洮西之战、司马师之死）",
+            "111-邓艾与姜维": "（段谷失利、诸葛诞起兵）",
         }
         alias = story_aliases.get(md.stem, "")
         index.append(f"- [{md.stem.replace('-', ' ',1)}]({rel_path(md,out)}){alias} · [阅读版 PDF（180 DPI）]({rel_path(md.parent/'pdf'/(md.stem+'.pdf'),out)})")
