@@ -195,6 +195,7 @@ def refresh_navigation(root):
             "114-曹髦之死": "（南阙之变、姜维再北伐）",
             "115-姜维屯田": "（诏班师、沓中屯田）",
             "116-钟会入汉中": "（阳平失守、定军山武侯梦）",
+            "117-偷渡阴平": "（江油失守、诸葛瞻战死绵竹）",
         }
         alias = story_aliases.get(md.stem, "")
         index.append(f"- [{md.stem.replace('-', ' ',1)}]({rel_path(md,out)}){alias} · [阅读版 PDF（180 DPI）]({rel_path(md.parent/'pdf'/(md.stem+'.pdf'),out)})")
