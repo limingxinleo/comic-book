@@ -181,6 +181,7 @@ def refresh_navigation(root):
             "099-魏军入蜀": "（孔明复任丞相、张苞之死）",
             "100-斗阵仲达": "（武侯斗阵、曹真之死）",
             "101-陇上神计": "（诸葛妆神、张郃之死）",
+            "103-上方谷与禳星": "（火烧上方谷、五丈原禳星）",
         }
         alias = story_aliases.get(md.stem, "")
         index.append(f"- [{md.stem.replace('-', ' ',1)}]({rel_path(md,out)}){alias} · [阅读版 PDF（180 DPI）]({rel_path(md.parent/'pdf'/(md.stem+'.pdf'),out)})")
