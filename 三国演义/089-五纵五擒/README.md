@@ -6,4 +6,4 @@
 - [原画提示词](提示词.md)
 - 12页原画、[分镜排字](分镜.txt)，均经逐页视觉验收、独立300 DPI重建，逐页栅格和阅读JPEG哈希一致。
 - [Markdown 阅读版](../output/09-托孤南征/089-五纵五擒.md) · [180 DPI阅读PDF](../output/09-托孤南征/pdf/089-五纵五擒.pdf)
-- 高清打印PDF随第九卷统一发布。
+- [本集高清打印PDF（300 DPI）](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-09/sanguo-089-wuzong-wuqin-a4-300dpi.pdf) · [第九卷高清打印下载](../第九卷打印下载.md)。
