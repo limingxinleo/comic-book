@@ -176,6 +176,7 @@ def refresh_navigation(root):
             "093-姜维归蜀": "（骂死王朗）",
             "095-街亭失守": "（失街亭、空城计）",
             "096-挥泪斩马谡": "（周鲂断发、石亭之战）",
+            "097-再出祁山": "（后出师表、赵云之死）",
         }
         alias = story_aliases.get(md.stem, "")
         index.append(f"- [{md.stem.replace('-', ' ',1)}]({rel_path(md,out)}){alias} · [阅读版 PDF（180 DPI）]({rel_path(md.parent/'pdf'/(md.stem+'.pdf'),out)})")
