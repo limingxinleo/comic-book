@@ -174,7 +174,7 @@ def refresh_navigation(root):
             "090-七擒孟获": "（六擒、七擒孟获、火烧藤甲）",
             "092-赵云出阵": "（赵子龙力斩五将）",
             "093-姜维归蜀": "（骂死王朗）",
-            "095-街亭失守": "（失街亭）",
+            "095-街亭失守": "（失街亭、空城计）",
         }
         alias = story_aliases.get(md.stem, "")
         index.append(f"- [{md.stem.replace('-', ' ',1)}]({rel_path(md,out)}){alias} · [阅读版 PDF（180 DPI）]({rel_path(md.parent/'pdf'/(md.stem+'.pdf'),out)})")
