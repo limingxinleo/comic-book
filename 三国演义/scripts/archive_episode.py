@@ -127,6 +127,7 @@ def refresh_navigation(root):
             "041-长坂救主": "（长坂坡、赵云单骑救主）",
             "042-长坂桥": "（张飞大闹长坂桥）",
             "049-赤壁火起": "（火烧赤壁）",
+            "050-华容道": "（败走华容道）",
         }
         alias = story_aliases.get(md.stem, "")
         index.append(f"- [{md.stem.replace('-', ' ',1)}]({rel_path(md,out)}){alias} · [阅读版 PDF（180 DPI）]({rel_path(md.parent/'pdf'/(md.stem+'.pdf'),out)})")
