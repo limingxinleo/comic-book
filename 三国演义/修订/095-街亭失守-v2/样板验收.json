@@ -1,0 +1,17 @@
+{
+  "scope": "3-page narrative proof only, excluded dummy cover; not a full episode",
+  "pages": 3,
+  "independent_print_raster_sha256": [
+    "13bcdf342195b29a61c082c907f46cbd412e6560647fbbc82705267f58e3cc10",
+    "c5c9fd6d08ac3492198cde187683d276c6a5f9b7a20a7afbe420a337d0c6c79d",
+    "94cb5434d1c12aa0ed5158993c497b45b2d7f31b677b4e9d9fa3f5ce6961cebc"
+  ],
+  "dialogue_bubbles": 13,
+  "narration_boxes": 0,
+  "panels": [
+    4,
+    4,
+    4
+  ],
+  "manual_visual_review": true
+}
