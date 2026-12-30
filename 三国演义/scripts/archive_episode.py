@@ -191,6 +191,7 @@ def refresh_navigation(root):
             "110-姜维背水": "（文鸯单骑退雄兵、洮西之战、司马师之死）",
             "111-邓艾与姜维": "（段谷失利、诸葛诞起兵）",
             "112-寿春之战": "（于诠死节、姜维取长城）",
+            "113-东吴内变": "（孙休继位、丁奉辅政）",
         }
         alias = story_aliases.get(md.stem, "")
         index.append(f"- [{md.stem.replace('-', ' ',1)}]({rel_path(md,out)}){alias} · [阅读版 PDF（180 DPI）]({rel_path(md.parent/'pdf'/(md.stem+'.pdf'),out)})")
