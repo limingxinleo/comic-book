@@ -1,0 +1,21 @@
+name: Mark historical V1 releases with print warning
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'release-warnings/v1-archive.json'
+permissions:
+  contents: write
+concurrency:
+  group: v1-archive-release-warnings
+  cancel-in-progress: false
+jobs:
+  warning:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and patch only the body of exact historical releases
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/mark_v1_archive_releases.py

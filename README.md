@@ -18,6 +18,7 @@
 
 - [三国演义 · 全集阅读与打印导航](三国演义/output/README.md)（12卷、120集、1440页）
 - [水浒传 · 全集阅读与打印导航](水浒传/output/README.md)（12卷、120集、1440页）
+- **已单独发布的V2印刷版：[三国演义第095集《街亭失守》300 DPI A4独立PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-v2-ep-095/sanguo-v2-095-jieting-shishou-a4-300dpi.pdf)。** 第十卷其他分集仍待整卷重制。
 
 | 卷 | 三国演义高清打印 | 水浒传高清打印 |
 | --- | --- | --- |

@@ -1,0 +1,159 @@
+{
+  "schema": 1,
+  "repository": "limingxinleo/comic-book",
+  "purpose": "Add archive warning only; keep historical Release IDs, every asset, file URL and tag untouched.",
+  "releases": [
+    {
+      "id": 504471390,
+      "tag": "shuihu-vol-12",
+      "old_body_sha256": "160f2926ce0e86441ab7ccc701bcb1f81e220fd7b124563ee4284d97f01d6e1a",
+      "new_body_sha256": "9c305e4952a6e31a3cc84d8f433f812582c17237e5fe022c9ef888768bbf110f",
+      "prefix": "> **⚠️ 旧版 V1（历史归档，暂不建议打印）**\n> 本卷V2正在按逐格日漫规范重制。旧附件和下载链接仅保留追溯，待本卷全部十集及11份新高清PDF验收后，原Tag同名替换。请从[当前可打印V2目录](https://github.com/limingxinleo/comic-book/blob/main/README.md)选择已正式发布新版。\n\n",
+      "assets_sha256": "a12d30ed2e4cadd6684cbec5c110719ce9d36cd2d671a97dd4c19f5e2abe7188"
+    },
+    {
+      "id": 504237323,
+      "tag": "shuihu-vol-11",
+      "old_body_sha256": "740a1aa57478b80a7fe9a13f40947796d93263c6da2a318cf29ae086622370ca",
+      "new_body_sha256": "b7d93731b89665bc0a48f19b9ce4446bcf40013f11b459d11223eacf5b718766",
+      "prefix": "> **⚠️ 旧版 V1（历史归档，暂不建议打印）**\n> 本卷V2正在按逐格日漫规范重制。旧附件和下载链接仅保留追溯，待本卷全部十集及11份新高清PDF验收后，原Tag同名替换。请从[当前可打印V2目录](https://github.com/limingxinleo/comic-book/blob/main/README.md)选择已正式发布新版。\n\n",
+      "assets_sha256": "966753fe03f991112bbea33fb47c51bbdb6928f15c9825a21056398e1201366e"
+    },
+    {
+      "id": 504051218,
+      "tag": "shuihu-vol-10",
+      "old_body_sha256": "06fcbc5410838c0be1c5b05f8671c4174f7a195c05e558c70d3bb9af97935fa2",
+      "new_body_sha256": "3f8a051fadad7750c6242c98bc6ff75fd90b0bfc25d170ec765072a657e94990",
+      "prefix": "> **⚠️ 旧版 V1（历史归档，暂不建议打印）**\n> 本卷V2正在按逐格日漫规范重制。旧附件和下载链接仅保留追溯，待本卷全部十集及11份新高清PDF验收后，原Tag同名替换。请从[当前可打印V2目录](https://github.com/limingxinleo/comic-book/blob/main/README.md)选择已正式发布新版。\n\n",
+      "assets_sha256": "d4b3f5cd88335b2947afdb1beed73038bc0ef7ec379e598ce115146b4d957fa5"
+    },
+    {
+      "id": 503793804,
+      "tag": "shuihu-vol-09",
+      "old_body_sha256": "8d73e5ac64fec145476b8e751ccad81320ecc752dd3ffcdf122b9e6649a8265a",
+      "new_body_sha256": "3cc970dcd1a0fab85358298aaeb2e8007d64fa6422c5783ff91004477c09e601",
+      "prefix": "> **⚠️ 旧版 V1（历史归档，暂不建议打印）**\n> 本卷V2正在按逐格日漫规范重制。旧附件和下载链接仅保留追溯，待本卷全部十集及11份新高清PDF验收后，原Tag同名替换。请从[当前可打印V2目录](https://github.com/limingxinleo/comic-book/blob/main/README.md)选择已正式发布新版。\n\n",
+      "assets_sha256": "e028c6cc1e4961b30ce62fa76423041562db9738e2e718de3b5c649468b059ac"
+    },
+    {
+      "id": 503610472,
+      "tag": "shuihu-vol-08",
+      "old_body_sha256": "549fde21dbeb284fce8f03255c5e8869c11017c9f90554e756a100455667e21a",
+      "new_body_sha256": "6caed2724c02f937e192971751761c886936e75840fa7b69e1b535b763df2c5a",
+      "prefix": "> **⚠️ 旧版 V1（历史归档，暂不建议打印）**\n> 本卷V2正在按逐格日漫规范重制。旧附件和下载链接仅保留追溯，待本卷全部十集及11份新高清PDF验收后，原Tag同名替换。请从[当前可打印V2目录](https://github.com/limingxinleo/comic-book/blob/main/README.md)选择已正式发布新版。\n\n",
+      "assets_sha256": "f334ce72e6e7f258e400673087133ff02d65a05cdf0e87484c10d47009f31fde"
+    },
+    {
+      "id": 503481174,
+      "tag": "shuihu-vol-07",
+      "old_body_sha256": "93d14d9a6547821a586d385d4671bcd3406f16b845b1b376e90b48ef0fba6683",
+      "new_body_sha256": "0cd189c737963ddee722350a36496a81ef799568172b8a30369daec0405c88f4",
+      "prefix": "> **⚠️ 旧版 V1（历史归档，暂不建议打印）**\n> 本卷V2正在按逐格日漫规范重制。旧附件和下载链接仅保留追溯，待本卷全部十集及11份新高清PDF验收后，原Tag同名替换。请从[当前可打印V2目录](https://github.com/limingxinleo/comic-book/blob/main/README.md)选择已正式发布新版。\n\n",
+      "assets_sha256": "be1db243e3149754306e254270c3c412b68f44d0c47b0b291bf7f4596ba0b409"
+    },
+    {
+      "id": 503373892,
+      "tag": "shuihu-vol-06",
+      "old_body_sha256": "e122bc4e65f178140919e3edb1fbb3893da42caf6ddc57a595e01ddc658bbbb4",
+      "new_body_sha256": "0e600247e8bbee86459a9e0f66020db1300fc9dcbfb02eb8eab9d581ec712d34",
+      "prefix": "> **⚠️ 旧版 V1（历史归档，暂不建议打印）**\n> 本卷V2正在按逐格日漫规范重制。旧附件和下载链接仅保留追溯，待本卷全部十集及11份新高清PDF验收后，原Tag同名替换。请从[当前可打印V2目录](https://github.com/limingxinleo/comic-book/blob/main/README.md)选择已正式发布新版。\n\n",
+      "assets_sha256": "ba1a4019a2131c78d09397625dceac74726848ca816878a6d9b221f8abea4d0b"
+    },
+    {
+      "id": 503218269,
+      "tag": "shuihu-vol-05",
+      "old_body_sha256": "174848ec3fa8191fbbf42f3d2751a9251b4de5b5ace5d09a3afb4273da589386",
+      "new_body_sha256": "432d8baed9716a50feb0bf430b6b800371f27256040056bf2d665a52dd609c58",
+      "prefix": "> **⚠️ 旧版 V1（历史归档，暂不建议打印）**\n> 本卷V2正在按逐格日漫规范重制。旧附件和下载链接仅保留追溯，待本卷全部十集及11份新高清PDF验收后，原Tag同名替换。请从[当前可打印V2目录](https://github.com/limingxinleo/comic-book/blob/main/README.md)选择已正式发布新版。\n\n",
+      "assets_sha256": "2a9594cb1df82b0e16054bffc8d368962784d751b1a719f86841effa4998cc0c"
+    },
+    {
+      "id": 504433662,
+      "tag": "sanguo-vol-12",
+      "old_body_sha256": "4447b4ceb9ec92df4228f6f9397bcb9a80d0a78a671388482a41f600bc84b37f",
+      "new_body_sha256": "c4d6d04b1ab2ee38794f9c28eabbc7f6379de381ecbe2113480c516b87a52961",
+      "prefix": "> **⚠️ 旧版 V1（历史归档，暂不建议打印）**\n> 本卷V2正在按逐格日漫规范重制。旧附件和下载链接仅保留追溯，待本卷全部十集及11份新高清PDF验收后，原Tag同名替换。请从[当前可打印V2目录](https://github.com/limingxinleo/comic-book/blob/main/README.md)选择已正式发布新版。\n\n",
+      "assets_sha256": "1eda358098869bc516a531ded14ad7ffe1248aa237b7aa32faa185f5d5e4288a"
+    },
+    {
+      "id": 504266241,
+      "tag": "sanguo-vol-11",
+      "old_body_sha256": "1ef122febf8103ebbe80af3663f9a8c0888098cc25c7607a2639229b398625eb",
+      "new_body_sha256": "49fab886ee94d8af3ee4602d0d315124f2c521d5de80e79cb3fb6c1182568638",
+      "prefix": "> **⚠️ 旧版 V1（历史归档，暂不建议打印）**\n> 本卷V2正在按逐格日漫规范重制。旧附件和下载链接仅保留追溯，待本卷全部十集及11份新高清PDF验收后，原Tag同名替换。请从[当前可打印V2目录](https://github.com/limingxinleo/comic-book/blob/main/README.md)选择已正式发布新版。\n\n",
+      "assets_sha256": "73528e4fe5ccc3a9e377289f4bc43fe87087a0d87f1833b27d5815fa31221df1"
+    },
+    {
+      "id": 504035697,
+      "tag": "sanguo-vol-10",
+      "old_body_sha256": "fbdc0332688a80f5b12ae3187d1fb2ee34b02688ab773867f5f96e8a293ac1e0",
+      "new_body_sha256": "c792a77c0260c11f9926bf6591ee2985b1fd6d6723f729feeb8ee1fe3d70ccc8",
+      "prefix": "> **⚠️ 旧版 V1（历史归档，暂不建议打印）**\n> 本卷V2正在按逐格日漫规范重制。旧附件和下载链接仅保留追溯，待本卷全部十集及11份新高清PDF验收后，原Tag同名替换。请从[当前可打印V2目录](https://github.com/limingxinleo/comic-book/blob/main/README.md)选择已正式发布新版。\n> **第095集《街亭失守》已有V2高清独立打印版：[直接下载300 DPI A4 PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-v2-ep-095/sanguo-v2-095-jieting-shishou-a4-300dpi.pdf)。** 第十卷其他分集仍是V1。\n\n",
+      "assets_sha256": "6b6043f9443582b7ee68280fb25ac02ba6786708a31d68f0a9900536987a706a"
+    },
+    {
+      "id": 503776489,
+      "tag": "sanguo-vol-09",
+      "old_body_sha256": "464036926464f3049d9862ab1c808ff461cbcfcf6bb6011b9306bc1e20a9ca48",
+      "new_body_sha256": "f11a0cc40a5c00d0a6d0f6eff781a43c0423e99140c9d2f54a2dbe84f1c8209a",
+      "prefix": "> **⚠️ 旧版 V1（历史归档，暂不建议打印）**\n> 本卷V2正在按逐格日漫规范重制。旧附件和下载链接仅保留追溯，待本卷全部十集及11份新高清PDF验收后，原Tag同名替换。请从[当前可打印V2目录](https://github.com/limingxinleo/comic-book/blob/main/README.md)选择已正式发布新版。\n\n",
+      "assets_sha256": "9a12a636578cd000581b7e375adf1241d08d74d906fed38ed94a77c9ed94a835"
+    },
+    {
+      "id": 503583788,
+      "tag": "sanguo-vol-08",
+      "old_body_sha256": "f3fd277227b83c8b2253b3080cc935feafbc849cf604bd762aab82340b4b07b0",
+      "new_body_sha256": "0d87e23a438e4c289078e31f753ddfcbd1716413331e990f125a314ca96c4d7d",
+      "prefix": "> **⚠️ 旧版 V1（历史归档，暂不建议打印）**\n> 本卷V2正在按逐格日漫规范重制。旧附件和下载链接仅保留追溯，待本卷全部十集及11份新高清PDF验收后，原Tag同名替换。请从[当前可打印V2目录](https://github.com/limingxinleo/comic-book/blob/main/README.md)选择已正式发布新版。\n\n",
+      "assets_sha256": "180ff8c8be260ae02bbb26abd9fd9a133aa647e03ca56df478dc92233b65d6b7"
+    },
+    {
+      "id": 503432837,
+      "tag": "sanguo-vol-07",
+      "old_body_sha256": "e4d8640bdf2c77c549d1dfa479c6922bbeb2bb6475061a79f62309eecb5f225d",
+      "new_body_sha256": "8d1a4a0b0b4528fd8dabd79c04333e37ce882ef72949b501683c5d955b801c9e",
+      "prefix": "> **⚠️ 旧版 V1（历史归档，暂不建议打印）**\n> 本卷V2正在按逐格日漫规范重制。旧附件和下载链接仅保留追溯，待本卷全部十集及11份新高清PDF验收后，原Tag同名替换。请从[当前可打印V2目录](https://github.com/limingxinleo/comic-book/blob/main/README.md)选择已正式发布新版。\n\n",
+      "assets_sha256": "bee3c2c633864d44b893e9360e8c4c984509b00ef7e6c2ce8beee601868b75aa"
+    },
+    {
+      "id": 503300625,
+      "tag": "sanguo-vol-06",
+      "old_body_sha256": "1872eece436692672a4288de7a108c1e216dc7be5c017f7de60b373b37c6825a",
+      "new_body_sha256": "d8045b4c923bcebf93a1d4eb95d441172bca367721fe859333bcf6b454d25110",
+      "prefix": "> **⚠️ 旧版 V1（历史归档，暂不建议打印）**\n> 本卷V2正在按逐格日漫规范重制。旧附件和下载链接仅保留追溯，待本卷全部十集及11份新高清PDF验收后，原Tag同名替换。请从[当前可打印V2目录](https://github.com/limingxinleo/comic-book/blob/main/README.md)选择已正式发布新版。\n\n",
+      "assets_sha256": "61a9c138ccdab6adef9ac701092248379990d13d70e9487116d6ea19564e7260"
+    },
+    {
+      "id": 503084544,
+      "tag": "shuihu-vol-04",
+      "old_body_sha256": "b929c577b12b254f8c4396dbbbf89bd8f3ee3d05c9bcb8e2752dddba1cda9774",
+      "new_body_sha256": "75a307aa0cbaa2e38e0401f30f6738c927ac554c44967611006b5bba929a02a8",
+      "prefix": "> **⚠️ 旧版 V1（历史归档，暂不建议打印）**\n> 本卷V2正在按逐格日漫规范重制。旧附件和下载链接仅保留追溯，待本卷全部十集及11份新高清PDF验收后，原Tag同名替换。请从[当前可打印V2目录](https://github.com/limingxinleo/comic-book/blob/main/README.md)选择已正式发布新版。\n\n",
+      "assets_sha256": "efb74b177cf3628f43e0276fd0cac350511bbe1896f0e4e11735bdb227337be6"
+    },
+    {
+      "id": 502904955,
+      "tag": "shuihu-vol-03",
+      "old_body_sha256": "f0c6c29f50b2faed7d298d25c85e5f78004c79335ac27674e33779db42eb1b74",
+      "new_body_sha256": "923fd94ae3aa1210b7a37cf715d51ebab6190244a8aec78cb250543ef8071e19",
+      "prefix": "> **⚠️ 旧版 V1（历史归档，暂不建议打印）**\n> 本卷V2正在按逐格日漫规范重制。旧附件和下载链接仅保留追溯，待本卷全部十集及11份新高清PDF验收后，原Tag同名替换。请从[当前可打印V2目录](https://github.com/limingxinleo/comic-book/blob/main/README.md)选择已正式发布新版。\n\n",
+      "assets_sha256": "38b292550f1085f59db1b7be5d31212218ea59259856dddf57c1ec115bc475a6"
+    },
+    {
+      "id": 503114360,
+      "tag": "sanguo-vol-05",
+      "old_body_sha256": "4327efa313d702678ced0bd5c9dccb890869bf0834a691558fa152f679dc277f",
+      "new_body_sha256": "16413b8ade5795cbe4a588fc545020193aedcc59626e3311d5ffccaf0990ef3c",
+      "prefix": "> **⚠️ 旧版 V1（历史归档，暂不建议打印）**\n> 本卷V2正在按逐格日漫规范重制。旧附件和下载链接仅保留追溯，待本卷全部十集及11份新高清PDF验收后，原Tag同名替换。请从[当前可打印V2目录](https://github.com/limingxinleo/comic-book/blob/main/README.md)选择已正式发布新版。\n\n",
+      "assets_sha256": "aae996176e8ab2ea91b6494d9e9273ec13107fa32ea25d4fb2aa4a5e6f24a5c3"
+    },
+    {
+      "id": 502871404,
+      "tag": "sanguo-vol-04",
+      "old_body_sha256": "89faaee8c86dafcfb464869a1c65cf824a218c52d66364b7afbd5526fc3df7c2",
+      "new_body_sha256": "61e8cd8d6dfd752465c0b46daba88ca7467f5e5131b6f06d8d87842286d2d687",
+      "prefix": "> **⚠️ 旧版 V1（历史归档，暂不建议打印）**\n> 本卷V2正在按逐格日漫规范重制。旧附件和下载链接仅保留追溯，待本卷全部十集及11份新高清PDF验收后，原Tag同名替换。请从[当前可打印V2目录](https://github.com/limingxinleo/comic-book/blob/main/README.md)选择已正式发布新版。\n\n",
+      "assets_sha256": "0eec6faa1f16b8c072ee524eef0aaa415e52a374d020e866f5fb089d7cefe638"
+    }
+  ]
+}
