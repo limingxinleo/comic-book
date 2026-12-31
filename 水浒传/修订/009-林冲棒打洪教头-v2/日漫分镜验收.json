@@ -1,0 +1,286 @@
+{
+  "schema_version": 2,
+  "episode": "009-林冲棒打洪教头-v2",
+  "approved_sample_commit": "a0884a96f133cc6a396589a05d8c874c5c7b4c88",
+  "storyboard_sha256": "cb227731418d7abf2096f64d50a3fd5cf17f57289663bf81e658f9fe6207d5b3",
+  "independent_rebuild_matches": true,
+  "reviewer": "水浒制作逐页目视复核",
+  "pages": [
+    {
+      "page": 1,
+      "print_sha256": "2ccdc4dcdd026c2118aacfaac84ee9bd9158834020dc60c14ca067659c312838",
+      "panel_count": 1,
+      "layout": "封面单图",
+      "action_reaction": "林冲与柴进成年原脸，青灰旅袍与紫花袍并肩立于柴庄。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 2,
+      "print_sha256": "b11cdfa73b1ca4f2799b428d4b182adea5dd5d461ae6fdcc81443855c10fc24e",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "鲁智深挺身而出救成年林冲，公人后退，林冲劝兄长宽宥。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 3,
+      "print_sha256": "c225ef4a52b008154904ad6227ce6f264c41471994ae975c40fdb828e513861d",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "村店四成年人对白，智深许诺护送，林冲乘车休息。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 4,
+      "print_sha256": "fecc6aad63aed59da50182245dcb15a9f704486a746a4c40194f33bbbacd439d",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "近沧州松林智深告别，成年朋友互相珍重、公人听告诫。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 5,
+      "print_sha256": "85b77f3b9e946a164a14a6d90de57e1236b29602e8e8f288428d7345b348076f",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段不等宽反应格",
+      "action_reaction": "店主解释柴进礼贤，林冲希望拜访，石桥庄院景铺陈。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 6,
+      "print_sha256": "3e9a21618b8c217990e1d1e679a57ad400b223c257d14daedf382818fa39cd35",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "白马柴进礼迎林冲，二人自我介绍、入庄。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 7,
+      "print_sha256": "1ff54058fe7eace0edab3781dd13763d5b498b159a7ef8bbae95d829dbadb0c1",
+      "panel_count": 3,
+      "layout": "三横格不等高",
+      "action_reaction": "柴进设宴、洪教头傲慢质疑，邀请林冲比试。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 8,
+      "print_sha256": "b82d2f431eb4cec6b7b9ff85e3fd9257253a3cbc886dbdc25a2c85192045757b",
+      "panel_count": 4,
+      "layout": "上不等宽双竖格＋下双宽格",
+      "action_reaction": "月下二成人比试，踉跄与姿态形成文学非接触动作反应主格，洪教头羞惭。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 9,
+      "print_sha256": "80f27c4e9992f5152caf62b66df260dc081b49cf0c6648bc236539ec51d674f3",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "比试后柴进留客，赠书资助，庄门相送。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 10,
+      "print_sha256": "902620665c947ba9f0939e8957a74a393bc930bb87bd79e69b8c5d9b50da407e",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部并列竖格",
+      "action_reaction": "抵沧州州衙交接，董薛告别，营中同伴说明营中人情。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 11,
+      "print_sha256": "07a2a63db9b047f2dfa4af597b704f6ed14400754274f54f3c5545dc15f9c145",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "差拨与管营相继见林冲，柴进荐信帮助本人获天王堂岗位。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 12,
+      "print_sha256": "c99ad5e04b650a1ab1425d0dbcdd20146a5b373041070c38a9f9fe11120ad492",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "林冲清扫互助、收冬衣，冬近散步闻匿名呼唤，未提前揭晓故人。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    }
+  ],
+  "mechanical": {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 53,
+    "narrations": 6,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 409,
+    "narration_chars": 76,
+    "page_breakdown": [
+      {
+        "type": "页",
+        "title": "义救野猪林",
+        "line": 2,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 44,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "护送兄弟",
+        "line": 13,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 34,
+        "narration_chars": 13,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "松林话别",
+        "line": 23,
+        "dialogue": 6,
+        "narration": 1,
+        "dialogue_chars": 47,
+        "narration_chars": 11,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "闻名柴大官人",
+        "line": 35,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 37,
+        "narration_chars": 12,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "柴进迎客",
+        "line": 45,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 41,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "洪教头轻慢",
+        "line": 55,
+        "dialogue": 7,
+        "narration": 0,
+        "dialogue_chars": 45,
+        "narration_chars": 0,
+        "art": 3
+      },
+      {
+        "type": "页",
+        "title": "月下比武",
+        "line": 66,
+        "dialogue": 4,
+        "narration": 0,
+        "dialogue_chars": 23,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "赠书辞别",
+        "line": 75,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 44,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "流配沧州",
+        "line": 86,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 36,
+        "narration_chars": 8,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "柴进荐书",
+        "line": 96,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 44,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "营中故人",
+        "line": 106,
+        "dialogue": 2,
+        "narration": 2,
+        "dialogue_chars": 14,
+        "narration_chars": 32,
+        "art": 4
+      }
+    ],
+    "failures": [],
+    "mechanical_pass": true,
+    "manual_visual_review_required": true
+  },
+  "reading_jpeg_sha256": {
+    "01.jpg": "a49ba01243d75dac8716d394e8be252332706a11085cc54f2cdc085ade35d5f6",
+    "02.jpg": "cc1e7150523407d05bde7cfb7efafcccd70ad3faa930660380f9eb5857cd3ba7",
+    "03.jpg": "05a3b0c95d7bad73cd2db881f0a20585cce8cbee0b2bb343aad5de9e6c6bd582",
+    "04.jpg": "390245e45d9f9f6b6d12c0e3c2208983ef19d1a733753e7bc77935c10b4b0783",
+    "05.jpg": "b65c5a09a1996fa7253013be195a6455d9067f3af020fa4dd7f0ca551013342e",
+    "06.jpg": "e1a9076b71de0ef30b4c055e5050c0995b88d6f2fbc091bb47de6f7d30f0d678",
+    "07.jpg": "3b68068f81550f04dac01aa09bcddc3ccbff4c0d979c7d1c4006d2c1cce36e9d",
+    "08.jpg": "94775abb69a31b8efd5167919d5a792904439005a07611df8123d10116a881d6",
+    "09.jpg": "8a2a66fa8217d453a199d110d22799e667ebdf2ac386c0793742324e85ed60b9",
+    "10.jpg": "6cc7a3f079d0063112212b9c07c583a1b398b29abb438afef69fe951e3ca75ea",
+    "11.jpg": "b6814638babe021083e4d145ee5c1d18608e396559b81b53569ee7aa0918d5e8",
+    "12.jpg": "02b15d8cb971cf142030785b68e615bd6a0c3fd575a4598d6fb59dc90c63835a"
+  },
+  "master_sha256": "200bb9865f33d3a99f24ba6f1e9a848dc80fc6750b91ef4b0fc708b5bd084558",
+  "reading_pdf_sha256": "d3546fcc51a717657d67ec27b813f57fc6574e07863294eaf7bab83edf3075c5",
+  "master_bytes": 49234163,
+  "reading_pdf_bytes": 8325919,
+  "root_reviewed": true,
+  "root_review_note": "正式300DPI实际全12页逐页目视通过；第2页野猪林鲁智深动态挡身救援、第8页月下比武与洪教头惊退/服输均清晰，人物原定稿衣冠，气泡尾及剧情接续正确。"
+}
