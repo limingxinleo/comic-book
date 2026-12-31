@@ -225,7 +225,7 @@ class Renderer:
                     self.text(title,82,27,11,RED)
                     self.rect(143,27,310,.65,"#cdbca3")
                     self.text(f[1],513,27,11)
-                    self.text(f"◆   样板 {page_no-1:02d}   ◆",W/2,819,11,RED)
+                    self.text(f"◆   {page_no:02d}   ◆",W/2,819,11,RED)
                 elif cmd=="格":
                     pts=[tuple(number(v) for v in p.split(",")) for p in f[5:]]
                     require(all(len(p)==2 for p in pts),"顶点格式必须为 x,y")
