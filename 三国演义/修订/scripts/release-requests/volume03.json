@@ -1,0 +1,65 @@
+{
+  "volume": 3,
+  "verified_source_commit": "cacb74e13a16e8daa23dacf6d8d3a99cc5022b46",
+  "legacy": {
+    "tag_sha": "7f82d5ba81d63783ec259a648362eca2f2eb8e66",
+    "release_id": 502632463,
+    "assets": [
+      {
+        "name": "sanguo-021-zhujiu-lun-yingxiong-a4-300dpi.pdf",
+        "size": 37564532,
+        "digest": "sha256:0507ee0b1a33e1448731d06b1ec03ca347a9b54fe39d56a9832dfad4413519b4"
+      },
+      {
+        "name": "sanguo-022-yuancao-jubing-a4-300dpi.pdf",
+        "size": 37080175,
+        "digest": "sha256:184ff9eb69286b59beedf7c1710dceaea9de32656534bea236afa875f4f8855d"
+      },
+      {
+        "name": "sanguo-023-miheng-macao-a4-300dpi.pdf",
+        "size": 36587993,
+        "digest": "sha256:59e6661e1fbf32a3d16742ac3b462b25c167a128a6fbdfeaf472a8e1122d588f"
+      },
+      {
+        "name": "sanguo-024-liubei-tou-yuanshao-a4-300dpi.pdf",
+        "size": 37173034,
+        "digest": "sha256:534a86b64628a66aeb11a6ae9c38bfb99236fe95ccf0a818f147444db87714ab"
+      },
+      {
+        "name": "sanguo-025-tushan-sanyue-a4-300dpi.pdf",
+        "size": 38025566,
+        "digest": "sha256:530a9114e34a8caf1925ca257e198c123ae376f646392f6d37120d1c4491cd3a"
+      },
+      {
+        "name": "sanguo-026-guayin-fengjin-a4-300dpi.pdf",
+        "size": 38629829,
+        "digest": "sha256:74dfcf0d42190aac7cb595520b6f744c1539b8f8d7c841480a1b58de8a1739ef"
+      },
+      {
+        "name": "sanguo-027-qianli-danji-a4-300dpi.pdf",
+        "size": 37961774,
+        "digest": "sha256:03f177c020ecf3c9f30205d92aa7fcb3b33ddf70823e8062dbb907e96fd01828"
+      },
+      {
+        "name": "sanguo-028-gucheng-xianghui-a4-300dpi.pdf",
+        "size": 39863131,
+        "digest": "sha256:02a8c690318ef3344ab24904a3879f40ce8d621f989ecf7fab072eccce582b4d"
+      },
+      {
+        "name": "sanguo-029-jiangdong-yizhu-a4-300dpi.pdf",
+        "size": 39692581,
+        "digest": "sha256:d39aad6ff175f1a594cc7823b379d5873d977fce3b2db1bf8f0d4be23243d67b"
+      },
+      {
+        "name": "sanguo-030-guandu-juesheng-a4-300dpi.pdf",
+        "size": 36174899,
+        "digest": "sha256:427c38a81bcdd29b30cefc4812c0d0071d32da14a873a7aff80701e20b7898e5"
+      },
+      {
+        "name": "sanguo-vol-03-a4-300dpi.pdf",
+        "size": 378728596,
+        "digest": "sha256:2706054806afaf506993e9db63f88e1ff0ca89371db7ec2be33f44afd648d0ed"
+      }
+    ]
+  }
+}
