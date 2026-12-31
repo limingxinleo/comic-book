@@ -1,0 +1,286 @@
+{
+  "schema_version": 2,
+  "episode": "002-九纹龙闹史家村-v2",
+  "approved_sample_commit": "a0884a96f133cc6a396589a05d8c874c5c7b4c88",
+  "storyboard_sha256": "c20ae49921bdad09eb51017e740593e64eb86c968304148660bf56186dc226b1",
+  "independent_rebuild_matches": true,
+  "reviewer": "水浒制作逐页目视复核",
+  "pages": [
+    {
+      "page": 1,
+      "print_sha256": "c70eaffaa073880791513d87da33ec28ab3a5dc9b5f9923766d9251fdb05b692",
+      "panel_count": 1,
+      "layout": "封面单图",
+      "action_reaction": "成年史进青衣红甲、双臂纹身，抱拳立于乡村远山前，头脸均全。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 2,
+      "print_sha256": "a021b8bd1ead39838395f1001b933647cbecea46f9c8b4599b1b279e843bb55e",
+      "panel_count": 3,
+      "layout": "上宽主格＋下方双竖格",
+      "action_reaction": "洪信与住持暮色对谈，口型相应；京城洪信及持球高俅分镜表现跨年代。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 3,
+      "print_sha256": "0bc1f80fdcc4e2e0216c35f93e287cd6b04c7ede0f949daef1aa0dfc79af677c",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段并排反应格",
+      "action_reaction": "王都尉托礼、高俅入园、端王称赞的反应与当面留客。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 4,
+      "print_sha256": "5d66f5f0c987f5ce862417a6411a4f5df405ef2ce95050a12d84b005163e3d94",
+      "panel_count": 4,
+      "layout": "上窄横格＋中段并排反应格＋下宽主格",
+      "action_reaction": "徽宗即位远景、太尉高俅脸色、王进低头陈说、将官求情；官袍修订为无皇室纹章。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 5,
+      "print_sha256": "a6e9fea2822d2288984da2711779e2d99d56a9aa98756a36873bd057d6205feb",
+      "panel_count": 4,
+      "layout": "上部双横格＋下部不等宽竖格",
+      "action_reaction": "王进与母亲对谈、母子旅途夕景、史太公迎客、端茶照应。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 6,
+      "print_sha256": "213c56cd2a5799fde01e8ea025dbe41036e0821d5ca15337e58e01c184c254c9",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段并排反应格",
+      "action_reaction": "三人庭中会谈、史进疑问与王进回应近景，拜师礼。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 7,
+      "print_sha256": "54c4ab05be5264bc136142db834ea745176453f4aafc567db6bc62bd8213d930",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段并排反应格",
+      "action_reaction": "春景挽留、王进辞行、秋叶下拜别、室内素服悼父。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 8,
+      "print_sha256": "26ad751f2c6f5d42f124723d4adcb32872152400f029decbe88962e6ae34f7b3",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双短格",
+      "action_reaction": "李吉报告、史进与乡邻交谈、朱武陈达杨春分别对答、陈达抱臂反应。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 9,
+      "print_sha256": "8d442c4891a1b8d8d5852b09cf4ffd3813fcfd9d0cb92cb9fc508d5d929e8545",
+      "panel_count": 4,
+      "layout": "上宽主格＋并列反应格＋底部横格",
+      "action_reaction": "两成人马上相见、不动武；史进与陈达立场近景；陈达完整无伤坐下。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 10,
+      "print_sha256": "d5afd659f37d43f4d6e30cb1dac5b371dfd8d30f004eca9d37ce5963fed5ea39",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段并排反应格",
+      "action_reaction": "朱武杨春躬身求情、朱武/史进表情各一格、四成人和解。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 11,
+      "print_sha256": "5a1834dd7a21b495d22e61fc57f1618ce00f7940174b8c388732cd2274d86cc8",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段并排反应格",
+      "action_reaction": "王四递帖、失信空镜、李吉反应及叙事、王四向史进回话。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 12,
+      "print_sha256": "9eb7b1c04959fbcc30df6b17fbe0180dfc215eea7a172f16ccf5efbea44b40b4",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双短格",
+      "action_reaction": "四成人中秋夜聚、史进夜景警觉、院外空景灯火、四人同场反应，末回悬念。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    }
+  ],
+  "mechanical": {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 48,
+    "narrations": 10,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 481,
+    "narration_chars": 117,
+    "page_breakdown": [
+      {
+        "type": "页",
+        "title": "天罡地煞",
+        "line": 2,
+        "dialogue": 2,
+        "narration": 2,
+        "dialogue_chars": 23,
+        "narration_chars": 27,
+        "art": 3
+      },
+      {
+        "type": "页",
+        "title": "一毬得势",
+        "line": 10,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 47,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "殿前旧怨",
+        "line": 20,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 45,
+        "narration_chars": 18,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "母子投宿",
+        "line": 30,
+        "dialogue": 5,
+        "narration": 1,
+        "dialogue_chars": 50,
+        "narration_chars": 13,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "拜师学艺",
+        "line": 41,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 57,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "师父保重",
+        "line": 51,
+        "dialogue": 3,
+        "narration": 2,
+        "dialogue_chars": 36,
+        "narration_chars": 20,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "少华山讯",
+        "line": 61,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 55,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "村口相逢",
+        "line": 72,
+        "dialogue": 5,
+        "narration": 1,
+        "dialogue_chars": 48,
+        "narration_chars": 10,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "重义释达",
+        "line": 83,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 51,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "中秋之约",
+        "line": 93,
+        "dialogue": 4,
+        "narration": 2,
+        "dialogue_chars": 37,
+        "narration_chars": 21,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "庄院被围",
+        "line": 104,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 32,
+        "narration_chars": 8,
+        "art": 4
+      }
+    ],
+    "failures": [],
+    "mechanical_pass": true,
+    "manual_visual_review_required": true
+  },
+  "reading_jpeg_sha256": {
+    "01.jpg": "75e80a1a51677c3b45be79f5a2abecd1d133e0a31beca952dc5b8c761559d808",
+    "02.jpg": "476ef5dd165587e0ad4d225329baed1c430eb2365a4839025ddd4ae44006ca60",
+    "03.jpg": "ed53c532b2a6b4bebc9044faf03ba6be6668ea7c98648b798be5bc279c4676cb",
+    "04.jpg": "0c7f5523e48d8dcee739f5c7d32f404e2db41cd5eb85558dc5141ec639d54504",
+    "05.jpg": "6cc8353f8ed36a194faca48a7f56d11045e2bb37711656221a00f087a87db493",
+    "06.jpg": "3b17551c25c8593aa99cf78d1409dda1f01808660525a189b22d6fd90c0f0d1d",
+    "07.jpg": "4dd3be24fed159342af91a090f2a26d6fc371da991b52f887cbe9c6defd32348",
+    "08.jpg": "3e0efc04c7df7d4fee7091160fac845b01a875f0905b3f5427e5fd38bd18246e",
+    "09.jpg": "1fb18cc1c77652be86a30e481503d5f2e3414d457e299e42af7af2ad321eb2ff",
+    "10.jpg": "7ae52bf273819402c9c3e5dc65efbacfe4806b839f2e0fb07cfcc9fbd9941483",
+    "11.jpg": "a79cad2ca2240b12090480926e585a86a401e9fa9dc68f2b05d48667240e7396",
+    "12.jpg": "dba7070f6e11982b72857a6a85e08b5c036cf7eda1c4a93269ef9313cdc98587"
+  },
+  "master_sha256": "5159235db3cbd2622cfe4cdad5f73cbed98259108543920ba4c51c6f7abc80b5",
+  "reading_pdf_sha256": "4aea387467bd02424fdc58ab37e502f3534db2ef4c9f35019a8e758efabb5b50",
+  "master_bytes": 42877341,
+  "reading_pdf_bytes": 7045392,
+  "root_reviewed": true,
+  "root_review_note": "实际300DPI全部12页逐页根复核；p05、p08、p11挡脸气泡根据根反馈修订并复验，最终双独立构建嵌图及阅读JPEG精确相同。"
+}
