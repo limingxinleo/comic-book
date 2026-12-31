@@ -1,0 +1,365 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "shuihu-v2-027-art-and-reading.zip",
+  "pack_sha256": "10d38895000b4634fc5c7f30efe993814fea5dc282454c262bdec856dba83802",
+  "pack_bytes": 56365298,
+  "manifest": {
+    "schema": 1,
+    "series": "shuihu",
+    "episode": "027-十字坡遇张青-v2",
+    "volume": "03-武松行侠",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/01.jpg",
+        "bytes": 1000211,
+        "sha256": "9c8cd814bc83aeef4fce526c71b24bf0002bdb55c26bee45792e85f045d48c63",
+        "git_blob_sha": "e5134033b89c70d5d2242b3b176f7fd59cd4e194"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/02A.jpg",
+        "bytes": 895113,
+        "sha256": "952f30c97518ac9c051d335b324d50cc0c0e71c26be4735ba7ea801b6ce47754",
+        "git_blob_sha": "e1d5de0e6dfb692ae79890f0b692add890edd796"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/02B.jpg",
+        "bytes": 1036359,
+        "sha256": "6566613c5c831d8991155913f7cb43d14871459aea21672e98b8c5e09cbe4f17",
+        "git_blob_sha": "a9dcf7eb95f0937d79b6132a339c25c7cb83836c"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/02C.jpg",
+        "bytes": 1003607,
+        "sha256": "89c558d19845eaa699ebfec9bbfc4053a40e7cfc3fefc39372ee3183bc39eef2",
+        "git_blob_sha": "c302edf1924e4749cd9096f805af0e043fc77155"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/02D.jpg",
+        "bytes": 926794,
+        "sha256": "0a21f5b3eb2049ff71ff472614103ebea13118f6ec931795f6a5c85e8994d18b",
+        "git_blob_sha": "1a05a33b092dddf862195f632cbc637802bac34d"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/03A.jpg",
+        "bytes": 1041852,
+        "sha256": "25c9446a3f039a8959dfe62282895f86e03e9ee35f1080a1f3c47a621e0f3300",
+        "git_blob_sha": "4873d0f5620d72003661e53dd89181d0b19675fe"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/03B.jpg",
+        "bytes": 862586,
+        "sha256": "8f25921f8f25959d8a2cd7f784fa8b23d6609b29d4bec87f30fb36adb8743c13",
+        "git_blob_sha": "60284b8d887798e6f0116b8dde53f71239dbc48c"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/03C.jpg",
+        "bytes": 916607,
+        "sha256": "da841f4ad4a6e3d44c98606e1d45598ac61f96069b270d17a2a3b1011f50f9b3",
+        "git_blob_sha": "bb4781a0ecd5d1b4bebad21fe4e9dd83fb4f870e"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/03D.jpg",
+        "bytes": 972368,
+        "sha256": "b8477cd1212b7603f499468961b9a9916da015461fa6f67255599e3966d23b97",
+        "git_blob_sha": "983c0cb1104fc742ac541ac253005f2b0b9e9542"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/04A.jpg",
+        "bytes": 1053570,
+        "sha256": "3490f750335431b3e8a90f92dd01811d4cc6eb45946dbd859c18e5bd5756a210",
+        "git_blob_sha": "f49cbe7e088fbaf2540322d1da55577c78eb1567"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/04B.jpg",
+        "bytes": 1047520,
+        "sha256": "8b5a12002684217868f231fbe39c3f8990ef15387e9ba82616885ef8af41d8b9",
+        "git_blob_sha": "a23d3c67d6f8d647173eaf73c2cc1c3187868880"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/04C.jpg",
+        "bytes": 980224,
+        "sha256": "d9f063b5f9f3ef74fadb0fd6a44c50ff03c0fb56224f38b5755ab08c7db9d552",
+        "git_blob_sha": "ba10c98014214d1370c710af92cf637caebc1b9b"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/04D.jpg",
+        "bytes": 1073732,
+        "sha256": "9baaf2bd6ca7941134efb4d484da0f51bf6224b3d83385b9dd9eb6c46fbd1822",
+        "git_blob_sha": "a64ff73398db366104a8fe1e0b93ac05b6925ee7"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/05A.jpg",
+        "bytes": 923289,
+        "sha256": "109c55498dce8a70ee5987e2c27fc7956493b9bac81a9ff91db5405d79cb56a1",
+        "git_blob_sha": "679c3e4fda0673e6850ab7ce5292ffcf838e5248"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/05B.jpg",
+        "bytes": 1013317,
+        "sha256": "9b82565539c7b24959f425410e838d19c72bb118ddec66129df8a681c560e86b",
+        "git_blob_sha": "f56304d194169c50c08a4665f6d0dbf2084852b0"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/05C.jpg",
+        "bytes": 928410,
+        "sha256": "e97c3542f1ec9d21f2d6dcc51e7312d98f1e89584ffd4c95947b5865dbb7c6a3",
+        "git_blob_sha": "a614e366eae56db6afef667691f2a6aff5f85f71"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/05D.jpg",
+        "bytes": 1036540,
+        "sha256": "7a4199bc6db1a5dc9eeb36150d6af44248f297b727a65649ea6af889eb842c05",
+        "git_blob_sha": "ceb52a3fe989e5b8bbd59c5f443762a349caa2e0"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/06A.jpg",
+        "bytes": 983317,
+        "sha256": "55067e435556d7cff6cc1342b3ec5e7e39a469b41efc91d5ccfff65b1d3d19c4",
+        "git_blob_sha": "08283bae898e40e3772389e2c81d3720789a1c4a"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/06B.jpg",
+        "bytes": 1082250,
+        "sha256": "a694d82a31e6f68052589f23562e319c737e5edb94a9e20dca77e49dcfd323d6",
+        "git_blob_sha": "1ce93b1da3126c559e735192da5baa7ef4ca571a"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/06C.jpg",
+        "bytes": 850575,
+        "sha256": "82e526241fb3a4278ad2bf0b4744268d671f4516a2c5023b274334dafd0bea7e",
+        "git_blob_sha": "6d8582127525e6c0ae0232511fa4bc28b5d1644b"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/07A.jpg",
+        "bytes": 1010669,
+        "sha256": "08faca4e034eb5eca999c28f556f9f3305e2ed7b0da6067cc2c6609d77b5f973",
+        "git_blob_sha": "531b3d5117292ff611dd4a064b5fb593812ca259"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/07B.jpg",
+        "bytes": 935279,
+        "sha256": "6b38eeac64954bebf56a395932c16203cc7d661b7fbaecbb3be134f38d6a6c37",
+        "git_blob_sha": "6df9c19911c15011c1647a50d035d9860cc8827d"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/07C.jpg",
+        "bytes": 1167698,
+        "sha256": "15032a07eb3ca7e938269132de56f6789451e0308fd46a5e25eae0631a54877f",
+        "git_blob_sha": "c280ac3eac34d43b09ab8433e516d8a38a496c6e"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/07D.jpg",
+        "bytes": 939917,
+        "sha256": "92ad1d8ef269fc2fd569d60ba3ab721d2ee86b73470203f10165728f1bc701d8",
+        "git_blob_sha": "4301d7da09811f3e2a3d39abc4f9f6085cfbb140"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/08A.jpg",
+        "bytes": 1073004,
+        "sha256": "6373f9d14ff8f0c383faeb9578d54c54a1fa848dabc83fa945572822b1248ce1",
+        "git_blob_sha": "b3d18177d5363c78fa57622f0a1da44200b817d8"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/08B.jpg",
+        "bytes": 1112847,
+        "sha256": "246ac180a680b07037a242d5e47fd62ee74fbedadc0d38c9a0f288e8e231f88b",
+        "git_blob_sha": "17ffff7d1c947ae5b5aa87f5975437566c8c12e5"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/08C.jpg",
+        "bytes": 1049995,
+        "sha256": "8395f1c5d2bf3db5a65780f11d32275ce4ffca45327db9757cd8fe0931837205",
+        "git_blob_sha": "d7e89888ee3fb7f12a516380642bf08d6d2e905e"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/08D.jpg",
+        "bytes": 1092793,
+        "sha256": "558682ca54da64adb1c9eb2a616b8ba6ee5f66f4acbff8812ac960c0fb89a9da",
+        "git_blob_sha": "3f1ffd8ccae8fac0a8d4a5eb94d7d81d87d38e6c"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/09A.jpg",
+        "bytes": 957768,
+        "sha256": "b49bab559b9db6c46067f4aae315263e69d72ae9f5e6b8dc6fe3155a79944b49",
+        "git_blob_sha": "b4a18b71b2feedb31f6dbf390b22dc3f74e1a7da"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/09B.jpg",
+        "bytes": 847024,
+        "sha256": "0529c4a4cc4bd0145cba95fbeaf0b049c0e8d2eb5c2d9ca599525936025680a5",
+        "git_blob_sha": "0d62cdb428d6cbe52be653201673723d049e0273"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/09C.jpg",
+        "bytes": 817130,
+        "sha256": "becf758c44b82abfee854b3ec40b190d405adc18ba74a141055830f39b7ad068",
+        "git_blob_sha": "cf8b2aa59252780653b07fbb9e97febd65d1868d"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/09D.jpg",
+        "bytes": 921107,
+        "sha256": "6eb807bd2892fdff1d81a2d5e1ef0ece26572a4ceb9c34d8c2128e5657a7a413",
+        "git_blob_sha": "d487164f3cec98f881b65c2ce85605eefe495099"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/10A.jpg",
+        "bytes": 920091,
+        "sha256": "a4fa90884f96e002dc444ad7506b85a2bd227fbd7511151efdad2a85e5167d32",
+        "git_blob_sha": "bfd056df33fb948570381136088a3cf471adbc49"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/10B.jpg",
+        "bytes": 922892,
+        "sha256": "f7218d7364296e5a7b1040a90ef1f01ec7d00491463e3e4086f931dd37f7b39a",
+        "git_blob_sha": "ccea57dc68db9744f25521dc034bc99866ff873a"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/10C.jpg",
+        "bytes": 946271,
+        "sha256": "cf2d074bddfd885573580ddfed9da09d070a152fae5ae40d4da5d981c2e66ad5",
+        "git_blob_sha": "6b0efadd85394c9153a448e38450472cce8b8e26"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/10D.jpg",
+        "bytes": 962901,
+        "sha256": "59968e6e42345ad0ffeb10064099b882d781d9655c0c95271f5a111963dd80d9",
+        "git_blob_sha": "073e64d8f71a13146bbfa896ee85892e0de38dbe"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/11A.jpg",
+        "bytes": 897693,
+        "sha256": "51d5e59b35ae62be5c90154000dc997f3c84b9bfbb0bcf683d65d8b8e8bab332",
+        "git_blob_sha": "fdaee7db9c553397016c6ccca693cb0580b34c98"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/11B.jpg",
+        "bytes": 1014242,
+        "sha256": "728f9e92b80f4b6048b379d8cc36ac1fda9d4cfbc1b2fda301c7cd2d8eb74e4b",
+        "git_blob_sha": "5c4f977432a2bfc18fbe8decc62eb3a7fab2373c"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/11C.jpg",
+        "bytes": 845387,
+        "sha256": "5e37a52ea2837872455b0b1de88ef07179ee5a3a30e09b0fd1e980c7bb6e96d7",
+        "git_blob_sha": "fc66a8f3f0bfbf59503b98b632dda86900d8c168"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/11D.jpg",
+        "bytes": 889241,
+        "sha256": "f2545bcfe2d220ad1579ceccc5aa4f96a533efd5db4485acd314e2ae58cdc9f0",
+        "git_blob_sha": "f4d256284e881b4ac9505177b2c35427c120c10a"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/12A.jpg",
+        "bytes": 886953,
+        "sha256": "8c13bca0cd6cf67f2b514741522adb80f45481042532fd390a7710eb62f08525",
+        "git_blob_sha": "e6d91aefb1ef3455898c801f42dab7cde81b8f5f"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/12B.jpg",
+        "bytes": 815565,
+        "sha256": "69908ea6cc19567b4bf1a35004e690a5454a80d8be4bd6cc66fa47b646f362e2",
+        "git_blob_sha": "1e11cd32fa148bca807dc9304ee8dc5a1079a2fd"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/12C.jpg",
+        "bytes": 813083,
+        "sha256": "a9d0bbb5302db9bb9fac48f8bacf71550f20aba7ac6bf088076153322fbbb800",
+        "git_blob_sha": "0574f0eb8cf212c7f37f808032cc88ca40dface1"
+      },
+      {
+        "path": "水浒传/修订/027-十字坡遇张青-v2/原画/12D.jpg",
+        "bytes": 981266,
+        "sha256": "396df548c5914493e167b5496802e298f030c687d02114d9e6286fd2856c4873",
+        "git_blob_sha": "60bf15b2ff020ecd21f75d3e4027b2b8d064da02"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/027-十字坡遇张青-v2/pages/01.jpg",
+        "bytes": 446220,
+        "sha256": "8e75d07643972f048ce43eacfa8522e2e17342ccb8da1782a6152a3688fc3c46",
+        "git_blob_sha": "6d742d79a04ce50506e262dfee15d4302f850620"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/027-十字坡遇张青-v2/pages/02.jpg",
+        "bytes": 508455,
+        "sha256": "21a31c33681b76bc4240f2b2fab397ce383a241e1372a0adb60210779774c770",
+        "git_blob_sha": "20d2680bceec06739bf088ed9bcccca322e18921"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/027-十字坡遇张青-v2/pages/03.jpg",
+        "bytes": 518493,
+        "sha256": "5edf1539c3e362235e4de5910c7501769175bc3b29a84f04484818939c964e01",
+        "git_blob_sha": "9e886354c2ac44c6fc82a28bb0d988a6c656df14"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/027-十字坡遇张青-v2/pages/04.jpg",
+        "bytes": 550945,
+        "sha256": "c0fe962bd0a54eb4802354e5cd0210579d40ed60b0a4c3ab57b2cbf34d0c7031",
+        "git_blob_sha": "b4cd9e71f8662784bf828786315213856256dd1e"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/027-十字坡遇张青-v2/pages/05.jpg",
+        "bytes": 523427,
+        "sha256": "23717560a47bb9ada1e8392e16ff67bd77238b911c8845da250b15fe0e12d68e",
+        "git_blob_sha": "1103f7a6b0c57e7bbe71b52ab17ee22d015bf291"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/027-十字坡遇张青-v2/pages/06.jpg",
+        "bytes": 506031,
+        "sha256": "6ff2d8ec8bbad26fcc287b2718bc417d91311a4863e34515444903577bdc9f39",
+        "git_blob_sha": "756dec4da1fd672b239a8a81e0e028c2ceb348dd"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/027-十字坡遇张青-v2/pages/07.jpg",
+        "bytes": 535299,
+        "sha256": "f396edf09d52850630dfa1bcf11b42c58fdb12adfc71748362ee57ade2a38e8f",
+        "git_blob_sha": "42a9c010d5b9e6b272d0ea5daecc134ff228514d"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/027-十字坡遇张青-v2/pages/08.jpg",
+        "bytes": 555344,
+        "sha256": "4cb4ec6d045da6db24281620d3dabf61416a46e015914c1b6b6d3dd59afdb8de",
+        "git_blob_sha": "bf13f4c680dff9d64ada376f71dec5563398c7d5"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/027-十字坡遇张青-v2/pages/09.jpg",
+        "bytes": 437748,
+        "sha256": "6e6ca14ed58157e7b8fe3ebe1190066a1794708f8ff6cd790f78dd90755de53a",
+        "git_blob_sha": "c8bf9d223d390e731e3b56b038544da3c7305cfa"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/027-十字坡遇张青-v2/pages/10.jpg",
+        "bytes": 496490,
+        "sha256": "7e4a8f1367a03056081e0dfaf2e212ee6cfa6562eb7bf80cd3b7c40f19895a87",
+        "git_blob_sha": "ae7ebe201b3fb2f8eda598e505b8a78684485b2d"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/027-十字坡遇张青-v2/pages/11.jpg",
+        "bytes": 478889,
+        "sha256": "662db9b17a7a113bf255b687da9c6803020f14b8ee30b4fc588bb8c3393c0932",
+        "git_blob_sha": "3f088eb3d31ef2c8a8a077c081a81b72882a8239"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/027-十字坡遇张青-v2/pages/12.jpg",
+        "bytes": 443656,
+        "sha256": "dd38665e15199fae02abf2a762d1542f44eed0956ad08fcfd183e1f49e57e04e",
+        "git_blob_sha": "e1e477381edb795cd559fa3236659d3ab0ff2de9"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/pdf/027-十字坡遇张青-v2-a4-reading.pdf",
+        "bytes": 7890858,
+        "sha256": "2f1c0a37be202f5b17134dc3dff8b5a4644ce136c56a1cf8917560477a5476c6",
+        "git_blob_sha": "bf8b414ef31d89e772d5dbafc890f231df2d322d"
+      }
+    ]
+  },
+  "reading_asset_name": "shuihu-v2-027-a4-reading.pdf",
+  "reading_file": {
+    "path": "水浒传/修订/output/03-武松行侠/pdf/027-十字坡遇张青-v2-a4-reading.pdf",
+    "bytes": 7890858,
+    "sha256": "2f1c0a37be202f5b17134dc3dff8b5a4644ce136c56a1cf8917560477a5476c6",
+    "git_blob_sha": "bf8b414ef31d89e772d5dbafc890f231df2d322d"
+  }
+}
