@@ -8,10 +8,9 @@ from source_pack import REPO,TAG,SERIES,HEX,canonical_json,file_sha,deterministi
 def gh(*args,stdout=True):
  return subprocess.run(["gh",*args],check=True,stdout=subprocess.PIPE if stdout else None).stdout
 def fetch_release():
- r=subprocess.run(["gh","release","view",TAG,"--repo",REPO,"--json","tagName,isDraft,title,assets,url"],check=False,text=True,stdout=subprocess.PIPE)
- if r.returncode:raise RuntimeError("Archive tag not present or inaccessible. Owner-approved setup required.")
- j=json.loads(r.stdout)
- if j["tagName"]!=TAG or j["isDraft"] or j["title"]!="漫画V2源图与阅读归档（非打印）":raise RuntimeError("Unexpected archive release identity")
+ j=api_lookup("/releases/tags/"+TAG)
+ if j is None:raise RuntimeError("Archive tag not present or inaccessible")
+ if j["tag_name"]!=TAG or j["draft"] or j["name"]!="漫画V2源图与阅读归档（非打印）" or j.get("immutable") is True:raise RuntimeError("Unexpected archive release identity")
  return j
 def api_lookup(path):
  token=os.environ.get("GH_TOKEN"); assert token

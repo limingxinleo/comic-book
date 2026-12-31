@@ -26,10 +26,21 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          mapfile -t added < <(git diff --name-only --diff-filter=A HEAD^ HEAD -- source-pack-requests/)
+          mapfile -t added < <(git diff --name-only --diff-filter=AM HEAD^ HEAD -- source-pack-requests/)
           test "${#added[@]}" -eq 1
           request="${added[0]}"
           [[ "$request" =~ ^source-pack-requests/(sanguo|shuihu)-[0-9]{3}\.json$ ]]
+          if git cat-file -e "HEAD^:$request" 2>/dev/null; then
+            git show "HEAD^:$request" > /tmp/previous-source-request.json
+            python - "$request" <<'PYCODE'
+          import json,sys
+          from pathlib import Path
+          previous=json.loads(Path("/tmp/previous-source-request.json").read_text())
+          current=json.loads(Path(sys.argv[1]).read_text())
+          p=previous.pop("attempt",0);c=current.pop("attempt",0)
+          assert current==previous and isinstance(c,int) and c==p+1, "Retry may only increment attempt; pinned source unchanged"
+          PYCODE
+          fi
           printf 'path=%s\n' "$request" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@v5
         with:
