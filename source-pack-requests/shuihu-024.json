@@ -1,0 +1,365 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "shuihu-v2-024-art-and-reading.zip",
+  "pack_sha256": "addf928b9b0651fbd4643b88d44ccab63668ad48808cf709573498110f19e312",
+  "pack_bytes": 56225963,
+  "manifest": {
+    "schema": 1,
+    "series": "shuihu",
+    "episode": "024-郓哥闹茶肆-v2",
+    "volume": "03-武松行侠",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/01.jpg",
+        "bytes": 1159374,
+        "sha256": "d042b84773897755772ed0db4b1f530c025d657084bd43bd3e6df993c7226d30",
+        "git_blob_sha": "cfcf78a6d45174a574d3d88c4be00f53819a701d"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/02A.jpg",
+        "bytes": 1046710,
+        "sha256": "9e7c66c621a4151601f73259616ee30751e22f0287b07f0243fece34c46fd404",
+        "git_blob_sha": "85686ed1538808720f7654e8fc677be1ce1b56ff"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/02B.jpg",
+        "bytes": 892962,
+        "sha256": "906ea0cd3e7ad983f4fd278b3b1eebcbe823fa97016a761e3ab995cf19ecec03",
+        "git_blob_sha": "38fb446e063eccc9594018fc1b8f700553e1326a"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/02C.jpg",
+        "bytes": 943822,
+        "sha256": "04ad37957dd522973e8f5b31f6a4db97a01e2b8771ec54aecd72d125be8103e4",
+        "git_blob_sha": "98674923441227be4f11b09f5c5b8bf1a09f619e"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/02D.jpg",
+        "bytes": 1084140,
+        "sha256": "c470bb67551543fbac66c993218def16e6f96b0a4102a8ef931b7a11bd405016",
+        "git_blob_sha": "bdc8db76dc51eec57bbf0541c0ea61843739b1e8"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/03A.jpg",
+        "bytes": 979794,
+        "sha256": "033c2b686d6d28315529b79fb3955c89c0d215170425b4f55cd6b0d174094c9c",
+        "git_blob_sha": "825652061f24147e36ec42d43ed8c7f9e42533ab"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/03B.jpg",
+        "bytes": 851566,
+        "sha256": "674f24c8558128d47d318ceb1f8d74bd8aa894fe7096b250d4aedd1793b11a93",
+        "git_blob_sha": "de38c797f1cefaa395e7b3c80b9389ec148dc44a"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/03C.jpg",
+        "bytes": 794580,
+        "sha256": "dca3de473338bdf7bdfe9f19c0d8498531f6f392f04b87dbb7d2c53d72158897",
+        "git_blob_sha": "1c75d52a0f8e98eac86097941b7ba9de11669c34"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/03D.jpg",
+        "bytes": 962506,
+        "sha256": "8760421e8806c422f83ff7f824bae83f77e49362faed77df3eb3462a434818bf",
+        "git_blob_sha": "f05758effc3ceab33e68827340c0886420ca36c1"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/04A.jpg",
+        "bytes": 965507,
+        "sha256": "838fc8fecdf50ade39315142e6008d3635fd1a33faed46952148c9a94134f83d",
+        "git_blob_sha": "806f46c9c56f8ab8d3c9788de0ca0b17cf4ced54"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/04B.jpg",
+        "bytes": 980540,
+        "sha256": "98a4b996a18cc9af81c221d3d59da3988b95097ade6c09a1957545a03d8ddb12",
+        "git_blob_sha": "219b8d7b56114af0e127b1aadfac0d91ae695d20"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/04C.jpg",
+        "bytes": 850950,
+        "sha256": "36c0abe3ab36d74535f766aa37000970c678123ef129e95504302cd278839e5d",
+        "git_blob_sha": "d473883cf6345cff2ca596d7e580e032bee1448c"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/04D.jpg",
+        "bytes": 848941,
+        "sha256": "4ad927cf61f7b44f23be0a629a0b13063d981284287e7a29a761e76f1e8c227d",
+        "git_blob_sha": "9db1621d14e33cf9bc2ff66fe989549e188cb3c6"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/05A.jpg",
+        "bytes": 1042376,
+        "sha256": "5ff24b505924eb479c9bc3ce3aac6345bbdd3f808f668ba1c03335fb3d8cd68c",
+        "git_blob_sha": "8833f607a44a30f6b2e3a61bac39d8b0251c9a3b"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/05B.jpg",
+        "bytes": 954573,
+        "sha256": "2e910fd5aa4ebd14bb0d1a950202818775695dc23b24656d48f3ed8b94128189",
+        "git_blob_sha": "288795b2feeb9f0efb1ac1ec8616f6430b7d9763"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/05C.jpg",
+        "bytes": 938032,
+        "sha256": "02a7fdda019039caadee6afd3541cf64e3182fc5348d59089c499787a90403ac",
+        "git_blob_sha": "10f90666abfa810b4e5d017159e19141bcf2fd90"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/05D.jpg",
+        "bytes": 863425,
+        "sha256": "16591684a2cece46763d4f8b64a3b05acbe3c93ffd00db2aa3c19d9d95e1abe7",
+        "git_blob_sha": "9f90aad322178683ea924ba5c8251bb1daab7118"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/06A.jpg",
+        "bytes": 949229,
+        "sha256": "5cfc581c769f89de61bf6180ed56d54c9303b860e4a3bec792db29f2cde2d9ad",
+        "git_blob_sha": "7e062dc421ea019e7daaa1a3fa532a7bacf9f589"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/06B.jpg",
+        "bytes": 884001,
+        "sha256": "9f9e02c10e3da9eed754d87c487d557f4918fa2a517e436b76b9ae810c8934c5",
+        "git_blob_sha": "4940aade7fdded0df274967845bc612164721821"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/06C.jpg",
+        "bytes": 1038027,
+        "sha256": "d6551e976cf9d01d34520715272d39dc93df4be626ea38ee0ac199881819481c",
+        "git_blob_sha": "94f32c4c89844392b37b4422758b981fa24c5b2c"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/06D.jpg",
+        "bytes": 1060330,
+        "sha256": "b81c0dcb06afbeb7d812eabfa5f380a9405127262a4b16af9c600dbf4c2a2603",
+        "git_blob_sha": "6fc3f3802cf66d141d0b76ae401367f6797b7b76"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/07A.jpg",
+        "bytes": 890221,
+        "sha256": "70118965ca7a6b9f7bbede960785b47ae5bbc2fc2f2f0f06295e2505d5bf5e8e",
+        "git_blob_sha": "3b5f2740ab2ce17ae500622ec62d718d96e9428b"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/07B.jpg",
+        "bytes": 981003,
+        "sha256": "9e8b8600db2ef7153441495653e7f906730c91ef0572d8f98606d37b7138693c",
+        "git_blob_sha": "01bdab9f20da80a7a424724c54969aed9f75ea17"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/07C.jpg",
+        "bytes": 954582,
+        "sha256": "16ab7ce0c4c82207ead94aecee29599bfbba67889f7a8d7a36a3662845320eff",
+        "git_blob_sha": "841203b8d70a5419c4fb239f446f05a92ab92e05"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/08A.jpg",
+        "bytes": 895777,
+        "sha256": "2e62204e80fe0dfb2b886ae70ceb9dee600f73aa84ec07a0f1b294d33d7aec76",
+        "git_blob_sha": "9e19764abcace752c29475f5606b578836c9b3fe"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/08B.jpg",
+        "bytes": 894134,
+        "sha256": "7b7af4c60508517e86cb8c4a641d894fac988932c59af1a345d5dfda51b3bdea",
+        "git_blob_sha": "870be3604cad27fbaba24fd249d906b94d35e2a8"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/08C.jpg",
+        "bytes": 1110430,
+        "sha256": "b2669eae3d171fdbd954b0316fe237189504e19292b5e005ad54f640f729ef3b",
+        "git_blob_sha": "95b4fab7fafebdd5df0a10c5a6d582423e61dfd8"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/08D.jpg",
+        "bytes": 849415,
+        "sha256": "c3804e0023772e74d9afba311cfb4be741ff1d54dcc0792211b9d959d7559846",
+        "git_blob_sha": "f8c3e04efe2c907561c6d76982ab831bdc40ee5f"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/09A.jpg",
+        "bytes": 801297,
+        "sha256": "15f40e5a195e329c704ef21f57cc4a947df79559e1569bacfaee43c2c1fab093",
+        "git_blob_sha": "2cd9d9a82e1a9e3556a8f88fef4bf8319f5d199c"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/09B.jpg",
+        "bytes": 861668,
+        "sha256": "f8abb293b4e4c94201fa0364a5196190348f56a96ebe3c1b06e0483920c09642",
+        "git_blob_sha": "4b7db84d30079040ccfc627bfc438558d7d0d436"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/09C.jpg",
+        "bytes": 986694,
+        "sha256": "7be440e58d196d3c3db89736b441f60882c20bf05b1cf246a55c8e59445d6493",
+        "git_blob_sha": "ccfed38bf840960c3e377b91de343d47892713f4"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/09D.jpg",
+        "bytes": 1099875,
+        "sha256": "564625a7648d1ff913dd904f4b8978ecb585e05323cd4fe2485759e27727911f",
+        "git_blob_sha": "b8c9ac1638aa0132e65b7b42c271f060dbf037d3"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/10A.jpg",
+        "bytes": 970155,
+        "sha256": "9d2634b7c8e60cc99f29d16b6116f0ed670bf246add560da70687ccd8230ac05",
+        "git_blob_sha": "b213f03e27f0ec381da55ed2b8d4bf2b523f5744"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/10B.jpg",
+        "bytes": 917788,
+        "sha256": "2c1478dda64356d6ca71ea943f094fdcfbe3b50dc871ee7df412c71c6a34657e",
+        "git_blob_sha": "33645d1f0f630f26972cc4a986ff270b58a0b999"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/10C.jpg",
+        "bytes": 888246,
+        "sha256": "582299b9622682a5aa08d5260fdb1f7a495612539d2bed7b49c9247d1bb5e0b8",
+        "git_blob_sha": "8a1c47f841eb71d38d1a74fafe803b7aae5fbe4b"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/10D.jpg",
+        "bytes": 925815,
+        "sha256": "0016b63ad37503ce23510c2ff6109b23e8dcf43385bc4a52ec9836b37653e621",
+        "git_blob_sha": "0734c3f4c012d6b40feb88fa0b9135f3396cb8f3"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/11A.jpg",
+        "bytes": 1198443,
+        "sha256": "3779d8ce18e47f2c13c9cbb8896f1701ab30f72d1b81eb9922153ac310247c39",
+        "git_blob_sha": "bd157dd66edeccef1483a2403f133b5995272d9c"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/11B.jpg",
+        "bytes": 944380,
+        "sha256": "b51a342993e835de3bda0c9dda8070ae47de6c90be91cf67c82594e23a1fb5b3",
+        "git_blob_sha": "1f2b868b1964ea15d9ebaa0ecfc346eb4824d14f"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/11C.jpg",
+        "bytes": 868265,
+        "sha256": "0aeb5146bda5e37f97bb05bc24ebc6147563c8e248538a81381525c4b7bd1cb6",
+        "git_blob_sha": "2f7fa7f85efeceae32cac4d4bafc7df55a483b1e"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/11D.jpg",
+        "bytes": 941081,
+        "sha256": "dd750bca048d7399ad422aa2a69d493f67f2e562c48414200b377aad5bff58e0",
+        "git_blob_sha": "009e5f97032633663c0dc2c8d1dd75f4362c01fd"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/12A.jpg",
+        "bytes": 981020,
+        "sha256": "b19b299d5321a775c58a46c14068775c1e6dfb88ec8303e5a06ef30d7370f91a",
+        "git_blob_sha": "6e76eb6b5c2de7e426f3d0f45f7f511d5ddf3276"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/12B.jpg",
+        "bytes": 921102,
+        "sha256": "5dc5ff2d25113700d98c28eb1e94643391508b8efadb6c57f1352bed99a84097",
+        "git_blob_sha": "18908f9cca45086fcbc603524ea3991b60a71282"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/12C.jpg",
+        "bytes": 1005084,
+        "sha256": "5d90f5e7985aee1e807b6c0d02243aa42d84eae69e4d709847c6caaae4eb2900",
+        "git_blob_sha": "76c9598c755f7bd77a24d7e2bf986f62b0cc1534"
+      },
+      {
+        "path": "水浒传/修订/024-郓哥闹茶肆-v2/原画/12D.jpg",
+        "bytes": 913072,
+        "sha256": "1670ba99d5ee2bdfaad012b8910610a78b1f26c518f732b77aa0a31fae4fb5c4",
+        "git_blob_sha": "b9ad36ea011d7e7236e89751d79560f3d03d6279"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/024-郓哥闹茶肆-v2/pages/01.jpg",
+        "bytes": 492886,
+        "sha256": "59b80ef3d92c60c23b9ed329b7ad749db527f4f72a203559951b056fa8ee9712",
+        "git_blob_sha": "fadd284c4557304b480fce8e84f0e9d1bb14a24d"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/024-郓哥闹茶肆-v2/pages/02.jpg",
+        "bytes": 549251,
+        "sha256": "d9b5263bcf404c0daaca88b1726d3408ac1af9295cbc78b56dd01b34ecf68367",
+        "git_blob_sha": "9dc181bcd49c784b7a02c14c701c6dfb0ff8b386"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/024-郓哥闹茶肆-v2/pages/03.jpg",
+        "bytes": 482146,
+        "sha256": "195f6240ff16d736d5a0db0046d648423ab2cf2ee581d02de08068db088f87d8",
+        "git_blob_sha": "f110cc7634e3339c81fb6306d398fbd9c8a57da2"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/024-郓哥闹茶肆-v2/pages/04.jpg",
+        "bytes": 486972,
+        "sha256": "7bcb881714f042ba6f2fa7129f78a5de094d47ac3a47cd40039b5373b8aad5ca",
+        "git_blob_sha": "123477f3a6c68588d32a40fcc563074ce7bdd0ef"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/024-郓哥闹茶肆-v2/pages/05.jpg",
+        "bytes": 497145,
+        "sha256": "6de5acb9a9c52917e90c3a44c03309a8443c0e5dfb19c6b581022bfd2c100792",
+        "git_blob_sha": "1c367e2ba336878a3992eeba7db273e6f408c4ab"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/024-郓哥闹茶肆-v2/pages/06.jpg",
+        "bytes": 506204,
+        "sha256": "b592199b92d80469302d7b28a105965e7ee0f52e55cb340c6f3819537fb30332",
+        "git_blob_sha": "693d765e4cef01b0bf45ca2cc77a8df4a6b13a25"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/024-郓哥闹茶肆-v2/pages/07.jpg",
+        "bytes": 494476,
+        "sha256": "5bc59a1a0e3130c4856afdfa8e4caf81aecc8c0f31194056e8ee6663d2a5fb59",
+        "git_blob_sha": "d496b0dacfb0c027cf02ed1faf56e3aaf67fa420"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/024-郓哥闹茶肆-v2/pages/08.jpg",
+        "bytes": 510683,
+        "sha256": "2d3b5cec5e59be11dc40c238e9d18f1f1907edf86f338ec1f4ce657a5e09e3f9",
+        "git_blob_sha": "6ca6b9797ae65f568f3ec30e18f825b2d75133d3"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/024-郓哥闹茶肆-v2/pages/09.jpg",
+        "bytes": 516647,
+        "sha256": "6083e9f9f8054f8635f1900697c138ef02a29b19ee88407d7af74bb74306240b",
+        "git_blob_sha": "7fad28da972e9467c1c4924e73c87db32745b2c4"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/024-郓哥闹茶肆-v2/pages/10.jpg",
+        "bytes": 502055,
+        "sha256": "e7d3502744fa52961f9792e923e9fe49b36559e8dd0794cef4371292b21fa992",
+        "git_blob_sha": "48da098f369244bc98d62326b0ef5ff4e78f9ea2"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/024-郓哥闹茶肆-v2/pages/11.jpg",
+        "bytes": 557443,
+        "sha256": "1d98532c153876c5d40a9dc0d8e7d7d6c95b0839812d0c7664e3dd6e3852e046",
+        "git_blob_sha": "4e9271e8f4d7f3b5b4cee9de8cfe082685990817"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/024-郓哥闹茶肆-v2/pages/12.jpg",
+        "bytes": 514863,
+        "sha256": "159feb5fb7903cebeab152eabab351b6b51fa45de05eea8ef6e23f065eadf361",
+        "git_blob_sha": "2bb00dd02171cc7c3c1e9476eda2a49e7c2139b8"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/pdf/024-郓哥闹茶肆-v2-a4-reading.pdf",
+        "bytes": 8200397,
+        "sha256": "0b873d7a5f3c958c58f0f7533abcc6c058f257992547add3936f0d7a667a0870",
+        "git_blob_sha": "d97b48261ce11683ae78e2fbe151f10ac89ee74f"
+      }
+    ]
+  },
+  "reading_asset_name": "shuihu-v2-024-a4-reading.pdf",
+  "reading_file": {
+    "path": "水浒传/修订/output/03-武松行侠/pdf/024-郓哥闹茶肆-v2-a4-reading.pdf",
+    "bytes": 8200397,
+    "sha256": "0b873d7a5f3c958c58f0f7533abcc6c058f257992547add3936f0d7a667a0870",
+    "git_blob_sha": "d97b48261ce11683ae78e2fbe151f10ac89ee74f"
+  }
+}
