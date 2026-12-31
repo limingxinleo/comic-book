@@ -1,0 +1,65 @@
+{
+  "volume": 1,
+  "verified_source_commit": "7afbe41b9eaf2e17b1f0fc8e147646394d04196c",
+  "legacy": {
+    "tag_sha": "9dde152f9df9e9026fb2ae8df397656fb34ead7b",
+    "release_id": 502466231,
+    "assets": [
+      {
+        "name": "shuihu-001-hong-taiwei-wuzou-yaomo-a4-300dpi.pdf",
+        "size": 37104988,
+        "digest": "sha256:881bdef8f0f67f108f02f36c60f6ded573f2ea1dd835d2f03a5ee4b2822fa1ff"
+      },
+      {
+        "name": "shuihu-002-jiuwenlong-nao-shijiacun-a4-300dpi.pdf",
+        "size": 39874326,
+        "digest": "sha256:f831751e3f487060d4fe78b5eaf276e60f49d591c92b07569a9eb15e2a3a926e"
+      },
+      {
+        "name": "shuihu-003-lu-tixia-quanda-zhenguanxi-a4-300dpi.pdf",
+        "size": 38976075,
+        "digest": "sha256:28118c8a7785a392346daedbf6435ea6cdd496342da8a4fe36ae142ed0fbc768"
+      },
+      {
+        "name": "shuihu-004-lu-zhishen-nao-wutaishan-a4-300dpi.pdf",
+        "size": 38667163,
+        "digest": "sha256:4ea754043bd6f83201d79c7e85d07da5e47a87002edc606ced1216e1f990908a"
+      },
+      {
+        "name": "shuihu-005-hua-heshang-nao-taohuacun-a4-300dpi.pdf",
+        "size": 39720835,
+        "digest": "sha256:6c40d378fcbbb1bbaae8331f044e50056660d9556aa7c4df45993a67b99dde5d"
+      },
+      {
+        "name": "shuihu-006-waguansi-fengbo-a4-300dpi.pdf",
+        "size": 40837726,
+        "digest": "sha256:0bf75e07edfbceb993d38f5c3e402ca330ea18f43491044b651d314bab9a2a88"
+      },
+      {
+        "name": "shuihu-007-daoba-chuiyangliu-baihutang-a4-300dpi.pdf",
+        "size": 40273613,
+        "digest": "sha256:181ab112451996173ae3b4954742afb61d1758ebac183a2071eaf715a016008e"
+      },
+      {
+        "name": "shuihu-008-lu-zhishen-jiu-linchong-a4-300dpi.pdf",
+        "size": 39631342,
+        "digest": "sha256:e3634f58e55bd0f3b941ee748d80d964253a27a459526ecd0e466fb6ee288363"
+      },
+      {
+        "name": "shuihu-009-linchong-bangda-hong-jiaotou-a4-300dpi.pdf",
+        "size": 40014817,
+        "digest": "sha256:8c5d6f388745d37d1620dcf4696f1a61073792d60be1b515d996bc1604afcfed"
+      },
+      {
+        "name": "shuihu-010-fengxue-shanshenmiao-a4-300dpi.pdf",
+        "size": 35924025,
+        "digest": "sha256:9c4dc302ade8e58153735494992c2f64924968eb67350434c76989b13ab23974"
+      },
+      {
+        "name": "shuihu-vol-01-a4-300dpi.pdf",
+        "size": 390999988,
+        "digest": "sha256:103361603a6d368469f36b7c0b3db9c850be5d433b3ee8b76f5ad8d841586a30"
+      }
+    ]
+  }
+}
