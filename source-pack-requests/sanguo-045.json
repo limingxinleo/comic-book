@@ -1,0 +1,371 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "sanguo-v2-045-art-and-reading.zip",
+  "pack_sha256": "efd6af70e26c459f683597a30ddc8ea96db8e8dbc0d9e6631a101c5d75efba3f",
+  "pack_bytes": 64837121,
+  "manifest": {
+    "schema": 1,
+    "series": "sanguo",
+    "episode": "045-群英会-v2",
+    "volume": "05-赤壁争锋",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/01.jpg",
+        "bytes": 998891,
+        "sha256": "abede1ebbf4cbe7742745d21d9842e5540d0cdfbe3e1723df5c02590b2e5e79d",
+        "git_blob_sha": "1aa20a65842f186ab6ccc38eaf15768ca561518b"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/02A.jpg",
+        "bytes": 1141826,
+        "sha256": "60fdda9fcf14676ece83d48ab24e6ebe0c4ac65569d5ec0bb7d7e65585f0cb94",
+        "git_blob_sha": "349afdafbfb832dd9d35322c0a310290149c4456"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/02B.jpg",
+        "bytes": 1232440,
+        "sha256": "814b1b91211c08e4f2e662086892876a79396fbdeb16b8daae87e8d323a8d2d5",
+        "git_blob_sha": "9299ac3225d76648526563258b1b583b1b5f4ffd"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/02C.jpg",
+        "bytes": 1150741,
+        "sha256": "ed6839e7d001a54e9da86255bcbde7c6226c5922a4a33f7aac1c5d2fba993233",
+        "git_blob_sha": "cbbc1f36bc45946d24bdfe8409e6312cd4d6f97c"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/02D.jpg",
+        "bytes": 1132536,
+        "sha256": "cf4d8c56d37e60262fe83f4cd610c35d139c20ff566e4d0fdad102dfa3ee65db",
+        "git_blob_sha": "476ffed5c3032c1ecc38756e97f3e74b54f956da"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/03A.jpg",
+        "bytes": 1166952,
+        "sha256": "43c3a815adc53da86a3100b187f4788105cb3a1b859c58a70ed67634dcb846af",
+        "git_blob_sha": "c07afc55535a3a241b179c4035b1250e310582f2"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/03B.jpg",
+        "bytes": 1162613,
+        "sha256": "cf203db116608fb5595ed705d2ad0e754f32495e93145f434fecf29a84445a2b",
+        "git_blob_sha": "e3cc3f51a08cc292b37cf4feae58e11ddf6dbaa7"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/03C.jpg",
+        "bytes": 1004807,
+        "sha256": "49bf608c9e53706ebac027cdff0cff40e9204be856226b8fdb396ad6c5578886",
+        "git_blob_sha": "aa169f8a64f0be1c9149666d5aa5609200324bd5"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/03D.jpg",
+        "bytes": 1133274,
+        "sha256": "4675f484efd08b57b9589d01fc4d8bb7dc0c45f59cea0b37b13580c20d1b6c10",
+        "git_blob_sha": "3860e12f724fd8c4e4f98d70791c6ce22937769a"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/04A.jpg",
+        "bytes": 1171570,
+        "sha256": "f33f9737dbafcc82654886ee248730da7cb54895bcc0e6bcd18bdf0a4b6de3b2",
+        "git_blob_sha": "ed10710b92d2ab829fa801f06c389062c4bfeb7c"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/04B.jpg",
+        "bytes": 1141358,
+        "sha256": "ae4dcd2475cb972d7f6f97a820e0c6e387d5b84a5afba5efaa08c1c3335d469c",
+        "git_blob_sha": "4b660e01f231ab153c4b12e639393b42eb7ae070"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/04C.jpg",
+        "bytes": 1164341,
+        "sha256": "26aea3a5a9acc3798786dbb174eba5b1d94ea61ffa76506db49496af52a18d18",
+        "git_blob_sha": "1562ee2a83a0af3d72bb8c91f7fdd8b00ceef36d"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/04D.jpg",
+        "bytes": 969452,
+        "sha256": "61689ffdf6567eec6032686e7d9db01404259bcabc254e20c948ef6de1427ee1",
+        "git_blob_sha": "1571ff0b20052dac90f69452df00c75c8ebd19f2"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/05A.jpg",
+        "bytes": 1117265,
+        "sha256": "a59e16adbcf12ae898740031e57a0d53e92a15b977b1a78460a50f63696e5676",
+        "git_blob_sha": "c44a0734fe7c33d492a6061b43b85faf9dcf073d"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/05B.jpg",
+        "bytes": 962597,
+        "sha256": "d8d556fd17dc8ae48ebc245831cc4a4635f265eb4a6e7843c33636c950ca9dbf",
+        "git_blob_sha": "65e0d0f00dde664e6c3d0f0a7833ca187c6ad478"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/05C.jpg",
+        "bytes": 1226729,
+        "sha256": "ed194b7bfa345cf6e505f132cf2488073f790b880c0310139f60792649af1af5",
+        "git_blob_sha": "dc25b22e023a9ff392142c45c2abba46871ce60b"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/05D.jpg",
+        "bytes": 1217138,
+        "sha256": "0358acb7cd455d846291cdf2a303efe6e9e3522d8c74aee3ad20717b130b9940",
+        "git_blob_sha": "4a1bafc85a182bb456e337b1d0b6246302d4b0f5"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/06A.jpg",
+        "bytes": 1222689,
+        "sha256": "0cff0a1f52827b606b2862b0221eebb86c8e516f1d2456b50b86ac45778e2fb3",
+        "git_blob_sha": "e4960f7e10d60ac835695efc2c4346d701027011"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/06B.jpg",
+        "bytes": 1062632,
+        "sha256": "1805da7c0ef5f4150cd30f531bde2c34c53a9acd79f42c0656f2f1871ef9d08d",
+        "git_blob_sha": "050398099ea34a649d230be8ad25beddb93842e2"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/06C.jpg",
+        "bytes": 1073641,
+        "sha256": "7497f794bc0a5f9e0d25f8b56cde1b2fba73ddc83e8cf03783ba75a384603b25",
+        "git_blob_sha": "daf5be400f156d9f6b641172b501feea19bb00ac"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/06D.jpg",
+        "bytes": 1308373,
+        "sha256": "614a9cee3be8b5fe0793456d4855146d86585668819305cccf63190b5ee0c175",
+        "git_blob_sha": "bd1ab4cea2dc0ccb2c6c4b3fa81d91335570fa25"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/07A.jpg",
+        "bytes": 1055617,
+        "sha256": "04ed37142544e00197e49059d86112abbca61abcdd9c752b7d85fd54dc4c4f1b",
+        "git_blob_sha": "30518fa299f3c47e80f2a27316343c0c97392f48"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/07B.jpg",
+        "bytes": 1106687,
+        "sha256": "738df7588a912618a3ca5730b754c02f19b99d4b71d8240cf76ea4a87809b1dc",
+        "git_blob_sha": "79d10336cba6c2b58d13329d6462e6044f14f1d0"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/07C.jpg",
+        "bytes": 1195678,
+        "sha256": "ccd4cd94c6c29705bf355aeef946943a63ed651c339626228450b5c0f11fb06b",
+        "git_blob_sha": "c307225e864e451995942b37deb55d4356f1ea0f"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/07D.jpg",
+        "bytes": 1156532,
+        "sha256": "5b5774f80ee3bb590a2d836e43ddd18db9cabfa742f445a00d05f80b5988ea0b",
+        "git_blob_sha": "cd0eaf611c024a6007c26afe4614f3563ef7c16a"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/08A.jpg",
+        "bytes": 1155095,
+        "sha256": "35e89819217af86bb85ee518a0e0f70467c5ab2882c0e4ed1f58e10674d4d1be",
+        "git_blob_sha": "d0a82e6a253c995a021f1689fbd9797a471a0b2a"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/08B.jpg",
+        "bytes": 1192807,
+        "sha256": "0fd5c150b2bb8e5552ea6531832e5d0a4e92569e67cddf233fab1c88cbd3620b",
+        "git_blob_sha": "433d2e4a214dc6007310e961a9cc627def809ec5"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/08C.jpg",
+        "bytes": 1094380,
+        "sha256": "78a0a0e0a6679c2eed395002ed1bae42ede95b1178316a2d00c41013c6faf910",
+        "git_blob_sha": "22960f1e8ea41e02411e577e190d78711c63036d"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/08D.jpg",
+        "bytes": 1104798,
+        "sha256": "4d3bbadd869369621c679a3a4cd0dff4562d0e4c2e087c343e718761789d48b8",
+        "git_blob_sha": "df68c49b06ea069db3a52863db003c65da6975a6"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/09A.jpg",
+        "bytes": 1083754,
+        "sha256": "188ff6c7326bb679f5e818bd8548b2d94f725bf476179cd67c49c55b5af0e436",
+        "git_blob_sha": "493f78d70906f7153efff348e2fbfb7845358317"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/09B.jpg",
+        "bytes": 973254,
+        "sha256": "b6cd227ad35d5fddff0de32d25e0f48a3b0f9d12fb21ff901d41462b35a9e8fa",
+        "git_blob_sha": "a2622c86456751d540453c498457a66e131d95eb"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/09C.jpg",
+        "bytes": 1000251,
+        "sha256": "ae49d49d8a60b6aead8ee53ab6d172a82ab21b27245e60c155902684f0530666",
+        "git_blob_sha": "d16818d9d5c6a43b0c0fa6a7e6e16db7ad7b0ca4"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/09D.jpg",
+        "bytes": 1064334,
+        "sha256": "a7ce41801b941bf57e835cb3705b3f8b8039aa9ba11d791a3bae46385bd09e31",
+        "git_blob_sha": "726f38cd0b606811b8bfaf527742027e953900c2"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/10A.jpg",
+        "bytes": 1250607,
+        "sha256": "e5a9c8d97183f196946247ecd443646dc76740c1aed7602945af776baca0c1f0",
+        "git_blob_sha": "8089d952a342f8d1afa203280f280f065e9c57fb"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/10B.jpg",
+        "bytes": 1085585,
+        "sha256": "05bed34414125ba4233aa3fd59467462a5fa9a9fc227278ce88fd17fd9767d3d",
+        "git_blob_sha": "33f07ff598ed280a5a0fd86d30faaa02807d5927"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/10C.jpg",
+        "bytes": 1051282,
+        "sha256": "08235f7ffdfa4379bcc6bdef9262c7f01eb1531c4e2064497d099160c6b92a50",
+        "git_blob_sha": "336a0369f41d80b69cda73e4d2aceb35a9138903"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/10D.jpg",
+        "bytes": 1196303,
+        "sha256": "4ae4846edae5cd7663b85af56e0e2b2e1e95106daab223854222397faef21fae",
+        "git_blob_sha": "d7c66e0068fd028ea15f4c8d661a9d1ce2a2780a"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/11A.jpg",
+        "bytes": 882964,
+        "sha256": "b71d93ebbf2a92e2edc8ccd9d0cf4aca1f2ecbc524e540c780c8dd4f9b5c8928",
+        "git_blob_sha": "345941d59c1c6f22aa120f2219c94daeb4490d14"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/11B.jpg",
+        "bytes": 1060818,
+        "sha256": "d4977b5b34f81edd818069777c08749c5408cb0f620dd596ccc42d6c9e724bac",
+        "git_blob_sha": "6a666223ce27c0747132042c3c44f207864417e6"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/11C.jpg",
+        "bytes": 975389,
+        "sha256": "b61fc727eecf4ef49192c9949e5d0ed1677dbbbfdb026316644c3ced7acb2d80",
+        "git_blob_sha": "47a3852ccee33fe878b619fc85053f6991da8168"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/11D.jpg",
+        "bytes": 938689,
+        "sha256": "50edf65a5f3c6efa8fa8033d2f9a902310c3576fa1eddd19703e5bbc1b3d5d64",
+        "git_blob_sha": "12848a5ea3f1acdb0ddc1968c4e66ba049db2ab6"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/12A.jpg",
+        "bytes": 1041941,
+        "sha256": "5bc81739a93782f9f6b455d3323eae6e98f4b4f761897ad503d5cf15c072ba21",
+        "git_blob_sha": "bb8b1b26c6cd22d376078d81bdd2876c8795cb70"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/12B.jpg",
+        "bytes": 975097,
+        "sha256": "aaf0509534cd4c7cc92cf35449bae10575c7eaed8dcb64a7c7ed65cbb9f98ebb",
+        "git_blob_sha": "ecc8c597739287f18ca36c9e3d24433478e0aa53"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/12C.jpg",
+        "bytes": 1149907,
+        "sha256": "8d013ea9b2324fc490282ed5b4f56dceb24b151dc49fbb6fee618f666e572451",
+        "git_blob_sha": "1c2a32e4f2827908a7f1721a7e72d338402ecc86"
+      },
+      {
+        "path": "三国演义/修订/045-群英会-v2/原画/12D.jpg",
+        "bytes": 1114987,
+        "sha256": "1deecccc41586389e23cf26b001153df3edd25a65dc36a31b5f26424aa1abae6",
+        "git_blob_sha": "d0d745c9a1676f92ed6b4e75b51428755f89facb"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/045-群英会-v2/pages/01.jpg",
+        "bytes": 403317,
+        "sha256": "75bbb11aee04e8d777079def58d37a7fba98647dfddc872d037d48bae396e7d5",
+        "git_blob_sha": "0392fe74ce15b7c6c0fac36fde2bf39520fa38e9"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/045-群英会-v2/pages/02.jpg",
+        "bytes": 561230,
+        "sha256": "6e0e50d276010781f188804e2f91742e3d88b2f7f1cdb4a756ef379de140f90b",
+        "git_blob_sha": "628220a3570377a217ef5ae40b56596a1c2529d1"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/045-群英会-v2/pages/03.jpg",
+        "bytes": 547105,
+        "sha256": "67417920933d955700a3114e04db97801df15ad7175af5b2cdc4d7a741b23716",
+        "git_blob_sha": "1ae0eecb8ea534c410cc4e6e09ed5ec9c34b02aa"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/045-群英会-v2/pages/04.jpg",
+        "bytes": 559782,
+        "sha256": "ed6842349ed2d81e90e59e232c0178350dd623c9858b8ed6ab88ed5c13babeb3",
+        "git_blob_sha": "d233a81e56cb578b89e1269aabee55341b8d88ea"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/045-群英会-v2/pages/05.jpg",
+        "bytes": 573448,
+        "sha256": "cd5419d71d1e3377f9169d252dd6884debb89fece80e087ca9fc9354a6756a75",
+        "git_blob_sha": "482d9a342499d28b009cf123b963af33d0e0fec7"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/045-群英会-v2/pages/06.jpg",
+        "bytes": 588842,
+        "sha256": "27f2c35c5b5e9089b72b6689f8b76aed4475104bce6b4d541be5f2223c9c65a1",
+        "git_blob_sha": "14d16609dc13286dac336e3a7d64b9838b884165"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/045-群英会-v2/pages/07.jpg",
+        "bytes": 562709,
+        "sha256": "2266ef16138ba420e92026fe2c65d0f142d7152f99162b92f426c0592b25d835",
+        "git_blob_sha": "d4470b7864628c9044bc96473da305042405ea63"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/045-群英会-v2/pages/08.jpg",
+        "bytes": 551961,
+        "sha256": "a2f2987670e382c6a51906f01ae04a7361cdfc25c5c7de35ba94fe909da75e30",
+        "git_blob_sha": "1dbbd165149fb655b49f4c367a96487581b664fd"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/045-群英会-v2/pages/09.jpg",
+        "bytes": 533789,
+        "sha256": "d72ecd0842a42e65cfbe2463b07b01116676501ee4bd3e124aa5b470184e1716",
+        "git_blob_sha": "12731c02b917c45d9c51eea436e04a7ed27403bc"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/045-群英会-v2/pages/10.jpg",
+        "bytes": 569788,
+        "sha256": "4e38f3642545577264007141e0f757d16287063c4a9d0b085867dbfeb2401331",
+        "git_blob_sha": "04ba3f9063f87af4ea38643cfda1b72db3d27cdf"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/045-群英会-v2/pages/11.jpg",
+        "bytes": 483009,
+        "sha256": "94bb542548bbd563884bbce2604e6e22d21279e6e279a8abd9d7a72d59e13333",
+        "git_blob_sha": "b2f8bbe9be201c13b4d9090633ae8478d800cec6"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/045-群英会-v2/pages/12.jpg",
+        "bytes": 548215,
+        "sha256": "1fcff79089f05c8e445ed5308631241b2bb3133665cf7b908dba88394eb2919f",
+        "git_blob_sha": "9533a545b6b032a679bc746bc28d8e57c315967f"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/pdf/045-群英会-v2-a4-reading.pdf",
+        "bytes": 8661544,
+        "sha256": "631d58f82e0b68e1024d6acb4cdfc7cc6165c37926a2460e1d711282dc63c4af",
+        "git_blob_sha": "1cec60d518a8fff9ec81831417d4dc70236ea1e0"
+      }
+    ]
+  },
+  "reading_asset_name": "sanguo-v2-045-a4-reading.pdf",
+  "reading_file": {
+    "path": "三国演义/修订/output/05-赤壁争锋/pdf/045-群英会-v2-a4-reading.pdf",
+    "bytes": 8661544,
+    "sha256": "631d58f82e0b68e1024d6acb4cdfc7cc6165c37926a2460e1d711282dc63c4af",
+    "git_blob_sha": "1cec60d518a8fff9ec81831417d4dc70236ea1e0"
+  }
+}
