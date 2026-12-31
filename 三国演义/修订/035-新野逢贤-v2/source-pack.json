@@ -1,0 +1,371 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "sanguo-v2-035-art-and-reading.zip",
+  "pack_sha256": "b71c20ff3f4f8f0023de27a56fe34a930281e4283e19240c72fc7c59d7fdb766",
+  "pack_bytes": 60535392,
+  "manifest": {
+    "schema": 1,
+    "series": "sanguo",
+    "episode": "035-新野逢贤-v2",
+    "volume": "04-卧龙出山",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/01.jpg",
+        "bytes": 1059673,
+        "sha256": "ff9710498881b438e29d8ca72710bc5ede4cd15e52132e22d69106ea67120c25",
+        "git_blob_sha": "d471d806485c3a233a6de0d8552765e35e253e77"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/02A.jpg",
+        "bytes": 1062769,
+        "sha256": "d31cbb0b1337bc307eb462199f70f4a9e1d9c7adeca2fa5046e9c33fcb73a79a",
+        "git_blob_sha": "ae123050bbae35c2901ac803a282e9b228143bf2"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/02B.jpg",
+        "bytes": 1191591,
+        "sha256": "4c89088a155ba248700d2d234ff241071e99e6c716223b75b5347c52a2e035c3",
+        "git_blob_sha": "61e4dd45d9129328bd9f9a680594510750d9bd18"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/02C.jpg",
+        "bytes": 1103574,
+        "sha256": "8317629e4fcc4e82edb84911a131986f5094facae1cb5245004d868c55bdf31d",
+        "git_blob_sha": "d4d87a350109153eca44451f476429d429fddabe"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/02D.jpg",
+        "bytes": 960818,
+        "sha256": "8bb0192b0bdc1aad29fe23dbf66c49eb8100ee7701026dc4bdc98f50ec596cc5",
+        "git_blob_sha": "6cc1adb7750275a0d31e92e4874860626cb6019f"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/03A.jpg",
+        "bytes": 961814,
+        "sha256": "fef4490da3bb3b7f4c60da527d9dfb4293a34b4e2216257eb4ada7b971a969f9",
+        "git_blob_sha": "454117cd6a02d0a7907f9ecece362bcdfb9d8789"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/03B.jpg",
+        "bytes": 902164,
+        "sha256": "b099ea6254e443a355615d40f52dda5af800a87e2514495fca318779aaf3a901",
+        "git_blob_sha": "447ec390a7a19f12912b04787312c9f8bc73e889"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/03C.jpg",
+        "bytes": 1145644,
+        "sha256": "32058de0900026f99981c9ade52056aad189ff3cfcfce7ba44d6942a92f1ccf4",
+        "git_blob_sha": "a43f742ac21201142e9b853ad9d22fdb8b78f21a"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/03D.jpg",
+        "bytes": 1142291,
+        "sha256": "c41df7fddd09679cf4b6ae8c6b1a6a43b0254aa15b126c6180c514dea287dcaf",
+        "git_blob_sha": "7e58547465d0e5356d571d7d85a7e657d8ef686a"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/04A.jpg",
+        "bytes": 1179302,
+        "sha256": "4d73f91f47d4f8e5202735fe171f6f785141dcb47c0a345ece226ea791c8b55e",
+        "git_blob_sha": "dafbbbdc2600b408e0152a7d4de786d9aff6f2cd"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/04B.jpg",
+        "bytes": 1108272,
+        "sha256": "ba25eb2814e263c185c0802fe4fa6264a3b5a801eacc61e692550621b338fead",
+        "git_blob_sha": "299a138c62c933110a6f9a5fc84aefb66d31ea05"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/04C.jpg",
+        "bytes": 892566,
+        "sha256": "99e31a5358f786c615c367c725c4e45e5bdf40ef55e4af113e9dbe00b971d49b",
+        "git_blob_sha": "1bfba76d1353ce389cc968c5adff097355b7414a"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/04D.jpg",
+        "bytes": 943987,
+        "sha256": "9c67769bcc05a8a8a7f11680217adc121d46bb7f7dcff4506961ffd89c9b1ae5",
+        "git_blob_sha": "0efc81e7e6d88ec68c34ed4cb806642ad2b604ef"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/05A.jpg",
+        "bytes": 1112526,
+        "sha256": "fd841fa11606ebeb980568a72cc95219ba84d6a637faf7b9aa8e64da3ff7f3d2",
+        "git_blob_sha": "df43539645527987cfd6e4da764f43e8dabadc60"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/05B.jpg",
+        "bytes": 918945,
+        "sha256": "26458f3a4c5b89ae73f609dab81a1f19eb50164ce0acce613711010eb71f165a",
+        "git_blob_sha": "b78b14a4e306f5959147f57770572b9d0e5c2d5d"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/05C.jpg",
+        "bytes": 1072534,
+        "sha256": "9fc3bfbd2a4b431588832c0a0d17790f93bfc62a540a8d7c73ffd3641faab818",
+        "git_blob_sha": "ee5ac19bf884af5a5811575d7cb3d2fae3b0b6ef"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/05D.jpg",
+        "bytes": 1076734,
+        "sha256": "f7364689aa01180e2c2fdc9af7e20f6dd28ad1997a5287996c09e79b53bb0019",
+        "git_blob_sha": "f1385b41dc1c03744de969a40c559ecfa4abe7f8"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/06A.jpg",
+        "bytes": 785097,
+        "sha256": "499ca02ea43cfd88ab60afb6d666376e7d9af13111bdb838078b38b2c0bbc483",
+        "git_blob_sha": "c894c55ce1516e104450acc14e6c55e971293022"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/06B.jpg",
+        "bytes": 703020,
+        "sha256": "466eefc52112e9485df0e8b212e972fc4a2f856d54c5888e65e02fb0920fb380",
+        "git_blob_sha": "1aedde38dfe99d901a8fb0a29e08adfd0d776607"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/06C.jpg",
+        "bytes": 762445,
+        "sha256": "0bfc0bc67faf7637e3ac679a5f130240e278884e586cd99fe65242ed67bb1200",
+        "git_blob_sha": "27294417b40c5b817d3b4ad18d0e451f4aa6039d"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/06D.jpg",
+        "bytes": 974426,
+        "sha256": "3bc077278a1c89fed6d24ad2ef61a7e0262baf30b4c46a115b328e0133cad19b",
+        "git_blob_sha": "b6bf3a10553c3d7ae8b44eecd13a54da47fbf894"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/07A.jpg",
+        "bytes": 1107659,
+        "sha256": "022fcb305f3c714176f9cf9dcc66d6665d75512c86d1fa3ed0ff44bf53ca6f63",
+        "git_blob_sha": "606b9e0e1577b7b12789ade05db00d3de50571ea"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/07B.jpg",
+        "bytes": 1163093,
+        "sha256": "5e92c544da399e99694f3bfdbee57d2a88306f201f4ef0eb345f370464483ce5",
+        "git_blob_sha": "c39773bcd2dde276edb5dbf89c8fe8882798357e"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/07C.jpg",
+        "bytes": 1130475,
+        "sha256": "7f73fda3fd37289b0a86f057094ed71963ac7036db3d17fdcb21d64b7cfe5428",
+        "git_blob_sha": "a4af2e047cb67c6f634c6fda7229f7c0dfa7126c"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/07D.jpg",
+        "bytes": 951046,
+        "sha256": "75cd96c690aeaa171e44115affa978fd2809ad7305f68fc3cb6dc776a2a5e7ee",
+        "git_blob_sha": "3f5a8e3aa7b6e0f8ccf30fd973c710f7d169b1f2"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/08A.jpg",
+        "bytes": 936019,
+        "sha256": "5d090301817a32de5c66dcf6727c0fe720cdef93c7c719df3ee8db8300551fde",
+        "git_blob_sha": "936f3a6bb39a868c254b6506651f69ec85b0774a"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/08B.jpg",
+        "bytes": 1058585,
+        "sha256": "e7aca5178ac178c2647b5100eb203c09fbdc67a5aed5511fdb6ef864c7077d3a",
+        "git_blob_sha": "725d7779fdaf64ad53009cc07041e31534b1f944"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/08C.jpg",
+        "bytes": 1014640,
+        "sha256": "704ce828c4e4faa4d34d2b8303bf19c07818f625913a62dcf6208bee4054402f",
+        "git_blob_sha": "aa38f6f3ea7f8a9d21a5b5dbe6446beb072ebfc0"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/08D.jpg",
+        "bytes": 966519,
+        "sha256": "b7b0b59ac8b3bf11c479aaa275610a82ac5691365b1829f81325c663e43e9c01",
+        "git_blob_sha": "9fd1cb6634b35e96e607222bf6b77cfe60b4ac52"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/09A.jpg",
+        "bytes": 1154780,
+        "sha256": "b591f1d10f527478f291800e192e15d5b2bd4a98dbea3336a49518349586fb94",
+        "git_blob_sha": "d68fde766de65418f964d036684a19d11ca458da"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/09B.jpg",
+        "bytes": 959986,
+        "sha256": "e385a8842ad5f89d28717eddcbe2d7181a7eb9d67e983b7ae4f8785ccc7f41cb",
+        "git_blob_sha": "d81650d4c021c4a0c4417b14b68f04da44d7e8c9"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/09C.jpg",
+        "bytes": 949264,
+        "sha256": "d6084d22c7f7ca0638bd78dc5982f9c1889549a3e3a6960a4e89f0b80842c7c2",
+        "git_blob_sha": "b19754eef150c9c2a4daccf79f7f6d9677e639b9"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/09D.jpg",
+        "bytes": 962980,
+        "sha256": "28dae1bf460e321b34a85ccbded2fb7df683f73259c4405e1bf2eac546ed0417",
+        "git_blob_sha": "84151332df6b8de056c9972eaa350e94cfd560f0"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/10A.jpg",
+        "bytes": 1066948,
+        "sha256": "7f80941ca001ec755aba11ba2c65a311799e7ed759ebe04c0ed76f2bf23c6ba7",
+        "git_blob_sha": "ccebf2d499297b8e09c40d0059f0084802369791"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/10B.jpg",
+        "bytes": 917986,
+        "sha256": "9ff90bd5442b04b0a3c27c444e43ed835355b668de0459ee6b511105e8b97d44",
+        "git_blob_sha": "80df0ee145f81d220dd604ef542e9e429bbf920e"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/10C.jpg",
+        "bytes": 965988,
+        "sha256": "25bb26d010e822df626989e632b45d99de7fd8cc359887456531892161a18f81",
+        "git_blob_sha": "ece7e5a4a72ba81036f234446ddb0c4e67fc08bb"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/10D.jpg",
+        "bytes": 1096047,
+        "sha256": "d8210d8272cb5914f990945c1611f6ed6462a7b8197b8137a9db8f19ebf34c43",
+        "git_blob_sha": "73982b30df8d6f59f35cedcd9710a6346678a0ec"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/11A.jpg",
+        "bytes": 1122734,
+        "sha256": "19fac33dd352e592d908b533f6227fcd70afd1f4c4582cc1b2ae1eaabceaed1d",
+        "git_blob_sha": "c0f68928e1b57379769fcb17d090bbbb529574e0"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/11B.jpg",
+        "bytes": 966014,
+        "sha256": "35411f44101da42f0e8b5e596932c0b2c21be1b3fa147de4f87c8e2cf30e4df2",
+        "git_blob_sha": "405f6c42604caa3897c5989f63cddd7ecdbd41db"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/11C.jpg",
+        "bytes": 948125,
+        "sha256": "2d66964797fb4a7b747e4f68b7895d67071442b6b51e685ae8f357cb62e61908",
+        "git_blob_sha": "40ef7eb074bf03f1f7a126a80622f34e157d9b06"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/11D.jpg",
+        "bytes": 1070528,
+        "sha256": "68e50f54a22c46ffa51854787599b65ca850601cdd0db3544ab36e0adaf795cf",
+        "git_blob_sha": "da78933e1ad5fab5c7fe934cef34fdc766daa3a6"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/12A.jpg",
+        "bytes": 1041076,
+        "sha256": "a9b42740bf996a42fc738aeaef370dd09ffb2be8d7626284da7cba6c84b516b9",
+        "git_blob_sha": "0938d5ff5e48471e87264d66d1caef0359331933"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/12B.jpg",
+        "bytes": 938357,
+        "sha256": "878c99ef0c0a6215818b4f76a25b7465eb575f8f6ebb7bf12fad9f7660fc886d",
+        "git_blob_sha": "bb5e79d6b27413cd46669c338cf3c13c0375e070"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/12C.jpg",
+        "bytes": 1128835,
+        "sha256": "96fad4b836d7f84f5fc08b414bb568a41e4bade179e5c56aee63110e8a7fdae9",
+        "git_blob_sha": "f7c8b45a51332bd43c2e20a2b2627cc0f44ea5f6"
+      },
+      {
+        "path": "三国演义/修订/035-新野逢贤-v2/原画/12D.jpg",
+        "bytes": 1076254,
+        "sha256": "1db040efd520e33282879ab6a6ca383a3fa8ee0ca823e9b914c934fab2a353d3",
+        "git_blob_sha": "9b77e4dd7b75ef37d29324c862b4730d657f8854"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/035-新野逢贤-v2/pages/01.jpg",
+        "bytes": 450259,
+        "sha256": "a02f0e8ba4c2bf5e4b132267e4ac55d38ff21ca1162baf9e74219a49820149e0",
+        "git_blob_sha": "8bd0cb43705206adef6d7718e3306271fc02249e"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/035-新野逢贤-v2/pages/02.jpg",
+        "bytes": 543602,
+        "sha256": "802250ae18e752c5e0ffc1c49f6bd536581d025a979a82df39475cb8a9d7400a",
+        "git_blob_sha": "4991d270197d50e5ff9b0a7ef1df6e60e19f56fe"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/035-新野逢贤-v2/pages/03.jpg",
+        "bytes": 541039,
+        "sha256": "8bc194f0333c53e475ed75dcef1839679a9e43b4f4917218608726aebcdbbeb3",
+        "git_blob_sha": "79912dc9f98f8e3200a0f930db3b1961da7bb4dc"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/035-新野逢贤-v2/pages/04.jpg",
+        "bytes": 542811,
+        "sha256": "6633a4e7debfe71b93e92ac06e91d212b37bca27e15e35a44beef935524f3953",
+        "git_blob_sha": "6e298ecb3ef8194cec7f71766a8a5de66c3860f6"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/035-新野逢贤-v2/pages/05.jpg",
+        "bytes": 561713,
+        "sha256": "cf0219f07736dc2577bb1f4d030c789aa837ecbe0935a76a4d538f9a76330dc2",
+        "git_blob_sha": "d1ba609e15bcd13853c2e94c81f80ff9e903c638"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/035-新野逢贤-v2/pages/06.jpg",
+        "bytes": 452262,
+        "sha256": "e33a160c5654e95be6aac2fd82e76e04d48054c12eddd8129bdfd9f7976f6d90",
+        "git_blob_sha": "db625e670f7fd96ab086832db17f9b592b849c34"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/035-新野逢贤-v2/pages/07.jpg",
+        "bytes": 543879,
+        "sha256": "68fb78973067157eb1bbbf40ae7a75c782be38649806cc36ca76cec79b09c257",
+        "git_blob_sha": "007d04714e202336b3f39142d3ae390390bad917"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/035-新野逢贤-v2/pages/08.jpg",
+        "bytes": 535054,
+        "sha256": "d061f27b0036cc9e827853a903a00be9a50b698af676e70dc7d295d90b160254",
+        "git_blob_sha": "2d2f0e0a2c525384bcfa6a5b491184d66257afad"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/035-新野逢贤-v2/pages/09.jpg",
+        "bytes": 532226,
+        "sha256": "f38261b59c07ac502aca744d652e7d3fd981e555324f028d4532d7602f9f62aa",
+        "git_blob_sha": "487db45d8a3cd9625abf3deea5ac36893db09ad4"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/035-新野逢贤-v2/pages/10.jpg",
+        "bytes": 543473,
+        "sha256": "e05012ba9bdf0c7149739eea7d7120dbfc6e3434173509b059fc8321e0e45f4d",
+        "git_blob_sha": "edc0715b65d1e04ce1f0827f4a587b8117174774"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/035-新野逢贤-v2/pages/11.jpg",
+        "bytes": 517624,
+        "sha256": "bee51d88224ad91fae6931e7f59632f5a726bcdb5b4f9ca95f8baf3eb4e9bfdd",
+        "git_blob_sha": "b1edf872f33bd5ed78675cfbacf15dd07c127a81"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/035-新野逢贤-v2/pages/12.jpg",
+        "bytes": 549420,
+        "sha256": "eba3c3fb43c998c5d4b475d150677c53fc9b89833bb605f6b810b3cf47776e2a",
+        "git_blob_sha": "08677d810a039cb6a2d9831fd43a0d8e273e1822"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/pdf/035-新野逢贤-v2-a4-reading.pdf",
+        "bytes": 8443627,
+        "sha256": "26234aa8d27357d965f1da89c6acd28392bbd897d244e928667a50290826c677",
+        "git_blob_sha": "f0f442c2747b5ea3585e9f9b81d056b4c0f46c42"
+      }
+    ]
+  },
+  "reading_asset_name": "sanguo-v2-035-a4-reading.pdf",
+  "reading_file": {
+    "path": "三国演义/修订/output/04-卧龙出山/pdf/035-新野逢贤-v2-a4-reading.pdf",
+    "bytes": 8443627,
+    "sha256": "26234aa8d27357d965f1da89c6acd28392bbd897d244e928667a50290826c677",
+    "git_blob_sha": "f0f442c2747b5ea3585e9f9b81d056b4c0f46c42"
+  }
+}
