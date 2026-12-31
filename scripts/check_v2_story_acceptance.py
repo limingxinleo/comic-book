@@ -41,12 +41,39 @@ def validate(ep, expected=None):
     pages = acceptance.get("pages")
     if not isinstance(pages, list) or len(pages) != 12 or [x.get("page") for x in pages] != list(range(1, 13)):
         raise ValueError("Visual review must cover all 12 pages in order")
+    # V2 paints individual panels, rather than reusing a single flattened story page.
+    # Verify that the visible panel count claimed in the human record matches
+    # independent panel directives and that each referenced art file is unique.
+    panel_ids=[]
+    panel_counts=[]
+    for raw in storyboard.read_text(encoding="utf-8-sig").splitlines():
+        f=raw.split()
+        if not f:continue
+        if f[0]=="封面":
+            panel_counts.append(1)
+            panel_ids.append(f[3])
+        elif f[0]=="页":
+            panel_counts.append(0)
+        elif f[0]=="格":
+            panel_counts[-1]+=1
+            panel_ids.append(f[1])
+    if len(panel_counts)!=12 or len(set(panel_ids))!=len(panel_ids):
+        raise ValueError("Missing pages or repeated art identifier in V2 independent panel source")
+    source_hashes=[]
+    for art_id in panel_ids:
+        if not re.fullmatch(r"[A-Za-z0-9_-]+",art_id):
+            raise ValueError("Invalid panel art identifier")
+        art=ep/"原画"/(art_id+".jpg")
+        if not art.is_file():raise ValueError("Missing independent panel art: "+art_id)
+        source_hashes.append(hashlib.sha256(art.read_bytes()).hexdigest())
+    if len(set(source_hashes))!=len(source_hashes):
+        raise ValueError("Duplicated independent panel artwork")
     rasters, layouts = [], set()
     multi = 0
     checks = ("dialogue_tail_checked", "text_checked", "character_continuity_checked", "visual_pass")
     for row in pages:
         i, count, layout = row["page"], row.get("panel_count"), row.get("layout")
-        if type(count) is not int or count < 1 or not isinstance(layout, str) or not layout.strip():
+        if type(count) is not int or count != panel_counts[i-1] or count < 1 or not isinstance(layout, str) or not layout.strip():
             raise ValueError(f"Missing visual panel count/layout on page {i}")
         if not isinstance(row.get("action_reaction"), str) or len(row["action_reaction"].strip()) < 8:
             raise ValueError(f"Missing page-specific action/reading-order observations on page {i}")

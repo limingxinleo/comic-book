@@ -19,6 +19,12 @@ jobs:
         with:
           fetch-depth: 2
           persist-credentials: false
+          sparse-checkout: |
+            .agents/skills/a4-story-comic/assets
+            scripts
+            三国演义/修订/scripts
+            三国演义/修订/095-街亭失守-v2
+            三国演义/修订/output/10-北伐中原/095-街亭失守-v2
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'

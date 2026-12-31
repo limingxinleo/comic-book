@@ -22,6 +22,10 @@ jobs:
         with:
           fetch-depth: 2
           persist-credentials: false
+          sparse-checkout: |
+            .agents/skills/a4-story-comic/assets
+            scripts
+            三国演义/修订/scripts
       - name: Validate exact release request and verified source
         id: request
         run: |
@@ -35,6 +39,10 @@ jobs:
           python -m pip install Pillow==13.0.0 PyMuPDF==1.26.6
           curl --fail --silent --show-error --location --retry 2 'https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/OTC/NotoSansCJK-Regular.ttc' -o "$RUNNER_TEMP/NotoSansCJK-Regular.ttc"
           echo "b76b0433203017ca80401b2ee0dd69350349871c4b19d504c34dbdd80541690a  $RUNNER_TEMP/NotoSansCJK-Regular.ttc" | sha256sum --check
+      - name: Fetch only the selected V2 source and reading volume
+        env:
+          VOLUME: ${{ steps.request.outputs.volume }}
+        run: python scripts/checkout_remake_volume.py --series sanguo --volume "$VOLUME"
       - name: Rebuild all 120 pages and enforce V2 narrative and visual QA
         env:
           VOLUME: ${{ steps.request.outputs.volume }}

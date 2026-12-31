@@ -6,5 +6,5 @@
 - [人工日漫分镜验收](日漫分镜验收.json)（对应实际打印栅格SHA和独立重建）· [阅读版](../output/10-北伐中原/095-街亭失守-v2.md)
 - [用户批准的三页样板](审阅图.jpg) · [样板分镜](分镜-样板.txt)
 - 重建：本目录 `sh scripts/render.sh --font /usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc --font-index 2`。完整300DPI打印PDF保存于tmp/build/pdf/街亭失守.pdf。阅读PDF独立存于修订/output。
-- 原第095集V1仍为历史版本，直到第十卷全部10集新作验收并同名替换；本集单独V2 release待独立正式上传验证。
+- 原第095集V1仍为历史版本，直到第十卷全部10集新作验收并同名替换；本集独立V2 Release已正式发布：[300 DPI打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-v2-ep-095/sanguo-v2-095-jieting-shishou-a4-300dpi.pdf)。Actions 52868342257成功，官方下载37,005,303字节，SHA-256 a56af5eff595c3d5444d1f8101d2be0d1441a3f36ff94ad10d2a9ea0030c6d79，12页嵌图栅格与根验收记录完全一致。
 
