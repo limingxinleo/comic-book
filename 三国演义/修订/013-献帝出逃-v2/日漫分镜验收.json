@@ -1,0 +1,637 @@
+{
+  "schema_version": 2,
+  "episode": "013-献帝出逃-v2",
+  "approved_sample_commit": "a0884a96f133cc6a396589a05d8c874c5c7b4c88",
+  "storyboard_sha256": "d4c8494ab61d012ee305a53fc90e2b79da6c3888a0ae341079b4f36c1f77694b",
+  "independent_rebuild_matches": true,
+  "reviewer": "三国制作逐页目视复核",
+  "pages": [
+    {
+      "page": 1,
+      "print_sha256": "e78d33630507f949b3d63ea658944fa1fa9e3417c9bbd771d0b5cd01fed45ef9",
+      "panel_count": 1,
+      "layout": "封面单幅",
+      "action_reaction": "封面献帝金袍与伏皇后金赭藻绿宫袍乘车，杨奉苔绿披风、董承浅灰褐披风同框护行，冬日行路，后置标题。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 2,
+      "print_sha256": "37df7ae3f6611deead8730a6d8fa4f366f3f0b759bcc8dc399889e607838c827",
+      "panel_count": 4,
+      "layout": "顶宽格＋中双格＋底宽主格",
+      "action_reaction": "陈宫黄褐蓝内袍、吕布双红翎就营帐共议；审配紫褐袍献议和袁绍紫袍回应双近景；糜竺赭黄文袍、刘备靛蓝袍讨论收留吕布，具身交谈。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 3,
+      "print_sha256": "2ff067302bb4f8265bc79fb2d691d7f3ea6df055e81b67956f5157f284eef41a",
+      "panel_count": 4,
+      "layout": "顶大主格＋中窄双特写＋底宽主格",
+      "action_reaction": "顶大主格刘备亲自端红托盘与金色印绶给吕布，关羽绿袍长髯、张飞红衣浓髯怒视，印绶真正可见；独立怒目张飞与关羽劝止，底格刘备和吕布作揖，实有表情动作。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 4,
+      "print_sha256": "d322a2408d8f68c3ffac2ced90a042f53e9f49e1623e7669b7ba71988727b908",
+      "panel_count": 4,
+      "layout": "顶中宽幅＋中等幅双格＋底加宽主格",
+      "action_reaction": "杨彪银髯深靛灰袍、朱隽灰绿袍面陈献帝，杨夫人灰蓝袍与郭夫人梅褐袍共谈，独立郭夫人近景反应，底格郭夫人对郭汜劝说；气泡真实归属。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 5,
+      "print_sha256": "567fb9afd186a6b3f38a7097b01796b351480bb558934c5fc6e0b6c4f3739bdc",
+      "panel_count": 4,
+      "layout": "顶宽格＋中斜切双格＋底主格",
+      "action_reaction": "李傕黑翎、郭汜红翎对峙空手争执，斜格献帝独立忧思、贾诩答言；底格伏皇后坐车安慰献帝，远景暮光，变故旁白，无毒害或伤害过程。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 6,
+      "print_sha256": "d7838fe0d4e6c22c13a5e86dc65697c48a9a4650a203bbfc5d648569249075b2",
+      "panel_count": 4,
+      "layout": "顶大主格＋中窄双特写＋底宽主格",
+      "action_reaction": "献帝忧虑、杨彪躬身劝慰，杨彪朱隽各大近景忧社稷，献帝与贾诩面对面拱礼，短叙朱隽病逝，不渲染伤痛。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 7,
+      "print_sha256": "0107ff4ad6afe814cfe88d2e096a4c379345ac02ec78f32e29fb7f07e0bae787",
+      "panel_count": 4,
+      "layout": "顶宽格＋中双格＋底宽主格",
+      "action_reaction": "皇甫郦苔绿灰袍奉诏与郭汜协商，近格皇甫郦伸掌、李傕愤怒，底格杨奉绿披风、贾诩劝解保护使臣，真实表情和手势。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 8,
+      "print_sha256": "5abf72efd61a24679dd14b7162f15c5f97b90f19034254d585c4942105091f66",
+      "panel_count": 4,
+      "layout": "顶中宽幅＋中等幅双格＋底加宽主格",
+      "action_reaction": "张济居左召李傕郭汜调停，献帝欣慰、张济献粮两近格；底加宽格桥楼水景、成年守将亲迎车驾，献帝唯一乘坐车内，对话确认身份。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 9,
+      "print_sha256": "ccdf4f259b937ebd0bced5df13cfd0bea21bd21e41c0fddc740264cdf7214d8c",
+      "panel_count": 4,
+      "layout": "顶大主格＋中窄双特写＋底宽主格",
+      "action_reaction": "杨奉和徐晃分别苔绿披风和白围巾，双骑来护；献帝慰劳、徐晃拜谢各近格，底格董承伸手拱护、杨奉在后，帝回应；救驾具身与表情。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 10,
+      "print_sha256": "62954f8f2c00f5c85fd97a367be30a03c49b3f46eead8ff6348f96ba53b98e60",
+      "panel_count": 4,
+      "layout": "顶宽格＋中不等幅双格＋底宽主格",
+      "action_reaction": "李傕郭汜对答后，董承与韩暹近景应诏；李乐土黄围巾请求、献帝在车内拒绝舍百官，后方随行成年人，文义清楚。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 11,
+      "print_sha256": "d23f6b9d49e6dc7763c0b4b6e8b9dc3f222645e8488d73b3439ac059516a317c",
+      "panel_count": 4,
+      "layout": "顶加大宽幅＋中双格＋底宽主格",
+      "action_reaction": "冰雪黄河主格成年杨奉伸手欢迎刚平安上岸的献帝和伏皇后，二人自然迈步、衣袍动作可见，后方停靠木船和雪岸清楚；老农捧粟饭、献帝答谢；杨彪韩融赴车前拜见，具身关怀。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 12,
+      "print_sha256": "3ba8c6e0d38fef62bb2b5454980240a355fe65dd14bf3e6d8bf81a06abdbb8b9",
+      "panel_count": 4,
+      "layout": "顶中宽幅＋中等幅双格＋底加宽主格",
+      "action_reaction": "韩融与杨彪相对报喜，董承、李乐各近景争议；底大格献帝坐车与杨奉对答，远山晚间橙色天光，旁白李乐追来箕山悬念。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    }
+  ],
+  "mechanical_summary": {
+    "body_pages": 11,
+    "bubbles": 65,
+    "narrations": 9,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 418,
+    "narration_chars": 83,
+    "mechanical_pass": true
+  },
+  "render_verification": [
+    {
+      "page": 1,
+      "print_sha256": "e78d33630507f949b3d63ea658944fa1fa9e3417c9bbd771d0b5cd01fed45ef9",
+      "image_size": [
+        2480,
+        3508
+      ],
+      "reading_source_sha256": "5a918f4cae81ff05dff845f96eb9b01ed62d2ad9d972cfe25a05cddfe8475f01",
+      "reading_archive_sha256": "2d3396597bf7254ccae8f0b0aee00a4dc303fa1ce1a78be71299005528a9f7d9"
+    },
+    {
+      "page": 2,
+      "print_sha256": "37df7ae3f6611deead8730a6d8fa4f366f3f0b759bcc8dc399889e607838c827",
+      "image_size": [
+        2480,
+        3508
+      ],
+      "reading_source_sha256": "b23fb2cf27f6dfa76340b4b84756dc96ce12aa812f11b0782fb1b24519c73a4f",
+      "reading_archive_sha256": "772865c17abff4c75d659d2440a888f7cd461d0c41930d3f5f0159dbefd6d283"
+    },
+    {
+      "page": 3,
+      "print_sha256": "2ff067302bb4f8265bc79fb2d691d7f3ea6df055e81b67956f5157f284eef41a",
+      "image_size": [
+        2480,
+        3508
+      ],
+      "reading_source_sha256": "66efe541aad72f39620cf117e288b92a6fff9bbd8676f9ecdbd6c75884670e5a",
+      "reading_archive_sha256": "bbe60dc87987a8a4e0b80699a29ce2c10fcf21d33eecdd7d471272de0354f468"
+    },
+    {
+      "page": 4,
+      "print_sha256": "d322a2408d8f68c3ffac2ced90a042f53e9f49e1623e7669b7ba71988727b908",
+      "image_size": [
+        2480,
+        3508
+      ],
+      "reading_source_sha256": "e7a9a089089a70d28d82d98621e726e76c38d3562cf17abbec779c34005b223f",
+      "reading_archive_sha256": "e87b3f65eb3b451e0aa878ff7259b2acf3b6245d2a8a5d1ed0a2b5248bd4a4f9"
+    },
+    {
+      "page": 5,
+      "print_sha256": "567fb9afd186a6b3f38a7097b01796b351480bb558934c5fc6e0b6c4f3739bdc",
+      "image_size": [
+        2480,
+        3508
+      ],
+      "reading_source_sha256": "ab7b31fd0cfbf03d749d830ef7ebe8406916624e3d2e271f9c90b4ea921f65c0",
+      "reading_archive_sha256": "2f0a16719348fb212a09a96809ff905d373856baabe8a1acf07e1a7eae02c601"
+    },
+    {
+      "page": 6,
+      "print_sha256": "d7838fe0d4e6c22c13a5e86dc65697c48a9a4650a203bbfc5d648569249075b2",
+      "image_size": [
+        2480,
+        3508
+      ],
+      "reading_source_sha256": "ddc2ac9754d7b872389580052cd15526c4e23cf5f3311ab96bb1d6dac40f6130",
+      "reading_archive_sha256": "a09dd30026aa12983fb50fad9bf220361525598a21fcb19d3f2bcface26cc329"
+    },
+    {
+      "page": 7,
+      "print_sha256": "0107ff4ad6afe814cfe88d2e096a4c379345ac02ec78f32e29fb7f07e0bae787",
+      "image_size": [
+        2480,
+        3508
+      ],
+      "reading_source_sha256": "9c65a74919f08664830fedd1c54e4320ead2fe123b244577a53b38fc16e899dc",
+      "reading_archive_sha256": "edea3178cf15c83cbd5a4ba0fb678616eb853a3cbf5ecf2e0cbb3b9fbfb77cf0"
+    },
+    {
+      "page": 8,
+      "print_sha256": "5abf72efd61a24679dd14b7162f15c5f97b90f19034254d585c4942105091f66",
+      "image_size": [
+        2480,
+        3508
+      ],
+      "reading_source_sha256": "6ea30a01fd8b0c6d1ba6c8e1881bcab6139e8035591edea9add64983645ddbcf",
+      "reading_archive_sha256": "580e8ce03a0323f9e8f1c4c052c079f62964085807a985e3ba7c9e657fcc6a8e"
+    },
+    {
+      "page": 9,
+      "print_sha256": "ccdf4f259b937ebd0bced5df13cfd0bea21bd21e41c0fddc740264cdf7214d8c",
+      "image_size": [
+        2480,
+        3508
+      ],
+      "reading_source_sha256": "c2a50938f8635f5123c2a9038c1f176b06317137adf4179212c548afd7c782d7",
+      "reading_archive_sha256": "e68aab959be0c879213ea6e036df46fbe4c4811884d64460add4ed613a453fd0"
+    },
+    {
+      "page": 10,
+      "print_sha256": "62954f8f2c00f5c85fd97a367be30a03c49b3f46eead8ff6348f96ba53b98e60",
+      "image_size": [
+        2480,
+        3508
+      ],
+      "reading_source_sha256": "10a7859105c6bc582d110b551f51e0734644acc81b9700acc47faa842d88a3ab",
+      "reading_archive_sha256": "bd4cf0bbab7186d5bdaabfcaaa74634b3312770778610ab6366b5a5497c3d7c7"
+    },
+    {
+      "page": 11,
+      "print_sha256": "d23f6b9d49e6dc7763c0b4b6e8b9dc3f222645e8488d73b3439ac059516a317c",
+      "image_size": [
+        2480,
+        3508
+      ],
+      "reading_source_sha256": "9a2c4441e0970d0e137accbd00d52a73b35ea48c9406ea93ec78b2257f711553",
+      "reading_archive_sha256": "f49957cac1a0c543468e88aa809cd8c0db13127a1fb2874c2d2152061a313243"
+    },
+    {
+      "page": 12,
+      "print_sha256": "3ba8c6e0d38fef62bb2b5454980240a355fe65dd14bf3e6d8bf81a06abdbb8b9",
+      "image_size": [
+        2480,
+        3508
+      ],
+      "reading_source_sha256": "35b41b75031b573fa5e630e7f9ee5835dd4687a68dedb0eadba488f2948dc7f8",
+      "reading_archive_sha256": "2c3333f1f1b39bf5d391e3a221f83bd0875de100370428cb0e125c12c8a881ef"
+    }
+  ],
+  "original_art": [
+    {
+      "name": "01.jpg",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "ff7833daeed3f31bce401d12c4b84349d4357fc9e7df46f5a499ea6b65587a00"
+    },
+    {
+      "name": "02A.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "4c394af549d0eff7cad1d95c150d9b5cd94a495e8bb33622e60d9720b7f27545"
+    },
+    {
+      "name": "02B.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "4c7aa8fdb6a725fcfd8c7b561944a8d0781b3c021dc12131278511e832658fd5"
+    },
+    {
+      "name": "02C.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "b33cfb9a707b16aa0dd7ef66eae86f62f8826029df937b62fbdf90af42c28bf4"
+    },
+    {
+      "name": "02D.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "e7a574ad055a4d1834a90a7356da22a59087cdf87ece2a3e9e8a070206e1c5cc"
+    },
+    {
+      "name": "03A.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "deb49baeecb0d6fb202a0e1283fca22d2da5e682b4d2c7bd2700b01016354b5e"
+    },
+    {
+      "name": "03B.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "0cdfc2c1c63b488abfc946568d2ed92bed5a1309d09709fb96aa3b6b85fc28b5"
+    },
+    {
+      "name": "03C.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "d7361659d6999129c3f088e5388fb2fd3ed76d8a01c8f50251a1204427efadd9"
+    },
+    {
+      "name": "03D.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "43d85e53f26df8dd9519bb20fc558396a7fc92cf5b20f6919268a3ef0a1528b4"
+    },
+    {
+      "name": "04A.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "d3286a03a157276d452f17b292fc505a4ca837e2edea54a22ba18b4fb67f0854"
+    },
+    {
+      "name": "04B.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "7211da0b793bc0e0afffe5b0ebb0e75d539902044ea6c9350798623f4f6183eb"
+    },
+    {
+      "name": "04C.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "f8f990c3b25ef6e57d3d5935b205b8c6852d2acde810172081c23336a847ac7b"
+    },
+    {
+      "name": "04D.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "164801d4dac01a8f4322026a3158530d82e2d8285ff9ee58db9d9fb44fbf348d"
+    },
+    {
+      "name": "05A.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "59f2ca86441cf4e3c7db2d9369f50f88187c42bb020a3ea04aee24672280ca4e"
+    },
+    {
+      "name": "05B.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "6345c8b01738c8c4357153c9f252b1415b7b7f889c7854b83353fbd3b188c368"
+    },
+    {
+      "name": "05C.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "1403aa04f723f7ccfd9e4eeb97b4fcc4066bbb92e9076cb378e7ae4e902a302a"
+    },
+    {
+      "name": "05D.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "29eeca9cce29328d69d2c7a46988649ac9d40f35854d81f230590f0531a3cd23"
+    },
+    {
+      "name": "06A.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "e57c92565186d5eb330cc44b5f27c994c3b27b08056cf805249112645f7d4045"
+    },
+    {
+      "name": "06B.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "00b4a5fec79210c6d55be154a9164d608d99d35b2b0bfd354d005be1d7672cac"
+    },
+    {
+      "name": "06C.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "d837f34c2368cf575c47a8ff9b1900ec195b69152b0b62634b3a9232022a1e31"
+    },
+    {
+      "name": "06D.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "6e0099fbdde0702fcf51a98162fcfd0c045108eed700b50b719f0f193f1b9259"
+    },
+    {
+      "name": "07A.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "e5a32d6c5c708d610092462ae98e2bee8018b8f58f176de5821b7298cb9328c7"
+    },
+    {
+      "name": "07B.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "e7c7ddf6c04babc827b82c682b21a7b6c3ba205a9dec8cfe996ba7036a643aa5"
+    },
+    {
+      "name": "07C.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "bc5b92ac8143d16361410be9eb4820025a1b82fa17889026853c81bf1c371f77"
+    },
+    {
+      "name": "07D.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "242d159798b237781bd5f543b9318ec31e3f36e7e46771a5e1e93e9d23c33ca9"
+    },
+    {
+      "name": "08A.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "3354faf1499f0bb86ccdc2382c24d75fbdd76aa73dd7cba4a225e2d033049c88"
+    },
+    {
+      "name": "08B.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "4d39336b215c51644faf910ed0c016b45aecf7a369f8925c4fd8e55757b6e976"
+    },
+    {
+      "name": "08C.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "a14d2b9185813b6cd9aaf70b006c8a24ffbeb01d4a58e9d5a22a5f56ed05e574"
+    },
+    {
+      "name": "08D.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "8f9d0bfa034c5edc75f4dbe698429428695091d9ab3b31fd07bf3ad901981d96"
+    },
+    {
+      "name": "09A.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "de650067ca3eb96612f0f226864e297b4ce498bdd456a60e2baf9278f88cffbb"
+    },
+    {
+      "name": "09B.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "74cd07b546f23f2e85ee71749d29827d0171f3c548681c24a16fdb24b5fc5ac9"
+    },
+    {
+      "name": "09C.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "4eddac185c8e035ecbe210aab0211ff821fde1bd12d91992cdca0cd708f453a4"
+    },
+    {
+      "name": "09D.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "4ca3b9f75192b3227bf22a8171810ff11ee96d387d04622ac75d373af22f320b"
+    },
+    {
+      "name": "10A.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "6f7c5d16482d81b74e712ebb58dd361cb47263fe96941e460caf99c3b541b8e1"
+    },
+    {
+      "name": "10B.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "cccb5ec914ba8a43d68098cb7e69e4e375b3b6cfe1a93f98e1b441f21794218a"
+    },
+    {
+      "name": "10C.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "fd461f47130d95fb5cd19c36c5149257405965544994dd39aa3eadf3b8e0f099"
+    },
+    {
+      "name": "10D.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "bb29ae410a69f3cb21e7af20b46184729b00812176ba16c64c8f866d6cbc42ad"
+    },
+    {
+      "name": "11A.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "285e6695b65bdbd6b41c6f5ae04ba84b1c621357542cdc026d14c165931fe5ef"
+    },
+    {
+      "name": "11B.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "a869451ef14c8d2b94e3a6c729bdc5c030bccb11033f790eeb0a2b98db530c08"
+    },
+    {
+      "name": "11C.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "eae06af84fb26ee6759a131a3f15d4bd0362059669bfeaa7661d8b0b54faa53a"
+    },
+    {
+      "name": "11D.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "51192990e3e092ffd5d13b0195d822c62da35bb1740a4f89b9005be462b11a9f"
+    },
+    {
+      "name": "12A.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "987bbc6465877b82aa472a1a9b17266bada200ba3c6c2dbe4c52232fd2f11996"
+    },
+    {
+      "name": "12B.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "99e0511d3e4a97a230776ec40af0045ce3a37274a3ac879a91b73559d3433d06"
+    },
+    {
+      "name": "12C.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "dcb2a8d6621a1cfadfdaa1f1c49a3ac657f879051802d6f5a64aa5558368bfb8"
+    },
+    {
+      "name": "12D.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "57ec1ebff8904011709b2b23a9fcd5173af51f500a224aec4bc587f7d253dd49"
+    }
+  ],
+  "root_reviewed": true,
+  "root_review_note": "主助手实际印刷PDF逐页复核全12页；第三页徐州让印、第四页争议、帝后安全车驾、11页过黄河场景后根要求改为实际落脚雪岸和停靠船，重新双构建后主审再验。其他11页保持不变，角色、分镜、气泡尾与剧情通过。"
+}
