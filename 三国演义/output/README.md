@@ -1,6 +1,6 @@
 # 三国演义 · 全集阅读目录
 
-> **第一、二卷已升级为V2，可直接打印；第095集亦有独立新版。** 其他尚未完成重制的旧卷不建议打印；[质量复查报告](../../质量审查/2026-12-31/README.md)。
+> **第一至三卷已升级为V2，可直接打印；第095集亦有独立新版。** 其他尚未完成重制的旧卷不建议打印；[质量复查报告](../../质量审查/2026-12-31/README.md)。
 
 [全集规划](../全集目录.md)
 
@@ -35,20 +35,20 @@
 - [019 白门楼 · V2](../修订/output/02-群雄逐鹿/019-白门楼-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/02-群雄逐鹿/pdf/019-白门楼-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-02/sanguo-019-baimenlou-a4-300dpi.pdf)
 - [020 衣带诏 · V2](../修订/output/02-群雄逐鹿/020-衣带诏-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/02-群雄逐鹿/pdf/020-衣带诏-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-02/sanguo-020-yidaizhao-a4-300dpi.pdf)
 
-## 第03卷 官渡风云
+## 第03卷 官渡风云（V2已发布）
 
 [高清打印（300 DPI）：合订本及十个分集](../第三卷打印下载.md)
 
-- [021 煮酒论英雄](03-官渡风云/021-煮酒论英雄.md) · [阅读版 PDF（180 DPI）](03-官渡风云/pdf/021-煮酒论英雄.pdf)
-- [022 袁曹举兵](03-官渡风云/022-袁曹举兵.md) · [阅读版 PDF（180 DPI）](03-官渡风云/pdf/022-袁曹举兵.pdf)
-- [023 祢衡骂曹](03-官渡风云/023-祢衡骂曹.md) · [阅读版 PDF（180 DPI）](03-官渡风云/pdf/023-祢衡骂曹.pdf)
-- [024 刘备投袁绍](03-官渡风云/024-刘备投袁绍.md) · [阅读版 PDF（180 DPI）](03-官渡风云/pdf/024-刘备投袁绍.pdf)
-- [025 土山三约](03-官渡风云/025-土山三约.md) · [阅读版 PDF（180 DPI）](03-官渡风云/pdf/025-土山三约.pdf)
-- [026 挂印封金](03-官渡风云/026-挂印封金.md) · [阅读版 PDF（180 DPI）](03-官渡风云/pdf/026-挂印封金.pdf)
-- [027 千里单骑](03-官渡风云/027-千里单骑.md)（过五关斩六将） · [阅读版 PDF（180 DPI）](03-官渡风云/pdf/027-千里单骑.pdf)
-- [028 古城相会](03-官渡风云/028-古城相会.md) · [阅读版 PDF（180 DPI）](03-官渡风云/pdf/028-古城相会.pdf)
-- [029 江东易主](03-官渡风云/029-江东易主.md) · [阅读版 PDF（180 DPI）](03-官渡风云/pdf/029-江东易主.pdf)
-- [030 官渡决胜](03-官渡风云/030-官渡决胜.md) · [阅读版 PDF（180 DPI）](03-官渡风云/pdf/030-官渡决胜.pdf)
+- [021 煮酒论英雄 · V2](../修订/output/03-官渡风云/021-煮酒论英雄-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/03-官渡风云/pdf/021-煮酒论英雄-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-03/sanguo-021-zhujiu-lun-yingxiong-a4-300dpi.pdf)
+- [022 袁曹举兵 · V2](../修订/output/03-官渡风云/022-袁曹举兵-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/03-官渡风云/pdf/022-袁曹举兵-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-03/sanguo-022-yuancao-jubing-a4-300dpi.pdf)
+- [023 祢衡骂曹 · V2](../修订/output/03-官渡风云/023-祢衡骂曹-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/sanguo-v2-023-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-03/sanguo-023-miheng-macao-a4-300dpi.pdf)
+- [024 刘备投袁绍 · V2](../修订/output/03-官渡风云/024-刘备投袁绍-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/sanguo-v2-024-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-03/sanguo-024-liubei-tou-yuanshao-a4-300dpi.pdf)
+- [025 土山三约 · V2](../修订/output/03-官渡风云/025-土山三约-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/sanguo-v2-025-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-03/sanguo-025-tushan-sanyue-a4-300dpi.pdf)
+- [026 挂印封金 · V2](../修订/output/03-官渡风云/026-挂印封金-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/sanguo-v2-026-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-03/sanguo-026-guayin-fengjin-a4-300dpi.pdf)
+- [027 千里单骑 · V2](../修订/output/03-官渡风云/027-千里单骑-v2.md)（过五关斩六将） · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/sanguo-v2-027-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-03/sanguo-027-qianli-danji-a4-300dpi.pdf)
+- [028 古城相会 · V2](../修订/output/03-官渡风云/028-古城相会-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/sanguo-v2-028-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-03/sanguo-028-gucheng-xianghui-a4-300dpi.pdf)
+- [029 江东易主 · V2](../修订/output/03-官渡风云/029-江东易主-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/sanguo-v2-029-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-03/sanguo-029-jiangdong-yizhu-a4-300dpi.pdf)
+- [030 官渡决胜 · V2](../修订/output/03-官渡风云/030-官渡决胜-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/sanguo-v2-030-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-03/sanguo-030-guandu-juesheng-a4-300dpi.pdf)
 
 ## 第04卷 卧龙出山
 
