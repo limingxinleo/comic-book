@@ -1,0 +1,365 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "shuihu-v2-038-art-and-reading.zip",
+  "pack_sha256": "da43931b12d9a64ac2a0edad28e8bd58a2acc2ac3ae8f14f023a5b23596f4b64",
+  "pack_bytes": 59606862,
+  "manifest": {
+    "schema": 1,
+    "series": "shuihu",
+    "episode": "038-神行太保与黑旋风-v2",
+    "volume": "04-江州聚义",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/01.jpg",
+        "bytes": 1101657,
+        "sha256": "82d13da703ea3face7158c23ae15ff9528250941017cf99a65329e3bcee9c33c",
+        "git_blob_sha": "6a5159cb45c2ca46297ff9a1f8a408eed2194af6"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/02A.jpg",
+        "bytes": 1070326,
+        "sha256": "09bfe55bdbdee00f7adcc6ce4e13b42013c34c6e7e0016579cf18028dc43eaad",
+        "git_blob_sha": "b192fac56642a447f2cbbead8f8549ceb826127c"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/02B.jpg",
+        "bytes": 1004456,
+        "sha256": "fe8c9e0bd3830f62389969a29351ac32427b8ad708c7d789e81d106b0cc34b34",
+        "git_blob_sha": "390c8af985f02323e74c27b06afdfe61956ef2cd"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/02C.jpg",
+        "bytes": 1034832,
+        "sha256": "f0c7cea660672f76d999489aa227ce4ac2a3120d2a8345181a06739f2e97cab8",
+        "git_blob_sha": "f53fa61c09b9759d351d98c2aa9533df0d3b4654"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/02D.jpg",
+        "bytes": 998023,
+        "sha256": "b2a936918debb24b94c5eb7b6e7446119b4545757c3388c3a775e389dcdc9d74",
+        "git_blob_sha": "9c161525148539274187f849ef8ae7f5f52c132a"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/03A.jpg",
+        "bytes": 974991,
+        "sha256": "c08c287b37606074a5d4b23f6f6d3f76c97fe79f53ebd4055ac9ba177f443c29",
+        "git_blob_sha": "092e912d5829342faa969bddf42e24c4662d7ce4"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/03B.jpg",
+        "bytes": 929281,
+        "sha256": "091fc9ce3d83b9bcd8cf48c586e9ec27b89f122bf2c99b2240ae99a637603b53",
+        "git_blob_sha": "989751958f60670bf7f6848e83d614e97b33750b"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/03C.jpg",
+        "bytes": 1076283,
+        "sha256": "8b38ef07caec5f7b5f4d64c9c44243f15baae74bd69aef408701708106700bf4",
+        "git_blob_sha": "63be2849797f1b3df6cd79e5db7b526f121a4a06"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/03D.jpg",
+        "bytes": 1051329,
+        "sha256": "9b1f5454ec1ec05803bc9b0a76feb3d69d3b0c6518580fd00277c35d84843eec",
+        "git_blob_sha": "2e9fe26fcb57b38fedd9dda8a6d38fb7bf144678"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/04A.jpg",
+        "bytes": 1091569,
+        "sha256": "eed4656cd0a741b2d3ef6267ee1b1674bffcd0e8d3f0dd6168904c8bbf4e28c6",
+        "git_blob_sha": "edc94c8e9a5657c35b53dc632e4fb4a062a29261"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/04B.jpg",
+        "bytes": 1066429,
+        "sha256": "a3b24ec71b1454856176616ea56764ff0ec27e243a7b4445a47b6e090c2a4626",
+        "git_blob_sha": "28a1fd8f909fb16bd9de9fcf6efa8909e44706fa"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/04C.jpg",
+        "bytes": 1033077,
+        "sha256": "f507a30daa8df6a09c26e50349a40fa45b8419b232a145127c709bf96683f69b",
+        "git_blob_sha": "109a7d249fd04c998ae695a624f95eb94d988165"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/04D.jpg",
+        "bytes": 1016493,
+        "sha256": "c48fdb79aade430ebde0c8493360719b260ea34a0637894ad64e8d8e25509d9d",
+        "git_blob_sha": "7af43b45ac5dce869b841fd5eaa630a1ee180740"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/05A.jpg",
+        "bytes": 1037854,
+        "sha256": "abca7303986e22848966664bde84b6280378c5e58ee1e7f2ad757515f08ebc02",
+        "git_blob_sha": "a58ba2bc74a933cff117566c959d4cd30be6e745"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/05B.jpg",
+        "bytes": 1023523,
+        "sha256": "c2a58137d2e0fcfc3ea3756c527ba76f8cc8ac820565afc18f8a966d0537c0c9",
+        "git_blob_sha": "ec6c43851f0a93094cc541c601883403f8fff7e3"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/05C.jpg",
+        "bytes": 1121524,
+        "sha256": "ff7011d7acd71396e8b42a6a6b28925ff8c87b79b148df078eacfab057557753",
+        "git_blob_sha": "2377c191ffdb2024e37d8e5841f7076a08a57479"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/05D.jpg",
+        "bytes": 1017963,
+        "sha256": "458b9260c3fe100f81f4b5727f437b74c173542d1581c85bac67b2fca9bbc61f",
+        "git_blob_sha": "4177f00bb33a6195b2bdcc41cf650a9ebb9b3589"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/06A.jpg",
+        "bytes": 1012956,
+        "sha256": "3bcab9e146d6d7c3880c373eb5bcfeaaab43897050d4e0a2000968b7238bd0bf",
+        "git_blob_sha": "99e862d520527959f61d001e415108674529de3b"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/06B.jpg",
+        "bytes": 1006657,
+        "sha256": "414e9ab321d815bca95cf3dfc0d6de781e7cba99980004682ce1e1c354ac138c",
+        "git_blob_sha": "f5ed3d4e5d1e94d9f8066ca0032e72a3d9ce2eeb"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/06C.jpg",
+        "bytes": 1013050,
+        "sha256": "ea0ad4db24794d9f028c935fceda9ab01eea46705a0e4e7f29d4ee4971821c34",
+        "git_blob_sha": "d9ded38898434e2d7778d8b001871ecc6af2239a"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/06D.jpg",
+        "bytes": 1008648,
+        "sha256": "c001e27130397d304f627c82b2b9fcc9fa870b609a0faf0342138407fe896e7f",
+        "git_blob_sha": "3c0a106cbcd561637bdb55bc65317d2a153ee631"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/07A.jpg",
+        "bytes": 1052067,
+        "sha256": "bbd076c90ff737a14f4b36157cbbd09e005be2454aef4bfcd6501cdda82452cf",
+        "git_blob_sha": "e7ab747e4fa9acb4eb71cd25cdfec7aee42e68de"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/07B.jpg",
+        "bytes": 870943,
+        "sha256": "da1ad7914e88be0973b9675058a6afe50039b0e95845024159c7f459da6459b8",
+        "git_blob_sha": "9c2bfc052357d928020cbf2c3a56c7ff5168a7d6"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/07C.jpg",
+        "bytes": 1127911,
+        "sha256": "86bb3787d1397e6e6d91e20ab41cd06a968e25dd7afc4d779cbb51cc0422eb9b",
+        "git_blob_sha": "f4aa3fee770bf71b2c53068a0e4132a3b635fa8c"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/07D.jpg",
+        "bytes": 1108576,
+        "sha256": "8e23361a8017d9d080a146c0fbb24a3530cd6f54ec26eaaa5e6c3ea9b4250849",
+        "git_blob_sha": "059219981aa3363b4013bf8dae1d52b9eca91fce"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/08A.jpg",
+        "bytes": 1091791,
+        "sha256": "6f86e352305c8673b6842a35a1b20e57c76c29537099c0c8eb6fa01ee140ace1",
+        "git_blob_sha": "f618922fcc4daa851a5c25d038abdfee3031433f"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/08B.jpg",
+        "bytes": 1180576,
+        "sha256": "39f671fa873094d93168e1273edf50abbb13e47b7db7c5e84cbd8337a650cda8",
+        "git_blob_sha": "6debbf182871495b9bc3b70fc7a0b6918c93043c"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/08C.jpg",
+        "bytes": 1014304,
+        "sha256": "e8b70b53786a3b74695f1a411584cb8a4a064bbf43c2e66535879c59417f1bf3",
+        "git_blob_sha": "1d5549ddc88ba7a3d684e52b78328c4040b03801"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/08D.jpg",
+        "bytes": 1120126,
+        "sha256": "41d0e2181ea38f9516cdb61120bd4a1e03487272cb110e39d1807a87603065c8",
+        "git_blob_sha": "2879b9e91dd45eb9d15368276737cf7bd096f248"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/09A.jpg",
+        "bytes": 874496,
+        "sha256": "194397b96d246c790305e3e2a8d3f543e83680b1e6c5c55cd8ced705e4d7a927",
+        "git_blob_sha": "795f14efe5e65911f739d7fa7f6a525f974b1ab8"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/09B.jpg",
+        "bytes": 941084,
+        "sha256": "a666094a282a64221a9deac3eafd1a061be6d0ab141c43a7462f8c65fcb7958e",
+        "git_blob_sha": "b956ffcac1e414a4cce07ef64b0c3c933ff50527"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/09C.jpg",
+        "bytes": 1044832,
+        "sha256": "896fabd0fd3a59f3a11f2e8391e740456269f9074159178fe676c030a6f7cd2d",
+        "git_blob_sha": "3cc72395cfea75ff8056a1ffc7f41127e6360755"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/09D.jpg",
+        "bytes": 1012317,
+        "sha256": "5ccf92977aa933dff645317166cb13795caaa41d7d4303028ca28f19387db601",
+        "git_blob_sha": "56d9ef07983e192bff6e9744862b533f77bd4a51"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/10A.jpg",
+        "bytes": 1049287,
+        "sha256": "1f8692a42c3899d71f725adb1da80fb2ed1b79777858ab9570395e8b38b54739",
+        "git_blob_sha": "82114dea1b4200168a19e9a9fdb59ed0adab6b0a"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/10B.jpg",
+        "bytes": 990381,
+        "sha256": "23c71c833e6b60662a9ac70458ed879f20df0b8ad2fe4007f46ab2c9be7cd217",
+        "git_blob_sha": "ccac52a8184c4d04d58d87630ecf6e1fd5f0bbbb"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/10C.jpg",
+        "bytes": 1058880,
+        "sha256": "bdb8813f004686dcb7892d45a3d824f40f35a1bbf7fef512c10c00ff517d970f",
+        "git_blob_sha": "be3d4721f6ec774deee02d53e6fee34b4b9438f0"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/10D.jpg",
+        "bytes": 877834,
+        "sha256": "722394b519c68b4f96ff01f953aaec0c1c8d47bf3e2c85e117413a304b3e157e",
+        "git_blob_sha": "66701f1ebd7f3079a8010554f6e707601241f095"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/11A.jpg",
+        "bytes": 1101188,
+        "sha256": "8b0d5c5ecec3728d8e7befd15c9e9a671234d68658348396e35efd02f524368c",
+        "git_blob_sha": "9f9ab219ea483a8816bf607b064d021fc8b336c3"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/11B.jpg",
+        "bytes": 1078986,
+        "sha256": "f5c96721dee27c07109bdc64bf9dfd7f9ff1401b5c952a58bb1f3820dcdeb282",
+        "git_blob_sha": "db5b0ef1f00632932aace735629ba8daac6ff34f"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/11C.jpg",
+        "bytes": 1061356,
+        "sha256": "92ac10371f4c7f4f5239beb2d38e07f95e171bd0d4edc7e5049f42668a491d3e",
+        "git_blob_sha": "e060d62fff41084f1c2fb790098b84fce10ecfc9"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/11D.jpg",
+        "bytes": 986380,
+        "sha256": "86e7b4e01aab9d913f9ac08c39a8e4b225deb2c029041994f051713d393a0b66",
+        "git_blob_sha": "0d32721d6088d4dd8c7f3801624685e3d750f901"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/12A.jpg",
+        "bytes": 891412,
+        "sha256": "5bc0013b2aa26a8730da190b62db41edff246fbf892c371c30986b150bb9018a",
+        "git_blob_sha": "895e82deebace169c32cc1792610f2c39a67b4ea"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/12B.jpg",
+        "bytes": 1055268,
+        "sha256": "dab991d0d7253d80f626b0d1b060bba52df514334ec1e1bc1fba134cf7f9db06",
+        "git_blob_sha": "06128aa903c06a3d1c99ad961974c9329a3f90d4"
+      },
+      {
+        "path": "水浒传/修订/038-神行太保与黑旋风-v2/原画/12C.jpg",
+        "bytes": 941202,
+        "sha256": "a96d8b51d649631bc422efe9f43bcb8d511cda8fe470b5237115c2fc29863baf",
+        "git_blob_sha": "9bb54d3952e7b9bf934bbf951aae340a919dc0c6"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/038-神行太保与黑旋风-v2/pages/01.jpg",
+        "bytes": 418975,
+        "sha256": "be20f5c814b2be5b2506752bc0be8f5e6d5e7a8b4fa0b9c3ff22c53feef74d25",
+        "git_blob_sha": "0e307c68ead7fdc78ac090ab2ab3098da8981872"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/038-神行太保与黑旋风-v2/pages/02.jpg",
+        "bytes": 531015,
+        "sha256": "5446f34a6c786a21d1475823e9b84520f7bc0490e836046633875f7ea81600a0",
+        "git_blob_sha": "362595dbb4edd3352e0bb5f554adead0adc1b6ab"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/038-神行太保与黑旋风-v2/pages/03.jpg",
+        "bytes": 541555,
+        "sha256": "aa68f4ef232c0a3b9c6ee091d02d6f396991599bd8a1bc49c5d53a18d1409c84",
+        "git_blob_sha": "09284b4f0bc881848199aeda24009b2410ab7fda"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/038-神行太保与黑旋风-v2/pages/04.jpg",
+        "bytes": 560021,
+        "sha256": "840e3fa78e0e4c8dbc745b2aef1e5a116d4774688a920fdc996fcaf743fcb05b",
+        "git_blob_sha": "b5e0563e19f5b8c3f0d6d53b556f5d8860ba8eb1"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/038-神行太保与黑旋风-v2/pages/05.jpg",
+        "bytes": 548948,
+        "sha256": "e9ef714b8c212e0d5e8b09ad1666f198e2c31ec233db96ebd5a37f21c5742621",
+        "git_blob_sha": "d7e3043d7b08b8437dba72aac019cac5c6830fca"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/038-神行太保与黑旋风-v2/pages/06.jpg",
+        "bytes": 537253,
+        "sha256": "21108012f1efa356a200faa26a1ab3698edae9f9be32d1174bcb8a20e5b9e7af",
+        "git_blob_sha": "d8224081512e2942eb571fda8d07b7c016a968ad"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/038-神行太保与黑旋风-v2/pages/07.jpg",
+        "bytes": 522924,
+        "sha256": "355c8af39a5ea4dc25ebd2f8dae7ba2764c94be139bbdbb7b7af4b0e7de641b9",
+        "git_blob_sha": "97a5d8649f619deb1216611c6552d0c8d24d076d"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/038-神行太保与黑旋风-v2/pages/08.jpg",
+        "bytes": 563049,
+        "sha256": "1be2654c1050607524158e88f74fd8599741d37359ed8288a28b2913fd234d2c",
+        "git_blob_sha": "19285eb903fa29801ddaa8eb0f8742ac5b3d5fb6"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/038-神行太保与黑旋风-v2/pages/09.jpg",
+        "bytes": 496877,
+        "sha256": "b4e5ffe06f2e76ea7681e256663990c27e36532160d9cb29a522e3a0e6e7960a",
+        "git_blob_sha": "331fb1fbeb34bd413007dbded568bb6300347398"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/038-神行太保与黑旋风-v2/pages/10.jpg",
+        "bytes": 534200,
+        "sha256": "0dd8f734b7a6e4cb535b8fd965b1a50351494ed2c89cc6959381a99a8fccb110",
+        "git_blob_sha": "bf3c72025d54bce870893cbc4564915a853795be"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/038-神行太保与黑旋风-v2/pages/11.jpg",
+        "bytes": 536514,
+        "sha256": "485a805fdf4d5f9a462e67a71f2d4f034fd71f08a056a1739cf5b98eff2b8fa4",
+        "git_blob_sha": "b86088717a907614588a74909b3de690e6fff731"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/038-神行太保与黑旋风-v2/pages/12.jpg",
+        "bytes": 494154,
+        "sha256": "6eabf177859ee406809c7141378d3e77be4a7237d162be5fc9dc5b8e4ee9dd20",
+        "git_blob_sha": "7553f0e0e4d30feabb9ecdbdff9561dff71f0a68"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/pdf/038-神行太保与黑旋风-v2-a4-reading.pdf",
+        "bytes": 8073825,
+        "sha256": "3f6875f5e1a50d2224c38bdbac0618597427826683a5a0c4bc3d8137f5534479",
+        "git_blob_sha": "09a00428427a718aa8a9c1bb54b0e6b1d163abc7"
+      }
+    ]
+  },
+  "reading_asset_name": "shuihu-v2-038-a4-reading.pdf",
+  "reading_file": {
+    "path": "水浒传/修订/output/04-江州聚义/pdf/038-神行太保与黑旋风-v2-a4-reading.pdf",
+    "bytes": 8073825,
+    "sha256": "3f6875f5e1a50d2224c38bdbac0618597427826683a5a0c4bc3d8137f5534479",
+    "git_blob_sha": "09a00428427a718aa8a9c1bb54b0e6b1d163abc7"
+  }
+}
