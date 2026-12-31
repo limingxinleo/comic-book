@@ -1,0 +1,365 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "shuihu-v2-020-art-and-reading.zip",
+  "pack_sha256": "1f43ac90fca2449ee5289cd85cfb9f6cdf01429e7d57d0280565a9f69bb068e9",
+  "pack_bytes": 53988579,
+  "manifest": {
+    "schema": 1,
+    "series": "shuihu",
+    "episode": "020-义士尊晁盖-v2",
+    "volume": "02-智取生辰纲",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/01.jpg",
+        "bytes": 1089917,
+        "sha256": "1600c6f3caf4685e72752972bcf63d6fca61885b6004768435561be7b8d92d01",
+        "git_blob_sha": "88eedb4cdb4eed4d4336ac6e5529d0ce1e1655dd"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/02A.jpg",
+        "bytes": 1085276,
+        "sha256": "b92e11f00d3f900b1de78961ee0bb0d0d1175e288bc716517733737c503750a0",
+        "git_blob_sha": "ffc38a556f8ba11f5e3fdec40e1fae0d032b304e"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/02B.jpg",
+        "bytes": 983869,
+        "sha256": "3c4ebbf970f1cc2d6b6ee818f29b39fe1ad842d10d641a053d70bc02d1bd607f",
+        "git_blob_sha": "bdc689607e9020865a4dedea2c6187d54078e5e0"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/02C.jpg",
+        "bytes": 901210,
+        "sha256": "bf67c361bc66d6dbabc7c8e08c3213b49418853e293914916248ff6461d30eb5",
+        "git_blob_sha": "79dae99920f119d84465e88f11c6310d59921dff"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/02D.jpg",
+        "bytes": 1078377,
+        "sha256": "8e157192a20dcdc5759f5b5afd3257b803b8a43a3ac3fb8f6aa3e33ba891b1ee",
+        "git_blob_sha": "f2fff2f20dc92f6ccb06d23b95fd3be1e64ff2dc"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/03A.jpg",
+        "bytes": 842319,
+        "sha256": "35f7170bf886dc37f947aa82e8f47d01973ae02df989c59fc0a1b698ad083845",
+        "git_blob_sha": "57c27f88f73b36ca6181ed38f8faf57c4736c566"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/03B.jpg",
+        "bytes": 1006699,
+        "sha256": "c484e307bde1ac0efbfc0f231a8f7114c73ff5e8a5d17a3ca9550e070fc4c1b9",
+        "git_blob_sha": "33a08f76cb762e743c0e623f5131edeed2d6f89a"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/03C.jpg",
+        "bytes": 977565,
+        "sha256": "54636ea7e6bfaa144d183a2106f3699813aeefe55705ae504cb4f16c92c92481",
+        "git_blob_sha": "e948fabac9e5301807158a8423ceea13a8561cf5"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/03D.jpg",
+        "bytes": 1017091,
+        "sha256": "b8223822da0ebfce4705e53902c2769a95f663d470dbd0c142d6179f1082b135",
+        "git_blob_sha": "92bd686a3b0dd8492e19b7d1fc8d3faf67cf0cee"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/04A.jpg",
+        "bytes": 990804,
+        "sha256": "aa4d4655112a767b4ebaa667a7d7d7ce7da85dafb6baddceaebac7d8289171e9",
+        "git_blob_sha": "8d58d900a948e260ace8e8fc43f5f5f86e6fdba3"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/04B.jpg",
+        "bytes": 923060,
+        "sha256": "3bd96a4c7d6ff2ace79399981e7e15089283b62fcf4d3164d3f44bc9c015712a",
+        "git_blob_sha": "4e3cd23c189fd752a2052cf003db4b6f7e9fbad6"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/04C.jpg",
+        "bytes": 813943,
+        "sha256": "73fe24326c795181bd06acc26875bdd4d568d348a0ae1385dfbf00ad5a839b0f",
+        "git_blob_sha": "b83d3714eb7981559c70d91e80bf047ad5dad5ee"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/04D.jpg",
+        "bytes": 956392,
+        "sha256": "0e974bfb8ad3ce33041bef04e16e0192e6eb15ae882126b67219424a7f6a467e",
+        "git_blob_sha": "dbfb58b72bbf398f09d09ad1f9965d26325a9aa1"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/05A.jpg",
+        "bytes": 906537,
+        "sha256": "78b0f29f899ed207536b65b69504502f265f4297c20bc8634167706b20166b98",
+        "git_blob_sha": "f18159054f82921215665220064ce8572ed7255c"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/05B.jpg",
+        "bytes": 871378,
+        "sha256": "57842e41128987d0bfa98aad919e475244fb61f85e12cdc6721c028f64c97b8a",
+        "git_blob_sha": "b2e6b8ed56bd6e3f8f2ff5d533e8f5d6ee4b16c7"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/05C.jpg",
+        "bytes": 955245,
+        "sha256": "cb0d6f448ac39de28cf7c6d5b84c6a956d5e8c4264f3beed385bca6c62e3003d",
+        "git_blob_sha": "0d600cfebf7c8f230d3692aece4220bf3b5bd13c"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/05D.jpg",
+        "bytes": 1083473,
+        "sha256": "e1b68821d313589248b266f3a1017c1d56fd0226332a0e7fbc09c2b68fc54ce8",
+        "git_blob_sha": "f945331791308d7895bc396684eb2d6bacc1cdbe"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/06A.jpg",
+        "bytes": 820587,
+        "sha256": "421dcba83fcba986361d28b509e2f260e7b94d2cf0dbc7a75a6f517bd44da67a",
+        "git_blob_sha": "a30eec91d7f4b3b99c9263717cb4c5825dc2d18c"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/06B.jpg",
+        "bytes": 840222,
+        "sha256": "84d9561e93f652e55c265cf93c23d041500a477d0474b3250b90f3bf4f49b596",
+        "git_blob_sha": "7b98631fa6b2a1f12d383d7ba6be456a75a6d9db"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/06C.jpg",
+        "bytes": 913076,
+        "sha256": "96d3e1a76b9940f945c6ed77ba7e628ea0cc6d8609fa9eb2fc74a851893fda9e",
+        "git_blob_sha": "a897e350dab68f38f649f16bbcb17102412eae46"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/06D.jpg",
+        "bytes": 848988,
+        "sha256": "2b6cbb25092d54f958173646407c268ae4eb323cdda6fbe8baa13aee5ed24385",
+        "git_blob_sha": "3c5ac886b8b68cab1f9b705658121e3809d8486d"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/07A.jpg",
+        "bytes": 872202,
+        "sha256": "f6e265aee6a43b91fb9376da2626ed8d5038377faac20f33de225b522311bcb8",
+        "git_blob_sha": "31c81e29f295ead032a50edec30dc7558b0dea76"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/07B.jpg",
+        "bytes": 953893,
+        "sha256": "ebb07b13f40c3d810cf193a0f4b10b3c31eeac426aa35ce6148eeeb091530492",
+        "git_blob_sha": "b6927cc1e13c4d7567ae82069341aee2dc8c3e0b"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/07C.jpg",
+        "bytes": 991447,
+        "sha256": "45eef3025b67d4c64855f2bfc650806967d87b4a620cf8a1f6bd58a5ac6734fc",
+        "git_blob_sha": "f79e7bae62397395a44f75c56fd504f0f3cf8c7c"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/08A.jpg",
+        "bytes": 909799,
+        "sha256": "c6b56a48073f9f8c5044220e55443a2f558e8e34c6d0cd2a36905f332a31fd7b",
+        "git_blob_sha": "1c18828215e5397b08851922d623588978939881"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/08B.jpg",
+        "bytes": 800957,
+        "sha256": "9085b556b4cd51faa1f182073a49c2f437a9abbd6be7298f41e051e9de5d5c4a",
+        "git_blob_sha": "b1507bb85fa26073761289cc41f0392cc9478a83"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/08C.jpg",
+        "bytes": 883018,
+        "sha256": "7320fad5bf023f72631fd1d93321d97360bf383a29df423a31b6160d3ecf5e53",
+        "git_blob_sha": "13aa309b5a517ae5509b0bac742ed3f45c3fb2ef"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/08D.jpg",
+        "bytes": 916669,
+        "sha256": "9944e2457f623c61abf60c378b00f0572d7a45d018549d18041248c73c19ea5d",
+        "git_blob_sha": "9b2589d89e2e435f76c289da805d8c2f1c028cf1"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/09A.jpg",
+        "bytes": 935260,
+        "sha256": "cf637fc3f76401e077250d098864c5a676aa1f1bd9e2606502e6c6b839031aab",
+        "git_blob_sha": "4e84701bc8437452f71f723024eb28e975d5ecdc"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/09B.jpg",
+        "bytes": 1002027,
+        "sha256": "ba7f7cc6f960724b491b818d4e172d9412e08da01962f7c7eb9df52d0d4f508c",
+        "git_blob_sha": "376f33551a6a575e15f88a1a61e7de52160adf99"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/09C.jpg",
+        "bytes": 961432,
+        "sha256": "ff6ed2293150bb276749a750e040f5cf63650a6c777e2bec6711299eb579823c",
+        "git_blob_sha": "350f04f62389c81b1cfa49d3d4980f26ce1f2ef7"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/09D.jpg",
+        "bytes": 868037,
+        "sha256": "923a82f45722807903eb881e212a58806205c6f8b565c1321ddd98011e3410dd",
+        "git_blob_sha": "5bbfcf21ade2cf5a0aae1df10360991933160ba8"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/10A.jpg",
+        "bytes": 1031376,
+        "sha256": "31b3222365949cb9cb3fde3884c136e10404a246f82d8db6d6de6720d6c5a258",
+        "git_blob_sha": "65fbfb112da95d08828d5e4c01d984132974a67e"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/10B.jpg",
+        "bytes": 934222,
+        "sha256": "abbe66d825a1314e6982d493ca73fa663d7829f5387209a29354cc6db582710d",
+        "git_blob_sha": "37f5a1f6178acdc2a8a3d99fbc1d940fc9d378b9"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/10C.jpg",
+        "bytes": 805553,
+        "sha256": "f77a10d1293b750b8ce4320b158bb96b0879d4ae6671753d2b178616284e7f6f",
+        "git_blob_sha": "27ccf44ab49ebd5c7dd8d1b49a6ae2b25a42d0f6"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/10D.jpg",
+        "bytes": 977647,
+        "sha256": "82f623955ab691cafad51b752b90356b5bd6377716fa2f83a3c7295ca179258d",
+        "git_blob_sha": "12b258b4d0e91801c008bd9c18a615e30d641298"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/11A.jpg",
+        "bytes": 891262,
+        "sha256": "81e7a56d3c230da74c69fda0b7ef9202683793f72409639fe3a3de2d1315b072",
+        "git_blob_sha": "39ac920fff3fd7da69dc47aa4e0418c697e9d6a3"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/11B.jpg",
+        "bytes": 754940,
+        "sha256": "b7b98aa7dc22c2130875b65dd546a3d7eae0a9e4cfe0d38c08900b3f1b4a9271",
+        "git_blob_sha": "aaac13354b68e1a7654ec45815c59397dc4cac4d"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/11C.jpg",
+        "bytes": 829101,
+        "sha256": "d0c68ec4872eefe9a95148dce17d5d2649e76fe2156479c2c1a15d4b61b986d9",
+        "git_blob_sha": "d2ca03b0900c6122ea92ebadbb0721562bb9a90b"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/11D.jpg",
+        "bytes": 955120,
+        "sha256": "2f5114dd158220ee61c79508a8b5cec38631caa9ef818489317772030d67d544",
+        "git_blob_sha": "21af9a347e0560c1e168ca31ffbfa8c989eb967a"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/12A.jpg",
+        "bytes": 886673,
+        "sha256": "cafe024fe0915d06a9b23e68f719d2779b6144457a2349498eaa0229fb7b9c11",
+        "git_blob_sha": "f20a96d2085ca929a515aabecd7ac19e6c79a285"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/12B.jpg",
+        "bytes": 1037125,
+        "sha256": "2d95048c066d316c751d36a3898e650dbe26d8537b430560486a2207e158f79e",
+        "git_blob_sha": "79418db63a4783eed840ff4b81813037516e4964"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/12C.jpg",
+        "bytes": 869705,
+        "sha256": "f1626947d4b8b2121661c9ea383db0b03c0cde4ae52d20d266212fdfd9d782f7",
+        "git_blob_sha": "a3b350d29886540a09be2928d1204f7acd4e0f72"
+      },
+      {
+        "path": "水浒传/修订/020-义士尊晁盖-v2/原画/12D.jpg",
+        "bytes": 983578,
+        "sha256": "06b5d227b7863a1e6d3aa6ebceb689d1d2c87afa01a7a8eae74f567155d870e0",
+        "git_blob_sha": "3110c9cf10a72a3c411c6732c7f9a774312a14ee"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/020-义士尊晁盖-v2/pages/01.jpg",
+        "bytes": 424983,
+        "sha256": "88fb66b71d99564e0ab1f4380c2b7c14a7316bbf049478d26abc2fed1d46547a",
+        "git_blob_sha": "ae222d9e7fce2b3d79bce5a596e5912b7be6ca5b"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/020-义士尊晁盖-v2/pages/02.jpg",
+        "bytes": 483832,
+        "sha256": "2658a10eed4de8a01997826e47dacf2003fcd5026c3e96899793188a01ba93ac",
+        "git_blob_sha": "3039d853140fc3a16c3c9e8148653bd55fa567ca"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/020-义士尊晁盖-v2/pages/03.jpg",
+        "bytes": 460448,
+        "sha256": "9574b2d162ab65539305fe27b5dd21e85e7b2af7277df503bab23266685b1c86",
+        "git_blob_sha": "b2655d8f1c0a6b074dbf1bde47df8be2d4a84623"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/020-义士尊晁盖-v2/pages/04.jpg",
+        "bytes": 471471,
+        "sha256": "e7f6033f1e85ec76e38afda9fb59822e0f4d3cd0ad9ce3bf7e354b8428f27bd8",
+        "git_blob_sha": "01b20483f9a4d452f4c45ac57ba10773f9f7d460"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/020-义士尊晁盖-v2/pages/05.jpg",
+        "bytes": 474769,
+        "sha256": "cf4c72f13d13f2ad0229678bfa5490ff2ec9f5389b3d8613587ed9d1de9de386",
+        "git_blob_sha": "9933f324ff6e99cb59f27fcd452c682ac96cefa7"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/020-义士尊晁盖-v2/pages/06.jpg",
+        "bytes": 425290,
+        "sha256": "727e7a20192549c3d4482e4b9af3cc8d9f9f855997b61fa000259f694ae2cc77",
+        "git_blob_sha": "5b40282554e84103e94a136fea4b579c75e3933b"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/020-义士尊晁盖-v2/pages/07.jpg",
+        "bytes": 451866,
+        "sha256": "ff16ad45e9c58fb9899798f726679f86a0556b6e73e7bbe610f95ca7c050478a",
+        "git_blob_sha": "23b40e9b84ebd05f39658412558f02f3906b8ae6"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/020-义士尊晁盖-v2/pages/08.jpg",
+        "bytes": 473360,
+        "sha256": "2485e8f86d21db4c47a09fb95b93dbf02b784dafa12a88c070cf9261a8c33050",
+        "git_blob_sha": "0f76e88cd28c113b42d0d95732fff20ff68b7736"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/020-义士尊晁盖-v2/pages/09.jpg",
+        "bytes": 465281,
+        "sha256": "c46a7caeb50a5065e3a946c771684c25ef318867af1592e36f225888ee389f72",
+        "git_blob_sha": "0298879649f415455df3f5ca6cdc23222ac2b42a"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/020-义士尊晁盖-v2/pages/10.jpg",
+        "bytes": 484498,
+        "sha256": "23f80627c26b47d04ad5700f8cd740009cb2270044d77ef7fb766ad45f9f1961",
+        "git_blob_sha": "62cf991253f8342225eb11ba4770238d430b1bcd"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/020-义士尊晁盖-v2/pages/11.jpg",
+        "bytes": 420591,
+        "sha256": "b4e9d71b9e78707c8a98feea427b08a0f973e3f85472e7bffd9d94d7b1455096",
+        "git_blob_sha": "2ad1b5833b34e8a8908d0773f57fae1c6dba4460"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/020-义士尊晁盖-v2/pages/12.jpg",
+        "bytes": 484371,
+        "sha256": "759bb805a27933a05c15c94cc375983885f31f5c977e2bbc79d1ed3a4674f793",
+        "git_blob_sha": "f5579ec8cb5c43c9234a8c42df53605c76777323"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/pdf/020-义士尊晁盖-v2-a4-reading.pdf",
+        "bytes": 7486766,
+        "sha256": "2f877b450aeb0ca591de819beb7d413583e02fe1eef4034fef849b2b8e0b5304",
+        "git_blob_sha": "d3b384d159587a992485d7d989f44fd23d5faf70"
+      }
+    ]
+  },
+  "reading_asset_name": "shuihu-v2-020-a4-reading.pdf",
+  "reading_file": {
+    "path": "水浒传/修订/output/02-智取生辰纲/pdf/020-义士尊晁盖-v2-a4-reading.pdf",
+    "bytes": 7486766,
+    "sha256": "2f877b450aeb0ca591de819beb7d413583e02fe1eef4034fef849b2b8e0b5304",
+    "git_blob_sha": "d3b384d159587a992485d7d989f44fd23d5faf70"
+  }
+}
