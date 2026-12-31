@@ -1,0 +1,365 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "shuihu-v2-041-art-and-reading.zip",
+  "pack_sha256": "b5e85877bc0dc607357e87f6f0ff631d885990e464f140ebe9687a6c654b8c59",
+  "pack_bytes": 59092112,
+  "manifest": {
+    "schema": 1,
+    "series": "shuihu",
+    "episode": "041-攻取无为军-v2",
+    "volume": "05-三打祝家庄",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/01.jpg",
+        "bytes": 990029,
+        "sha256": "61958658343dfb0b2ae720be19a406bbc29bec2687b779e4bdd9fba7ea0bc82f",
+        "git_blob_sha": "f266cf13ac39c10355165b950d30df9fc558c4a9"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/02A.jpg",
+        "bytes": 1056074,
+        "sha256": "294346e5d2708a98642d52a106b31d8a577c0247f36376e45bb6e99e852fc9ed",
+        "git_blob_sha": "24c984799f29b4e648804826771e8541b0d2ffee"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/02B.jpg",
+        "bytes": 1087772,
+        "sha256": "e177358499d760df0b0fb4b1823eba584b12b4ed8e56f6596b8ba5170472a925",
+        "git_blob_sha": "8274e3bf26e9bbc13a34104060f7ddee38f0167c"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/02C.jpg",
+        "bytes": 1059603,
+        "sha256": "4f451b6c45a626c62f83d35055b20310ca4f80bd9a23307df6aa935a42a6425c",
+        "git_blob_sha": "d0fc8588956c52be239c0da49e6df2127786add9"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/02D.jpg",
+        "bytes": 872642,
+        "sha256": "3c9ad50601b4e9cba5fef6e9e170c3c47de37d66dc79bf09e44c8de837d4be43",
+        "git_blob_sha": "53c1113d40f16d3857369a008f9ee18216984236"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/03A.jpg",
+        "bytes": 1019507,
+        "sha256": "f06ee4ae6a26670ff370b3d1d940dc5472b627125f29f1019df8fc0e25e97d19",
+        "git_blob_sha": "5a873f01c8ffe085aca59eaf4875bc2901762f89"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/03B.jpg",
+        "bytes": 1086239,
+        "sha256": "665de019c75ae411d4ae3e6afbe44e7b3226d5b52f5c96cd59eb734f4c44985d",
+        "git_blob_sha": "c81b8f99e816d44c27385ae7729451c3ea391913"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/03C.jpg",
+        "bytes": 1067525,
+        "sha256": "af454c5c27914a9b5bb135c6e041b928f97dce848e595097b94bb3c7729049b6",
+        "git_blob_sha": "9287fa2ae4b79efa93a438aebab073533c74812d"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/03D.jpg",
+        "bytes": 923726,
+        "sha256": "4831250ab7c01c88502380169f864ff74c2d594c6851e03af7501509194b21d8",
+        "git_blob_sha": "5862dabc586559ea7ad87d9297a6c17230f13e83"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/04A.jpg",
+        "bytes": 1041013,
+        "sha256": "b67ae3e3ae45f0ba2ce74feab8c6d718cdba5a53b5809a6e9f490ef55ac23948",
+        "git_blob_sha": "a81ce63cf825109cf8ab2757290662956475b72c"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/04B.jpg",
+        "bytes": 1004028,
+        "sha256": "6d3c8c76719ef0971dabd4b683a69010f4d3190f4a662d364de3a02f1c4e02a5",
+        "git_blob_sha": "f94513539a00f1889f7a4030dd1cdb3a5aedb093"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/04C.jpg",
+        "bytes": 1014737,
+        "sha256": "4a22a2aaed62553ead47bd31a4998c7fb3c3bb0fafa6e1d58a22a43a9b7758f2",
+        "git_blob_sha": "1e5b6c34897e344f91781e192de7255b95b8f0d1"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/04D.jpg",
+        "bytes": 892924,
+        "sha256": "3bf6284e51da64729629b045398deeda85b4c813f5a8853c4fab75b2cf7ffdd7",
+        "git_blob_sha": "25c90375164a878f4074b3f9f564ba41906c3956"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/05A.jpg",
+        "bytes": 1031970,
+        "sha256": "17c2141ffd043bd7ddfa1f19ca09a93262c238945e2c9d5ef2955a10fea32a20",
+        "git_blob_sha": "30835f627543f102b390adb775bfb4faa382061e"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/05B.jpg",
+        "bytes": 1070764,
+        "sha256": "c3aec1b50b6378b718a16dc7386326f70a3c652ef19de166a2796c47c85ea339",
+        "git_blob_sha": "2ea9ca32cddbd3057b7f3db102c959263efb6d47"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/05C.jpg",
+        "bytes": 1083598,
+        "sha256": "9baafaaae6b060678fe09004190ee5db33b05dc165bda934dc181cd7f5030235",
+        "git_blob_sha": "51d18c5046cf82f8c1f42ca01e2c7c9f2ce32259"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/05D.jpg",
+        "bytes": 1142115,
+        "sha256": "9b9b4690f441689c4b4c839f7b35564501c7ee4db732b9109df59a43ea575a91",
+        "git_blob_sha": "0c2ed8176a1c08bcdf555ee19ae0f98eae3eab6c"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/06A.jpg",
+        "bytes": 806135,
+        "sha256": "f8ff81875556ffeb9107c6d49cb6b419bd5a3a9706f16c26946c506fed3e185a",
+        "git_blob_sha": "3a162f7d0c0b7cf89bd3cc37c0071bdb325cff03"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/06B.jpg",
+        "bytes": 928536,
+        "sha256": "93ecc9d8c64d1ae3faf43be703bd868d5ee202b03446e327d9d54e407a3171a9",
+        "git_blob_sha": "7d751d1738b0a4ca25e43b682a5c8cd6d1fefc45"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/06C.jpg",
+        "bytes": 831210,
+        "sha256": "3b257bd9e06c42328573c3ce31137f1a51bbac766280da76a12d2e37ca171b93",
+        "git_blob_sha": "de44b9c71d647482f624e8396afe3514e4e5fc01"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/06D.jpg",
+        "bytes": 970489,
+        "sha256": "12a4f180377118874a595fd989afd8925aa8a422c1d0fde7d85efaf609a8a8c9",
+        "git_blob_sha": "6dcbf3fcb0d1a534aa69c0b45ce2a56e498617a5"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/07A.jpg",
+        "bytes": 846777,
+        "sha256": "db4c3764334a154b06f39897c23766765f4c39e34c527fb264be520bf63f3870",
+        "git_blob_sha": "14ba4dd0f8ed47cc756f8cf392733afc868c9c92"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/07B.jpg",
+        "bytes": 1012191,
+        "sha256": "ec32fe26ff427ac56bc44fcf5d8e7c82b179bec4194c86bbba4659aa21b16a8f",
+        "git_blob_sha": "d7016748a6e74780fa9a0a76e237039a31f73351"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/07C.jpg",
+        "bytes": 896402,
+        "sha256": "57d31eabe4c3e9109f78e5ca254fb8099f2467843f7a05e1dc2c8b84c4354611",
+        "git_blob_sha": "b271fd32967595fdbd86184e283f3b3b16c4ac2f"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/07D.jpg",
+        "bytes": 967142,
+        "sha256": "76cc91c6bf2022be96861784ef6f08aa185ac2a0c6185609e905166a20d23449",
+        "git_blob_sha": "0ad07a229c01d48033b8168f1af40c19d2dc8112"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/08A.jpg",
+        "bytes": 1098747,
+        "sha256": "b43775e839c391b0075dc9bdb72a458eda1a6b579f3854dad0e22770a56fbd1f",
+        "git_blob_sha": "578a8b3e7f9128c34b171adb743b8defb697d705"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/08B.jpg",
+        "bytes": 969525,
+        "sha256": "e0284b408dcfaa372228fd53ea65109baad1a71d9b93ded49b9154041fb1df21",
+        "git_blob_sha": "d8968ad2cd52691b1a00010dcc1febc582e1e5a4"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/08C.jpg",
+        "bytes": 944589,
+        "sha256": "add0f258d7014d4d29181f7bc190ff3d16c0312759a780f0ffc230c758d57566",
+        "git_blob_sha": "cc61500feef62dbdcda8856b9f525f48488302d3"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/08D.jpg",
+        "bytes": 1170680,
+        "sha256": "e4d6f2d54971ea1fd86c8a4681848ec74151bb701044ed2f14cd14b49011601a",
+        "git_blob_sha": "4a73e405ce014d743d4f6d49b3b50f6094ef2e59"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/09A.jpg",
+        "bytes": 931657,
+        "sha256": "85221deda9af1c2c2e9410a9fbc14a07bf6b258af67dcb8247deaa31c158ba6c",
+        "git_blob_sha": "a9dbd88ad3dd68dcb47eebf98b28c7354c4f6ca0"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/09B.jpg",
+        "bytes": 1144419,
+        "sha256": "996e7ccd565de1b85946c51b0e773aeb42e1927d80c774de225530260cac1c18",
+        "git_blob_sha": "4abca75db356e14a23ee7eaabf2a6aed5bf72a28"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/09C.jpg",
+        "bytes": 1202298,
+        "sha256": "43121171e9b01d31b09f7bdfcea46cadc55816d325273ffee47de93df17bce51",
+        "git_blob_sha": "1fee8e6e4d3370c75a9bf27e9a2f7234de056645"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/09D.jpg",
+        "bytes": 1165610,
+        "sha256": "16f6b617dd0737ee1ff910af65c2eb0dc764168cf146b435e1a7e94b2a4eb8db",
+        "git_blob_sha": "55f993d8c54826b6d1be7f20c995d76fc7aa96fc"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/10A.jpg",
+        "bytes": 951466,
+        "sha256": "c99c892dc43bed8ef12b8cf821bf7faed5dbac8f474ff84e8d8ab3e0f3b5081d",
+        "git_blob_sha": "e6749f843606c9ff6be5ad88f26d68c6d875cca1"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/10B.jpg",
+        "bytes": 999431,
+        "sha256": "77bc1dc1be4510ebc82bf89eca8c56d99a9911ecd9d07a6a0a62359b10a8acab",
+        "git_blob_sha": "668c354b43ec653a5e0cca52b497c6803ba41f03"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/10C.jpg",
+        "bytes": 1052222,
+        "sha256": "0e036f224440cd1d087ab63a7d4b5a19ddb2c544e8eceeaca0e6b9697e4abeed",
+        "git_blob_sha": "59f2c0fc823e89d912bcdd8961f0081d0ccef86a"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/10D.jpg",
+        "bytes": 1147003,
+        "sha256": "414b995774397a463f5de038eb8fb9e888d2096092735d8f116dc73ac3eafc2c",
+        "git_blob_sha": "231e05b6d396893b8efb9ea97db63835e4b867ab"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/11A.jpg",
+        "bytes": 1041703,
+        "sha256": "82687d7764ec1b7c22ae543ff882e5a4c6c06b2522ef09103e0c058c72df9930",
+        "git_blob_sha": "3ac5307d9b1ce626cc7d68bb906c2d4cdae0526d"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/11B.jpg",
+        "bytes": 1119255,
+        "sha256": "a89e0bd83e380d1e7ea868af89bd95cfb9bc238c203cac557d52a36bc663d3a5",
+        "git_blob_sha": "c5a8950907c136949d62f1c09ae5f143e127a731"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/11C.jpg",
+        "bytes": 1253545,
+        "sha256": "90c9acfb577a3782876b876504a19bfd229f7906ba52f784280baa1fc4c0e8f8",
+        "git_blob_sha": "a53a8ee12f2c57128b0de2cf99a5d4121f3f6351"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/11D.jpg",
+        "bytes": 926862,
+        "sha256": "2c99c6bcc0c4ec75d46f7542f724058771e93e1e4f789beae7ac8b0612dd6c7a",
+        "git_blob_sha": "2079c869d5ddc75027aa3e16abe41bc1b07ace85"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/12A.jpg",
+        "bytes": 1050172,
+        "sha256": "51f34cdecaf4eb534efc38a8be790137b006e738ccd80d3c3788b61b1e255ab9",
+        "git_blob_sha": "d453129b1fd69daf5b1bbf4c60d4fe13488a5dfa"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/12B.jpg",
+        "bytes": 1107144,
+        "sha256": "c2d67fd0b57148ee9cdb0f1755a4030b95e3f8f452fbd0a99b323b858f0a0de3",
+        "git_blob_sha": "1285419723e8b3e44bff79e513b3ea56547562b1"
+      },
+      {
+        "path": "水浒传/修订/041-攻取无为军-v2/原画/12C.jpg",
+        "bytes": 1071918,
+        "sha256": "df28785e3ac179d848685daad8fc69375a90ed529f6b3c2ae2b4f6240a0a52ff",
+        "git_blob_sha": "e62336ee46333d203b14810919347771b2b50159"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/041-攻取无为军-v2/pages/01.jpg",
+        "bytes": 389508,
+        "sha256": "07e7075abf1556354ed80d4160ec8ed05a5eaa2a28f0ecbf4206cc2b9d60f227",
+        "git_blob_sha": "747750847c1154efdf024386b34f0e29d3d8837d"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/041-攻取无为军-v2/pages/02.jpg",
+        "bytes": 513542,
+        "sha256": "69bdf4e5f8aa4451c5a5c0208cb2d3da5f48218c9109ef21bea5fd5a7de41857",
+        "git_blob_sha": "3ec88c576fc868cf690552ec8b0ae25df2557549"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/041-攻取无为军-v2/pages/03.jpg",
+        "bytes": 505672,
+        "sha256": "9cf7af42fbeb88259362c27282e5384ce9d77f2649ecf8c86249348919d0a754",
+        "git_blob_sha": "07ac5492882b71c99d5cf7824eb6287005a27b15"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/041-攻取无为军-v2/pages/04.jpg",
+        "bytes": 525859,
+        "sha256": "d547fd7031a3596e8e0c84cd778180816192b743f36467619aad3af5481d0335",
+        "git_blob_sha": "2e2bdd5fa1e311ef1633ece7028537729a4be89c"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/041-攻取无为军-v2/pages/05.jpg",
+        "bytes": 536479,
+        "sha256": "c1c4e9d2d9b05d0ebb6f1fe850d13a7ddff59fbf2a9636a5e297f931c3b79fc6",
+        "git_blob_sha": "3129c71f5d559897fafe389b13da00cd5643117d"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/041-攻取无为军-v2/pages/06.jpg",
+        "bytes": 449860,
+        "sha256": "2796b1b2e702ef3d934e74a6ce4c2b1ba656a9b7a283b84b27a9a6f0b2e98bb9",
+        "git_blob_sha": "dfb70d062418ef64ae640c8f40d63c5b88e8771e"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/041-攻取无为军-v2/pages/07.jpg",
+        "bytes": 465239,
+        "sha256": "8161058b5d76314214b4b96447169b7e59ad9ce564bc74489570cd203e62488e",
+        "git_blob_sha": "dea4890af33edb4fa4df61dc4fcd29c3d0322744"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/041-攻取无为军-v2/pages/08.jpg",
+        "bytes": 522559,
+        "sha256": "74fa79f937e7d294f111b3caa0ec076200c4b97c4097106ee1c307d86fcba46f",
+        "git_blob_sha": "28bee349acaa369e160603998c9945b70a6f4e7f"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/041-攻取无为军-v2/pages/09.jpg",
+        "bytes": 559527,
+        "sha256": "3e46091650a865a621f14e6b4e13789c2b5321650005ab5ae3d740ace5b63155",
+        "git_blob_sha": "2d79934492dfe5021386613b6e287c87415b8047"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/041-攻取无为军-v2/pages/10.jpg",
+        "bytes": 516982,
+        "sha256": "1d7773baf58037a56f3b897d59cdea8129f5a217c5b45f63bb8f6ff477cf8ac5",
+        "git_blob_sha": "6b748c9c9c1251cf2988d6a6935ec4c56208fd13"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/041-攻取无为军-v2/pages/11.jpg",
+        "bytes": 562629,
+        "sha256": "36984789151ba9c7fa5d9eb04845001b1ce001de46aef47d423483296c94522a",
+        "git_blob_sha": "ab6a627190c6133b43d54fdd990f469a6c9183d2"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/041-攻取无为军-v2/pages/12.jpg",
+        "bytes": 547032,
+        "sha256": "ecd029b9ee97cc78ceb7ec651b43704b64f1140aa4ba37961d7aafb8378a51fe",
+        "git_blob_sha": "ef2323983416eff2c853ae3d3908b63d0373c42c"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/pdf/041-攻取无为军-v2-a4-reading.pdf",
+        "bytes": 7921830,
+        "sha256": "c96c8e91f08473d27a0d9bccb3f22329ca4e82a557ca0fdac3aa6b87730a2bd2",
+        "git_blob_sha": "cf8d9bf85828aabb7ea1e415c5a47ea083ab678a"
+      }
+    ]
+  },
+  "reading_asset_name": "shuihu-v2-041-a4-reading.pdf",
+  "reading_file": {
+    "path": "水浒传/修订/output/05-三打祝家庄/pdf/041-攻取无为军-v2-a4-reading.pdf",
+    "bytes": 7921830,
+    "sha256": "c96c8e91f08473d27a0d9bccb3f22329ca4e82a557ca0fdac3aa6b87730a2bd2",
+    "git_blob_sha": "cf8d9bf85828aabb7ea1e415c5a47ea083ab678a"
+  }
+}
