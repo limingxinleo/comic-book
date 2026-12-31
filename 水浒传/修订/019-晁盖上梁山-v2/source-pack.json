@@ -1,0 +1,365 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "shuihu-v2-019-art-and-reading.zip",
+  "pack_sha256": "c57b0f294d884435788e39ca845495f54d58e837c5dec82d007fcf90c3643880",
+  "pack_bytes": 56964506,
+  "manifest": {
+    "schema": 1,
+    "series": "shuihu",
+    "episode": "019-晁盖上梁山-v2",
+    "volume": "02-智取生辰纲",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/01.jpg",
+        "bytes": 1175722,
+        "sha256": "7be8b96b1a42e251277c49cf7c54e16dec00b113f57ca06fea094f602ee938f1",
+        "git_blob_sha": "6e8eea4ad7d4f430b1645c3d633c85322bac69db"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/02A.jpg",
+        "bytes": 948718,
+        "sha256": "131678c42b1f412ca8884bc4453f0d860815b2a93b3ac7dc006756661027ecf9",
+        "git_blob_sha": "3c3a88cbbb14561829b3278f5ef95f26c2a8e4fb"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/02B.jpg",
+        "bytes": 818531,
+        "sha256": "e1abd75c60e364d746be1ac3713e8a197643b180b05592023b544c55e0092ea6",
+        "git_blob_sha": "231752be032eb5be8c8043c2c317177ad8c2cba4"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/02C.jpg",
+        "bytes": 1177414,
+        "sha256": "86fc1f630c529e68c91c6e3f0dfc0940eb86078a088e9f4363824e8010d61542",
+        "git_blob_sha": "2ee6e241e01efbe6d55d0c692f34dff37c99dea4"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/02D.jpg",
+        "bytes": 1050616,
+        "sha256": "07271a7dbc6ee9172166d7375b7aef6fc9defb1d9a8b5615ba0cdff35b24ec85",
+        "git_blob_sha": "5d5e2f61176a90c8e938ca8da64ff22a5fb1a967"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/03A.jpg",
+        "bytes": 1252092,
+        "sha256": "3c45d764aa893d4d27189795851951c60982af8abe2143b5d5b7057e63ec5f5a",
+        "git_blob_sha": "63d265516b2a3369270d9fb015e0b92cda84338a"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/03B.jpg",
+        "bytes": 1008582,
+        "sha256": "70bc4e8859c06c1d76469557017aa42eacb62beb4a10b0fbef571774a2063d4d",
+        "git_blob_sha": "bca68d14277085fd4f321916e535c09a6ef3dbf1"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/03C.jpg",
+        "bytes": 989764,
+        "sha256": "a3f8dfd274563b1594690cded3e51be80e51c686759d83f9d4428d3847d7c87a",
+        "git_blob_sha": "e32f432d8c2c66e7b1478bcf0eb38f394aeff2fb"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/03D.jpg",
+        "bytes": 1004030,
+        "sha256": "a535a320981de72cb10a58e020e28f19e941f58b298cd6c1a64071352c800bb7",
+        "git_blob_sha": "313b821e0908abcd91bc3eeec0d770f2e5e357d0"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/04A.jpg",
+        "bytes": 920364,
+        "sha256": "228feb9dcf7f52f530de55b93f8558a5f6bc0bb2a98a0b79a458431b13b25b76",
+        "git_blob_sha": "5504d3aca0845686e6df2cea8cdbde6409cda2a2"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/04B.jpg",
+        "bytes": 1000226,
+        "sha256": "28c54b7fdd8070569e74aca2753bcb8a6b0b036ac123b8968e56e0d0127e17a9",
+        "git_blob_sha": "3f17d5448b339027ac71d34c0714102e0cad29ff"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/04C.jpg",
+        "bytes": 1031833,
+        "sha256": "a86429525ea17cababc8602c024739194bed6ab014605be93abd91e1c43da1be",
+        "git_blob_sha": "705d9f599c03ab86074b45d99506af397e6a0d68"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/04D.jpg",
+        "bytes": 771299,
+        "sha256": "b3b1670e997ae0d68cf8b22336c5ba5503bfd79148e295ec5def07bf6eedad10",
+        "git_blob_sha": "92bd702e367831fbd6f6d28a2ed19dedda6e64d4"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/05A.jpg",
+        "bytes": 1154143,
+        "sha256": "bbac8308e6950d6d9d8912109a3118b499f2fddf27a771d317b23cc002b57273",
+        "git_blob_sha": "cbfed6849e136c37e90b9bc701442c3f8f6c6c01"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/05B.jpg",
+        "bytes": 941823,
+        "sha256": "ee9bb8dded4697cabcb895b4bdb102a437816451a6cd18ab97d1d2dcdcb08e90",
+        "git_blob_sha": "1463e4b7e3acad03f162a017a2fd74cf36798423"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/05C.jpg",
+        "bytes": 1153268,
+        "sha256": "14464a63b1fd31cfa21cd7915768da87d971f0def2bac9c690a2ac364453a687",
+        "git_blob_sha": "93447ba59f309b1cdd4f2280fbeecc98b64401a9"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/05D.jpg",
+        "bytes": 1032504,
+        "sha256": "9ca44c83f17e346a65322844966e7e3b9a66e02246426a8911acc0d4ee2ca100",
+        "git_blob_sha": "a98249aec0eda185a5cd15684aeda177350ed835"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/06A.jpg",
+        "bytes": 1030587,
+        "sha256": "56dfb5b3f9b5de966847ae29ec6893a15a7894a9b5014a3425b370956aaa44b1",
+        "git_blob_sha": "9e8227db3d377a2003e3d13182250c0abb0f62f0"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/06B.jpg",
+        "bytes": 1032844,
+        "sha256": "f0336134ca8d18874ae1ac311ac72a905ceafc1889b93a19f2d3a8ec4f279354",
+        "git_blob_sha": "67d7e4177eae1c6c8d3ff5d85ac089378e36b192"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/06C.jpg",
+        "bytes": 877962,
+        "sha256": "8c9f0884767f376ddb28f906edfdd9924d976fd4e23525905a8a2bfe363d63fe",
+        "git_blob_sha": "be94e9223936afda7380d49b157d35dfc5088d64"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/06D.jpg",
+        "bytes": 935468,
+        "sha256": "7d4f3a1d66f6cd0ad3c9f48ce3bf236fdb661c113b0701cd337c5c92c272229f",
+        "git_blob_sha": "2c6d670467a8f4cde3a4bcbaebd90cb6f3392bdc"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/07A.jpg",
+        "bytes": 938081,
+        "sha256": "bf05dfe8db8dfa6f400c0a366b34941fa3bd523b23d0622115f88bb1eb4b1a73",
+        "git_blob_sha": "e2f45259201798ae1364c64fd908998ab084b97a"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/07B.jpg",
+        "bytes": 857447,
+        "sha256": "83d803e30417a29365941a5afe418caae069b47fea367206594d6c2188c29600",
+        "git_blob_sha": "13a781b3b15f43243be56226833f93686b3f43f7"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/07C.jpg",
+        "bytes": 987634,
+        "sha256": "9b857c794486ac2a0a823cc7d908384f1a9a32f6965df2ee91958eeaac878a60",
+        "git_blob_sha": "698b19a020e175c2c4de48ff565e3610899a9adb"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/08A.jpg",
+        "bytes": 1010508,
+        "sha256": "9fad034cec065da5f8c5cc33a7438f1b07f84d53b7574fbcd24f4161bb256ab2",
+        "git_blob_sha": "a1eaba09dfe83f9b90fb96ce41a77aa898611110"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/08B.jpg",
+        "bytes": 1002696,
+        "sha256": "8d27b7eca1b3f25fa11a1e6f397e94a7965733b5708748ff082bfc85a9f4e93e",
+        "git_blob_sha": "c9ac08ce46ecdd7aeba26f73d9bc7f2791a57582"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/08C.jpg",
+        "bytes": 825738,
+        "sha256": "20326a27f61339ba2bec6a007d121844288737eb99220dcbd4313ba8328a78e7",
+        "git_blob_sha": "451cf5d868a7c811e12270177aba930ede6e440c"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/08D.jpg",
+        "bytes": 928546,
+        "sha256": "4495ac02b42de795dfc2f0aeb1d95e969dc4da58aaeef997cd6a3ef32c4a0a7e",
+        "git_blob_sha": "73af4c4366eb50057e8a485aa992b357a080c66b"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/09A.jpg",
+        "bytes": 1081082,
+        "sha256": "4b730319cd9a3a7942dd6945d69cbc4d4346ce8b6f5344f963735abe97eb4dd5",
+        "git_blob_sha": "e8ec3b33be981a53c28ff1a7545aa87ade6c963e"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/09B.jpg",
+        "bytes": 1123285,
+        "sha256": "7df36ab427c1aeab8c92663ea50f3cda9abe468e0cef6c3ddb5d26e5e3cbd929",
+        "git_blob_sha": "4df219aebe8da61c05e66422e518b8843598a039"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/09C.jpg",
+        "bytes": 872586,
+        "sha256": "34d63db4d02e590b1cb1ebc29ff6a7554b1caca601a53ad2f6a6d6e84bcdfb6d",
+        "git_blob_sha": "8412dce43c0a2baeb1f39f03bba12043ba98f30a"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/09D.jpg",
+        "bytes": 794807,
+        "sha256": "7ddcef1dd87e94b5225d137b19a60286acf76f07055801779696f6e9cad1fbf6",
+        "git_blob_sha": "09f115c9aa4093e1db7abb23a56963cf9dee48f8"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/10A.jpg",
+        "bytes": 936567,
+        "sha256": "f8ba9a814a094eaac9c7311294d798fad846dd0d81aaa25c45a387a55ac39a17",
+        "git_blob_sha": "80ef0224e2dfb702688d4ba35ecee0a9cf6ceeeb"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/10B.jpg",
+        "bytes": 1212577,
+        "sha256": "6344b51b7549c1ef47aecbb984d3f626161ea26fe73de1763cc55ad2e9e61766",
+        "git_blob_sha": "5d7bf64e5b31c76c7d40fe73dd3082b5979386cd"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/10C.jpg",
+        "bytes": 872893,
+        "sha256": "e1a1119f379e16ea663bc575c9dd4fb5b050208de8110c42be02971aa3c8b017",
+        "git_blob_sha": "22dbaeab7a4fc544beb8163b5d718c4c450f2159"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/10D.jpg",
+        "bytes": 795231,
+        "sha256": "bee2ef34b781d2c9e39e2952fd772cbcea34a1e62eb7d96c2135b1b4a287a87a",
+        "git_blob_sha": "22678d60208054db56b5ac9b2587a573535a6b95"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/11A.jpg",
+        "bytes": 1044060,
+        "sha256": "bc86a6a9543abcbaccb392c92e2677e9251a198eca9b21142c69b7c83247e8d5",
+        "git_blob_sha": "b804f8fd60bfdb859b19c4baa595801e3746d6e9"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/11B.jpg",
+        "bytes": 1020587,
+        "sha256": "a8ff3744679578af0555b2cac5b189c052ebc917f370bf3402acd51b780aeaae",
+        "git_blob_sha": "f3ad63ee6cb4bbe23c5ccf89a1b9e4046b2d25a5"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/11C.jpg",
+        "bytes": 814431,
+        "sha256": "c5c4d65754674b2d5b8c1494b931ac148a9d37793a9a07f850e949d1c5271bfe",
+        "git_blob_sha": "014144d486380356677ea08525ad30b55a2e10cf"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/11D.jpg",
+        "bytes": 1007651,
+        "sha256": "b548dcfefd2cdd88ff38ead7b648f9558ce7d9b4e197572e65b2262ad3b7aceb",
+        "git_blob_sha": "fa93ecc6dfbe3f5d1ae17fea8d4eff220d957c9c"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/12A.jpg",
+        "bytes": 853222,
+        "sha256": "1d3dd47ae2bddfbab6f673f0180c2da9825f0945170a22dde89435c575dbf0f5",
+        "git_blob_sha": "68597b496e01db78404b57b436bf2213553eaf1e"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/12B.jpg",
+        "bytes": 932229,
+        "sha256": "ce676df8d0647a17d2cc53f41a43027b885d4e93e5641e96e8ab6a046b28f818",
+        "git_blob_sha": "bc788a76bb641deaeafe0927a7e7d669f0859563"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/12C.jpg",
+        "bytes": 1008409,
+        "sha256": "bc141ca98c193100ff5557adc358eeb2837f62cf8454af69939ccc8512a513fe",
+        "git_blob_sha": "68068499fcaaafcff26b6b169ffb63f0af0458af"
+      },
+      {
+        "path": "水浒传/修订/019-晁盖上梁山-v2/原画/12D.jpg",
+        "bytes": 1034271,
+        "sha256": "ab2d096d044142d38588661df5d671451cd67c8ff3862136789ca7d52814d2d0",
+        "git_blob_sha": "7a1767073db87bb5f101feed5efe1539d9d97f25"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/019-晁盖上梁山-v2/pages/01.jpg",
+        "bytes": 469756,
+        "sha256": "42c5519a6ce1034950cb2780ebb016e31f3557c8ca38c947241843e43d59c374",
+        "git_blob_sha": "532c6efa6e27b478b46aedfedef58af019e111a5"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/019-晁盖上梁山-v2/pages/02.jpg",
+        "bytes": 477878,
+        "sha256": "7406c4452b1943a98e88e748a6672947965e476be7c50c499bb57be4889d101c",
+        "git_blob_sha": "8690921c54f65f25a9ac48b280c60fc2e3cd3433"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/019-晁盖上梁山-v2/pages/03.jpg",
+        "bytes": 548704,
+        "sha256": "87cb1051e6a3a16dfc8fed68bd42fcd8e0addf0cea5e82a5b3e82d258b9b5156",
+        "git_blob_sha": "6cc41c173d7ffa7d164c19c96ce6cad914aa6910"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/019-晁盖上梁山-v2/pages/04.jpg",
+        "bytes": 460361,
+        "sha256": "229241896e418a94ea80f2372876b0ae01c3e05fe1faa1c04965276e691125e3",
+        "git_blob_sha": "fb0935c94e2eb9706c630fbb2a0156940a2e9904"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/019-晁盖上梁山-v2/pages/05.jpg",
+        "bytes": 540491,
+        "sha256": "f05df1f77241350b56cba78c1f9c17fbc09af81e99ebd77758e7035ae370ba12",
+        "git_blob_sha": "be308ea18c6d5be45330d9ab8861dfeeeab73fb2"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/019-晁盖上梁山-v2/pages/06.jpg",
+        "bytes": 489740,
+        "sha256": "c4a033437439fd6732368294ff718ae4104db1357c88208e1b83633807c37749",
+        "git_blob_sha": "8983ae4f550498bea57738c65e60edf62bcb3853"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/019-晁盖上梁山-v2/pages/07.jpg",
+        "bytes": 459317,
+        "sha256": "33d0765799b4181582de1ac280bb69eb110e35235d432c2041bc0169fdb3606a",
+        "git_blob_sha": "c13cce6ad10b56b166cbddfe87a202bf14c450e7"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/019-晁盖上梁山-v2/pages/08.jpg",
+        "bytes": 454343,
+        "sha256": "a2036d5042ac7eaeac2a05686a47e509e68c07869a0ba367903faf00d610b3a6",
+        "git_blob_sha": "681462c99a231bea36450d4c0f49bf18ba698147"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/019-晁盖上梁山-v2/pages/09.jpg",
+        "bytes": 471844,
+        "sha256": "80e63445653a2db81d351571beffcc446c1ef7cbfe7bc2a08af11b11a937e40d",
+        "git_blob_sha": "a98076bd3a241cbc8e91770f1ca031e39109c3fb"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/019-晁盖上梁山-v2/pages/10.jpg",
+        "bytes": 502644,
+        "sha256": "a4ac0097a981c3b911e9387dd0924a6d3a967ebc80f57e7249f5facb0eccff95",
+        "git_blob_sha": "bd9f00ca889eff70ad17a01ea834abf03a1b6a01"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/019-晁盖上梁山-v2/pages/11.jpg",
+        "bytes": 484081,
+        "sha256": "59d4b7306d89a149578cda0c2c9225d969864a9b8a06cd3b2e5bac66181dc021",
+        "git_blob_sha": "4559182e62b4611936ab1ef8ae4a5ee779a0f1b3"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/019-晁盖上梁山-v2/pages/12.jpg",
+        "bytes": 442469,
+        "sha256": "36391ddd3b0a04aa3ebc8caff7f2e01ea358a1594774af8a2a5bbb4fef7a0a67",
+        "git_blob_sha": "94d820e8cbce8dcf2ff2976b4234da1b98e24d77"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/pdf/019-晁盖上梁山-v2-a4-reading.pdf",
+        "bytes": 7876554,
+        "sha256": "e2568315f2d0f7fc6529258cb56de9efb16c97a43395f33ffb236c07760864e0",
+        "git_blob_sha": "c0fb8f5da1df31bfe665f7a43af3f84402e8966e"
+      }
+    ]
+  },
+  "reading_asset_name": "shuihu-v2-019-a4-reading.pdf",
+  "reading_file": {
+    "path": "水浒传/修订/output/02-智取生辰纲/pdf/019-晁盖上梁山-v2-a4-reading.pdf",
+    "bytes": 7876554,
+    "sha256": "e2568315f2d0f7fc6529258cb56de9efb16c97a43395f33ffb236c07760864e0",
+    "git_blob_sha": "c0fb8f5da1df31bfe665f7a43af3f84402e8966e"
+  }
+}

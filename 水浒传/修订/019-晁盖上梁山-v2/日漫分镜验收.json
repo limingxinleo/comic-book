@@ -1,0 +1,286 @@
+{
+  "schema_version": 2,
+  "episode": "019-晁盖上梁山-v2",
+  "approved_sample_commit": "a0884a96f133cc6a396589a05d8c874c5c7b4c88",
+  "storyboard_sha256": "ca21952cb30e94a29d8a69c25d5b72563e9aae57877f197327f1df7c6db8b220",
+  "independent_rebuild_matches": true,
+  "reviewer": "水浒制作逐页目视复核",
+  "pages": [
+    {
+      "page": 1,
+      "print_sha256": "38ba52ecaf0f535612711f82d61bf17edfa2f356a4dfb6065c2da4545e9f936f",
+      "panel_count": 1,
+      "layout": "封面单图",
+      "action_reaction": "封面晁盖、林冲36E、王伦原62成年同貌。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 2,
+      "print_sha256": "337e61d4957fc1aba4c76e76a4892d60ed3704bbfe2a2a568ecafc257f361cda",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "何涛与济州府尹官方议案与乡村反应。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 3,
+      "print_sha256": "c2fc5014e6bdc06d98ea5c7391b6707701e0813e1075065569309ffd59fa16b3",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "石碣村众人会合并得官府消息。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 4,
+      "print_sha256": "95fb1229f3fbc49b59824c961adbaf54bdd54018a59eb1f7bf7f9d701c5f88be",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "风雨水泊真实成年表情与冲突事后客观结果。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 5,
+      "print_sha256": "d3bc63c710b9576a6163b15839134189ef13fa7eac8513ff8302f4e77b363fa6",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段不等宽反应格",
+      "action_reaction": "晁吴刘会合，朱贵61B原脸接待。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 6,
+      "print_sha256": "501110eba7e8515b4325af8589347a13298491e945771c6edfa9e16d984273d3",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "梁山王伦、晁盖礼迎，既有林冲、朱贵等头领。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 7,
+      "print_sha256": "d474c517e8dc711b23091d845699d93df2405c1591477b7e7f802a1bfbcca4ef",
+      "panel_count": 3,
+      "layout": "三横格不等高",
+      "action_reaction": "宴中王伦犹疑，林冲不满，吴用提醒晁盖。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 8,
+      "print_sha256": "2821050cf10db0f7750b01e4f3f6564d337a3c890141deb079899570ef6da975",
+      "panel_count": 4,
+      "layout": "上不等宽双竖格＋下双宽格",
+      "action_reaction": "林冲亲访，回述柴进引荐并惜英雄。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 9,
+      "print_sha256": "10eab930a83aef7eeb5632404eaeda9c5b655fe7bf2ab1a62c158a5061568bea",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "宋万邀请，水亭宴王伦含糊，林冲不满。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 10,
+      "print_sha256": "7b123480c2b12cfc1d1b4c96cac5f8770b8b35e7d202c6e4ea8cfac71cc65fea",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部并列竖格",
+      "action_reaction": "王伦赠银辞客，晁盖拒银，林冲因相同推诿而怒。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 11,
+      "print_sha256": "f76eb3c867924be5e841f574939a3df98124509ef4a87a8418c65f5753256035",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "林冲怒起、宴席翻倒、王伦惊退及宾客反应，客观结果王伦身亡。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 12,
+      "print_sha256": "bac266f463a91e5d4a0064b8ff762b35235a70812d88eb776c2e414839abe61c",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "吴用请林冲为首，林冲拒绝，众人愿听其言，止于原章。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    }
+  ],
+  "mechanical": {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 61,
+    "narrations": 3,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 389,
+    "narration_chars": 27,
+    "page_breakdown": [
+      {
+        "type": "页",
+        "title": "济州再命",
+        "line": 2,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 34,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "石碣村再聚",
+        "line": 13,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 38,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "水泊风云",
+        "line": 24,
+        "dialogue": 4,
+        "narration": 2,
+        "dialogue_chars": 24,
+        "narration_chars": 16,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "朱贵酒店",
+        "line": 35,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 32,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "初登梁山",
+        "line": 46,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 33,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "宾主席间",
+        "line": 57,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 36,
+        "narration_chars": 0,
+        "art": 3
+      },
+      {
+        "type": "页",
+        "title": "林冲来访",
+        "line": 66,
+        "dialogue": 7,
+        "narration": 0,
+        "dialogue_chars": 45,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "水亭再宴",
+        "line": 78,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 35,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "有礼辞客",
+        "line": 88,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 47,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "寨主之变",
+        "line": 98,
+        "dialogue": 5,
+        "narration": 1,
+        "dialogue_chars": 26,
+        "narration_chars": 11,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "不愿为主",
+        "line": 109,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 39,
+        "narration_chars": 0,
+        "art": 4
+      }
+    ],
+    "failures": [],
+    "mechanical_pass": true,
+    "manual_visual_review_required": true
+  },
+  "reading_jpeg_sha256": {
+    "01.jpg": "42c5519a6ce1034950cb2780ebb016e31f3557c8ca38c947241843e43d59c374",
+    "02.jpg": "7406c4452b1943a98e88e748a6672947965e476be7c50c499bb57be4889d101c",
+    "03.jpg": "87cb1051e6a3a16dfc8fed68bd42fcd8e0addf0cea5e82a5b3e82d258b9b5156",
+    "04.jpg": "229241896e418a94ea80f2372876b0ae01c3e05fe1faa1c04965276e691125e3",
+    "05.jpg": "f05df1f77241350b56cba78c1f9c17fbc09af81e99ebd77758e7035ae370ba12",
+    "06.jpg": "c4a033437439fd6732368294ff718ae4104db1357c88208e1b83633807c37749",
+    "07.jpg": "33d0765799b4181582de1ac280bb69eb110e35235d432c2041bc0169fdb3606a",
+    "08.jpg": "a2036d5042ac7eaeac2a05686a47e509e68c07869a0ba367903faf00d610b3a6",
+    "09.jpg": "80e63445653a2db81d351571beffcc446c1ef7cbfe7bc2a08af11b11a937e40d",
+    "10.jpg": "a4ac0097a981c3b911e9387dd0924a6d3a967ebc80f57e7249f5facb0eccff95",
+    "11.jpg": "59d4b7306d89a149578cda0c2c9225d969864a9b8a06cd3b2e5bac66181dc021",
+    "12.jpg": "36391ddd3b0a04aa3ebc8caff7f2e01ea358a1594774af8a2a5bbb4fef7a0a67"
+  },
+  "master_sha256": "28494fbaed440c9dc573f9c6b92b43c83508032445975ef30215b7fd0604e3a1",
+  "reading_pdf_sha256": "e2568315f2d0f7fc6529258cb56de9efb16c97a43395f33ffb236c07760864e0",
+  "master_bytes": 48857814,
+  "reading_pdf_bytes": 7876554,
+  "root_reviewed": true,
+  "root_review_note": "主审逐页查看全部四组共12页实际印刷画面。何涛与官府议事、湖上风浪、朱贵接客、晁盖与王伦对答、林冲受辱反应、11页林冲起身斥责及翻倒桌案与王伦退避、12页辞首席均呈独立动作与反应画面；核对对白尾、人物固定造型、各页变化布局，关键冲突结果短旁白交代，接受。"
+}
