@@ -120,6 +120,11 @@ def run(series,volume,folder):
         if tag_sha(stage)==commit and fetch_release(stage) is None:leased_delete_tag(stage,commit)
         print("Verified same-name V2 replacement:",final["url"])
         return
+    # An immutable GitHub release tag cannot be recreated after deleting the release.
+    # Fail closed on an unknown flag before staging, and recheck just before deletion.
+    early=api(f"releases/{legacy['release_id']}",allow404=True)
+    if early is not None and early.get("immutable") is not False:
+        raise ValueError("Legacy release is immutable or immutability unknown; canonical tag cannot safely be reused")
     # Create a temporary exact commit tag and private draft; OLD release remains untouched.
     create_tag(stage,commit)
     new=fetch_release(stage)
@@ -142,6 +147,8 @@ def run(series,volume,folder):
     old=api(f"releases/{legacy['release_id']}",allow404=True)
     actual=api(f"releases/tags/{tag}",allow404=True)
     if old is not None:
+        if old.get("immutable") is not False or (actual is not None and actual.get("immutable") is not False):
+            raise ValueError("Legacy release is immutable or immutability unknown; refusing deletion")
         if old["id"]!=legacy["release_id"] or old["tag_name"]!=tag or old["draft"] or old_assets(old["assets"])!=snapshot:
             raise ValueError("Legacy release changed since snapshot. Refusing deletion.")
         if actual is None or actual["id"]!=old["id"] or tag_sha(tag) not in {legacy["tag_sha"],None}:
