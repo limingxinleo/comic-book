@@ -1,0 +1,371 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "sanguo-v2-032-art-and-reading.zip",
+  "pack_sha256": "3a6870be2c470fbdb4ab2a6a9122258abd5a96455726dc9e7d2216b11d4d8c98",
+  "pack_bytes": 64581197,
+  "manifest": {
+    "schema": 1,
+    "series": "sanguo",
+    "episode": "032-冀州易主-v2",
+    "volume": "04-卧龙出山",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/01.jpg",
+        "bytes": 1266342,
+        "sha256": "ab11fa392fd704e9274e1b77e7d7c3b005f7e84dfdbf66952aa10d7f00d7e0c3",
+        "git_blob_sha": "f9cf1ce7d74f136c94fb02f5586598a81e7b5e4e"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/02A.jpg",
+        "bytes": 1219347,
+        "sha256": "5f79687d21c4fdb48efdbe188bf9a642891267b14882036e76bc23cf42f57193",
+        "git_blob_sha": "457fc1339e55a7f76c97525eeacc6aabb01958f5"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/02B.jpg",
+        "bytes": 1116381,
+        "sha256": "2a8ebac98191596ad0d9ccf28fed19d9bd92cecd186bf8c116c01fa79fe45284",
+        "git_blob_sha": "7e9a6f4d3b2dbd265feed5eeadd53854779f99cd"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/02C.jpg",
+        "bytes": 1156477,
+        "sha256": "3dea6355426ae7250d0f9da39572ed47d0e0adfc5be4bdfaeb562ab8e89baeca",
+        "git_blob_sha": "cfab2f89267fa8986c67e805bf994f8d08ef3297"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/02D.jpg",
+        "bytes": 981283,
+        "sha256": "d5c16e26056343213f9eed0bacf132a88d1fe544dd4a4d89ad10a8ed3cbb292a",
+        "git_blob_sha": "641e4f51d86a7a510d68a624d31e1afd1eccb90f"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/03A.jpg",
+        "bytes": 1017349,
+        "sha256": "7493257e71442b85835437a4c80eeb331ace919eb85169d7c7cbb649713f65cf",
+        "git_blob_sha": "5110124f5a1e252cc96bcb996ddfeaa2f353a62c"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/03B.jpg",
+        "bytes": 1184085,
+        "sha256": "47a040d3814a2c116efbc6688a3961a0182aabc0e17b828ffcebb1ee10942c21",
+        "git_blob_sha": "76b1c624fd7723ec4709e7aabb79554684f33d4e"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/03C.jpg",
+        "bytes": 1084900,
+        "sha256": "dc0650491593d35fc88eb7702bcf73d0741f44928926c4642b146f47a7a85d33",
+        "git_blob_sha": "dce7f559a72b9d7676afadda25d827d343cde0ce"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/03D.jpg",
+        "bytes": 1001498,
+        "sha256": "4bc6db54882318034b49881278e1f0c576c4ff16e5ae4d25f2f3e88d2b065036",
+        "git_blob_sha": "a28033aebd75a4ac3e2b46140eaca9df8aeb1801"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/04A.jpg",
+        "bytes": 1086500,
+        "sha256": "916de527eee73e2f98a48a4dc823bbc827625c789b67ddae1f797f0a68478070",
+        "git_blob_sha": "619c7a142737bc6c955ef2645ede710908c0876c"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/04B.jpg",
+        "bytes": 1049911,
+        "sha256": "f4139f66acaea514ef361d12bb73f67a9c611c997d5a9c2335ec7883dc4f151e",
+        "git_blob_sha": "640b9985eb360ebb2c89b8e765d9b39bf5f28c91"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/04C.jpg",
+        "bytes": 1298116,
+        "sha256": "c047c635991c66f22d388fbbbb75e12093a3ae01cb5dc0e8027b8cb8d5fbdcbf",
+        "git_blob_sha": "f1abbd4928843235a3a728192540fb92facd92c4"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/04D.jpg",
+        "bytes": 1063115,
+        "sha256": "9fb1c52a6a42f1a73ea12133026359093355504a0a695c881217336f13833d69",
+        "git_blob_sha": "92e6d0610ad8e57ef7f1146573e26ad5c1122ce6"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/05A.jpg",
+        "bytes": 981390,
+        "sha256": "2f98ad5266039d6fbad10db431fd39f5886468ab07693af02a20908751e5d63a",
+        "git_blob_sha": "484aeaafd7bd39f231edf0563871bfb5f3590195"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/05B.jpg",
+        "bytes": 1187853,
+        "sha256": "7c9ae7eb0ebee22a21ead8ed3ebcc06b872363613ed9c640b7155b8a59b5ac60",
+        "git_blob_sha": "99f0698b0272b862e7c8c9c23153026efe5afb00"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/05C.jpg",
+        "bytes": 999528,
+        "sha256": "b1ade8e114ac370564dc3cbe702acb2e3b70f9726c94410522727d8b0d18b60f",
+        "git_blob_sha": "393c03ffb824511bc1f30b5f0bb788e3b4d139a8"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/05D.jpg",
+        "bytes": 999593,
+        "sha256": "69916062b6078cf5eadd98073c06a4d2070ae5d1282ba25445b3674b6104f70a",
+        "git_blob_sha": "935200ddb47a26edf223a7fb74cc67346278775c"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/06A.jpg",
+        "bytes": 972296,
+        "sha256": "8925149e96069cb7a1d43d6a99e85eca2f0397c9889a41e0f953500f442ad905",
+        "git_blob_sha": "398e18fd4aa1a47508cc614148fdc8035b238c60"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/06B.jpg",
+        "bytes": 994064,
+        "sha256": "6fb0b7f6b0da8dfadf6825f8f0fb07704a1e34d1a7c0161cf1f1a9bf3a8cec0c",
+        "git_blob_sha": "eb977a89265e56f9187a42c8f5f59a9320a1fcf8"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/06C.jpg",
+        "bytes": 919938,
+        "sha256": "3c164398e3200d0ca26dc0628ac5b867f5baadb268f1b3e13046649b305a8327",
+        "git_blob_sha": "feaae9ada4c46237bda83807283baca97e60fc8f"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/06D.jpg",
+        "bytes": 1000830,
+        "sha256": "154d0937b67fd5766f3da535b212e40ac600df04c432d1c7d5dcaf688ba518ed",
+        "git_blob_sha": "49ccc8ec0843fbdd3ccc3db005c756ba344f6c9c"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/07A.jpg",
+        "bytes": 1172797,
+        "sha256": "917f718309f436e7e1070400466986a4b87729f67d55fd1cd0b279d4fe9c916d",
+        "git_blob_sha": "1db8b0a5e030a3a0e1352abceb8e3643998baffc"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/07B.jpg",
+        "bytes": 1129995,
+        "sha256": "1a74423d16c2db2dd514bbde8bb263c8998a2b2de48b1fb33594b88b72e43df3",
+        "git_blob_sha": "84bf6e2390f6ae52642abf188df10205045db4f3"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/07C.jpg",
+        "bytes": 989967,
+        "sha256": "91ed2049fd295a3071ecc4e1f1c340c711941ac7ce001a9ecc909dcc086cb6df",
+        "git_blob_sha": "b8bd7acc748a7457821f850cf4127bf4dfdf6345"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/07D.jpg",
+        "bytes": 1161732,
+        "sha256": "013edc63895b878aae3850d9b0a012021249636c027d507b018009fa59064434",
+        "git_blob_sha": "edb1a81349677d45b89e0d1e34e1c1e188b3dccb"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/08A.jpg",
+        "bytes": 1119567,
+        "sha256": "d887fd31ebee7e0728dc81320733e3efe3a0d7eb17c2aca1b7794a027629b2f1",
+        "git_blob_sha": "d1ff75c530bd12d6e0cf83c01d23d4c232512eb8"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/08B.jpg",
+        "bytes": 1086942,
+        "sha256": "d9b256e9634e68d56aea3bb3829c68cefc1bd3d6e968143fc1e47c52a25d57f1",
+        "git_blob_sha": "2eae481bea1c6fe89d4f396974e3cf480705eec7"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/08C.jpg",
+        "bytes": 1211313,
+        "sha256": "10caff047e19508571e4823d8f8ba50b263dcb5eb2383f16398228b5c4da0957",
+        "git_blob_sha": "4ce2c3361e95a563cf62f14f913cb29958596e2f"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/08D.jpg",
+        "bytes": 1106649,
+        "sha256": "75d7c7919bd89db84c577baa2975a167116bf668f9da5d005fbd48cf9eadb150",
+        "git_blob_sha": "a1ed63bfd49ced229c8ec0fbd82aae4c99ce8917"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/09A.jpg",
+        "bytes": 963637,
+        "sha256": "2e6335c0a8c0a4b4537c6222d5f02e2297204ecd662c5968a10ed42114abb60d",
+        "git_blob_sha": "c3fc05506fb7f561cf9bd2d99e9fbb9911f38f6a"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/09B.jpg",
+        "bytes": 1229639,
+        "sha256": "7a6be09a5632c30daedc9a4caecf2ab1ebd5fa9473ece4ecbf7713f3d2752011",
+        "git_blob_sha": "e672d36747e1882612a7768d6580bde6e2583e01"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/09C.jpg",
+        "bytes": 1164967,
+        "sha256": "dff38b5e8b358dfa674ec3862ae810412e3db99f9d714ad000a76d2178e1c93e",
+        "git_blob_sha": "55bfe614ecc0b0f3107bca9f5c612a9b919b78e0"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/09D.jpg",
+        "bytes": 1144297,
+        "sha256": "c77109cbd870f445b5ede60ac2848d134c2cbd7d20a3144de9653192cb299b2a",
+        "git_blob_sha": "b93398bd89037bb261577e0d45f49f46bad6ee2d"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/10A.jpg",
+        "bytes": 920922,
+        "sha256": "1378d1b051f9ff47360bb6e80c152dcd82ad0dab78fa953a827c92e2e810b949",
+        "git_blob_sha": "aeba02b56edcdaf0db8b3d595ab6f4965feb2092"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/10B.jpg",
+        "bytes": 1055667,
+        "sha256": "853f18c0f98d637ed8e3dc78d3c144265f6d83d1c01e4ff73603fa4af78cf53e",
+        "git_blob_sha": "5465b43417fa09e86ea64fcad657b9f4a59c2cb2"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/10C.jpg",
+        "bytes": 1108075,
+        "sha256": "80f9701eb919fb59c10bef91bff309fac75cfefbbe7e377e94f5cdfa81392a63",
+        "git_blob_sha": "858859852c9474cb0255446c1719e88c8d6d76fd"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/10D.jpg",
+        "bytes": 1015742,
+        "sha256": "209c4ff32f73e94e4cd1ef14eac1eadc32e931ff30a6ef8f9d7430204f6bf5b6",
+        "git_blob_sha": "f12db3d32195ed4f51860a36c249a6c15004c2c1"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/11A.jpg",
+        "bytes": 1141046,
+        "sha256": "d77abf17c4eaefc21c5fe0827f72ce30e51dd89f232922b4086076dafc484ac2",
+        "git_blob_sha": "ac5f12fd297e63420bb4fa68f0f0f72f450be438"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/11B.jpg",
+        "bytes": 1146832,
+        "sha256": "8d7db8254e8751de07b58fc48dacc6911c53083866dcb05eab35af4a8cfbd923",
+        "git_blob_sha": "8f92dc0978fae729d60e4361e590229175bba099"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/11C.jpg",
+        "bytes": 1018565,
+        "sha256": "1490d138f57b65ba3e658ad0cbc78ec7256710e5b031469fdb966f5cc3b59f20",
+        "git_blob_sha": "8dc5fc4dd3b3acae2306de8e2d73a3c71576215e"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/11D.jpg",
+        "bytes": 1072216,
+        "sha256": "e85a55206b835816b2f85ef67bf6f35cf695bddfa2b3551f6778b47b59e2b418",
+        "git_blob_sha": "3aefa88d05fb17a70ce5294a19100d91f65d44ee"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/12A.jpg",
+        "bytes": 1015456,
+        "sha256": "e3a8b59d114f5faeb8a47f57ddd86cf971e321eff276eddd4e7ab1994d687be9",
+        "git_blob_sha": "c5082f6fe2cb74132952c12bfba2ccaf2e83d99d"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/12B.jpg",
+        "bytes": 978544,
+        "sha256": "3226509cf61e8c29d064bd40658dcf3eb4e96652122e7d775e061485fa2eeeb7",
+        "git_blob_sha": "b914da08a8f06849091bd0ac3439cd8c80ffcc4a"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/12C.jpg",
+        "bytes": 1098662,
+        "sha256": "35dd6560336c169f0f35e1c7a350c67bd81f0881a76363e49b0f9f9e60d94355",
+        "git_blob_sha": "3834f94c35489ad48714449003946555a8e8fe9c"
+      },
+      {
+        "path": "三国演义/修订/032-冀州易主-v2/原画/12D.jpg",
+        "bytes": 1027558,
+        "sha256": "0f1cf839640beb963be424178b0eaf7a8a6f7328e4eadfe719346170f158a1e6",
+        "git_blob_sha": "911634f489c92335415bd6ba2c507c74818a6de8"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/032-冀州易主-v2/pages/01.jpg",
+        "bytes": 545331,
+        "sha256": "2976a9641e66e45c485285e144331e2514ba750db38aeb39cd865fd8c423a3f8",
+        "git_blob_sha": "21db593aeed0d18518547e79a8e408ae2a8f9e2f"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/032-冀州易主-v2/pages/02.jpg",
+        "bytes": 584675,
+        "sha256": "383b68b3bb4e4e59901561bfb7b9c3a041205bf69826891d332f9c51f8e57fcc",
+        "git_blob_sha": "9aef51b00b13bb3305c860d0d9c82927bee3bb28"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/032-冀州易主-v2/pages/03.jpg",
+        "bytes": 587726,
+        "sha256": "7c897b202a168e31d648ac83b1bc9df654feee13f185fe922e471319fcc51dc4",
+        "git_blob_sha": "d955f2909c26ec378ac177727e1a35cd96d22079"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/032-冀州易主-v2/pages/04.jpg",
+        "bytes": 590298,
+        "sha256": "515571081cc6c6bb450a3c9446facda55dc915536d173b2125be2f0dce83e153",
+        "git_blob_sha": "cb9ce1edb48a2fa47222049a6dcc7a7bfa1dfa4c"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/032-冀州易主-v2/pages/05.jpg",
+        "bytes": 560542,
+        "sha256": "a34793a61d708334c363b3fc64db9704ebb7a7e32750ef3eb3f68a707e98e950",
+        "git_blob_sha": "5b13dd8e2ee072ff08005f18a4bb5de075694fd7"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/032-冀州易主-v2/pages/06.jpg",
+        "bytes": 550914,
+        "sha256": "391390ce39e028107c8b1898dbd8deda3b5f99063408fd52d87a8ceadaa0fca8",
+        "git_blob_sha": "8fe6dbeb5527f911cb5aa7048c07b18e2ca1c969"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/032-冀州易主-v2/pages/07.jpg",
+        "bytes": 625005,
+        "sha256": "e4bcd5179b6c7d82c4f1d6ab9b5056b11be0c163afa242380835e177f9715567",
+        "git_blob_sha": "feb48dcac81134b98af96a9bbfd801b44b750632"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/032-冀州易主-v2/pages/08.jpg",
+        "bytes": 596539,
+        "sha256": "49171db3221e086c260b9b874a38efd019d496ed59338a3479786ce721ceba94",
+        "git_blob_sha": "e52263fdf1902ec256d1fdaa86c7ab286a100df2"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/032-冀州易主-v2/pages/09.jpg",
+        "bytes": 594562,
+        "sha256": "58f1a5ffca035912492b5e3e3edb4403fe3eff11102b8b4e0db10934e9c77aa0",
+        "git_blob_sha": "f6c455bc1ba2525dc7048938bc6e4b349ebe3225"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/032-冀州易主-v2/pages/10.jpg",
+        "bytes": 561908,
+        "sha256": "d9e3e29aa5cb8d9f0e3fe65f3833f804be80fd319baf9c5f66afa3be08760ccc",
+        "git_blob_sha": "5b4767d1b26c12cacb19d549a9a8e8d264c4429f"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/032-冀州易主-v2/pages/11.jpg",
+        "bytes": 593179,
+        "sha256": "020d892d9fddf658d5ed591af2c7bbb3df5bc113dec3d07d8fb2cb3f85b9278b",
+        "git_blob_sha": "c0fd60bfddbb138da77d04acc40c546565ec5300"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/032-冀州易主-v2/pages/12.jpg",
+        "bytes": 571045,
+        "sha256": "e5ae238a1afa8df799aa7305effa35e1c3e94a3836a67dfe35743a03be8cc7ba",
+        "git_blob_sha": "1e1ff981bd34e30ef93019d0824a0407d2532f7b"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/pdf/032-冀州易主-v2-a4-reading.pdf",
+        "bytes": 8933607,
+        "sha256": "4b0878d8fad2e3e17b7da0768c5fef5112ad1946b858089e459aa1a82bf442d6",
+        "git_blob_sha": "ceeac11f0e6654413190e57a3bbb65999da99876"
+      }
+    ]
+  },
+  "reading_asset_name": "sanguo-v2-032-a4-reading.pdf",
+  "reading_file": {
+    "path": "三国演义/修订/output/04-卧龙出山/pdf/032-冀州易主-v2-a4-reading.pdf",
+    "bytes": 8933607,
+    "sha256": "4b0878d8fad2e3e17b7da0768c5fef5112ad1946b858089e459aa1a82bf442d6",
+    "git_blob_sha": "ceeac11f0e6654413190e57a3bbb65999da99876"
+  }
+}
