@@ -1,0 +1,286 @@
+{
+  "schema_version": 2,
+  "episode": "003-鲁提辖拳打镇关西-v2",
+  "approved_sample_commit": "a0884a96f133cc6a396589a05d8c874c5c7b4c88",
+  "storyboard_sha256": "214669445ccb9d1f8d757b31439bfabfac2efd06e8757e6a4da5cc534e6b90c8",
+  "independent_rebuild_matches": true,
+  "reviewer": "水浒制作逐页目视复核",
+  "pages": [
+    {
+      "page": 1,
+      "print_sha256": "78078cc84346b91a0519fdc7570bf633f9233b8e5b258bc8dfcd54f87a773a6d",
+      "panel_count": 1,
+      "layout": "封面单图",
+      "action_reaction": "成年鲁提辖完整头髮、原黑髯与绿袍，传统灰巾金环，古街封面。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 2,
+      "print_sha256": "aebcef43695568563c58225632685325b2630ea078409d21bb840ff560ae811a",
+      "panel_count": 4,
+      "layout": "上下双横格＋底部并列竖格",
+      "action_reaction": "中秋夜四人原脸相聚，朱武担忧、史进决意、王四承认回书遗失，庄院毁坏以无人空景交代。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 3,
+      "print_sha256": "c73a8b854215fd9fc5b166fabdfb0cf159be5904ca100b3325d008cfddd81e3a",
+      "panel_count": 4,
+      "layout": "上方宽主格＋中段并排反应格＋下方窄横格",
+      "action_reaction": "少华山原四人商谈、朱武与史进单独反应，史进转入白袍红带旅行造型，与三头领相别。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 4,
+      "print_sha256": "95547e4c1e458a665c2bdd50ba12258496d33c124c9f3474a5526ab733bdd733",
+      "panel_count": 3,
+      "layout": "上方不等宽双竖格＋下宽主格",
+      "action_reaction": "史进茶坊寻师、茶博士回应、鲁达露脸及茶桌相互介绍，白帽红缨和绿袍连续。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 5,
+      "print_sha256": "ce643e08f9cdca3b0fd2f356c7ec940c187be2a82e5e56dbfa367666088a5c30",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段不等宽双格",
+      "action_reaction": "鲁达指明王进所在、李忠摊位、史进重遇行礼，三人酒楼落座。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 6,
+      "print_sha256": "2102886033a8bd9f82433abc4a4cbb8dd9e7733088ae87b85f81d4d4d12cada8",
+      "panel_count": 3,
+      "layout": "三横格不等高",
+      "action_reaction": "三人在室内听闻哭声、鲁达问服务者，金氏成年父女有礼出现。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 7,
+      "print_sha256": "32ee30c148c02c747209615c669caa2186bb11e7455a0ed5c4938b919905262b",
+      "panel_count": 4,
+      "layout": "左长竖主格＋右侧双反应格＋下宽格",
+      "action_reaction": "十九岁成年翠莲端庄完全衣着陈述困境，金老及鲁达依次反应，三成人平静商议。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 8,
+      "print_sha256": "8b4da98ae5518589601e4ff0f442ea6a4faee65dfa382ec32975af5e71e06146",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段并排反应格",
+      "action_reaction": "父女经济困境与盘缠，史进白袍红带、李忠短须与褐衣分别照应，鲁达赠款、金氏父女拜谢。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 9,
+      "print_sha256": "223813f93f7454f62d61647a85fd160c7fc1c315412ec404020e454761ea0cea",
+      "panel_count": 4,
+      "layout": "上下双横格＋底部并列竖格",
+      "action_reaction": "晨光下三成人告别，金氏父女平安离开，郑屠/鲁达分别出现，询问事实。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 10,
+      "print_sha256": "cfd6c54fa4752da1f2080188dd966e406a382576211f6d6ea56d64a656e05144",
+      "panel_count": 4,
+      "layout": "上下双横格＋底部不等宽反应格",
+      "action_reaction": "鲁达郑屠两成年远距对谈、鲁达抬臂作愤怒动作与郑屠后退惊讶的非接触动作反应主格、无人街景简述死亡后果、鲁达反思。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 11,
+      "print_sha256": "ab5ff7a667cfb1e8e64dc377e0ede3750152e96e46f1e69a67ccc28e60ce452b",
+      "panel_count": 3,
+      "layout": "上宽主格＋下双竖格",
+      "action_reaction": "府尹及经略公堂对谈，未见鲁达的空屋，随后雁门街市。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 12,
+      "print_sha256": "234d4793c6160a4b3c495bca2f8c16426960652f9ee385b46b56964a6288320d",
+      "panel_count": 3,
+      "layout": "上宽主格＋下双竖格",
+      "action_reaction": "成年街坊在榜前读出官府追问，鲁达惊讶回首，陌生成年背面且不提前揭晓身份。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    }
+  ],
+  "mechanical": {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 47,
+    "narrations": 6,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 435,
+    "narration_chars": 76,
+    "page_breakdown": [
+      {
+        "type": "页",
+        "title": "中秋之变",
+        "line": 2,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 39,
+        "narration_chars": 19,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "辞别少华山",
+        "line": 12,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 37,
+        "narration_chars": 12,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "渭州遇鲁达",
+        "line": 22,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 43,
+        "narration_chars": 0,
+        "art": 3
+      },
+      {
+        "type": "页",
+        "title": "两位旧识",
+        "line": 31,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 44,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "酒楼闻哭声",
+        "line": 41,
+        "dialogue": 4,
+        "narration": 0,
+        "dialogue_chars": 34,
+        "narration_chars": 0,
+        "art": 3
+      },
+      {
+        "type": "页",
+        "title": "翠莲诉苦",
+        "line": 49,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 68,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "十五两盘缠",
+        "line": 60,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 56,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "父女归乡",
+        "line": 71,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 36,
+        "narration_chars": 11,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "镇关西风波",
+        "line": 81,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 37,
+        "narration_chars": 11,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "依法追问",
+        "line": 91,
+        "dialogue": 2,
+        "narration": 2,
+        "dialogue_chars": 18,
+        "narration_chars": 23,
+        "art": 3
+      },
+      {
+        "type": "页",
+        "title": "雁门陌生人",
+        "line": 99,
+        "dialogue": 3,
+        "narration": 0,
+        "dialogue_chars": 23,
+        "narration_chars": 0,
+        "art": 3
+      }
+    ],
+    "failures": [],
+    "mechanical_pass": true,
+    "manual_visual_review_required": true
+  },
+  "reading_jpeg_sha256": {
+    "01.jpg": "6d5b79a82596983268a23b62e1856d0726f8f9899f70a59042d0b2740842c6c1",
+    "02.jpg": "e77e89dcbf3df8b5c5cc918756fabeb0a3423a97b75ee8c53c3b9a490c04b2e0",
+    "03.jpg": "8ff70839510da6f9582650b3e576a4e7c8ffcb53d9f60b848122a006aacd73ae",
+    "04.jpg": "c165a56dbcae484c08b74b1b97c80fddbfd81edaec1f32ae927cded55a7fafa9",
+    "05.jpg": "e2b7937864e9e290ab975a71e741540bb396410f68b5ed2ebd84a03733bff94f",
+    "06.jpg": "0d7f7ca377cf1c50038c1bcaf174ad282edbaf0aa4ebcc4225ef1fb93df73db3",
+    "07.jpg": "d704a5b261ab033370fcd85cd5c28c1fb09e9fff64672c20d3c67b022f215d6f",
+    "08.jpg": "dd11874a1ccd1ff47f3bf0dccdce69ab14f3fe817f39525b8b818fa12ca13c85",
+    "09.jpg": "fd805d1bc2e578c50f7a794d20edb5e4c961ce42e0e539ccddf0cf3102b570eb",
+    "10.jpg": "44a6f594f577d40a8971acc5a3bec08a075dc92eae31c5157053f1bb1727ffec",
+    "11.jpg": "77c9263ee63dafd4438adbee4808b9cd7783ceab1b1a672d18a21ba03f5e0222",
+    "12.jpg": "2c662e8202e33821a2048ef8b85d524a8ecf891823adef782e75e9704e7199be"
+  },
+  "master_sha256": "ab2feabd38dd4b42645e3487960071410e6da1f7407d28a013f1f4651ac7102c",
+  "reading_pdf_sha256": "1b1a38982bdb4991c74fff0f064d8bb026ba194229d4dc446c315fee71570120",
+  "master_bytes": 43693304,
+  "reading_pdf_bytes": 7226706,
+  "root_reviewed": true,
+  "root_review_note": "全12页实际300DPI根目视复核；p10名场面从纯空景结果修成鲁达动作与郑屠反应独立主格，非血腥。最终双独立构建嵌图及阅读JPEG逐页精确相同。"
+}
