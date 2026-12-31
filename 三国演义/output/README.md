@@ -1,24 +1,24 @@
 # 三国演义 · 全集阅读目录
 
-> **旧版 V1（分镜与对白待重制），暂不建议打印。** 用户已确认V2日漫样板，正按新验收标准返工。现有下载链接保留作历史追溯，不覆盖旧文件。[质量复查报告](../../质量审查/2026-12-31/README.md)。
+> **第一卷已升级为V2，可直接打印。** 其他尚未完成重制的旧卷不建议打印；[质量复查报告](../../质量审查/2026-12-31/README.md)。
 
 [全集规划](../全集目录.md)
 
 
-## 第01卷 乱世初起
+## 第01卷 乱世初起（V2已发布）
 
 [高清打印（300 DPI）：合订本及十个分集](../第一卷打印下载.md)
 
-- [001 桃园结义](01-乱世初起/001-桃园结义.md) · [阅读版 PDF（180 DPI）](01-乱世初起/pdf/001-桃园结义.pdf)
-- [002 鞭督邮与宫廷之争](01-乱世初起/002-鞭督邮与宫廷之争.md) · [阅读版 PDF（180 DPI）](01-乱世初起/pdf/002-鞭督邮与宫廷之争.pdf)
-- [003 董卓入京](01-乱世初起/003-董卓入京.md) · [阅读版 PDF（180 DPI）](01-乱世初起/pdf/003-董卓入京.pdf)
-- [004 孟德献刀](01-乱世初起/004-孟德献刀.md) · [阅读版 PDF（180 DPI）](01-乱世初起/pdf/004-孟德献刀.pdf)
-- [005 三英战吕布](01-乱世初起/005-三英战吕布.md) · [阅读版 PDF（180 DPI）](01-乱世初起/pdf/005-三英战吕布.pdf)
-- [006 洛阳烽火](01-乱世初起/006-洛阳烽火.md) · [阅读版 PDF（180 DPI）](01-乱世初起/pdf/006-洛阳烽火.pdf)
-- [007 孙坚征荆州](01-乱世初起/007-孙坚征荆州.md) · [阅读版 PDF（180 DPI）](01-乱世初起/pdf/007-孙坚征荆州.pdf)
-- [008 连环计](01-乱世初起/008-连环计.md) · [阅读版 PDF（180 DPI）](01-乱世初起/pdf/008-连环计.pdf)
-- [009 长安之变](01-乱世初起/009-长安之变.md) · [阅读版 PDF（180 DPI）](01-乱世初起/pdf/009-长安之变.pdf)
-- [010 曹操兴兵](01-乱世初起/010-曹操兴兵.md) · [阅读版 PDF（180 DPI）](01-乱世初起/pdf/010-曹操兴兵.pdf)
+- [001 桃园结义 · V2](../修订/output/01-乱世初起/001-桃园结义-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/01-乱世初起/pdf/001-桃园结义-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-01/sanguo-001-taoyuan-jieyi-a4-300dpi.pdf)
+- [002 鞭督邮与宫廷之争 · V2](../修订/output/01-乱世初起/002-鞭督邮与宫廷之争-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/01-乱世初起/pdf/002-鞭督邮与宫廷之争-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-01/sanguo-002-bian-duyou-yu-gongting-a4-300dpi.pdf)
+- [003 董卓入京 · V2](../修订/output/01-乱世初起/003-董卓入京-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/01-乱世初起/pdf/003-董卓入京-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-01/sanguo-003-dongzhuo-rujing-a4-300dpi.pdf)
+- [004 孟德献刀 · V2](../修订/output/01-乱世初起/004-孟德献刀-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/01-乱世初起/pdf/004-孟德献刀-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-01/sanguo-004-mengde-xiandao-a4-300dpi.pdf)
+- [005 三英战吕布 · V2](../修订/output/01-乱世初起/005-三英战吕布-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/01-乱世初起/pdf/005-三英战吕布-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-01/sanguo-005-sanying-zhan-lvbu-a4-300dpi.pdf)
+- [006 洛阳烽火 · V2](../修订/output/01-乱世初起/006-洛阳烽火-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/01-乱世初起/pdf/006-洛阳烽火-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-01/sanguo-006-luoyang-fenghuo-a4-300dpi.pdf)
+- [007 孙坚征荆州 · V2](../修订/output/01-乱世初起/007-孙坚征荆州-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/01-乱世初起/pdf/007-孙坚征荆州-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-01/sanguo-007-sunjian-zheng-jingzhou-a4-300dpi.pdf)
+- [008 连环计 · V2](../修订/output/01-乱世初起/008-连环计-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/01-乱世初起/pdf/008-连环计-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-01/sanguo-008-lianhuan-ji-a4-300dpi.pdf)
+- [009 长安之变 · V2](../修订/output/01-乱世初起/009-长安之变-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/01-乱世初起/pdf/009-长安之变-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-01/sanguo-009-changan-zhi-bian-a4-300dpi.pdf)
+- [010 曹操兴兵 · V2](../修订/output/01-乱世初起/010-曹操兴兵-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/01-乱世初起/pdf/010-曹操兴兵-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-01/sanguo-010-caocao-xingbing-a4-300dpi.pdf)
 
 ## 第02卷 群雄逐鹿
 
