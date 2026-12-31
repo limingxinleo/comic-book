@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """Build a verified 10-episode 300 DPI volume and 11 release PDFs.
 
-No network calls or release operations. Run only on an accepted volume source
-commit; the checksums are recorded at each episode's independent print QA.
+No release mutations. Pinned source archives are restored when required. Run only on an accepted volume source commit; the checksums are recorded at each episode's independent print QA.
 """
 import argparse
 import hashlib

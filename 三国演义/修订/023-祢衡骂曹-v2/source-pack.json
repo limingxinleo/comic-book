@@ -1,0 +1,371 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "sanguo-v2-023-art-and-reading.zip",
+  "pack_sha256": "9e907a094aee6e8561e9b1462e62ffcbe1f507d2cf8bf4b2b40a0abdd28c993e",
+  "pack_bytes": 65143389,
+  "manifest": {
+    "schema": 1,
+    "series": "sanguo",
+    "episode": "023-祢衡骂曹-v2",
+    "volume": "03-官渡风云",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/01.jpg",
+        "bytes": 1148939,
+        "sha256": "6cd32f7a7e6d18d7ff55f7b55ea737358d04556dddd03676eefec1999fbec8a6",
+        "git_blob_sha": "10d00804e322bd25cd1720091b55c9d40b514aba"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/02A.jpg",
+        "bytes": 1219709,
+        "sha256": "4d5cb50281603808985696cb2a45e3d08f37b0f86abf8510f2cc9384b312e748",
+        "git_blob_sha": "41b336c34683a7b03017ad11878471d43058ff92"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/02B.jpg",
+        "bytes": 1190840,
+        "sha256": "56fc18389028d31955c4dbeca3c5efb00b26cc74a27ade36782b5a365dfaded7",
+        "git_blob_sha": "7316c334f4dbb25a5e7664a47ad7b6c391c1a23c"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/02C.jpg",
+        "bytes": 1098217,
+        "sha256": "8d255251445b5b703abc235c6c64b0dd6ddc4b6996a8abb24a393d522f601f1f",
+        "git_blob_sha": "3e1316c8646db79e9b74a72be40cdc091e9b65a0"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/02D.jpg",
+        "bytes": 1177594,
+        "sha256": "403285d94c88900cf9acc4b4a079e9fc9f56d3e261dba24e6e62e07c30e00053",
+        "git_blob_sha": "61151902ca10c0991558682c01c23acfeac08690"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/03A.jpg",
+        "bytes": 1033013,
+        "sha256": "9b341eca05c2658f6e1f3afaff6c94c2b73c8294221397281dcfa6a61b129e13",
+        "git_blob_sha": "a9593ca13145c1be5077d5bf60fb8d09f2539c10"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/03B.jpg",
+        "bytes": 1168180,
+        "sha256": "406dda3b76fed560d801f531210c8e84fa9bbea85521652b6926064dd469eea9",
+        "git_blob_sha": "cfbc4e4a9c71f37f3c5603cd90e0c2f7f37dd7d2"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/03C.jpg",
+        "bytes": 916633,
+        "sha256": "ba194adbd8111de08d5d6475bb6200bf7fd581a945c7d4d8f6c4c0209ba1e13f",
+        "git_blob_sha": "8a9895fe1665696fecc3b778d56f9715f3403d73"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/03D.jpg",
+        "bytes": 1141474,
+        "sha256": "c1f148ae9691a8ba6dc21af9a3cb6867d0c7e08b14140ca3f5a4d97a90360f3e",
+        "git_blob_sha": "4db36005785a5ee306e901444b1a049982f70ba8"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/04A.jpg",
+        "bytes": 1077279,
+        "sha256": "1e83d7f123ba2ceeae44af7268e47daee046e09e15d1e10629e530392a1fcf31",
+        "git_blob_sha": "c0d06fbc948614db31393ce5e52308d3583b77eb"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/04B.jpg",
+        "bytes": 1054027,
+        "sha256": "c479a276c013c0a729e2b22471ceb69fa1ebf682a424bb3169f70c9a926b24b8",
+        "git_blob_sha": "632cab8e3ed4de9cda0e9bc761be40e66d6f31a1"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/04C.jpg",
+        "bytes": 1208784,
+        "sha256": "7ea26a68e3651f694e6936d2097b94c2f1c777655fdd16b106a723bb4791b600",
+        "git_blob_sha": "3978311b050115086705f3979f2696dd659fdbec"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/04D.jpg",
+        "bytes": 1164999,
+        "sha256": "da24465b9e3868d086105d8e4be5e8925250e84ec726db878d5438d07ea7541b",
+        "git_blob_sha": "45ca6c9a2a284a500513d08ce9c2a5a0a74db048"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/05A.jpg",
+        "bytes": 832257,
+        "sha256": "6e204a30932bef180aa8f568ba694594a3d8d3d458b3d234ef00c28ba5f93657",
+        "git_blob_sha": "260b7e7252992395656d175e3fea478faa4a1c17"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/05B.jpg",
+        "bytes": 1078478,
+        "sha256": "789b97850d8eced2d772af2e83eca1ad19eac6c1956f5026eef7a066fa990e99",
+        "git_blob_sha": "bd7f31f3a36f793801e295806552600c6c96ff26"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/05C.jpg",
+        "bytes": 1159784,
+        "sha256": "c1b77df694d72757b61280bb99c46b7e8e979c0110e5ef02be3a2e6bb95c1f83",
+        "git_blob_sha": "7eb303e2115a47cae585d5f30a6c568ff7911ad2"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/05D.jpg",
+        "bytes": 1323830,
+        "sha256": "8858fb697e725a3dccb7fde0cf67fb437e0fae05ce7cea08f634ddfbd91c9cbb",
+        "git_blob_sha": "6a107393d1eedd07df0749ff8011ad2fd4f444a9"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/06A.jpg",
+        "bytes": 1126018,
+        "sha256": "f9883152bbb3cb0f5b26c6bac2619ea7a4082bc72398ea5e46eeb0dcadd078c1",
+        "git_blob_sha": "557a9b3a905b7bad9a9d2abb9bc786bd5a73e1bd"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/06B.jpg",
+        "bytes": 1134194,
+        "sha256": "aeab78320621919c62bf0c177ab6195aea80dcdc3368ec98efb86e796b676460",
+        "git_blob_sha": "a05e300baee45f95ec7afa81ae5ba6db70c2e506"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/06C.jpg",
+        "bytes": 1204186,
+        "sha256": "6fba78c1c4166e03ffb40daf30766b9ba7e63e0cf51bd3ee0d381e2b9bda3fe6",
+        "git_blob_sha": "4b825371137cea59fe920f91e02fb747e2907354"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/06D.jpg",
+        "bytes": 1192802,
+        "sha256": "b4bcb2d156deef57f3e2496af39505067e4037554313483e06499a4e71def566",
+        "git_blob_sha": "a7feb258aa5e6e98bed7b903b340b1a745bfa214"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/07A.jpg",
+        "bytes": 1210431,
+        "sha256": "aba786ee03c7b1b2b7a0d7def06e88bf6a44c7eaeb6616576d598f0d0c19add6",
+        "git_blob_sha": "3da29bc1c9357914e3794f1f97f2b721a7bd16e3"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/07B.jpg",
+        "bytes": 1068747,
+        "sha256": "bcee74169f75fc79677f7d4e4f84ee42dc11f9dfb62c1d8daac2fdce84e7412e",
+        "git_blob_sha": "99b25f41ed4de721c9f9769ff1cdeb33e7bb6454"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/07C.jpg",
+        "bytes": 1013271,
+        "sha256": "8023e0224a1e13f77e63e7a1b2c8576cbe96ac07f95f3828db4b18298432ded4",
+        "git_blob_sha": "078a696db8a7c235a2b9fe39a403b9c4ed48f441"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/07D.jpg",
+        "bytes": 1044925,
+        "sha256": "3b3265bc509b2109ad297f83c84dd8a533d5e13682bf99733926815c6fb9d754",
+        "git_blob_sha": "75636c58314818351ca1aa2281b0b1bdce75721b"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/08A.jpg",
+        "bytes": 1099933,
+        "sha256": "4f5c9d9245be0f46be897cbd2299da7f4a744bdba1ae8c505bc52a2e85d81196",
+        "git_blob_sha": "a4219be410d4bae6c868ba22e4750294130f35a9"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/08B.jpg",
+        "bytes": 997411,
+        "sha256": "3f3034ddcaef3bdfcaa3149e81f67755004bfa0cb4ecfc6df3c2298c074b84cd",
+        "git_blob_sha": "10a34484f394cc3825bf67db0d6e1c730bacbed9"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/08C.jpg",
+        "bytes": 1216465,
+        "sha256": "b44344cce36570f90165b38aa422b2908df79402f50e28d97745b6f5f1027d8e",
+        "git_blob_sha": "4d48dd3aa3536405aa6ee398dd34542ec35c3d25"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/08D.jpg",
+        "bytes": 1166518,
+        "sha256": "24c8f01838f7680edd0cda22e3f23bc98c1a512a2b9f7194bd98863106024133",
+        "git_blob_sha": "d6516acd5ec1e5fc05533451742296cdd37cca9a"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/09A.jpg",
+        "bytes": 1148015,
+        "sha256": "e43b94a2e0519613232dfa5104f78956a7f983d10f7e5de033874d1fb52fb50c",
+        "git_blob_sha": "7bd322842b6f78e31b5a80561cd75954fe4f6a97"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/09B.jpg",
+        "bytes": 1019432,
+        "sha256": "a3af9ea947b4e9713362bf6a0698f69e4d127572dd0349ca8333e16ceb291d80",
+        "git_blob_sha": "bd967bd47cf471393fb0bdc01c50a9f8203cef8b"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/09C.jpg",
+        "bytes": 1112725,
+        "sha256": "c2c31b41690308916e2b9ef53ed1964dd66e1caf53077a01933185fc39d2a875",
+        "git_blob_sha": "91b993ebcdee3c7ab3750430109cbccbb3d755df"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/09D.jpg",
+        "bytes": 1162753,
+        "sha256": "f341289cd19c46d467318c55d4d5a5af01e675b0927c0511ba92c665f9770a01",
+        "git_blob_sha": "9eae15581bb884a5b15cf1a156cd183f964fd9b6"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/10A.jpg",
+        "bytes": 988753,
+        "sha256": "5dd8294819551eaaa3e8ec9ded6f4d495caf5fc81a30b99c26b95e39f622a478",
+        "git_blob_sha": "1dbea3508137d236f295005926c91bfed81dd994"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/10B.jpg",
+        "bytes": 1100123,
+        "sha256": "d4d8286838912e0282f507d3ef678283c3fc1141689aada7d69c63c1b80f3f16",
+        "git_blob_sha": "7f9ad2161b1cb49d349dfbf04a8c0f5c50615ba6"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/10C.jpg",
+        "bytes": 1139163,
+        "sha256": "a044d9459cb69990a12e0ee7fd7f371365418749479a4c6e1a3a5c6a842911e1",
+        "git_blob_sha": "b9a36c3dc73737a03f8a68a0fe7fd5e51204a9ff"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/10D.jpg",
+        "bytes": 1152957,
+        "sha256": "e126af073085d29349aeebb91445d52dfdce6fb17349724355607e1a8e8cd95d",
+        "git_blob_sha": "8132f4e48380e795bed142ff5d660a636d67e80e"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/11A.jpg",
+        "bytes": 1110450,
+        "sha256": "a5fcb17623d52453fb25d14c7eb7fdb723eb353f9c2f0e71fc68fd48943283cf",
+        "git_blob_sha": "5f9119a52b09f7945ed4a1738bfc5ead3c3e2754"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/11B.jpg",
+        "bytes": 1151568,
+        "sha256": "92d13047238e28f58330e9d08dd3ba218360319fccfbfa884d05761163fa0cd1",
+        "git_blob_sha": "0192525a7455747c9e69057874bcd1b1f587c41f"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/11C.jpg",
+        "bytes": 954519,
+        "sha256": "e064b31b7aa27079ae01c232e6ade0209b4b806ec9a507c57907e66442a9f6c8",
+        "git_blob_sha": "7e40e7a9b8ed9c6bdabec060a7beed45d5b4faca"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/11D.jpg",
+        "bytes": 1109452,
+        "sha256": "1d46142cc46829d3d9310c52ac037df979ab21f454af636580f3f87731fa233d",
+        "git_blob_sha": "bdce88b15268e4b51a367c45be0c02333da36d2e"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/12A.jpg",
+        "bytes": 1077719,
+        "sha256": "a446c01916a1579a6c67cebd708a2c48bdf917ed04c242d30774bfc2bcd33ea4",
+        "git_blob_sha": "325c36531e480da9d94978046cb7dadba22f3cc6"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/12B.jpg",
+        "bytes": 1161388,
+        "sha256": "32fa42c89a77861161978d7c13b060d650c32fa6e5027cf5f52c3ea80492dcd7",
+        "git_blob_sha": "3ff823f084a1b1845791e021966ad5eb6f03c06e"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/12C.jpg",
+        "bytes": 1248204,
+        "sha256": "688dff9bc17a5f073926ce63563be036f3a99eed5a03193579a8eb248e801aed",
+        "git_blob_sha": "7f8b114ce8a332cabf98608ed8e52800de58a36a"
+      },
+      {
+        "path": "三国演义/修订/023-祢衡骂曹-v2/原画/12D.jpg",
+        "bytes": 1175268,
+        "sha256": "2cb37face580158da2c0cae48b8ca938a796a975fbc14992846366786c8c89cd",
+        "git_blob_sha": "152366ae3f80a5383e3bfdcc1fec7ea452251b97"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/023-祢衡骂曹-v2/pages/01.jpg",
+        "bytes": 458416,
+        "sha256": "e39becdf308af7e57ff44a9f09fa8b586b884fd7b9c751ce8e1e621f753e2269",
+        "git_blob_sha": "ced6b309021fa63255aa3112da5f7c95f8c4e1a2"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/023-祢衡骂曹-v2/pages/02.jpg",
+        "bytes": 553128,
+        "sha256": "042d8df9b35d5c4bddbefd811b205d9f488a47cfdb4c1fbd9cebb1fffb1b1b72",
+        "git_blob_sha": "a7cb0efe4f85fde318f006930d0bc603a974f174"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/023-祢衡骂曹-v2/pages/03.jpg",
+        "bytes": 533798,
+        "sha256": "b700372d095768315d54d70241e7677754ec2615640c1c60ae21aa80b8e3e1d0",
+        "git_blob_sha": "f0cfc2ba7ff915c8876d744744003ba273d536d2"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/023-祢衡骂曹-v2/pages/04.jpg",
+        "bytes": 544836,
+        "sha256": "c29b5f8e9084fa02314545ace5009a630d58dc4a64f68e62d15f6acb001d10f4",
+        "git_blob_sha": "e5db4d1cca2f05da4582168a2530aad37f2b78b3"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/023-祢衡骂曹-v2/pages/05.jpg",
+        "bytes": 521982,
+        "sha256": "15df0421423bb96d71571cb1a96493af611a4decf16f61e5fa7ddf8c8f5c455b",
+        "git_blob_sha": "9481244aff35e7a39e10e4898124cb079f7e8751"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/023-祢衡骂曹-v2/pages/06.jpg",
+        "bytes": 557742,
+        "sha256": "8ade294cf45438471add4f0a7d0e411cb2884e8bcecfcc62aa4fd4ede071e272",
+        "git_blob_sha": "198cbaba3844651142acbfb3828893748c5ec9d6"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/023-祢衡骂曹-v2/pages/07.jpg",
+        "bytes": 541306,
+        "sha256": "e204a91bfe860a4bd9f9c4d9445462c36238cbda97274b6d2a857dac993a555e",
+        "git_blob_sha": "c22316cd6a3a856a926815ff89fb2f4b984287d5"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/023-祢衡骂曹-v2/pages/08.jpg",
+        "bytes": 554244,
+        "sha256": "296cc3b01d573ac6edd050846be970ccebfdafe1c2e77b0ab308fc05ad00a824",
+        "git_blob_sha": "4f8ff36016ff326cab9a1586623d1e4bd884bb3d"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/023-祢衡骂曹-v2/pages/09.jpg",
+        "bytes": 555895,
+        "sha256": "f420989615f2b226418601032636c62691791c4dbfa88b2b5533656c346465a0",
+        "git_blob_sha": "4fc71255dbb1487cfb7933948b7740292cfc675e"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/023-祢衡骂曹-v2/pages/10.jpg",
+        "bytes": 526761,
+        "sha256": "0f9ab6f4315aefd8dcd8c83c091656e761aed2fd27372da84ccad721cedfd547",
+        "git_blob_sha": "08e3fad37e75b87b79a4e16e7740e7de03ac2649"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/023-祢衡骂曹-v2/pages/11.jpg",
+        "bytes": 535831,
+        "sha256": "eb0bf1927e75d82918649e22118affcfb53ec25d937d3a8ad6432320575478fa",
+        "git_blob_sha": "710a58b4ffb1cf14bed31705ce890940c912bda5"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/023-祢衡骂曹-v2/pages/12.jpg",
+        "bytes": 541025,
+        "sha256": "ec41bb9606556c4b0f7693ee76f71a5e136f8342698586aaa7eb824d1963a722",
+        "git_blob_sha": "eb692520c6bc8f38391807dda9f216220a22e464"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/pdf/023-祢衡骂曹-v2-a4-reading.pdf",
+        "bytes": 8412709,
+        "sha256": "8141b8d9ab83b940e1a63469b4ae2b1cd7045884c57b3019c2bb753c4b2450f1",
+        "git_blob_sha": "ae1e6138b87d155982559ba2d37f09edf27a3ff2"
+      }
+    ]
+  },
+  "reading_asset_name": "sanguo-v2-023-a4-reading.pdf",
+  "reading_file": {
+    "path": "三国演义/修订/output/03-官渡风云/pdf/023-祢衡骂曹-v2-a4-reading.pdf",
+    "bytes": 8412709,
+    "sha256": "8141b8d9ab83b940e1a63469b4ae2b1cd7045884c57b3019c2bb753c4b2450f1",
+    "git_blob_sha": "ae1e6138b87d155982559ba2d37f09edf27a3ff2"
+  }
+}

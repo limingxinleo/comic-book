@@ -8,6 +8,7 @@
 
 - [三国演义 V2 重制](三国演义/修订/README.md)
 - [水浒传 V2 重制](水浒传/修订/README.md)
+- [V2无损原画与阅读归档（非打印）](https://github.com/limingxinleo/comic-book/releases/tag/comic-source-v2) · [归档规则](漫画资源归档规范.md)
 
 ## 分卷打印下载（V2已发布卷与未修订旧卷）
 
