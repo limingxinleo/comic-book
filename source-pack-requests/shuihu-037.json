@@ -1,0 +1,365 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "shuihu-v2-037-art-and-reading.zip",
+  "pack_sha256": "a829e8cd507413372b9c21e53f4befcfba920e20cec3e90e6498c7c9ca2d5a22",
+  "pack_bytes": 55528151,
+  "manifest": {
+    "schema": 1,
+    "series": "shuihu",
+    "episode": "037-浔阳江风波-v2",
+    "volume": "04-江州聚义",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/01.jpg",
+        "bytes": 968882,
+        "sha256": "b0c68d21b1e79d40e8de500d80359c5ff60a00eb6cc7bffb1d5fd929e3fceea2",
+        "git_blob_sha": "7f9fbb3f75cc42650a0960e10def64f9d31f5d95"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/02A.jpg",
+        "bytes": 870304,
+        "sha256": "a3307638ed9caf1607bb719ad939cde0d1e92981761c928c60b89ea3faa0e507",
+        "git_blob_sha": "14b2312ed65d441308bf315e12d764ed04d02fa9"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/02B.jpg",
+        "bytes": 939529,
+        "sha256": "604f24efcfb30016535ef22dfa3abedec2ad6f230043a770d8af6c73e85537d1",
+        "git_blob_sha": "cd99362678d811e724b3c0ab6da8f88f3baa01ca"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/02C.jpg",
+        "bytes": 779665,
+        "sha256": "f6d422e70dfb2cdf92c8badad0961c7b8ca6b1efa46a8c325dc0873c12193009",
+        "git_blob_sha": "a41ed18ec599a5ace84c7d108a8bc8e7e4142482"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/02D.jpg",
+        "bytes": 970136,
+        "sha256": "a187a4ba72dda01180bc24f010bf89a525ec082c24f7334814f6ee5c03f91293",
+        "git_blob_sha": "e307dd1e1f94d281785748f3654f662b18f00f42"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/03A.jpg",
+        "bytes": 1047446,
+        "sha256": "6b401bc1d6317e85c39541822bd9ca1105ddca240dbe1bc733e5148a8a72191c",
+        "git_blob_sha": "e35612ab0d4abe2688227536c1b7bef5026ffe61"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/03B.jpg",
+        "bytes": 973127,
+        "sha256": "0f6550f6bbefab33347c82674c1a468f5fcd0cc0f92de29d88194159ba64e2a1",
+        "git_blob_sha": "6e2a8e8058987482be38e7479bebf885058bb63a"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/03C.jpg",
+        "bytes": 969963,
+        "sha256": "f304a8d24fec5c1d8a16447fed1828a37a52cf0f416bac448c77ac7802c4df27",
+        "git_blob_sha": "68a136645d1faf768d17f70a88533611df358d27"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/03D.jpg",
+        "bytes": 1084514,
+        "sha256": "a8929d0a64844eeec236b7b5f16414779f4a0c323f9be333c66aa65302701323",
+        "git_blob_sha": "c1f0a93e5a475f1f3558189b8eafccbabe1c7485"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/04A.jpg",
+        "bytes": 858333,
+        "sha256": "af830da8a253aa861d85b00405db5802c4b4b2f51544cc47d7e72838e2cbc8b0",
+        "git_blob_sha": "82518a17f24bb6f7b1638a8e58a9a1ac9ceb3925"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/04B.jpg",
+        "bytes": 941988,
+        "sha256": "ecdfa8d45e8ec34d5b9932b50a18f86309a497c6327d2bee8001923f67889108",
+        "git_blob_sha": "c84e5160b6324e7f3f02f8bc645591635622a47d"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/04C.jpg",
+        "bytes": 979763,
+        "sha256": "d3d83f8c90488f97f2dc9469bcf9e8d9aa6dd6d2e65b7f16f6418250bd00c1bb",
+        "git_blob_sha": "58e13fb409f1f5f78024ba9a6f9d42785de54315"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/04D.jpg",
+        "bytes": 1035880,
+        "sha256": "64205cbf951cf8e7651ce1c1390c7a0136afec6e8520eb76d0ee798e9c9ee48b",
+        "git_blob_sha": "2ab12d500020bd5eafaf8a89058ec33883ed2d39"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/05A.jpg",
+        "bytes": 951832,
+        "sha256": "637d863dea3b473b95635dafb1676add6fa14546653240061dda023c59801c7b",
+        "git_blob_sha": "5240037c1556d011ce5e404c570e3d84e85b2dc5"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/05B.jpg",
+        "bytes": 896371,
+        "sha256": "1f0a63d4b20c2e219aeb8c8243c911ff5c94ba33195f79e308967456b99cd784",
+        "git_blob_sha": "fb07e91d63cf3895048a67d43a2d59bf733528b3"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/05C.jpg",
+        "bytes": 860701,
+        "sha256": "ebd177e1392e45a1fe15e0e9fdac77562f0e394353069dd5fba66f97a6c6b857",
+        "git_blob_sha": "3a3e831b508ab73ecf3cd8f1a1ab01e5ebba2994"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/05D.jpg",
+        "bytes": 808079,
+        "sha256": "910ba969b0c7371e489cd32c1386e6d0b34030b3b92ed0ddd04c63244db1b9c9",
+        "git_blob_sha": "06fa773dcac260c29dbff656e3ebf0ce12b83f83"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/06A.jpg",
+        "bytes": 1010959,
+        "sha256": "9c6e7ea5c514162cbf83a56cdc2b6fad45a7a11b41ed4033526cb09570e95feb",
+        "git_blob_sha": "b87190521ef9b502d36a20e8599004b81afdd031"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/06B.jpg",
+        "bytes": 872734,
+        "sha256": "10abce218ee85152e765b3b5cde0e6898946da1e019e3d9078df1c99a929e149",
+        "git_blob_sha": "7d5c83515d1beebce82e3a3d4a98512d47759853"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/06C.jpg",
+        "bytes": 1054541,
+        "sha256": "f7ed5340885af09f58221304b32b3ec5eea845f628762daa1fc7948e2a3e9c88",
+        "git_blob_sha": "9b8901fb3bce101661bc83bf833034926d9854bc"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/06D.jpg",
+        "bytes": 889044,
+        "sha256": "eb3dd74b02ef7e46fff5032a340e1e5367af37a9e68f6329204bf12a9c3a362a",
+        "git_blob_sha": "c985025b4561b8b2393f0eec1537252bbd7fbf8f"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/07A.jpg",
+        "bytes": 877962,
+        "sha256": "d251386cdce8781b3f96ad8eee94ab612ac2472db593daffd28daa9319bf4bf8",
+        "git_blob_sha": "67efda9f2fb1b95091020f6bc49985b1c6391336"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/07B.jpg",
+        "bytes": 808162,
+        "sha256": "e31eddc3ed832cde66123cac24389c8d0d300bb1b9ff19ce91bb932282bb39b9",
+        "git_blob_sha": "c193b4fe7e01e241694b17818133d0bc9a099ac5"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/07C.jpg",
+        "bytes": 896847,
+        "sha256": "5a5f88832a11d849b6ab91bc8a2510ab180559d778a10bb31dbce0c912b91c05",
+        "git_blob_sha": "0217fec0fedb9c6366ec18c00bdc7c224a38b1a2"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/07D.jpg",
+        "bytes": 984773,
+        "sha256": "ea8b0b7e96a1ed4f5019b759ea1312ec6a4201b9b1789306b8b74854a28c478b",
+        "git_blob_sha": "2a5a147d83d33df72cefabc4256f3606aee1c399"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/08A.jpg",
+        "bytes": 847434,
+        "sha256": "60c037a112b47984a82fd9074993b8b8f00eb8adc8df6756edb890b4f1fd4151",
+        "git_blob_sha": "3469c914b4f4bb7b8d8b6d9301648d0600845d6e"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/08B.jpg",
+        "bytes": 982507,
+        "sha256": "f13f96efee6b78c495bc8c05e3b8094f53e7f43aad29e15e6d84f84ffb09928d",
+        "git_blob_sha": "e90baf0765e78d1a99741aff758821fd2ca19f8d"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/08C.jpg",
+        "bytes": 934406,
+        "sha256": "1f063dd92a285389d2d5ab18749ba8ce5c1dcd9e2eb09d285769d2407f4dc7b1",
+        "git_blob_sha": "8fb4db27154c4c735c46373dad5dc198844b98a2"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/08D.jpg",
+        "bytes": 972606,
+        "sha256": "a0184777be0ca7101fc6499c145fecd8fd5b34fe34e3cdc8c1819ce722c96966",
+        "git_blob_sha": "608fd493204cd6a5c517304e954da68eac9451fe"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/09A.jpg",
+        "bytes": 966065,
+        "sha256": "e464af7061a4c8ca44fb2edb812b264b682d3b6f893de1452dff8c60ac56fedf",
+        "git_blob_sha": "508eae209157b620a250fe32712682d236fa7d70"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/09B.jpg",
+        "bytes": 926314,
+        "sha256": "1557c0b9ce1f375674f32eb8307adafa39bc4c1b7b8154519e0fb5ecb444d51a",
+        "git_blob_sha": "ffe7da009ecf92cc83e785a4583c8351f3f1768b"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/09C.jpg",
+        "bytes": 1085279,
+        "sha256": "d95b65776aa68bdde8dfc026bca796ed8685ff2da902d15e27e37a377634e1cb",
+        "git_blob_sha": "49c099cc4bd0908be96e1182ca130625abb20840"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/09D.jpg",
+        "bytes": 1038366,
+        "sha256": "100f7fdbafa6a33ae74f4f426845e281e9bd0a3a5be2334120817627394052c1",
+        "git_blob_sha": "506661c0f26fecc57ec7778923e2d94316383343"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/10A.jpg",
+        "bytes": 993207,
+        "sha256": "6a0861c9dfd2e0fe9edd1d11390abfb4e90f91b4929f138c4d989b73e5872be6",
+        "git_blob_sha": "049d659933a94e79d38d145f867b2d7b2b855b05"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/10B.jpg",
+        "bytes": 993853,
+        "sha256": "13fbe48e7d54fa5133f9475025070fc3304ddec35721281cc4f5699697e76efc",
+        "git_blob_sha": "45fd52452170cc67a76b87bd205320374bf05326"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/10C.jpg",
+        "bytes": 960411,
+        "sha256": "89d2653b4a51baf786f7210c92398ecab944a23f35055cf5483ba659ae740ca2",
+        "git_blob_sha": "6898d0729249c646f1963adad5f2b84ecd092dfb"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/10D.jpg",
+        "bytes": 1106176,
+        "sha256": "aca7e9b053a62885251f3b2adbcf1a0c2372aea0a8ca02423685e02a0f635f5d",
+        "git_blob_sha": "fac525e583039c7a5678a3d4bda1b0b48759aab5"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/11A.jpg",
+        "bytes": 1169766,
+        "sha256": "fa6a0404ce2f326897f33054c470b4feb14064741ce51108417e4f0d8309e4e0",
+        "git_blob_sha": "3dfa025bd940e84d31dd1a8e0a0cd504a659ee80"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/11B.jpg",
+        "bytes": 1034936,
+        "sha256": "64d2ded0fa4fe629cb3a48ae646acc41c983bdd6630630d99d0f04597c862bb7",
+        "git_blob_sha": "f9864421e1c973cacc04f07b1675aedf7022c9f7"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/11C.jpg",
+        "bytes": 1034266,
+        "sha256": "68b8064b091b05483ddac406a9705a795156a03f4fac2c3bfa82fdab8487a7f4",
+        "git_blob_sha": "285464cdcd0d1fedacaed9c43ddd5bf5d9b67553"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/11D.jpg",
+        "bytes": 894138,
+        "sha256": "9897510c4f1b4760525f8978fa7fc3c5aaa5f60921982b9ff300da0d90b67652",
+        "git_blob_sha": "deda6deee52e45b72877eb72ac8ec2c154c2623a"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/12A.jpg",
+        "bytes": 976440,
+        "sha256": "a8eeaa8de7326beb0db0191aa6983f950982d5d4f552f1302eaaf9cb1b16176a",
+        "git_blob_sha": "13f9c5a24ee3971015475e7585f6fefc5544bd46"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/12B.jpg",
+        "bytes": 851216,
+        "sha256": "32464195fcc5a07d5ab5f74e3d874e58751753f3f4156b7a55e3b684c7915d19",
+        "git_blob_sha": "1aab467660b68d2fab54b8d36face96544195ea5"
+      },
+      {
+        "path": "水浒传/修订/037-浔阳江风波-v2/原画/12C.jpg",
+        "bytes": 1090888,
+        "sha256": "574746d81d94b5440e8f2f596baf73583b559032e41225fac4165a2b482b2623",
+        "git_blob_sha": "f6fc3a1288f81cd63921f2a03ac4b6c98e7d9e2c"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/037-浔阳江风波-v2/pages/01.jpg",
+        "bytes": 390132,
+        "sha256": "b98f8e95cdc7eb1e1528282cf3c13be4de23af35efb68a1c8a22c5cdbc4e769f",
+        "git_blob_sha": "92324ccafa4a34735584b4d2f2ae4ec8add80ba2"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/037-浔阳江风波-v2/pages/02.jpg",
+        "bytes": 485658,
+        "sha256": "79fee5a1f260914f9fbe7ecba3ee3b3733e250af5d9b8e3aaab8e7416d9e17dc",
+        "git_blob_sha": "2731e7a00d3395e10385022de669ca0317e0fb46"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/037-浔阳江风波-v2/pages/03.jpg",
+        "bytes": 541291,
+        "sha256": "c4d8fcba5d63ec2fac83cc5539846a7aefba62e06d64276b3a50a2734c49d9ac",
+        "git_blob_sha": "8aaf3141358c513cf38ae9c985a976aeff2d875a"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/037-浔阳江风波-v2/pages/04.jpg",
+        "bytes": 475273,
+        "sha256": "13b270ea002ab35ff07cc5a21fb848851caeef56015c59a6070195079476e947",
+        "git_blob_sha": "58a4ddd878dd1fc104d1d75ddb892487194d7c5c"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/037-浔阳江风波-v2/pages/05.jpg",
+        "bytes": 448447,
+        "sha256": "960c99de9f92ce2f5f747f641ccdaaf8085ecf53af4bef8fe25266eaa168479a",
+        "git_blob_sha": "02a199c08764e226ebc348fc4907f1219bdde5e0"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/037-浔阳江风波-v2/pages/06.jpg",
+        "bytes": 465572,
+        "sha256": "2213e001b41532589d7062fae7bc2b89eb6337ab5df63bbbc8c85767ce10d3d3",
+        "git_blob_sha": "82782dcf2a8d2d8acc183ee45b4e45476ea7bd6d"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/037-浔阳江风波-v2/pages/07.jpg",
+        "bytes": 446258,
+        "sha256": "28655473f7e78b9bf3d5c2a6e8d8f6a1a9ae95bc84f5fcb9255500a0cc8b93af",
+        "git_blob_sha": "55d606b7daaeb01ad1ace5975fb1b3b0db8e258d"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/037-浔阳江风波-v2/pages/08.jpg",
+        "bytes": 485262,
+        "sha256": "6b1e0b40af844d7d2e84ff4cd8808348c4204f5c92234cafa513b49aad1d91f2",
+        "git_blob_sha": "3c5a48c5a2b3bf15f44afc891b0caaa5f0fb2a57"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/037-浔阳江风波-v2/pages/09.jpg",
+        "bytes": 515612,
+        "sha256": "971d2301a6f110eb4c8cfb0aee88b54a7173c74a76be40debc1c85b62d78db57",
+        "git_blob_sha": "2c598ff6e5ab31f3ecc64b3df44cdd0c9d2156ca"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/037-浔阳江风波-v2/pages/10.jpg",
+        "bytes": 527271,
+        "sha256": "7bc050902bff43a9d82b8550b1b5d01ef72c5b3c56d0056a283a1c069a15542c",
+        "git_blob_sha": "6308cb89e38f8194a4f4d898c4a397b02f3612e4"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/037-浔阳江风波-v2/pages/11.jpg",
+        "bytes": 520684,
+        "sha256": "3d2b86c22ea63da3822206ef8a4e2335d2049937ec7183c952a5b17294856699",
+        "git_blob_sha": "43f17e9a5936fac70bc9035e2378ced2f169ff80"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/037-浔阳江风波-v2/pages/12.jpg",
+        "bytes": 508506,
+        "sha256": "e28a2975af99b258f3a1d8597f78ed469a9f1bdd0eab01e344b85dee7e5840af",
+        "git_blob_sha": "ab11d2fc910ebc53883fcc1634818f143a12adc7"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/pdf/037-浔阳江风波-v2-a4-reading.pdf",
+        "bytes": 7504511,
+        "sha256": "4edde50ee2d84fb229e1f257c9a52bfcbb5de788714cc068a0c02904f3365f42",
+        "git_blob_sha": "d098757199a2b6df6e0d30dda69eceff0209aef0"
+      }
+    ]
+  },
+  "reading_asset_name": "shuihu-v2-037-a4-reading.pdf",
+  "reading_file": {
+    "path": "水浒传/修订/output/04-江州聚义/pdf/037-浔阳江风波-v2-a4-reading.pdf",
+    "bytes": 7504511,
+    "sha256": "4edde50ee2d84fb229e1f257c9a52bfcbb5de788714cc068a0c02904f3365f42",
+    "git_blob_sha": "d098757199a2b6df6e0d30dda69eceff0209aef0"
+  }
+}
