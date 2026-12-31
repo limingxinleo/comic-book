@@ -1,0 +1,371 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "sanguo-v2-047-art-and-reading.zip",
+  "pack_sha256": "80fce24e900f97013d5191892e9c357afe227d9ef2b8c66aa2a8aed778576b45",
+  "pack_bytes": 63826573,
+  "manifest": {
+    "schema": 1,
+    "series": "sanguo",
+    "episode": "047-连环战船-v2",
+    "volume": "05-赤壁争锋",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/01.jpg",
+        "bytes": 1097129,
+        "sha256": "d0338768c089fe748f3605971da47c5dc966a5296e1b7409b287f931ac5ab74f",
+        "git_blob_sha": "cabcd4fce2c891200f2e688531893c1625d0a80a"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/02A.jpg",
+        "bytes": 1183372,
+        "sha256": "e7ef0f53145c1450422d314800f30f78416b617bb21399876fc9ae6505b12f4d",
+        "git_blob_sha": "d9e38b1b117c9968dbd2a7fcb52052c4d3d6c486"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/02B.jpg",
+        "bytes": 1140140,
+        "sha256": "53bf1f383d4c2558e0d88c113cf31d1bc45e1017dfa9c11e26c23573c4562794",
+        "git_blob_sha": "c31ef59b0698949cd88323073754d553f725ea37"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/02C.jpg",
+        "bytes": 1044616,
+        "sha256": "9a92478d925c5bc3e93d2f2ccdf41c17671a45f8dc887129fdd3ca972679120a",
+        "git_blob_sha": "3d2c08301c84b82d994d82e2be5ee2878131e133"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/02D.jpg",
+        "bytes": 998320,
+        "sha256": "7c147d6211844d7401db0369cc3c05c11506ada500c9d85a0cccf8adc2798cc1",
+        "git_blob_sha": "c1b6c78331cbcb3b4aa06458be4982cce594fd5d"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/03A.jpg",
+        "bytes": 1196608,
+        "sha256": "cd2fee37df2ea407656a6d49cb94603f1e547740256b6376a53ffa5719561ade",
+        "git_blob_sha": "5f14186b1d8414d7783eeb28b552a65edd03406a"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/03B.jpg",
+        "bytes": 1044617,
+        "sha256": "883b5a137c226f4fc7072247a47a989220788a4c622f9600476d98ddf792ea6d",
+        "git_blob_sha": "4a210619bbec0e89ac9c358047eabcfd68261cdc"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/03C.jpg",
+        "bytes": 854776,
+        "sha256": "605d0e06faef61e27bc7be39b3a15d3e593776f9b1875c5714a0614a0c75f84e",
+        "git_blob_sha": "479b15eea84adcf8d21218e9c8f640c15b43c2e8"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/03D.jpg",
+        "bytes": 1104598,
+        "sha256": "4a44fc9282f95bba97867c526a2153f3cbee771fcf8f81217e75a62b166acb98",
+        "git_blob_sha": "a24f37b7b649d21cd2e5f595e0cbffadf727e1a0"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/04A.jpg",
+        "bytes": 1028033,
+        "sha256": "55790915fedfd426ab7509033034aaf89dcad015f037057d56121fac1beeb66c",
+        "git_blob_sha": "54249a4e645be2c452fc9946c35b13756586e430"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/04B.jpg",
+        "bytes": 1075474,
+        "sha256": "fb576586b718978c4d6563e026a94aa86d750044b3c0e125bc91a5ef0b67abeb",
+        "git_blob_sha": "b2550b75755bc7b619c985635e3c7e50803fd727"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/04C.jpg",
+        "bytes": 1126596,
+        "sha256": "3e6116aea99f704f9c00fd49c98bc81a48ca2e89e7a0e8a49e7e83a787c93ee8",
+        "git_blob_sha": "f86d11a9ff628d0083ec7f546ea2cf97987da8aa"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/04D.jpg",
+        "bytes": 1030118,
+        "sha256": "62026619f8b2f42334f0fb65fb25ff5ab5cd4548f525ff84737c0956fc9c86e4",
+        "git_blob_sha": "bc11eddc8925b74e83f46e958c20fb1381e8b839"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/05A.jpg",
+        "bytes": 1142089,
+        "sha256": "0ab5468344107f4f744ee06a9d2537b18db8c2f690017ecad22322086c3fb43f",
+        "git_blob_sha": "84264762de0d61a4fcb050c99a9dc5b96c00f04c"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/05B.jpg",
+        "bytes": 938014,
+        "sha256": "4566913da3458a4ac09adf0bcf87893512deef4079d14c3e991a665ce27334aa",
+        "git_blob_sha": "22ab95939141f276b4d7e02f9b145e53ad0a8bde"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/05C.jpg",
+        "bytes": 1245465,
+        "sha256": "f13b3476440fdcff54f3efbb07f4592747b28d0c8210bc942127b774e2e9d98d",
+        "git_blob_sha": "2d78fbb89c4bef5be3c85c071d96da6972247dab"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/05D.jpg",
+        "bytes": 1178950,
+        "sha256": "4736748ecc6d40be8c19ef35662ecfc54c343f3999de1445ad7bc0786e8bfdee",
+        "git_blob_sha": "c62610416c1b69bb826d3600cc2577f06369e059"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/06A.jpg",
+        "bytes": 1111586,
+        "sha256": "75b7abdd6d3661282fc0fde975eeaa528319a1a192718cea4f84fea14d87495c",
+        "git_blob_sha": "d2496a04fa85630af496bcc36686654d977a09a7"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/06B.jpg",
+        "bytes": 1083512,
+        "sha256": "81ccbc0e49546241864cd80cad895ec27bfd63dc6ba46e6d502e01b0962a309e",
+        "git_blob_sha": "3c6c680e42bf595b98ce4b184bfc61707b92e015"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/06C.jpg",
+        "bytes": 1222370,
+        "sha256": "1e310191a3ed8420efa49de0f0357d97457046348d233ef94fb8010d3e1d38f0",
+        "git_blob_sha": "54d86e517233281287c9294dc46020dd9c1f3e12"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/06D.jpg",
+        "bytes": 1219446,
+        "sha256": "b6482b3bdaf8d49857ae7da5da116dd78688d23067ac17ab72d491384a19d2d1",
+        "git_blob_sha": "805596f2fd9ab1cd54bc5d5fe12184a189ca7e57"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/07A.jpg",
+        "bytes": 1078986,
+        "sha256": "e941da2e2c779a9fe211125aef397c4ce32786a00cd2acd5019baa2a09f64d40",
+        "git_blob_sha": "09b494a953a830a88f4d8c7245ccfdf600d533cd"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/07B.jpg",
+        "bytes": 1014422,
+        "sha256": "326102d21874973047145ed791e5a047c87be7ef3edff1e4955f2a532c689b18",
+        "git_blob_sha": "37913240e4fb95b0f50f1c06effb9dd853a7dbc5"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/07C.jpg",
+        "bytes": 1153566,
+        "sha256": "dafef92ab7755f5ffac23d4dce0e252ea844bde6c8e8d5fbbae27eded5bf564f",
+        "git_blob_sha": "25d138f621197adc862218fc8d46491ad646a8b8"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/07D.jpg",
+        "bytes": 1135477,
+        "sha256": "b6ea314b9376295b19a881f211708c4c6f39292389165bed3367d5aa7686d4d7",
+        "git_blob_sha": "e42e290c6720d82e34d600952ac026d88bd7ede3"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/08A.jpg",
+        "bytes": 933421,
+        "sha256": "d3de39ba79043d54d41168baff7be8b5ab2561a3cbe293648a3bb133f8bb80c6",
+        "git_blob_sha": "436de930c2a7142f494ff304b13ed34b2e78bcfe"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/08B.jpg",
+        "bytes": 996221,
+        "sha256": "b731f2b73e0d4cf1030828bd05026ea1f4a265988c413bf770e254ba032ccdc3",
+        "git_blob_sha": "aa496ef6b27fd11d78adcca6fe06ab379d3cb98c"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/08C.jpg",
+        "bytes": 1065002,
+        "sha256": "0f4bdf192fd003e768ab5bd739af35d34010e9d286159fa79cf80ad40a7f5f8f",
+        "git_blob_sha": "f117fae03f78005b6da25d013399c5a6ed6c0c20"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/08D.jpg",
+        "bytes": 1091540,
+        "sha256": "422002c3493b98c8e7db5b2ce9bd07919ae9db9970a0337b0fb6fa447daf58a3",
+        "git_blob_sha": "096eb6fd6b5f5c5c33ed6a078377fd6f1621fd10"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/09A.jpg",
+        "bytes": 947941,
+        "sha256": "18cc93e5d07db68d68bc670f92c06e0074e30817a45d530f83fca51b6380ec4e",
+        "git_blob_sha": "4d611d92eef9596af52d08f33db805d200012c76"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/09B.jpg",
+        "bytes": 1204200,
+        "sha256": "0d8454a9dc17924893c30cb8220a6f9e178c05306bf275b16acc9fd5cc419efe",
+        "git_blob_sha": "01ad8d96f508fba04fa7b3b26b5bd179e80d9d91"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/09C.jpg",
+        "bytes": 1202336,
+        "sha256": "4ad80dfa39762d6e645b66c19a98b0468de80728d7816a7ab342d88f454644ca",
+        "git_blob_sha": "fe501e18e4cb0873fec09785f5619548b68e9ed1"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/09D.jpg",
+        "bytes": 1162364,
+        "sha256": "0365fb8bfbd552d65ab8c1e60fcb36a88bf19e43d3749c3e5c54405c6836950e",
+        "git_blob_sha": "5a5bfc020b4c641e4ad2b6861a06fce9b19b12a2"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/10A.jpg",
+        "bytes": 1088588,
+        "sha256": "5e8c07a06ec3f6dfecd381371877817bd73e825470c9e11baa807664bff45698",
+        "git_blob_sha": "8d5bfde61a430ee3189bdb2452f9631892892491"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/10B.jpg",
+        "bytes": 996250,
+        "sha256": "79423d51c9ae2ef5dbb604b26e1d17def004ae2c59575547739647d6c8d4e9c0",
+        "git_blob_sha": "bf4e9bd3503e2f86fe6b9118a9ef37706affdecb"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/10C.jpg",
+        "bytes": 1075202,
+        "sha256": "fda3b83081ed4dee94a3672e8c1536f6a9110df972a8257c1dce5950562c87f3",
+        "git_blob_sha": "da3ccd81e9bc49cc782f285a6c37a28770fad764"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/10D.jpg",
+        "bytes": 1048521,
+        "sha256": "fecc278b18599c366474e88dc52e3c2ca6c35b811ebe62b44fa20edb9d56e00f",
+        "git_blob_sha": "7f24191e9e71a234b14d1ad0ec41608cbc9fb315"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/11A.jpg",
+        "bytes": 1178776,
+        "sha256": "7556cd40b1613efe440b828567d57b34cb7455e6ec52e36c2c0b0c3bde85bceb",
+        "git_blob_sha": "95c75281639f0f666db71cf834632cf53abbddbf"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/11B.jpg",
+        "bytes": 1189246,
+        "sha256": "5b2a97b0bed7f061bc315e616d6dbeec913e8fd8afcb66e67725501e83e2d2d6",
+        "git_blob_sha": "3b5d60c1a4b9497ec81e269907dcb8d70f386026"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/11C.jpg",
+        "bytes": 1133108,
+        "sha256": "782da5f2a438ba44da74a4108e298d74c6b80c295b3521f67e883d2a743871fb",
+        "git_blob_sha": "dcf3e86aeabd77f3e374b476f24b0b83302040d9"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/11D.jpg",
+        "bytes": 1148070,
+        "sha256": "6a15079e030eacee422c6b603861a4b6e7de857ca504c827ff2c1d01e20af4eb",
+        "git_blob_sha": "5ed4a72194b2471240fffdbf567873938e46a296"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/12A.jpg",
+        "bytes": 1103150,
+        "sha256": "e0e51dfe4ad60e4bbe8cc1fd773cfb22ef32c62a8f79cd7f3f5a755e185642bb",
+        "git_blob_sha": "8b2ca895a46d79feb90f996915ff7c4db81ff5c9"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/12B.jpg",
+        "bytes": 1105094,
+        "sha256": "890d97ed6b6e0e53a3e4b3fcc8433d58ea1c9262300e2778776f10a9b8abf4bc",
+        "git_blob_sha": "6d290c69d20e6f9e8194d8fe9497a6c18fef395d"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/12C.jpg",
+        "bytes": 992145,
+        "sha256": "8f592d912709e9cc0023b17816ef218161969049178fcd188d916d9250199c74",
+        "git_blob_sha": "bbfccfd9cdd771ec02befe48844feeb560f6af88"
+      },
+      {
+        "path": "三国演义/修订/047-连环战船-v2/原画/12D.jpg",
+        "bytes": 956157,
+        "sha256": "33174045304812e18574e57321a5bad8024e18d953ba3c89f6f9a5480dfd5e08",
+        "git_blob_sha": "5640d056ff75bc22e2e8fd1db1962801d13481dc"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/047-连环战船-v2/pages/01.jpg",
+        "bytes": 436382,
+        "sha256": "36940b347ac50c8b7a9ee2fd4d02e2a5929c7ecf534f3004877a946ebb851172",
+        "git_blob_sha": "14cfe92d27b045b090d40ec53bcaa8535bb62399"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/047-连环战船-v2/pages/02.jpg",
+        "bytes": 537174,
+        "sha256": "ac1aabf37e4209520f83b230667cf067811c62c1e549f626ba5cca42d668b62a",
+        "git_blob_sha": "3d198161a28943548959536c01c1199b722663d3"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/047-连环战船-v2/pages/03.jpg",
+        "bytes": 500086,
+        "sha256": "0b8e3a125e85d967f54587bab05d449ad289dabc07c0adf50be84344845f8893",
+        "git_blob_sha": "60c16cece2728be10b6945f39f0586f5f07afe54"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/047-连环战船-v2/pages/04.jpg",
+        "bytes": 527138,
+        "sha256": "e69376c1b141441cd647845c496197fb3ebb2441987297047ebc1c43bfb16db1",
+        "git_blob_sha": "dc00e8b220fbee55b015b83888680721cae43c93"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/047-连环战船-v2/pages/05.jpg",
+        "bytes": 561046,
+        "sha256": "fadab8d63bcc3613aebac7e8d81bda2a1e8fca7f5590b9f00f8ef22f50495755",
+        "git_blob_sha": "730e1865618e72c42f7c92f1d476395d1fc4f165"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/047-连环战船-v2/pages/06.jpg",
+        "bytes": 586005,
+        "sha256": "76263348e181f1d0fb0bcc85d0ff817afe33cb597fecd507a883bde660fd3dbe",
+        "git_blob_sha": "eb7ed6942b53c52765f860e26fb097f23a5825f4"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/047-连环战船-v2/pages/07.jpg",
+        "bytes": 537180,
+        "sha256": "3d071075d7b1ff7dedc6b913f54a1354106985466f050603f02eca173f933f08",
+        "git_blob_sha": "c143d569c51e248b39bbb1f034b12dcd533bf0ca"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/047-连环战船-v2/pages/08.jpg",
+        "bytes": 508058,
+        "sha256": "7f29134b25ab4e8994674acb0bb975336aaeceac5bf914c3376efa8218477969",
+        "git_blob_sha": "fa0299ba09020063db5a60c013969e7cdb376d20"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/047-连环战船-v2/pages/09.jpg",
+        "bytes": 541313,
+        "sha256": "ca405b31070195729ab15515fc91088d186834f7454586c3cdbbe59e71d1bfe4",
+        "git_blob_sha": "e29ada27432f88e43b9736a9e00c2bdaa08c050a"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/047-连环战船-v2/pages/10.jpg",
+        "bytes": 524360,
+        "sha256": "75de64d9615d714c7ce1a6c6424e1e8e88762585e184113b3ad43090d7383bdd",
+        "git_blob_sha": "35624e2a3a33a0be4ef4c723e451174aa66044c4"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/047-连环战船-v2/pages/11.jpg",
+        "bytes": 560216,
+        "sha256": "a6df2a6511624884191d0cb40384a4daefbf3187417740f1a699aeeec7ddfe49",
+        "git_blob_sha": "5b80635f14653b47864a7497a445c0d8e83abaf6"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/047-连环战船-v2/pages/12.jpg",
+        "bytes": 489300,
+        "sha256": "e85c044df47c61e507b4ebd1ceed301702fdeb50ddb4d60ff026cf14d6b0eb84",
+        "git_blob_sha": "aeb91906e711ba547fde51c536cf6e01c18964c8"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/pdf/047-连环战船-v2-a4-reading.pdf",
+        "bytes": 8428418,
+        "sha256": "02c2fc8d24942a6a30660b996579b087d5add5bc007e1af6227312cf00deb3bd",
+        "git_blob_sha": "95781dcc5ff7cbb550e9c46757da21052c635c85"
+      }
+    ]
+  },
+  "reading_asset_name": "sanguo-v2-047-a4-reading.pdf",
+  "reading_file": {
+    "path": "三国演义/修订/output/05-赤壁争锋/pdf/047-连环战船-v2-a4-reading.pdf",
+    "bytes": 8428418,
+    "sha256": "02c2fc8d24942a6a30660b996579b087d5add5bc007e1af6227312cf00deb3bd",
+    "git_blob_sha": "95781dcc5ff7cbb550e9c46757da21052c635c85"
+  }
+}
