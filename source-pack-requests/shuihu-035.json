@@ -1,0 +1,365 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "shuihu-v2-035-art-and-reading.zip",
+  "pack_sha256": "10cbbadf7fe65ab43a9a75a07f5abcae69044a9d8569eeee9e1ba8bb2f71fef1",
+  "pack_bytes": 57675050,
+  "manifest": {
+    "schema": 1,
+    "series": "shuihu",
+    "episode": "035-小李广梁山射雁-v2",
+    "volume": "04-江州聚义",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/01.jpg",
+        "bytes": 1013398,
+        "sha256": "7091c7e27db6b98bed8dfd459ce3475dcf94a999e9795936460f9e28dff5aacb",
+        "git_blob_sha": "7aaffb8902f2e26a60c1bf31f845b2f5b8a6ccea"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/02A.jpg",
+        "bytes": 1068891,
+        "sha256": "7a4c03c51de1e8f49a4c2958c76f890eb74fe5b2b21d2d30fc14684f21f5a268",
+        "git_blob_sha": "2099a04a6f03d274ccc5f81143cabedf8302567b"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/02B.jpg",
+        "bytes": 978304,
+        "sha256": "65669de305174a4ed461fc01655fedd43319aeeb17876efdc4fff4b64f9ea2d1",
+        "git_blob_sha": "3b05ee3580d7ee247a1ceaa7a193238d3b847edd"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/02C.jpg",
+        "bytes": 864761,
+        "sha256": "1d84faa8f273d3aeb11f03f7782292800792043845c8cbf66be2408f3224f025",
+        "git_blob_sha": "7fbe52970644bd5e15f91c158e7a2593913cb1e0"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/02D.jpg",
+        "bytes": 891719,
+        "sha256": "c08f52c25fc10b83b1e299a2e54c2a37d4b595e7f4b68067a5078adb1ecde6f5",
+        "git_blob_sha": "81d3a64ec9fbd5ee52b4bb4af0bed5c0dffca199"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/03A.jpg",
+        "bytes": 1026824,
+        "sha256": "94eaec25a23fc532e878863046e54c2fe192ffc1452236fd55410bff61a008cc",
+        "git_blob_sha": "76c6aff56727d58ade3c009a2671c5edb9cd9ff1"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/03B.jpg",
+        "bytes": 1038997,
+        "sha256": "6d1107e4296a92815e5139ce0010e68b01cbc26dbe5ddb169622f8824859fd5b",
+        "git_blob_sha": "13891b90fd036bca55d8acb5bb665a43f837ba18"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/03C.jpg",
+        "bytes": 1102499,
+        "sha256": "2d73a048bd3346f272830d06f79e058d81555c8ef5572df3c83fd0169bf07117",
+        "git_blob_sha": "842383245742810c1149e69297de70bfed14d17b"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/03D.jpg",
+        "bytes": 1065905,
+        "sha256": "0ee68108fe572467e8f8ac1928bfafec49ac9646f32bf2029330f0b4c1a90bfe",
+        "git_blob_sha": "33a43d9762b8e2dfb29cc5711f8af4d08bb0dddf"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/04A.jpg",
+        "bytes": 1105894,
+        "sha256": "2d5054a26dcf0ac0890cb38265c44bc9bde41a743e9228907ebf766b3c6254c5",
+        "git_blob_sha": "40b545ed8647d3d1daf9c70413ad60bc985b1275"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/04B.jpg",
+        "bytes": 995016,
+        "sha256": "c5c5588a23c417789bf18874ae89e40d30efba61990fdf89889b2a4cb6a934fe",
+        "git_blob_sha": "0c89271c5ba4f573af6ff306a3aab839f7235572"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/04C.jpg",
+        "bytes": 1082237,
+        "sha256": "47afe86b382820355fb95520f4b21ca527bd2e9b4f4fe47e1edc90b243dfd28e",
+        "git_blob_sha": "5c0e1999c525f74ba5d05c542d626784c182b55e"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/04D.jpg",
+        "bytes": 1017684,
+        "sha256": "57621517b2a3c7f36a6f1f25fdce8e49accbc07abfc7409c9cdb8131d15fa0a8",
+        "git_blob_sha": "c4e61e3f4de4e01f883d688dde18548a3fb94aa1"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/05A.jpg",
+        "bytes": 935173,
+        "sha256": "e0457e0fda7e492641338568603fda6ee89b29369080767c49e69c4cf528b028",
+        "git_blob_sha": "73c0c8c3fb68b7b52103f4fc151d9bdc6dc5f6f9"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/05B.jpg",
+        "bytes": 911477,
+        "sha256": "b5bbd80804666de6c80df2b4af3efd46f3628b4e59f799ecaad9db50b96cc1e4",
+        "git_blob_sha": "1bbcfb095633a2de859c1d01fe0688d403b1beb4"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/05C.jpg",
+        "bytes": 1026048,
+        "sha256": "55348da617adcf1282d9213286a55eb22d648bef64332ceff99dcad5e4112240",
+        "git_blob_sha": "1cb9d647160358256affb00c16662909939ec25c"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/05D.jpg",
+        "bytes": 955311,
+        "sha256": "b5517a21c562527c34575dea777921a59517ac79cd1f375b786a3529b1bb889e",
+        "git_blob_sha": "f124e3d3b329fd50730bcec7b28d42b0e4aa4cd9"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/06A.jpg",
+        "bytes": 781712,
+        "sha256": "c38b781f2066ec9dcea7f83885d1ad57c57b237837cd1fe5009ac78195bd0613",
+        "git_blob_sha": "a9abbacf7061ff0b02ca9ca19ddc3b0859101d97"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/06B.jpg",
+        "bytes": 1010605,
+        "sha256": "1d058d8bb6f72fc9a7ea72272e1e4b10cbde32905127c20e2b13631ca204ce0a",
+        "git_blob_sha": "325470d138837d32879ec7405f3d9461996efe73"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/06C.jpg",
+        "bytes": 963411,
+        "sha256": "e6b7eaa0cc5fbacb001693ecc9f94ed7d4cd8732d7d901975a9ae13bba74d7c2",
+        "git_blob_sha": "c21b8da87e294a399f71235d155d0a6960ead776"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/06D.jpg",
+        "bytes": 965935,
+        "sha256": "43c5ecb0e5814ecb1f52741c8641a50b69da626285b3fa507af719a8680e08d0",
+        "git_blob_sha": "a1e1ce9d22dd6f378afdd725bef77b2e4d312d07"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/07A.jpg",
+        "bytes": 965658,
+        "sha256": "9cca0f9ad1113e114f0ab28814cda08444bceb2f78aa8efdd319116cfe6bbc83",
+        "git_blob_sha": "d0af2263ae7af8192b2d376aa548ed78f9f68fb4"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/07B.jpg",
+        "bytes": 892204,
+        "sha256": "22389fd28ffe7c86842984fd723320e00203108af2233ec1ec595b25664de731",
+        "git_blob_sha": "6ca0eedfbfd8e24f7ce3577c1e4dc7c2a4dd3332"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/07C.jpg",
+        "bytes": 1029986,
+        "sha256": "68d8292b15be2e0e83f649d0475f40658d2eba85ffd5a9b1434b0612c934ecf1",
+        "git_blob_sha": "99e0700812646c8922ed5fac1417f077ae3485cd"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/07D.jpg",
+        "bytes": 980202,
+        "sha256": "eb90c799015474b5ca0c1c6011199919b523ec136d249d781c6c5cb836c7aa63",
+        "git_blob_sha": "e1b38ec3c59d3722c0d09055655d5e92cc50360e"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/08A.jpg",
+        "bytes": 1095117,
+        "sha256": "efce5f8edea7efa3c5f51cf182470372dc9ec7625863916edc673cd576c71acb",
+        "git_blob_sha": "eccd10c034b300296bfcb235e8dea5bd575480e5"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/08B.jpg",
+        "bytes": 1051106,
+        "sha256": "d38c3de72dc8075346369fcccc4e3253c65a3770b9286922553ea3ce45213c31",
+        "git_blob_sha": "39f3a47d1c972c843564b2b8347d38e2992ff846"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/08C.jpg",
+        "bytes": 912345,
+        "sha256": "dfdfb18c6a58c0c4af0b5efc807079850690d5421e9073811add6bd8b5974072",
+        "git_blob_sha": "d0437885b245accb7a71a972beda6ea927d3633a"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/08D.jpg",
+        "bytes": 902283,
+        "sha256": "561e18ca6cc755b2b1947cefee0f04b1916cffe6e0c159ac3d034aba89f45368",
+        "git_blob_sha": "5ee041266774f5318df2d472c5942058e37ac7f3"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/09A.jpg",
+        "bytes": 1057959,
+        "sha256": "661f95f1352969b28c014d324eb3b1ea10ce2b7c5e0b8c438a65bdda42124a73",
+        "git_blob_sha": "d2c1a2a988aeeda694e8df8d67605f46d4b3524c"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/09B.jpg",
+        "bytes": 1057283,
+        "sha256": "f89c03831ee43c02a656875a6474791bd382c2499328424a8fbaa70942c718e1",
+        "git_blob_sha": "88473f817d13a2c4c7a8de1eb96d3f18c0c1c9b5"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/09C.jpg",
+        "bytes": 1175376,
+        "sha256": "bc6ae1d7ed678ff67efe22f64ac8a65a07a2e1e2366f457c559faf7db67f61c0",
+        "git_blob_sha": "5bdb702d188a4e65006dcfacd858437ec8eff3bc"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/09D.jpg",
+        "bytes": 969940,
+        "sha256": "41dffbdbc54c0ef42b83f6d3342d50c9d71051d0018fb0346fdf5292e2396ac4",
+        "git_blob_sha": "10103e80929e21ee4a8a95484da9568d546ab1f2"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/10A.jpg",
+        "bytes": 1160987,
+        "sha256": "be7a9b2e2413cc8ac44c31e09d11e094f33bb596b1f0e167b81a556832b90fca",
+        "git_blob_sha": "e043e70841adceb2ca9a86cb4a477c1681e2f828"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/10B.jpg",
+        "bytes": 929878,
+        "sha256": "7c03a36d33a0bcced96d1e8d60b4841fc35aaf9dabea0150c7798a6e1d1a0e1f",
+        "git_blob_sha": "21ab10d4a49c07f63a007d6df0e48544294bc968"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/10C.jpg",
+        "bytes": 1177474,
+        "sha256": "87f020e33500387dfa7982ef15db85af93ebbd756bd44d07729ea944836a5a91",
+        "git_blob_sha": "0af3ed4ca9121a369b75dddbae8702e0f239c6c4"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/10D.jpg",
+        "bytes": 1072496,
+        "sha256": "32ec9b38dd5be0bc16e51ce926fb1faa09a9b1f9c05e7ba640f78bf12da1ea33",
+        "git_blob_sha": "50c41e6554df20e664324a26b0add3e8d867bcc9"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/11A.jpg",
+        "bytes": 1102345,
+        "sha256": "296b734c5e181dc5e3b4cc0e75d30b754d48e03a588e2d9851775e69748e954d",
+        "git_blob_sha": "efe4af8c3770b27a8ccd4b6db19f4e90e0ac08a8"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/11B.jpg",
+        "bytes": 1054232,
+        "sha256": "69f28dceb9dddca19b4e9b699bbf00e4e7c7388df36cdce230cd77c80b8e29a4",
+        "git_blob_sha": "7c2aca11b32079d8db6186a9d38145cd76958753"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/11C.jpg",
+        "bytes": 1033432,
+        "sha256": "93cd33f49cb269c0bcfd41cbd5a51249150b00be2a6520ac81ef76c793157a66",
+        "git_blob_sha": "79084bf53bfe33ad15eeeb199342b9239c6e2b96"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/11D.jpg",
+        "bytes": 1008832,
+        "sha256": "ce8f230f276ad4d71595f01358898ebcff4fce0612c76ee117ad3fd036d06495",
+        "git_blob_sha": "bfbb4f7818ad67c77cbf60384e82357550f0d829"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/12A.jpg",
+        "bytes": 1010806,
+        "sha256": "e6d718e97c2f444895ddb2aadef172b2e956e97e65e6f920433bd833ede6c1e6",
+        "git_blob_sha": "5f8f5afa3b4621d39749c01d1c45303121210b5e"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/12B.jpg",
+        "bytes": 876875,
+        "sha256": "e6654fbc18f576b4ae9d34045c3fc22c43c0cdb619aa4c98bdeaae14a9621d52",
+        "git_blob_sha": "e40b1d0cc14bc9cc6e909ae0f689138f5db063ec"
+      },
+      {
+        "path": "水浒传/修订/035-小李广梁山射雁-v2/原画/12C.jpg",
+        "bytes": 848638,
+        "sha256": "45282ed2828ca5509e90a0e27548f5f97ad9644cdec9e83e14ccc1568e29afd5",
+        "git_blob_sha": "44eb7aa9b240fa01e1f5a5a077fd393b58ad1efd"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/035-小李广梁山射雁-v2/pages/01.jpg",
+        "bytes": 389780,
+        "sha256": "db367d7037293adaa3a07ee600f875451e4c44a8f01b5d0d475154c6a78a266f",
+        "git_blob_sha": "7f778832f39a07654e099228e6e8e5a7a5a6be71"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/035-小李广梁山射雁-v2/pages/02.jpg",
+        "bytes": 474331,
+        "sha256": "4b34da5bee878206a425e9932093bd830caa109f0c481b7331ad1caf06e40dc1",
+        "git_blob_sha": "806cd4bdc0f81e9722b4a6bd3719238e08da5554"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/035-小李广梁山射雁-v2/pages/03.jpg",
+        "bytes": 516752,
+        "sha256": "36b59ba3cf89ecfbb146def88ed4ed9c7879dd828ae4523ea52c0b94e8154374",
+        "git_blob_sha": "fe5759989b5d6c23c37b9a4dbff7986c645db587"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/035-小李广梁山射雁-v2/pages/04.jpg",
+        "bytes": 513674,
+        "sha256": "8dc1ff563ea351ded8c1e71beaebef289c26121af21c830b439fa825e2cffef1",
+        "git_blob_sha": "ebfa81008b2f86a0a036a2a2d5f70e5a7f147d53"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/035-小李广梁山射雁-v2/pages/05.jpg",
+        "bytes": 489537,
+        "sha256": "5858af50be88b515926bdc5e175b052db5229762438d8fff2e2c1d76181dc22d",
+        "git_blob_sha": "221842a39f4a18e43d4f20fa247fe79449ea6146"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/035-小李广梁山射雁-v2/pages/06.jpg",
+        "bytes": 475447,
+        "sha256": "9ddd65b3765264b56efbb1fd6222aa014d225582d080818135c5d332b30b2df4",
+        "git_blob_sha": "59bbfe8c829903b7e082173a07faf4422a75fc2a"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/035-小李广梁山射雁-v2/pages/07.jpg",
+        "bytes": 462158,
+        "sha256": "cc3028cbf4f4c68f94867b2be506194e11d1f02fb5f583f67d41541353311c05",
+        "git_blob_sha": "e7ecb84d7efef0110810a0093f8e62e9fe160fd3"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/035-小李广梁山射雁-v2/pages/08.jpg",
+        "bytes": 483610,
+        "sha256": "1435c462a5598df36bc384417784159f761cd5434a919820b7d2b408da8ffc5c",
+        "git_blob_sha": "2859bf43c096dfdd4095ce51f39b1c1de58a09f2"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/035-小李广梁山射雁-v2/pages/09.jpg",
+        "bytes": 512549,
+        "sha256": "7b3ad6d275b253fcf5626a6fe59c84815a75c3bd37d6a2cc346f98c27d891536",
+        "git_blob_sha": "49d5ef17a8f8cf0f7a2ff95706e8b273e0c4a215"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/035-小李广梁山射雁-v2/pages/10.jpg",
+        "bytes": 527500,
+        "sha256": "6dc692478d93c1615a9f2a6f4347998e0b0079d560aad7b2c70ab0b255c449b2",
+        "git_blob_sha": "5594421a030b490d5a42546bc5f91127828999e4"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/035-小李广梁山射雁-v2/pages/11.jpg",
+        "bytes": 521677,
+        "sha256": "ffc99ae78347b9425cd67400d91a21cd24ed198bce292bdc40cc32207385b819",
+        "git_blob_sha": "1f5b4c5018ec32477dd2abcf8ea83595a034442f"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/035-小李广梁山射雁-v2/pages/12.jpg",
+        "bytes": 427591,
+        "sha256": "ac5a4d04df870f4a0fd1a470f7164355919105cc579175b6435d82867b00bdbb",
+        "git_blob_sha": "29dc589a93737b4ba128c7fdd6bc78a4f567960f"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/pdf/035-小李广梁山射雁-v2-a4-reading.pdf",
+        "bytes": 7688279,
+        "sha256": "087353a92d968b6b5f308df8abfe76f7130b42de38989aa2e6187180a06c78b3",
+        "git_blob_sha": "1047e028628ed19ed0d2fd88c772cf00f99601d2"
+      }
+    ]
+  },
+  "reading_asset_name": "shuihu-v2-035-a4-reading.pdf",
+  "reading_file": {
+    "path": "水浒传/修订/output/04-江州聚义/pdf/035-小李广梁山射雁-v2-a4-reading.pdf",
+    "bytes": 7688279,
+    "sha256": "087353a92d968b6b5f308df8abfe76f7130b42de38989aa2e6187180a06c78b3",
+    "git_blob_sha": "1047e028628ed19ed0d2fd88c772cf00f99601d2"
+  }
+}
