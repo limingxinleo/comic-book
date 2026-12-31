@@ -1,0 +1,371 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "sanguo-v2-036-art-and-reading.zip",
+  "pack_sha256": "913e6f9b32ce351fc3a0278e429a36a5d045b3b224e35bfc0292ccfa93e5eb89",
+  "pack_bytes": 62427346,
+  "manifest": {
+    "schema": 1,
+    "series": "sanguo",
+    "episode": "036-徐庶荐孔明-v2",
+    "volume": "04-卧龙出山",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/01.jpg",
+        "bytes": 1221423,
+        "sha256": "a3ae62e9e0f00fc4044b32c9aee02d1aed0d51f3b62e29a3e81a8145a9a70554",
+        "git_blob_sha": "9d817491f1c5a1d1e7807959c7ba88bc09d76de8"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/02A.jpg",
+        "bytes": 1198636,
+        "sha256": "74f8ec1f4bb74deca9afebc2c22a63242d8e92357328e42d9c326e084c1e00c8",
+        "git_blob_sha": "8514bc878c523968f9d496f25941274c47a2da8d"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/02B.jpg",
+        "bytes": 1131331,
+        "sha256": "2f044722b7ba2edef43d3b954639857724e84af36d19d0adc17c9f1ea60d3fc1",
+        "git_blob_sha": "fb023d6b58060290095de3e27dbc0f36f28881ae"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/02C.jpg",
+        "bytes": 1228541,
+        "sha256": "26c7919da0bb43282a60731c7791fa521d14e1f21421df8213cbbfb10ad31fe8",
+        "git_blob_sha": "24ae581f21886520098b1684d599af7e65d72467"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/02D.jpg",
+        "bytes": 1114196,
+        "sha256": "8fe666e9fa0b64fa194a42d75637f4e4e94b8b48836620339836c7ccaf636284",
+        "git_blob_sha": "51bcaaf5c6ab326d291732f6d1cad4065e851fa9"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/03A.jpg",
+        "bytes": 915585,
+        "sha256": "278600fcdc364834f103c5d6c8b9d3f90af19fd0a942ada721579b8491c3978e",
+        "git_blob_sha": "89456c5f231a2c9591e6e01834f32438f9264c4f"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/03B.jpg",
+        "bytes": 1009090,
+        "sha256": "9f73b03c71c85adcbb16b37783ffb697d23dff8eeb037a2875f7be2d8a96dc26",
+        "git_blob_sha": "0da5d9c9ee7e2e674caf63af073575e38536944a"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/03C.jpg",
+        "bytes": 1220782,
+        "sha256": "f1cd0830349d306ae98419475787c04e03502d3d449adc86b5a440b4f7e1070b",
+        "git_blob_sha": "89c6bd88a16933f2c14bb73572b414a67e40fe19"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/03D.jpg",
+        "bytes": 945744,
+        "sha256": "7758498f63cf1031ac1d92a1614c5d26e8ece559926be248fe1372ba24b28b1e",
+        "git_blob_sha": "d1f95fc8e91e977d160affe5fbaee0eeb18bc624"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/04A.jpg",
+        "bytes": 1117293,
+        "sha256": "2c8961ccc7d2ed8da6c36a5dd0810eb7ebdcaccb3210de256f15974967a9a905",
+        "git_blob_sha": "3f6dc18668a1ca9f8af93651f8b64d8a151bc424"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/04B.jpg",
+        "bytes": 1222743,
+        "sha256": "b902d04261dc1ff3f1c1fbff7335ec0b147b8d9352e95816f4bce9f59dbe51df",
+        "git_blob_sha": "60059028d635274212735002a96b47ee392cc3bf"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/04C.jpg",
+        "bytes": 1074822,
+        "sha256": "bbcbd7d4b4b74dd98f873f295b2d0004b29772799478d3f94df2ad3e3d67a028",
+        "git_blob_sha": "1d7f6ac8341500271e8d7b301163d8f955859fa3"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/04D.jpg",
+        "bytes": 1109847,
+        "sha256": "7fe6445f6eae05c3f1c20dec58d99e90833941f12864b228a1ba3490fcf722b2",
+        "git_blob_sha": "fa449c00af65e3d02dd2317e0c3377af22894464"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/05A.jpg",
+        "bytes": 1096844,
+        "sha256": "e9fcd4f6b413bd279ea4a685f8f5b196cf9831ddec29494632a49e529f7109c2",
+        "git_blob_sha": "7c3a78e4ee27ec3b67ad160dd75c9b2f435759f4"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/05B.jpg",
+        "bytes": 1139224,
+        "sha256": "f0a2a45813a82cdf5a9517f012a9642d9a27288e74b2d705b0b9c7562c521fe2",
+        "git_blob_sha": "f96ee1c719cde6ccc6cb8555c56445c16c5c88e4"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/05C.jpg",
+        "bytes": 1134756,
+        "sha256": "0d5dc64bad600ea556f859f6eae312d4dcce0b6383701b76749edb5b334abe4e",
+        "git_blob_sha": "81411bf39d82b630e0fd51d5bb9540ba1ddda48b"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/05D.jpg",
+        "bytes": 1003881,
+        "sha256": "a18bd62f6b11ae48b8c9fea1aff4b244bfc4f26bb9c9ba2d1851841f8eaa317c",
+        "git_blob_sha": "bde0f9f51f5a9a6b5b0ef1d9d1678d4edb7c447b"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/06A.jpg",
+        "bytes": 1058702,
+        "sha256": "b19f176708fdb3237f0c058d21cc7b6d5a9e02b87fc7b00012098daa6a41fc92",
+        "git_blob_sha": "8e563b10c49f3bc2e7ff21ee1c61e8518dfd37e4"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/06B.jpg",
+        "bytes": 981491,
+        "sha256": "dd02ee18a3d9df5e86a398fa1e544779945d0441e52cf1e7529167e4d4eb75bc",
+        "git_blob_sha": "7e0bc109ee27e03aee7dd1f8ad4fa51451fa5346"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/06C.jpg",
+        "bytes": 865174,
+        "sha256": "61465ee76947c75a18a904e8d485363710d1f1cbb236370e1ea08e81b5572857",
+        "git_blob_sha": "8c41db90ca72e602b94cfd7cd7036ed546c99978"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/06D.jpg",
+        "bytes": 1162780,
+        "sha256": "f7a1cdc6fe70f8ca8c6ce33769d1f9c80e36ad64d4e8d442ea8b6fa30d3717bf",
+        "git_blob_sha": "73be3332e657cc4a8a7243596dcedb640d6adc84"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/07A.jpg",
+        "bytes": 944180,
+        "sha256": "cd439de1ef06a214c9af4b0d4192754645ec44ce0c7f21b877e6aba05fbb8a2f",
+        "git_blob_sha": "6a1a3be3163bdfa86ed9b27f5236c13f20a62499"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/07B.jpg",
+        "bytes": 962677,
+        "sha256": "85d13b05ed808a217b1856c976682ae6d5034b1a75de25f5b9190b2661a01681",
+        "git_blob_sha": "e878970de5aebbed21a2a921e06d3649e80543bc"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/07C.jpg",
+        "bytes": 1089158,
+        "sha256": "7bcca9b9dc870be2fba238fa2fbbbae1d544943e7765d75caf76d065fcf68878",
+        "git_blob_sha": "03fd0d2932ff6de96eb1d64d7601d8b5bb8d5b20"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/07D.jpg",
+        "bytes": 993122,
+        "sha256": "6d92c225d0c56fe6df6e006097d8baba2c7cd55db63241aa762763174ae18b82",
+        "git_blob_sha": "c287d3d374bb32b8da2b3ad04b614739cf6ed983"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/08A.jpg",
+        "bytes": 942143,
+        "sha256": "e829450ef955a789a7830c43a07bb08ffeb63c0fce037f92be393aa3c458c4f8",
+        "git_blob_sha": "67bee21adb8d937bdc1cdf8cc1c6f252b18c68a7"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/08B.jpg",
+        "bytes": 884022,
+        "sha256": "1872dcd35429f9a8e1c568146b813a51c9f5a2a2abbb7088539eb89e80e9ab35",
+        "git_blob_sha": "3fdac2453a15cfdae79ab56833654f6ed5483e06"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/08C.jpg",
+        "bytes": 1096819,
+        "sha256": "0f4dbe32cf931246f92ecd4d37affbbea5b61e08fc33387286a7c3f2ddb4832a",
+        "git_blob_sha": "80d50db1ff3655a6b7308454682ca32d39dd10ec"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/08D.jpg",
+        "bytes": 990768,
+        "sha256": "cb5b6e44bc6a860743437af4c884e8425e4c46d9ad75cf6ecc0725b1464f9dfb",
+        "git_blob_sha": "3612bd4fddb9f5bc95624d3d22280f7a6a96a82e"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/09A.jpg",
+        "bytes": 1120736,
+        "sha256": "f704d91ef823cdcc3c9f0cdac23b2fd666a9f87678e975ee6f41c7844757f88a",
+        "git_blob_sha": "0e3fb38b72293cd50ae796a98f15700f8390a0d3"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/09B.jpg",
+        "bytes": 905559,
+        "sha256": "31d5b2fb1beb94b90ac615231c7124f31dd4b138d3ba3b4cd09fa182006aba64",
+        "git_blob_sha": "6c209e76a64fc5639a0cf51db9c3f7c00209e853"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/09C.jpg",
+        "bytes": 1071348,
+        "sha256": "499fc454bb51c823070263e534e85953b1e23fced342f68ad48016ea299d99f8",
+        "git_blob_sha": "ce73e421c2eb64ba503ebc3966dc10b41f16001e"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/09D.jpg",
+        "bytes": 990178,
+        "sha256": "2fd8afd96bdfe153b96560700e31b5db89b69e6b5d8f773ce58fd275e9152d83",
+        "git_blob_sha": "9d34d359f153ac2f77ed85e16a3c3450993c9ed1"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/10A.jpg",
+        "bytes": 1184311,
+        "sha256": "d3ccd71e70430d9ae10ffc4696dbcd9e5fa20c0035432468a2f3bbe22eb0dc4f",
+        "git_blob_sha": "06fdafd1383d6aa7a2b90e1607bebb910ad23145"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/10B.jpg",
+        "bytes": 1075792,
+        "sha256": "21f67993b3285aae7d1b04ed9952c3f694a73297aeba9c3eba0e83b4149bb360",
+        "git_blob_sha": "51b14e66270ce6fc283f97c18d249bd8ea27233b"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/10C.jpg",
+        "bytes": 1234447,
+        "sha256": "f3271e821e55ab9d58c9dfcd981e1064fe6304b39338345b4ba15e089f0aec46",
+        "git_blob_sha": "78c78f0662b5193e2c466ccc1e071f5a42f0e928"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/10D.jpg",
+        "bytes": 1073436,
+        "sha256": "98c7f470fed5a473506f275c89f0967d627b8dbab24af88a6c050e7c8dd38d97",
+        "git_blob_sha": "40423032b2704f9a5a8d15f1ef4b1cc5f78eac14"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/11A.jpg",
+        "bytes": 913085,
+        "sha256": "ebd0ef5c0cdce11457650fcfc4942243c10b251d9fb979795c7878011f6464ec",
+        "git_blob_sha": "cbb24dbc5f0252768d7e5efa42532c6c597600d6"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/11B.jpg",
+        "bytes": 994056,
+        "sha256": "f1df1dbda77049bf8095eec3a51af540a50c57469e9298e53e20cbba61a828a1",
+        "git_blob_sha": "96a8d20b94a4fcba4ffe8e7afb5fb8b3c9cd2479"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/11C.jpg",
+        "bytes": 922090,
+        "sha256": "d1bece7f6972a2d2a6f191b7c4a71bc91cf4fcec4e703ab40baf2e8ecbf2df7b",
+        "git_blob_sha": "110ddb3eb66f1be3f608b23cd4b6447f2df4e472"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/11D.jpg",
+        "bytes": 1181548,
+        "sha256": "905aee4407c50f81e21ef7ab90e05bc8e8dd40d50b72c1867ea6576036c7e0a6",
+        "git_blob_sha": "a5b71ade1dd551acd658122ce68726169f2199c7"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/12A.jpg",
+        "bytes": 1012199,
+        "sha256": "f8083d4164d7385eced753d5e3a6d4003eefed48b33f3ffc3337c7f7fd902341",
+        "git_blob_sha": "e495640a22c01a4034cb8c762723da452da859c0"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/12B.jpg",
+        "bytes": 1138553,
+        "sha256": "9da176b9fe79461d14dfdfe8d4bbdb87b3c54379f922e54f43a1577d2f11a535",
+        "git_blob_sha": "9650ed00d098daffb83ff933247c558caad8f2da"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/12C.jpg",
+        "bytes": 1075233,
+        "sha256": "adfd7219d3361b7955162b68dea026c5bcb9b467db2b4a0ce752859fa9f6f29d",
+        "git_blob_sha": "c706895fa0355ac0e29f00c16419b680fe9ee4a7"
+      },
+      {
+        "path": "三国演义/修订/036-徐庶荐孔明-v2/原画/12D.jpg",
+        "bytes": 1052623,
+        "sha256": "6b0f81cf39a88f8abaf200edb5cbe3e7a8a10644237f416a0d6f8944dea0c1d1",
+        "git_blob_sha": "25e60da7af8aecf529d45a699e09a73736308c6b"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/036-徐庶荐孔明-v2/pages/01.jpg",
+        "bytes": 508314,
+        "sha256": "e46b87ac773834e8942b23475baab1a37d21c19326c3734b7c8ba00ed563f8f4",
+        "git_blob_sha": "dc6e1ebbb55061e5ce5d11f857a0946fc86dfddf"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/036-徐庶荐孔明-v2/pages/02.jpg",
+        "bytes": 554326,
+        "sha256": "bab2250d628d95189257b714b50aaae4c45324965a0e891b67d16565b977c5fb",
+        "git_blob_sha": "a2896aeaa902dab912a929e6e0b141e12624671e"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/036-徐庶荐孔明-v2/pages/03.jpg",
+        "bytes": 499860,
+        "sha256": "81ad692b4a4f9d59a4f7b45393c94ea3d74377cd255588f52f3f2fc6bab5339b",
+        "git_blob_sha": "760ece8e3e120e91bcb87c2d53985506f9dd95d8"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/036-徐庶荐孔明-v2/pages/04.jpg",
+        "bytes": 548714,
+        "sha256": "e2ffa1d26fb41e61a1a58a0d2253d411f16248232e27f1e629c9ae679022613f",
+        "git_blob_sha": "a35866616ba40982ad1341f81cca42d64d19d29d"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/036-徐庶荐孔明-v2/pages/05.jpg",
+        "bytes": 535753,
+        "sha256": "4abe043fc3f05a79eb70353805babfc93468e24220ccb0ca8087047e80023b59",
+        "git_blob_sha": "69c1728277d55d7b2487693e68c9d9961eee65d4"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/036-徐庶荐孔明-v2/pages/06.jpg",
+        "bytes": 493953,
+        "sha256": "4f9be374f48f7da217d60d2499697d396e081336ab2ccf67b383ef31b0cdf0f4",
+        "git_blob_sha": "e79d67d92870b3f45a41362355eb7986ed85372f"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/036-徐庶荐孔明-v2/pages/07.jpg",
+        "bytes": 502307,
+        "sha256": "00558bd8bfdb5fbd4422c5db977b2dddc73b9657fde6dcf69b3243adc07469fd",
+        "git_blob_sha": "96e4c8eb0d3266661fb824b86e7b85c79e3b16a8"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/036-徐庶荐孔明-v2/pages/08.jpg",
+        "bytes": 486226,
+        "sha256": "a7f7e185e598ab256ad3aa714bd520e135e6ba8c1693ce48086c7a73960c542b",
+        "git_blob_sha": "1a9a32a4506b5bc6f93979776c55ab136cb5bb45"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/036-徐庶荐孔明-v2/pages/09.jpg",
+        "bytes": 510547,
+        "sha256": "ead720c5612236af4d1131e7093eea56c25ea4b0d9a8f6a29f614d8efa9982f4",
+        "git_blob_sha": "41e1088eda2363e4cf9c945aa9b501c99dec65df"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/036-徐庶荐孔明-v2/pages/10.jpg",
+        "bytes": 581201,
+        "sha256": "b21c517d09acc42dca34513ddbb6207a04f53350e24e1c6d135f7a701881db2a",
+        "git_blob_sha": "767147246ed1c12039a807170d293a5035cb44dd"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/036-徐庶荐孔明-v2/pages/11.jpg",
+        "bytes": 510512,
+        "sha256": "a0f54eb44990e66832a9fadaff3a412fad9dcf8c141756ba3988d33c62525591",
+        "git_blob_sha": "c681fc74eebd2118d9c14dba802bb35f4cd23ea5"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/036-徐庶荐孔明-v2/pages/12.jpg",
+        "bytes": 525515,
+        "sha256": "c2b7d4af28092775ce6633644863551fdd696de42cfd4b42128e39bf4d7e429e",
+        "git_blob_sha": "047a800a03f8a2b83d5397b73af6dbbec7aa8ba6"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/pdf/036-徐庶荐孔明-v2-a4-reading.pdf",
+        "bytes": 8344346,
+        "sha256": "c35ab6fc201150ad2c81a738323a5734e006d34b9ec04c3cf77ee5f48ef57d70",
+        "git_blob_sha": "3f08b028c539dcb93b0f0602228bbbdc790cc66e"
+      }
+    ]
+  },
+  "reading_asset_name": "sanguo-v2-036-a4-reading.pdf",
+  "reading_file": {
+    "path": "三国演义/修订/output/04-卧龙出山/pdf/036-徐庶荐孔明-v2-a4-reading.pdf",
+    "bytes": 8344346,
+    "sha256": "c35ab6fc201150ad2c81a738323a5734e006d34b9ec04c3cf77ee5f48ef57d70",
+    "git_blob_sha": "3f08b028c539dcb93b0f0602228bbbdc790cc66e"
+  }
+}
