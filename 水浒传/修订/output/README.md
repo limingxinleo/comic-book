@@ -22,7 +22,7 @@
 
 - [第010集《风雪山神庙》V2](01-星落江湖/010-风雪山神庙-v2.md) · 12页阅读版
 
-## 第02卷《智取生辰纲》 · 9/10重制验收通过
+## 第02卷《智取生辰纲》 · 10/10重制验收通过，打印版待正式同名替换
 
 - [第011集《林冲雪夜上梁山》V2](02-智取生辰纲/011-林冲雪夜上梁山-v2.md) · 12页阅读版
 
@@ -41,3 +41,5 @@
 - [第018集《宋江私放晁盖》V2](02-智取生辰纲/018-宋江私放晁盖-v2.md) · [12页阅读PDF](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-018-a4-reading.pdf)
 
 - [第019集《晁盖上梁山》V2](02-智取生辰纲/019-晁盖上梁山-v2.md) · [12页阅读PDF](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-019-a4-reading.pdf)
+
+- [第020集《义士尊晁盖》V2](02-智取生辰纲/020-义士尊晁盖-v2.md) · [12页阅读PDF](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-020-a4-reading.pdf)

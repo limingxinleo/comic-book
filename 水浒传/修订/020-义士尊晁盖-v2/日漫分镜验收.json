@@ -1,0 +1,286 @@
+{
+  "schema_version": 2,
+  "episode": "020-义士尊晁盖-v2",
+  "approved_sample_commit": "a0884a96f133cc6a396589a05d8c874c5c7b4c88",
+  "storyboard_sha256": "b6e1f674b1dbb66ac49656677794148f6351af2294c330366878f8d8b38bbcd5",
+  "independent_rebuild_matches": true,
+  "reviewer": "水浒制作逐页目视复核",
+  "pages": [
+    {
+      "page": 1,
+      "print_sha256": "cfae59b311551aed7b2d80f3aa4700c16cbb26e7d4f83f077dc4541f60f783aa",
+      "panel_count": 1,
+      "layout": "封面单图",
+      "action_reaction": "封面晁盖、林冲36E、宋江105、刘唐原脸连续。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 2,
+      "print_sha256": "e426bb9150dbc1280da47b533818ae752afbc4cc55fd41cb281b8691cfc8d690",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "林冲推晁盖首位，吴用公孙胜居第二第三。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 3,
+      "print_sha256": "9c456ce92b60a8d51d3def2cebf11f6666f86a3ec7180ae31aace6acb7ff1647",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "其余8位首领顺序第四林冲、第五刘唐、六七八阮氏三雄、九杜迁十宋万十一朱贵。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 4,
+      "print_sha256": "eabbbfd56ec66ff39a18046f3cef273b30681dc216a95720eef6cc4e6f15f851",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "林冲闻东京林娘子与张教头已逝，真实悲痛与晁盖慰问。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 5,
+      "print_sha256": "e32ee3f91272c3ef627716c876052cf1a9ad69cf2b3f647061a9b019d6410f15",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段不等宽反应格",
+      "action_reaction": "黄安文学冲突结果及刘唐名场面真实成年人反应。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 6,
+      "print_sha256": "c3a8b8e8289dc22a2b4ff69d0fdb9625c9e36e530951d0ead2cd104e2465f6b3",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "晁盖询问商客无人受伤并记故人恩情、白胜处境。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 7,
+      "print_sha256": "04c7e37452686a9600b130d65213407d2c047bf5d817169f86f0ff8a8f23dd8c",
+      "panel_count": 3,
+      "layout": "三横格不等高",
+      "action_reaction": "宗府尹到任，公文宋江和张文远。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 8,
+      "print_sha256": "1cb722d65d3b6239f91058c7f11d08b3a522a78af5625d9c5691bbf73ba6b14e",
+      "panel_count": 4,
+      "layout": "上不等宽双竖格＋下双宽格",
+      "action_reaction": "宋江慷慨相助阎婆一家丧葬。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 9,
+      "print_sha256": "0654f4eccc5250c390fd4b7f915d93da1366b4c1ea23d257820183d18596c906",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "王婆阎婆成年媒议，宋江安置两位全衣着成年人。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 10,
+      "print_sha256": "fdfab2a0e0054c2883184c6efbbbadc17916b827b90f32cfa7f7376316a4e784",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部并列竖格",
+      "action_reaction": "宋江、成年阎婆惜、张文远普通社交与关系疏远，尊重成年人自主。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 11,
+      "print_sha256": "6328bc436e75b929dde5410afa3f4ccc8107fc6f7394f9cf7d75b68a34035e6c",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "刘唐旅服80C与宋江互识，酒店代晁盖致谢。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 12,
+      "print_sha256": "27cf1d792281907ef495c3ad10656561a98998ac587abcdabbdb8e58b7eade46",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "宋江婉辞礼物、月下别友、阎婆招呼，章末悬念。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    }
+  ],
+  "mechanical": {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 62,
+    "narrations": 7,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 427,
+    "narration_chars": 85,
+    "page_breakdown": [
+      {
+        "type": "页",
+        "title": "众推晁盖",
+        "line": 2,
+        "dialogue": 5,
+        "narration": 1,
+        "dialogue_chars": 39,
+        "narration_chars": 13,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "十一位头领",
+        "line": 13,
+        "dialogue": 4,
+        "narration": 2,
+        "dialogue_chars": 20,
+        "narration_chars": 26,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "东京悲讯",
+        "line": 24,
+        "dialogue": 4,
+        "narration": 2,
+        "dialogue_chars": 31,
+        "narration_chars": 22,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "水泊风波",
+        "line": 35,
+        "dialogue": 5,
+        "narration": 1,
+        "dialogue_chars": 31,
+        "narration_chars": 11,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "念故人之恩",
+        "line": 46,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 53,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "宗府尹到任",
+        "line": 57,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 43,
+        "narration_chars": 0,
+        "art": 3
+      },
+      {
+        "type": "页",
+        "title": "扶危济困",
+        "line": 67,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 34,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "安置母女",
+        "line": 78,
+        "dialogue": 8,
+        "narration": 0,
+        "dialogue_chars": 46,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "张文远来访",
+        "line": 91,
+        "dialogue": 5,
+        "narration": 1,
+        "dialogue_chars": 35,
+        "narration_chars": 13,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "故人相谢",
+        "line": 102,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 53,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "月下别友",
+        "line": 113,
+        "dialogue": 7,
+        "narration": 0,
+        "dialogue_chars": 42,
+        "narration_chars": 0,
+        "art": 4
+      }
+    ],
+    "failures": [],
+    "mechanical_pass": true,
+    "manual_visual_review_required": true
+  },
+  "reading_jpeg_sha256": {
+    "01.jpg": "88fb66b71d99564e0ab1f4380c2b7c14a7316bbf049478d26abc2fed1d46547a",
+    "02.jpg": "2658a10eed4de8a01997826e47dacf2003fcd5026c3e96899793188a01ba93ac",
+    "03.jpg": "9574b2d162ab65539305fe27b5dd21e85e7b2af7277df503bab23266685b1c86",
+    "04.jpg": "e7f6033f1e85ec76e38afda9fb59822e0f4d3cd0ad9ce3bf7e354b8428f27bd8",
+    "05.jpg": "cf4c72f13d13f2ad0229678bfa5490ff2ec9f5389b3d8613587ed9d1de9de386",
+    "06.jpg": "727e7a20192549c3d4482e4b9af3cc8d9f9f855997b61fa000259f694ae2cc77",
+    "07.jpg": "ff16ad45e9c58fb9899798f726679f86a0556b6e73e7bbe610f95ca7c050478a",
+    "08.jpg": "2485e8f86d21db4c47a09fb95b93dbf02b784dafa12a88c070cf9261a8c33050",
+    "09.jpg": "c46a7caeb50a5065e3a946c771684c25ef318867af1592e36f225888ee389f72",
+    "10.jpg": "23f80627c26b47d04ad5700f8cd740009cb2270044d77ef7fb766ad45f9f1961",
+    "11.jpg": "b4e9d71b9e78707c8a98feea427b08a0f973e3f85472e7bffd9d94d7b1455096",
+    "12.jpg": "759bb805a27933a05c15c94cc375983885f31f5c977e2bbc79d1ed3a4674f793"
+  },
+  "master_sha256": "1d402323ac31a823055c74f2bcb8220ebd0bfad782467539fbf0a3b68f3935bd",
+  "reading_pdf_sha256": "2f877b450aeb0ca591de819beb7d413583e02fe1eef4034fef849b2b8e0b5304",
+  "master_bytes": 46048841,
+  "reading_pdf_bytes": 7486766,
+  "root_reviewed": true,
+  "root_review_note": "主审实看四组12页；首座晁盖推让、吴用公孙胜就座与十一位首领顺序、林冲悲讯的仰首与低头反应、济州官场更替、08C宋江真实递银给阎婆王婆见证、安置母女、张文远疏离、刘唐夜访赠金与离别，人物服饰延续、气泡指向及文字边界已查；真独立画面、多种版式、正文对白主导，双构建精确，认可。"
+}
