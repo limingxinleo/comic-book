@@ -1,0 +1,286 @@
+{
+  "schema_version": 2,
+  "episode": "024-郓哥闹茶肆-v2",
+  "approved_sample_commit": "a0884a96f133cc6a396589a05d8c874c5c7b4c88",
+  "storyboard_sha256": "5c717fe0ef3a766d03aef02e8097e9c7bc911f032e44543c78370d34b9d9a9e0",
+  "independent_rebuild_matches": true,
+  "reviewer": "水浒制作逐页目视复核",
+  "pages": [
+    {
+      "page": 1,
+      "print_sha256": "f7432dfe3788bd020d824f61c328ebf700b0f1366c2dfcdad75a87b962f9a672",
+      "panel_count": 1,
+      "layout": "封面单图",
+      "action_reaction": "健康少年郓哥133正常公开市场提梨篮主题画，年龄服装固定。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 2,
+      "print_sha256": "7c366996b432bda8433de43330d200ea65685ed0b3bfcc50e2220f5b2c1dd880",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "武松122C承023末公开县街与武大129实际亲情相认，武大健康勤劳炊饼商，定向修正02B竹笼炊饼。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 3,
+      "print_sha256": "003c53073124f6910a4bcee80ccc078c87c262844702f61bf614a8f7d965b05b",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "武大介绍成年潘金莲130，成年三人普通会面及商议搬家，身份脸与服饰准确。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 4,
+      "print_sha256": "12d0ad60b62878d102b5c24c0a8478f8f965d9d83f78dbfb1e39d36db98fe200",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "知县同意与兄团聚，武大正常卖炊饼，三成人家常吃饭，秋末入冬。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 5,
+      "print_sha256": "ea172542a2ad7e322df82668e5d23c0d2a27a383435f90e3a2a2b5b921ec5309",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段不等宽反应格",
+      "action_reaction": "十一月雪景，成年武松122D绿冬装白毡笠与成年嫂嫂在普通厅堂明确分歧及拒绝，05C定向修复无陌生人，完整衣着和安全距离。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 6,
+      "print_sha256": "e1a4c405145bc35ffc2ebb8b3491bdda7e888e6075c12ab2314f4ed0be895083",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "武大归家、成年兄弟解释迁出、灰蓝官服武松接受东京差遣、三人真实冬日惜别。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 7,
+      "print_sha256": "03ea6f203c67e9440d295c7daa1fbb53dc394c8dc684f33f30cf4ac51a752ba4",
+      "panel_count": 3,
+      "layout": "三横格不等高",
+      "action_reaction": "武松外出，武大正常归家，成年潘金莲与成年西门庆公开街头礼貌偶遇，07C残冬背景精准修。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 8,
+      "print_sha256": "49d869869f95df04d3f91b194921a75bdd610a5449663e00e110f14508212b5d",
+      "panel_count": 4,
+      "layout": "上不等宽双竖格＋下双宽格",
+      "action_reaction": "成年西门庆药铺、王婆阳谷县普通茶坊接待及独立对话，身份固定非郓城媒婆，成年对话不画性化与谋划。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 9,
+      "print_sha256": "20b09a51b289b3c3d273a0f3b55c4b0fec9518e580a26a91309cd2d43b895675",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "成年潘金莲、王婆、西门庆公开普通茶坊会面，各完整衣着、尊重距离，成年关系事实简短叙述。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 10,
+      "print_sha256": "3cb8ca0d76867cb7570bea431c6a95dafe76fbf66692b8d96cd597f5ea741695",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部并列竖格",
+      "action_reaction": "王婆经营茶坊、成年街坊议论、武大真实炊饼交易、雪融黄昏回家。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 11,
+      "print_sha256": "4a6ea5dd4d1c7a569b2a46ac7b6f6029101b43cf317e70ece056c49e3bbd71b9",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "少年郓哥15–16岁固定衣着梨篮，公开市场与成年摊贩询问卖梨顾客并致谢，纯年龄适宜日常。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 12,
+      "print_sha256": "1cb5540ae467345d0d83426de5f3e1676443cedeae8982a6f31b9e5740da7c77",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "少年郓哥在茶坊门口安全正常问卖梨；12A定向准确茶壶茶盏店面、王婆独立反应及少年抱篮后退梨子散落真实无接触，健康离开悬念，不提前025。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    }
+  ],
+  "mechanical": {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 53,
+    "narrations": 9,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 389,
+    "narration_chars": 120,
+    "page_breakdown": [
+      {
+        "type": "页",
+        "title": "兄弟重逢",
+        "line": 2,
+        "dialogue": 7,
+        "narration": 0,
+        "dialogue_chars": 52,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "武家相认",
+        "line": 14,
+        "dialogue": 5,
+        "narration": 1,
+        "dialogue_chars": 36,
+        "narration_chars": 22,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "一家团聚",
+        "line": 25,
+        "dialogue": 6,
+        "narration": 1,
+        "dialogue_chars": 37,
+        "narration_chars": 8,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "雪夜分歧",
+        "line": 37,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 41,
+        "narration_chars": 5,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "赴京告别",
+        "line": 47,
+        "dialogue": 8,
+        "narration": 0,
+        "dialogue_chars": 64,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "残冬偶遇",
+        "line": 60,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 27,
+        "narration_chars": 12,
+        "art": 3
+      },
+      {
+        "type": "页",
+        "title": "茶肆相询",
+        "line": 69,
+        "dialogue": 3,
+        "narration": 2,
+        "dialogue_chars": 23,
+        "narration_chars": 33,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "茶坊相见",
+        "line": 79,
+        "dialogue": 5,
+        "narration": 1,
+        "dialogue_chars": 23,
+        "narration_chars": 12,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "街谈巷议",
+        "line": 90,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 35,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "卖梨少年",
+        "line": 100,
+        "dialogue": 3,
+        "narration": 1,
+        "dialogue_chars": 24,
+        "narration_chars": 13,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "茶肆门前",
+        "line": 109,
+        "dialogue": 3,
+        "narration": 1,
+        "dialogue_chars": 27,
+        "narration_chars": 15,
+        "art": 4
+      }
+    ],
+    "failures": [],
+    "mechanical_pass": true,
+    "manual_visual_review_required": true
+  },
+  "reading_jpeg_sha256": {
+    "01.jpg": "59b80ef3d92c60c23b9ed329b7ad749db527f4f72a203559951b056fa8ee9712",
+    "02.jpg": "d9b5263bcf404c0daaca88b1726d3408ac1af9295cbc78b56dd01b34ecf68367",
+    "03.jpg": "195f6240ff16d736d5a0db0046d648423ab2cf2ee581d02de08068db088f87d8",
+    "04.jpg": "7bcb881714f042ba6f2fa7129f78a5de094d47ac3a47cd40039b5373b8aad5ca",
+    "05.jpg": "6de5acb9a9c52917e90c3a44c03309a8443c0e5dfb19c6b581022bfd2c100792",
+    "06.jpg": "b592199b92d80469302d7b28a105965e7ee0f52e55cb340c6f3819537fb30332",
+    "07.jpg": "5bc59a1a0e3130c4856afdfa8e4caf81aecc8c0f31194056e8ee6663d2a5fb59",
+    "08.jpg": "2d3b5cec5e59be11dc40c238e9d18f1f1907edf86f338ec1f4ce657a5e09e3f9",
+    "09.jpg": "6083e9f9f8054f8635f1900697c138ef02a29b19ee88407d7af74bb74306240b",
+    "10.jpg": "e7d3502744fa52961f9792e923e9fe49b36559e8dd0794cef4371292b21fa992",
+    "11.jpg": "1d98532c153876c5d40a9dc0d8e7d7d6c95b0839812d0c7664e3dd6e3852e046",
+    "12.jpg": "159feb5fb7903cebeab152eabab351b6b51fa45de05eea8ef6e23f065eadf361"
+  },
+  "master_sha256": "19ac648873352d1ebf89c5aede4e8e562adbd4c4ee0e5de79282b45cd63c6549",
+  "reading_pdf_sha256": "0b873d7a5f3c958c58f0f7533abcc6c058f257992547add3936f0d7a667a0870",
+  "master_bytes": 49551448,
+  "reading_pdf_bytes": 8200397,
+  "root_reviewed": true,
+  "root_review_note": "根实际打开300 DPI成品全部12页四组，44格独立构图53话9叙，真实兄弟相认、雪夜成年家庭分歧、茶肆会话与少年公开卖梨及洒梨后退；人物与场景定向修，衣服脸、气泡真实指向和跨框修整后再次独立双构建 and 阅读精确12/12。"
+}

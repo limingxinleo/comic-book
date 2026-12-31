@@ -46,10 +46,12 @@
 
 - [第020集《义士尊晁盖》V2](02-智取生辰纲/020-义士尊晁盖-v2.md) · [12页阅读PDF](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-020-a4-reading.pdf)
 
-## 第03卷《武松行侠》 · 3/10重制验收通过
+## 第03卷《武松行侠》 · 4/10重制验收通过
 
 - [第021集《宋江与阎婆惜》V2](03-武松行侠/021-宋江与阎婆惜-v2.md) · [12页阅读PDF](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-021-a4-reading.pdf)
 
 - [第022集《朱仝义释宋江》V2](03-武松行侠/022-朱仝义释宋江-v2.md) · [12页阅读PDF](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-022-a4-reading.pdf)
 
 - [第023集《景阳冈打虎》V2](03-武松行侠/023-景阳冈打虎-v2.md) · [12页阅读PDF](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-023-a4-reading.pdf)
+
+- [第024集《郓哥闹茶肆》V2](03-武松行侠/024-郓哥闹茶肆-v2.md) · [12页阅读PDF](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-024-a4-reading.pdf)
