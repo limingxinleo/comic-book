@@ -1,0 +1,371 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "sanguo-v2-039-art-and-reading.zip",
+  "pack_sha256": "8ca5fb0b1302635e11901e92199d50e37f12a64cfc73de529935d517ddb96389",
+  "pack_bytes": 73827932,
+  "manifest": {
+    "schema": 1,
+    "series": "sanguo",
+    "episode": "039-博望坡-v2",
+    "volume": "04-卧龙出山",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/01.jpg",
+        "bytes": 1255518,
+        "sha256": "dcded96a17dd965addbc659dd84f16b1dc3ca29abb99cdb1a17a7aa658b1b022",
+        "git_blob_sha": "17f9ba90eec8411af6b02f01503c5d6822f42eb4"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/02A.jpg",
+        "bytes": 1068354,
+        "sha256": "edf44ee7bd73a0c0134264576476dafe89f9b48130a5c618adcdfc92891f0ce6",
+        "git_blob_sha": "7b9132e2dac3c0b67a48670f701b17e7034783f5"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/02B.jpg",
+        "bytes": 1301520,
+        "sha256": "ac002f9fef705fb2ad8fbc04e5e14e3c42bde5ba611550c9be1137d116580aff",
+        "git_blob_sha": "42b9d03a50377f762bee7e70177bcc016e0d3dda"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/02C.jpg",
+        "bytes": 1324151,
+        "sha256": "83c4bfed00aafee239a76f0204d1cf55cd2d5fd312568be9df25dc5a2eab5b6d",
+        "git_blob_sha": "63b89fb5a4c17018758c8d6e3503f896362f5875"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/02D.jpg",
+        "bytes": 1405054,
+        "sha256": "103da50a31cd2a5811cb7d262c320f55d2243a2f33e130d56b7e06bd5a4b1896",
+        "git_blob_sha": "14828ba7e231d7f67ec2a1b3ea79cac009f8ab20"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/03A.jpg",
+        "bytes": 1306744,
+        "sha256": "7e0f8160172903ce6c9b100bf03c12ffc4fa1b3b494d90f5db3f32b71babc40b",
+        "git_blob_sha": "09e220d962ad101df6a815ef9a203a538c4dc598"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/03B.jpg",
+        "bytes": 1297962,
+        "sha256": "db1661ff2c220779454b833c576d741cf376428034fb04d23fba65171a3c7460",
+        "git_blob_sha": "1ab9795406bc1cc536716a68ea7acd002f68fcfa"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/03C.jpg",
+        "bytes": 1320243,
+        "sha256": "89f6039f3a0f7401ea4e2a04da2f32fa51be553e96be0905d1828ae4a9ddf745",
+        "git_blob_sha": "838cf8a3bac365e46e049c966457c7c5df5f8a08"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/03D.jpg",
+        "bytes": 1178487,
+        "sha256": "296f18b2f8c1dcd4a0900c151f9c1f1c1e1e2b85e93fdeeb9d4b379ec452f38e",
+        "git_blob_sha": "d53221baef1504333f8c78978109607d49a727d0"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/04A.jpg",
+        "bytes": 1215793,
+        "sha256": "93e9c8974156161f66405cf12046dba22814429fd63bc0a1e3c645b9a7bfc5e8",
+        "git_blob_sha": "351dbbed13ab72032b42d45b6d1051aca4d9f066"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/04B.jpg",
+        "bytes": 1346512,
+        "sha256": "2af3ceee3487b57db61632e8abeaac10eb4fafb8025d8aac7399ac45af52ee0a",
+        "git_blob_sha": "096d7bc8a669cd40fcd259f59a8835f12b81fee1"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/04C.jpg",
+        "bytes": 1382296,
+        "sha256": "4e1269b735e8b6a8c02955cd953fa02695504bfcb2682a09ea560dc2d1b97b4b",
+        "git_blob_sha": "3300dfab84c1a6bdcf32b2ac0e36eff76e914ef1"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/04D.jpg",
+        "bytes": 1333278,
+        "sha256": "1a7d19a68f36077c1c4104d7cc25e197dab2481742e35331440c4dbaaaea728a",
+        "git_blob_sha": "7207989acc22aca889c89bce630cf186cbffd46a"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/05A.jpg",
+        "bytes": 1334302,
+        "sha256": "ae4114d9f2ad5006bd7cf8f5b5f1e597bc897dd0801bb7f30e964ed3575ebde3",
+        "git_blob_sha": "38d6504540348150cef9dbc976e4f057b8bd11eb"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/05B.jpg",
+        "bytes": 1146449,
+        "sha256": "9657928f692aad657357c364be43d5fa2ba43eb0d8cb3961d08d7620bfcf344b",
+        "git_blob_sha": "a6ef8c785bd7c366660c48bf2140626b03df7d3b"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/05C.jpg",
+        "bytes": 1207699,
+        "sha256": "04bb02fadec515e60b3d653fe190da20685a769bf5f6ddfaa06b9fce5c1dd553",
+        "git_blob_sha": "ce6009e4f89221f3f072118ffbaec6e7e526008d"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/05D.jpg",
+        "bytes": 1212542,
+        "sha256": "da9bb527b82db92c7aa987e889bf0be8dcff0083c8b3c673173c8025e01df0d9",
+        "git_blob_sha": "4f8e228c6bc447e8e736e5167bdd17f7a0b1290a"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/06A.jpg",
+        "bytes": 1386303,
+        "sha256": "aee59884e00f5a77dc18312af7ae149170e787e2ccb121556e0f4de682c93256",
+        "git_blob_sha": "c02c82a762796dd24df45f11229ba314a8808dad"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/06B.jpg",
+        "bytes": 1298216,
+        "sha256": "c8820331bba21dda5a60615274b071907c679377c9e4ff8f4f0481db72aace78",
+        "git_blob_sha": "0f8f88dcef802e4b2d67bc1111a04294264a4625"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/06C.jpg",
+        "bytes": 1339823,
+        "sha256": "5bed619014c7cf79e069aa98ffe77d45d806fc049ef9e2cba954c934e22496f9",
+        "git_blob_sha": "9fde570c498318626ad91de0dbf13bdc55391a7c"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/06D.jpg",
+        "bytes": 1217861,
+        "sha256": "fb3547d64fe3fa58582515265a00c952086da573a3f98840fb4f3405df6496f5",
+        "git_blob_sha": "bc84f9f0e4822806cd1c03d9c3bd573528f7efc9"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/07A.jpg",
+        "bytes": 1380497,
+        "sha256": "67cb685d65f2f612f4ea2afb9bb1267015c25c0452a112eb50e26324b19d3e15",
+        "git_blob_sha": "0c7c4b9b4d8e3838155787d48d306bed25d1a1ea"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/07B.jpg",
+        "bytes": 1448915,
+        "sha256": "db57535474f5fdb2f26aa188a90afd97f3d4e31e06529d2a13503d0d30ed8487",
+        "git_blob_sha": "c90db7408b4e51a2ef9527fcbede1f3bb4500b89"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/07C.jpg",
+        "bytes": 1271683,
+        "sha256": "fa178dd8a1a768c9d17ae539720f0a6cace345f3e383a734d5facdf5d17ea223",
+        "git_blob_sha": "c6c1166ecdbbbd9334644c465e53fba5064ef7ec"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/07D.jpg",
+        "bytes": 1401089,
+        "sha256": "91083928c403fec6823a56838c41abc18ad5a43cd9d8d0883ff2a1be141a64ce",
+        "git_blob_sha": "f41fb4e274cb8a3f0248e751c46e00646c1296b3"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/08A.jpg",
+        "bytes": 1434525,
+        "sha256": "5c1927023be35ae54cbb8dc118b25c8635debd8ad9fe10f16af935137078db79",
+        "git_blob_sha": "2f09078cafb3ef3c696eeee7d1f5378b4e8740ad"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/08B.jpg",
+        "bytes": 1227731,
+        "sha256": "ec3ba236693a055c1eb9921c77592194b814e7140d0c93fb93cb1e1b6c04e106",
+        "git_blob_sha": "273533466fd6659a663c3fb9537021181d0ac79f"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/08C.jpg",
+        "bytes": 1171989,
+        "sha256": "511138fd0da2231390fbddadcc497cb46d401162d8f65a533c99bc10881a9b31",
+        "git_blob_sha": "7e3dc4003edb4d9288adde2f909b5d146744b7c9"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/08D.jpg",
+        "bytes": 1238676,
+        "sha256": "5289a6fe1e38a0fe39a7d9b2da218b3b2d9617b3ec74c1b34d2ecdb6378e5c3b",
+        "git_blob_sha": "49c6e0b20dca2f33ca10bbb8feae1ffad2c939d1"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/09A.jpg",
+        "bytes": 1406342,
+        "sha256": "843491ce85ac60e58bc41b6cf74cc85ba92af2bb37d6048a9de1391ef723ef0e",
+        "git_blob_sha": "6a3b6c7a4601548cf6455c9be9168dc3c92c880a"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/09B.jpg",
+        "bytes": 1189528,
+        "sha256": "e91a3aef1a372ec38afd8aaec018fb05ec9da0374c72a1e5dbac47885844f0ce",
+        "git_blob_sha": "426877f8af75b102d2588912f389c9aaa80bc46d"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/09C.jpg",
+        "bytes": 1384457,
+        "sha256": "ed009d4625a2cafca88a599762b1a4576353397e0f84656734de1199ea30063d",
+        "git_blob_sha": "17977fd0a256d0bf32a48234507b0e41ea506a59"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/09D.jpg",
+        "bytes": 1336502,
+        "sha256": "e6c1202bc929e3ba33b1b3781acaf63feee4d375d254014325f37ebcbe3d0d27",
+        "git_blob_sha": "e4053156e960520030f0c1dd503dea1590c2243d"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/10A.jpg",
+        "bytes": 1136819,
+        "sha256": "965998912cc4f0bc2b577bfb0974a5adc10d47589eaa9554ee93dd90472841ae",
+        "git_blob_sha": "cf5ada337a2bcb9290103bb5d4c0571c48360271"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/10B.jpg",
+        "bytes": 1439938,
+        "sha256": "519211a0b367dc580efc4d240bcb28e546587fdb9cf615cc69d6777f8fac6bca",
+        "git_blob_sha": "0cab790ac2cf990b271ab389055af49ac6dbcd82"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/10C.jpg",
+        "bytes": 1477069,
+        "sha256": "589b592dc54d9140887b3cc79e34689ce3930be001a3f8d2666c761b7ba787dc",
+        "git_blob_sha": "07f00f15a76d4d629a72b9fe87cf7bc2149f064f"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/10D.jpg",
+        "bytes": 1417035,
+        "sha256": "88bf7668e4545435104037da0aff9f4382743efa5271ce70f68fc2882de52139",
+        "git_blob_sha": "e72b5607ff05f6cf716a8486ae000cd5680c3c18"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/11A.jpg",
+        "bytes": 1472069,
+        "sha256": "dce1af764c395e48db8554cd14fa5fdc8d42fb973c89cb0ef1dd9145189f7103",
+        "git_blob_sha": "a9e103521adc8a772a0c8dac00f34cb12a3cf4fc"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/11B.jpg",
+        "bytes": 1166710,
+        "sha256": "e4e8d632be2a99a7bcc5352b46508f7b08771b6cb7b3e7f6f788c41d50d975fb",
+        "git_blob_sha": "9be2db2ebb20f40286887e2aaf43599ef300f6ea"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/11C.jpg",
+        "bytes": 1380052,
+        "sha256": "829b0c63b5255b5a13671492738af5ee98667781a3dd0bfc7119e8309e6230b9",
+        "git_blob_sha": "00c991fb607f992d2231024eb3b5682db122a3af"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/11D.jpg",
+        "bytes": 1245993,
+        "sha256": "dc380aa99686a1be94c07685cce879b4636cebd73f8c6cb185b3af6e56fb4ff8",
+        "git_blob_sha": "856a82440467da698f93ff97ec26802f4aa14d86"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/12A.jpg",
+        "bytes": 1371786,
+        "sha256": "ca62043f444080572d38b932af8ea6cf81e8024fdb5536dc7254dc6adbe549f3",
+        "git_blob_sha": "0bfdd2b95c3d88cd4e30de7455e0efebc3095526"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/12B.jpg",
+        "bytes": 1366031,
+        "sha256": "271af80382360708522ec249b333ba9ed13a7227c55e17333aee0b78dd6007f3",
+        "git_blob_sha": "58e95c6738c89a82ef62c0a9c677f7ab15c6f011"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/12C.jpg",
+        "bytes": 1442683,
+        "sha256": "a59532bb6141cf7f6cb6a3d4266a4801fe54dbdefa7d257e561d937e2c602c48",
+        "git_blob_sha": "370528a60f73b5b2cca711fc75f76a795bdbeb40"
+      },
+      {
+        "path": "三国演义/修订/039-博望坡-v2/原画/12D.jpg",
+        "bytes": 1185439,
+        "sha256": "9dad0878dc9a2ec0b99f3e87f61fd8273be4a9b329f3b5bddc3c9461b4efaa46",
+        "git_blob_sha": "1545c3031433d168989dde96d8197f58cefa618f"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/039-博望坡-v2/pages/01.jpg",
+        "bytes": 418432,
+        "sha256": "f19f5c8fd5717057c1d023efbdff1c49a9efe73e36c5ab9ef95cdc9673c801fe",
+        "git_blob_sha": "010734f353a17ba18ccb4c3f9ba4dcd9faa87303"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/039-博望坡-v2/pages/02.jpg",
+        "bytes": 522990,
+        "sha256": "df0b8eb96c782967848e0985af69ee47a30a0102995cf74b2bf27c22037ecaba",
+        "git_blob_sha": "7c06ce69db11601a4d57a1fb1c531da6144efad0"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/039-博望坡-v2/pages/03.jpg",
+        "bytes": 545876,
+        "sha256": "094889d72b264d320116dbb120f6dfd42b3a7d1e828e55d679702ca18bdc70c5",
+        "git_blob_sha": "3fd336bf35dec9642756cc9e4496b85dacf8975f"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/039-博望坡-v2/pages/04.jpg",
+        "bytes": 532258,
+        "sha256": "441391f447e63e6da08d8f08412b1edbbcb91aba35e7f0a713b08d18f636a1e4",
+        "git_blob_sha": "39427fd517c343654920e95d1256a972028bed17"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/039-博望坡-v2/pages/05.jpg",
+        "bytes": 530298,
+        "sha256": "7a8748a231147505be948ea5863e4fe19bdfe4f8c42685e8d31340b982be0832",
+        "git_blob_sha": "dc0246c7aa19d0715cc1bd5bb93b397b88e9ece3"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/039-博望坡-v2/pages/06.jpg",
+        "bytes": 547906,
+        "sha256": "5f98fd24546e058f4df5d58f42db3335ccd789dc407c08f4134b1022d7edcf1e",
+        "git_blob_sha": "9e3e2f32d56496da543bbac3a73244b495386472"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/039-博望坡-v2/pages/07.jpg",
+        "bytes": 566295,
+        "sha256": "ee4e4881882f0b3f7141550ba5895721a5b7c2cc382456aa390b2fa8ee34c6d1",
+        "git_blob_sha": "46d215a003addee91684b227a8cf8e1749603fed"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/039-博望坡-v2/pages/08.jpg",
+        "bytes": 528904,
+        "sha256": "005adabbc6e32479922d6018e3d58a2398da4869960b344b21d9f5ce88b0af01",
+        "git_blob_sha": "135d62115e23f4b1776a46e70180b0825e6860be"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/039-博望坡-v2/pages/09.jpg",
+        "bytes": 561549,
+        "sha256": "3fe304dd2ba47fb69bdd21b8478221d2acdb0fea14dfd94ee340208a0e94488e",
+        "git_blob_sha": "1244c46ef2a0f1e0c6e8c9241da69e0f4c276870"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/039-博望坡-v2/pages/10.jpg",
+        "bytes": 567112,
+        "sha256": "afaf0b67945212dbc1775c2d6146852d9b09602a6ca908f4cca574e1902eb7dc",
+        "git_blob_sha": "9ce72e3d5ac359af1e083cbdf522edacf58a95a7"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/039-博望坡-v2/pages/11.jpg",
+        "bytes": 527212,
+        "sha256": "83b326c7b8bb6d1fe33980f736e308a904e2a8d52ca7ff1e87331edb6c494c4b",
+        "git_blob_sha": "36056a9bad31dad0074678821495a9fe49ee4552"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/039-博望坡-v2/pages/12.jpg",
+        "bytes": 543529,
+        "sha256": "59e76d750f66fc67688c1e247a917edd3002bdbc72c6f05b3687d7c0b5750afa",
+        "git_blob_sha": "c9c92160a84bab6f46b119c5a9ce4022c1449ac4"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/pdf/039-博望坡-v2-a4-reading.pdf",
+        "bytes": 8539137,
+        "sha256": "a7fff432daec99b7edcbf0fdf9c74dee83e30bafd86f5e6e6dd14ff4da763b86",
+        "git_blob_sha": "8af0bd6e408d56e9a2628e04919fbd247f206cc9"
+      }
+    ]
+  },
+  "reading_asset_name": "sanguo-v2-039-a4-reading.pdf",
+  "reading_file": {
+    "path": "三国演义/修订/output/04-卧龙出山/pdf/039-博望坡-v2-a4-reading.pdf",
+    "bytes": 8539137,
+    "sha256": "a7fff432daec99b7edcbf0fdf9c74dee83e30bafd86f5e6e6dd14ff4da763b86",
+    "git_blob_sha": "8af0bd6e408d56e9a2628e04919fbd247f206cc9"
+  }
+}
