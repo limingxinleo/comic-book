@@ -1,0 +1,365 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "shuihu-v2-040-art-and-reading.zip",
+  "pack_sha256": "71807c76966a5f43168c086776f4458c6916d0b3ce7c1bef447cefc17f67c359",
+  "pack_bytes": 59531353,
+  "manifest": {
+    "schema": 1,
+    "series": "shuihu",
+    "episode": "040-白龙庙小聚义-v2",
+    "volume": "04-江州聚义",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/01.jpg",
+        "bytes": 1284487,
+        "sha256": "31bb87793efec99f4a57785fa90752c36487d4ef40037447ab3492dc018f5649",
+        "git_blob_sha": "35accac740562153e88ba6f7ef0cb3d3136bf61d"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/02A.jpg",
+        "bytes": 1071051,
+        "sha256": "5065d2e91be396987858f0100774e424fe5a1a9ea600b11a67e42da64df1bd31",
+        "git_blob_sha": "8010ce061ea2da04147f041dbddc33664ab7e9c5"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/02B.jpg",
+        "bytes": 1050079,
+        "sha256": "f80f79d34b8917f27a00e422d17f85ce4556de7954788667bc5f882e365b0d63",
+        "git_blob_sha": "2668de16df05d28ec590ddfaa8103d4559b45db2"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/02C.jpg",
+        "bytes": 1069865,
+        "sha256": "fc22a6e2b0ef5e3af1c96868f493d11069e10a372b2fb3f1f3d434c569dfee86",
+        "git_blob_sha": "a3df06fa0c63291e50275d2ca2880327cbb0c39a"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/02D.jpg",
+        "bytes": 1163750,
+        "sha256": "615c91edf78c9e29016f7e0372cf6d2b0d031814c5c420ed241d1e0042624788",
+        "git_blob_sha": "db155d4467032236486ddfd147a5131f213183f5"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/03A.jpg",
+        "bytes": 1060866,
+        "sha256": "80e866144b0d9224f30ea5b43a03921613a5401aecbfeaf5ae8e0a5f2a7d1b84",
+        "git_blob_sha": "b496449f3f019c4b13a4c4f0e41fe64b2b53c037"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/03B.jpg",
+        "bytes": 936020,
+        "sha256": "2b7abed68f618579f60416cbe7db2e8256bdcfa89ad3e1f8435c0dfcb29a084f",
+        "git_blob_sha": "7c6540379bbc1bc944465a19ab4ff1c3864820db"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/03C.jpg",
+        "bytes": 989520,
+        "sha256": "ada38d81dd5db556aa93d83d936936f3ba979c0386cd5bbfb9784bf633ceb87f",
+        "git_blob_sha": "a6771a97ca0be33b5a84948b7d7caadbe7d60d8a"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/03D.jpg",
+        "bytes": 1021618,
+        "sha256": "6db9678e96e1bb34a4d253aca26b250585ba1ef94e3402df98379792eded1997",
+        "git_blob_sha": "278e1578aa10fb6f5d6b724d81ec2c972ca57986"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/04A.jpg",
+        "bytes": 973043,
+        "sha256": "e54bb4a75bb006663532e5b2d6e32863bb286f14b48bafc17f72f8d8ff337111",
+        "git_blob_sha": "a1476da7ae0e8e41a16b3417d2eb4a8f56aaf75a"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/04B.jpg",
+        "bytes": 896907,
+        "sha256": "8b82f009c8baf7fee03ae3312496b370ced7cfca387bfd36c6afbb1d03f18816",
+        "git_blob_sha": "88d093797cd87f2edd326cf6af7d6b902379d0fb"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/04C.jpg",
+        "bytes": 1037182,
+        "sha256": "d0f79a7d44d54105dc6c16ed5ed129d881bc10bbc345de2d5fc12da8040bbcf0",
+        "git_blob_sha": "ef79a3b13c90c04dde70829968c362006191ce7d"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/04D.jpg",
+        "bytes": 801396,
+        "sha256": "6c564c4aee927f4dc2881a8d29cda568bff713a35718c421a82c4f42c2d8aa00",
+        "git_blob_sha": "b89064c747e0d620aad7a889b73ebebcb632a290"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/05A.jpg",
+        "bytes": 840046,
+        "sha256": "79e9bcacb05153b7749ee7ecac5f97b83b04766104ebc2f3b0d086c801f5f20a",
+        "git_blob_sha": "e893733554a6b41d51cadeba462cba2cd7f178b6"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/05B.jpg",
+        "bytes": 1010525,
+        "sha256": "f5a1181c57af39e6ccc4840985de9eee9604b903026e95a5b4ea2160677b441c",
+        "git_blob_sha": "9fd8e66db7dc5d68ab112587ca177b24c2ba77ad"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/05C.jpg",
+        "bytes": 885896,
+        "sha256": "d365068f7da0efdeb244082f0d9318916eb2c5965d8746f00f8abafd3681821d",
+        "git_blob_sha": "eaf3c1f8c78cad3e1830be158f66f75bfc4f4823"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/05D.jpg",
+        "bytes": 843235,
+        "sha256": "6651254e3f540b1b30a8470fb9f9354a45043985afc080b838a4ae71b57c4968",
+        "git_blob_sha": "e7a443558b6620a9012835fcfd5851b1c02f1833"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/06A.jpg",
+        "bytes": 922134,
+        "sha256": "f2c6c41f4cc60d8c74f30f01c1473235916df6878c8b31f90fb14328e79d58e1",
+        "git_blob_sha": "5efb248a9459df6b4aac720599a531c37c629b9b"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/06B.jpg",
+        "bytes": 893181,
+        "sha256": "7a47ad15697c047bdbd311be0e19b197f93ef895181203839a9e0589ea60ac82",
+        "git_blob_sha": "aad7d52dfd613dbafc4c6b4588d82470e88c55f2"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/06C.jpg",
+        "bytes": 1096471,
+        "sha256": "bcff947f66582e0ee5ce4c09e7dcf7622b656f481c9c32a5837432ee6337123b",
+        "git_blob_sha": "556ba427725c796f0dbaf84b5505df63a771a5e7"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/06D.jpg",
+        "bytes": 939907,
+        "sha256": "66f620aece7fd63aedc30b7c01ffc7ae8370e58a9dd0a420f3af753806d0888d",
+        "git_blob_sha": "6a9ba66c96fa8f04d38b209221aa71b786caa6b5"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/07A.jpg",
+        "bytes": 1061902,
+        "sha256": "7812d0aa523b8bd4ed4d615412577b3ff0ddace43d53c151d22bb3c523704db4",
+        "git_blob_sha": "1a7cd8e5d4f1752875777847529c4452fb677e23"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/07B.jpg",
+        "bytes": 1094638,
+        "sha256": "ca7f3ef6df50d340ac3a1f88a702f7d83081a94107abff614013567ebcf4c9dc",
+        "git_blob_sha": "8418b1d8a1f1d682f9bb5b1c4d44e4c3ee364129"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/07C.jpg",
+        "bytes": 1132389,
+        "sha256": "2e39684387ab5a96046f9d2e9ed0ebe5692540d9afaf8bb30e671671c386ec4b",
+        "git_blob_sha": "d25d943d091098ec5fef35314777356cc24291d2"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/07D.jpg",
+        "bytes": 1138221,
+        "sha256": "19fec588acef5d98d3783ad426988f20c80413d98a450742abd7b8425d1da040",
+        "git_blob_sha": "a322e552b1b3445268e43258742519ba63412993"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/08A.jpg",
+        "bytes": 1150127,
+        "sha256": "198db34511d2e55718c11251bc28cfee780b6022d296b4f22315035a0af801a2",
+        "git_blob_sha": "1697a78f362fdbf0088c45e0305577e6354bb907"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/08B.jpg",
+        "bytes": 1097249,
+        "sha256": "7a237301fc90ce1452528312b6f1274c3bf687e218c7de77ab1d1bd3b63234ad",
+        "git_blob_sha": "1dc34b72c48b288db529de752b0bdac99df9f503"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/08C.jpg",
+        "bytes": 1139750,
+        "sha256": "8966e27b4443c33b5fa62a5f425c5a363f80e7072bde3b1582adc50d93644d01",
+        "git_blob_sha": "ef0d5d214c6645b06a3a27d5a5c0558e8a25ca22"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/08D.jpg",
+        "bytes": 938386,
+        "sha256": "3b9114776414e5b9b3664b8a719e7ee5714776f062eb1bdc4a183468450ca94e",
+        "git_blob_sha": "156db6bff324eb7ccce662b511d9cd18ff196ea3"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/09A.jpg",
+        "bytes": 825284,
+        "sha256": "d0edf4b33041c10fbf0571ba805f0573f2fba0217d1fe6743b0d54752d3100c0",
+        "git_blob_sha": "0afadde88ab7654713fe4da2c9c27ad7407b89bd"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/09B.jpg",
+        "bytes": 1094935,
+        "sha256": "fdf0bcb80667d5c81b916fb4eef8b98a306ca3d4ff43ce3376240f2bef649a54",
+        "git_blob_sha": "7f6d82040f1924765829d8124efb656027d6b165"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/09C.jpg",
+        "bytes": 1000221,
+        "sha256": "661247b131d96dcfe8b99951cf7f198e6cb57880d86fe62e80c5791545f4c8c4",
+        "git_blob_sha": "bb795e05d6120f814e4d450e41d8fe21fe57782f"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/09D.jpg",
+        "bytes": 990090,
+        "sha256": "880d1b052b45f9646bb9c48dd4fe1713dfe7cdfe58a9eaafdd5dc29c0b5a2802",
+        "git_blob_sha": "0d517031016b2a23de5440ba511fe5d02c25ac89"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/10A.jpg",
+        "bytes": 1064241,
+        "sha256": "559179829d7aebc3c0a95867606fb7483d510fef489db0568c8d3c7007c056f9",
+        "git_blob_sha": "1f5fa58b1e7c98c4be80050a118633168f3b5ec5"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/10B.jpg",
+        "bytes": 1048789,
+        "sha256": "c02bf8ba7e646330ec2ffb5aa3e9b93b0c5f0f18e747dab661a0bc0aee970bd8",
+        "git_blob_sha": "b98f64b7ac97ff94d4d8376f4e6ee848b4dcf396"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/10C.jpg",
+        "bytes": 1086086,
+        "sha256": "0de252941fdc3be969295f87ac9ab8e6ef0dd94b828d14117adb0d784d2bb277",
+        "git_blob_sha": "1257874ef22aeb637a3cb991fbc1b1308d231219"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/10D.jpg",
+        "bytes": 1116779,
+        "sha256": "a7299bc2b760af91dfc1b8c005af282860dc0cdc477874269bb27da1f7c0ae15",
+        "git_blob_sha": "4b77a02ba173706500d8ef70cac69d4f8387b002"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/11A.jpg",
+        "bytes": 1203739,
+        "sha256": "c286df0fafbaf6120791f6e119a9bfa5399d429f5a3b6f898e83c561a9634aac",
+        "git_blob_sha": "339af4a1a9b0435bf97094e22c16fcc82a8808e6"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/11B.jpg",
+        "bytes": 1046040,
+        "sha256": "39d1639ca260f5ec9c72fab3cf7a2452c3e9d84b15c7402634f9b9479e90d2cf",
+        "git_blob_sha": "3183e2d882d08ad2efe5770db1e95c1eef41dc5f"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/11C.jpg",
+        "bytes": 1125058,
+        "sha256": "e5871c4d7ebfc9224f45fa1370a21139e9a994027ded74d4ffae247c2cdf70ea",
+        "git_blob_sha": "3d71beb68f33376cbf5c86eb84d936bc84db6bb6"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/11D.jpg",
+        "bytes": 1113982,
+        "sha256": "be31a767b5c47ba559e27d53e81d5710c8a6e19136f2970e828249868e4922a9",
+        "git_blob_sha": "fe5e5454f51559fd8783db1e1bc57448b7c3d0c9"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/12A.jpg",
+        "bytes": 893327,
+        "sha256": "e14bfe505f799b67ea629374ca92b4d1c22c07faf53d034768e7cb804a89030a",
+        "git_blob_sha": "300a26a0a5a08caf07c86e991bfa8e34d5fdc794"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/12B.jpg",
+        "bytes": 1053230,
+        "sha256": "14e3bb807398883dbcbb4e24d7c0e8d29b3130ff9dbbebe40e49daa69478c890",
+        "git_blob_sha": "5b8a642f9a36ba9d64a184613f87ecb8516982a6"
+      },
+      {
+        "path": "水浒传/修订/040-白龙庙小聚义-v2/原画/12C.jpg",
+        "bytes": 1003400,
+        "sha256": "75eacc272bf0d6753f69b85fb6d8aa1d89cd668ffe79ebba807417ce6c85f74a",
+        "git_blob_sha": "2fd7f80f763b30bc859b4df2e9ca49a4a5a40cff"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/040-白龙庙小聚义-v2/pages/01.jpg",
+        "bytes": 530164,
+        "sha256": "8d113894aa43838108c5efcca6ed27782c30c03b36bafedc5a163b6b6b9a05d1",
+        "git_blob_sha": "c6e111b5eda60fcf9e9de47110c8132b64f8cb2f"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/040-白龙庙小聚义-v2/pages/02.jpg",
+        "bytes": 535452,
+        "sha256": "fa573932fa96ee2f1b05a9704fcdd263f49a1addf81e0fee0c020f289f45da86",
+        "git_blob_sha": "121a49609aa00c46aadfc76f1acc4fd01bff3aff"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/040-白龙庙小聚义-v2/pages/03.jpg",
+        "bytes": 543538,
+        "sha256": "3b17b3b29633c8351eaa3d16f0246f98140f2ff302c368ee5fea5dcd288d11b7",
+        "git_blob_sha": "8cf02e6479211657ed27d86a28783bf75738719b"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/040-白龙庙小聚义-v2/pages/04.jpg",
+        "bytes": 469543,
+        "sha256": "d35bdc894a00480eed88a112acd37be2404e9ec0f3ca66c5290186441d0df1c3",
+        "git_blob_sha": "ea8a41cd3b3357a6f4f8a85e886f6170f1185b0f"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/040-白龙庙小聚义-v2/pages/05.jpg",
+        "bytes": 450220,
+        "sha256": "f2e6e2c0e8edd99612e468283d85e219a9034f03ab558f8b88c1fa778abc3338",
+        "git_blob_sha": "b0a50bdce3b2b5e77c85632149f99df387537932"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/040-白龙庙小聚义-v2/pages/06.jpg",
+        "bytes": 489065,
+        "sha256": "7d52d2ed387f02967a837a89d605d80a7db3fb293446038783b465e2bae3db5b",
+        "git_blob_sha": "778d09524cd1f8404e73f98a64da0f4de4118c12"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/040-白龙庙小聚义-v2/pages/07.jpg",
+        "bytes": 537064,
+        "sha256": "1177fe69b3e4043d97d982aefe88cd185b583312478b5c0116a4496596378218",
+        "git_blob_sha": "739987f21188e477b0d543996e91553a5eb1c016"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/040-白龙庙小聚义-v2/pages/08.jpg",
+        "bytes": 534434,
+        "sha256": "131cad62bfcbb62a5c1d921f0ca639469da7479b4ce1541095f22fd5c60e59bc",
+        "git_blob_sha": "db4281fe59876ee232a2e0aafa83d92d713dcdbe"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/040-白龙庙小聚义-v2/pages/09.jpg",
+        "bytes": 503639,
+        "sha256": "6411da79d438fc118f2bfdc682345dd89757b6545d3dc0c4bf2ff4e81ce4da64",
+        "git_blob_sha": "d24fb94e3c6adf9dd50b2a348b99a44fc874f2ef"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/040-白龙庙小聚义-v2/pages/10.jpg",
+        "bytes": 558175,
+        "sha256": "82e08ea87891b290b7b81121b75c252ad59b6b76ac0c97ff0311b90e897e960d",
+        "git_blob_sha": "cc95686198f59ed6ff7ac3b18fc62fb7b6ae249e"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/040-白龙庙小聚义-v2/pages/11.jpg",
+        "bytes": 571600,
+        "sha256": "59ef1cfd19b38f806be82785a461e929fc42af5caeb90397f00b95a0de4562e6",
+        "git_blob_sha": "dbbe4c7c332f4c95f68e582a18ea4bfaefc0929d"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/040-白龙庙小聚义-v2/pages/12.jpg",
+        "bytes": 496619,
+        "sha256": "e4b279f9f28b87ddcaee08bba88a85a16544db54990b656e26a836a0014d394b",
+        "git_blob_sha": "d49ec4514b253c2cbe8e595ed6a3957d29b0375d"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/pdf/040-白龙庙小聚义-v2-a4-reading.pdf",
+        "bytes": 8082400,
+        "sha256": "7ccd081aff70c0180d48bd30f4182ce510caf402510d4cc0a9625bd9614e85b5",
+        "git_blob_sha": "a9af2c0972d163f3f6c52f0e864cc62bf037254e"
+      }
+    ]
+  },
+  "reading_asset_name": "shuihu-v2-040-a4-reading.pdf",
+  "reading_file": {
+    "path": "水浒传/修订/output/04-江州聚义/pdf/040-白龙庙小聚义-v2-a4-reading.pdf",
+    "bytes": 8082400,
+    "sha256": "7ccd081aff70c0180d48bd30f4182ce510caf402510d4cc0a9625bd9614e85b5",
+    "git_blob_sha": "a9af2c0972d163f3f6c52f0e864cc62bf037254e"
+  }
+}
