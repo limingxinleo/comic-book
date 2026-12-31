@@ -1,0 +1,286 @@
+{
+  "schema_version": 2,
+  "episode": "011-林冲雪夜上梁山-v2",
+  "approved_sample_commit": "a0884a96f133cc6a396589a05d8c874c5c7b4c88",
+  "storyboard_sha256": "15b7a5ec8b6af230c1bf516cfc63df068fcdac790e556f1d58457f633b05e180",
+  "independent_rebuild_matches": true,
+  "reviewer": "水浒制作逐页目视复核",
+  "pages": [
+    {
+      "page": 1,
+      "print_sha256": "779507b8ee75f095ae0a930f754070498651d4a2ab8b05f1d1c8ab09622d5b50",
+      "panel_count": 1,
+      "layout": "封面单图",
+      "action_reaction": "36D新冬装红缨毡帽林冲，雪景水泊梁山主题。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 2,
+      "print_sha256": "54d9b9679aa9afe61a0e916a989de4c49b8fcbac2ecb7fc032c9388aaaf48bf1",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "柴进东庄认出熟人林冲，挺身解围，院中老人反应。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 3,
+      "print_sha256": "ffab2c90f76acc71ad23f5215ee638fe424b4a0bda756a4a51e65329fc7aef1a",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "柴进接纳换衣，营中官府追查客观事由，林冲怕连累朋友。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 4,
+      "print_sha256": "928140e81fa293a5974a744380cb986eb753da81be26b7b7567375627b6404ed",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "柴进荐书梁山，林冲换红缨毡帽并郑重辞别。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 5,
+      "print_sha256": "1e0b8cb5c017c194eff578c01789417af682266b4d9ca91c9844b294386ba318",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段不等宽反应格",
+      "action_reaction": "雪夜湖边村店，林冲询问，酒保解释夜雪无船。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 6,
+      "print_sha256": "593a301b343b79752df9b784782a4fe10803c1b1f3c62f441ccb09cf4b8e207c",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "林冲感叹身世，以诗抒志，朱贵认出真实身份，成人对话。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 7,
+      "print_sha256": "94d986c83f4bedb2b010afe7a32b26ebf9a91c0f43c004f76b8aeea9ef4983cf",
+      "panel_count": 3,
+      "layout": "三横格不等高",
+      "action_reaction": "水亭二成熟人物叙明柴进关系、朱贵自报姓名 warmly相待。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 8,
+      "print_sha256": "7daf69409e9e541bfa084f279166ca444bccf8a90ba961eee4ff0e9573ee3269",
+      "panel_count": 4,
+      "layout": "上不等宽双竖格＋下双宽格",
+      "action_reaction": "冬晨安排渡船、抵达山寨，远景水泊山林，不画号箭或防御路线。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 9,
+      "print_sha256": "d799b3ad50687f53e25da4a506a4fbe06864d8a41e747934d667d7d48e4cdc7b",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "聚义厅中王伦白衣、杜迁暗蓝青、宋万赭红褐三个成人初登场，朱贵举荐，王伦读荐书。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 10,
+      "print_sha256": "e577430a203f9d463c84a15cd94176135629c79a70b521fe0e9e8fc6c7ba7985",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部并列竖格",
+      "action_reaction": "王伦表明疑拒、三人出言相劝，成年角色不同反应。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 11,
+      "print_sha256": "356f728220ea21fcb2995d460209dc811a7108600c566c56986b519df3d6396c",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "王伦要求投名状、朱贵点明其不当，不绘任何伤人方式，林冲面露愁闷。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 12,
+      "print_sha256": "316eb6e009ecec3257d9b8da2c677fca33499bd6a6e451948ab752aa607a2362",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "三日未交投名状，行李纠纷结果，林冲意外遇匿名大汉，脸不显，未提前揭身份。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    }
+  ],
+  "mechanical": {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 57,
+    "narrations": 6,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 383,
+    "narration_chars": 98,
+    "page_breakdown": [
+      {
+        "type": "页",
+        "title": "柴进东庄",
+        "line": 2,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 37,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "沧州急报",
+        "line": 13,
+        "dialogue": 6,
+        "narration": 1,
+        "dialogue_chars": 43,
+        "narration_chars": 8,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "荐书梁山",
+        "line": 25,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 43,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "雪夜投店",
+        "line": 36,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 32,
+        "narration_chars": 11,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "题诗识英雄",
+        "line": 46,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 26,
+        "narration_chars": 40,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "朱贵水亭",
+        "line": 56,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 35,
+        "narration_chars": 0,
+        "art": 3
+      },
+      {
+        "type": "页",
+        "title": "初登梁山",
+        "line": 65,
+        "dialogue": 4,
+        "narration": 2,
+        "dialogue_chars": 16,
+        "narration_chars": 12,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "聚义厅上",
+        "line": 76,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 39,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "王伦推辞",
+        "line": 87,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 52,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "投名状难题",
+        "line": 98,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 37,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "陌生大汉",
+        "line": 109,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 23,
+        "narration_chars": 27,
+        "art": 4
+      }
+    ],
+    "failures": [],
+    "mechanical_pass": true,
+    "manual_visual_review_required": true
+  },
+  "reading_jpeg_sha256": {
+    "01.jpg": "928b26e4b7235bd065d1c8f18ba8c5afce02728291ab79890f0ab1bd9577ce46",
+    "02.jpg": "facf4c34a87cd4a8e40caeea0b197a3408272d1f60ae960acfdc32249ec13ec3",
+    "03.jpg": "e436c0a4054785eb98c4bd6f8978d2a9c87b37c570daaf243c38e961e5268c56",
+    "04.jpg": "ccb48be94b0cf6a6e865c608b5e31bc990ea3d7644cebc0be3ea393c7a03551e",
+    "05.jpg": "6e32d32296484d0e8d420a2b5e8084f0d73f4e954fe578eac0b18343a3566d88",
+    "06.jpg": "880facb2bd7c47efa2ebee0ecc8e51c98b5983be078077dc4eaef61b69bae731",
+    "07.jpg": "7d148415b070c18beefb8f859158c16af2ada6bda480a7a39336e23a1b175178",
+    "08.jpg": "41d6a55d2b62a0d17ac83fc7d8e89280a38884c10a837c255f0aade7c5530fac",
+    "09.jpg": "7e422158ff43c6738a11a4edebc0130d156d650246df66df25221ab13a2a0116",
+    "10.jpg": "c4a2bed2eba73cc488e2402a93d850839d5dc3911010cf5fef8f40bb1e0026be",
+    "11.jpg": "06d096cd563dd813fe309659ccb02a511708b53e6dad2c2774b747518f841d03",
+    "12.jpg": "942c12a59bea9f1ffacde390ce0fea9f271da30750621a474401287b29626d64"
+  },
+  "master_sha256": "a3d5d5bc92c14bb335446136a5c64346105baaf18c90ecdcc0a33f12ac5ad39d",
+  "reading_pdf_sha256": "dec42e2fec71aba61807475a8675ed3a862b8a0d7f2a20544fce3c86025b0a0d",
+  "master_bytes": 48131273,
+  "reading_pdf_bytes": 8136009,
+  "root_reviewed": true,
+  "root_review_note": "正式300DPI成品实际全部12页逐页复核；雪夜/翌晨连续、题诗真实书写动作、舟中登梁山与雪岸、王伦与众头领以及末页陌生汉远影均符合原章。原固定角色与气泡尾正确，双构建精确。"
+}
