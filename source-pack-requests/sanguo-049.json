@@ -1,0 +1,371 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "sanguo-v2-049-art-and-reading.zip",
+  "pack_sha256": "12224c296b5dabec61e3f273aae1b405182a4e59339618606dd8599ca9b1cb7e",
+  "pack_bytes": 64790276,
+  "manifest": {
+    "schema": 1,
+    "series": "sanguo",
+    "episode": "049-赤壁火起-v2",
+    "volume": "05-赤壁争锋",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/01.jpg",
+        "bytes": 1164510,
+        "sha256": "1a63eb02126760a4a95d772ce86a7d95c07e2903020e12778955f934196583ca",
+        "git_blob_sha": "02c8d833ea9782e090da6bfc8c4b09c8b9a4cc04"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/02A.jpg",
+        "bytes": 1112802,
+        "sha256": "f3fbb708e3ce16436ad66252e9998b4f6d91f68cb14ad10e7b94674e40a86c2c",
+        "git_blob_sha": "ff993ee005467a3bdefb38372ff79dfd17c46cbb"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/02B.jpg",
+        "bytes": 1064686,
+        "sha256": "a671a2cb9ca4c03bad52f5323068cabffee2cfca3bcd29e795c2ffce6770c1d2",
+        "git_blob_sha": "d699973c0da006c4f9e1ecf20fb5b688ae83d562"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/02C.jpg",
+        "bytes": 1215919,
+        "sha256": "906b7617259ba00ebbdc66e992116cc89dba5f8b1d71b21fdd1216d394a0a3e4",
+        "git_blob_sha": "cbf8dbdc3e487262700b3eda4601de285c824600"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/02D.jpg",
+        "bytes": 1238324,
+        "sha256": "554ae7fb82c4245cbe7f30174d246bf10bcdb6a2be60b1e65b1762caaf4f306b",
+        "git_blob_sha": "0d63d9156d732259446d52c09e93f943867b50cd"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/03A.jpg",
+        "bytes": 1217509,
+        "sha256": "066e6482127a79a5cf088e9e4952bbd01f90105245548d12f1dee2909d89225d",
+        "git_blob_sha": "6f10b452fdb273dd8f671c7be1c435303313c3ad"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/03B.jpg",
+        "bytes": 1120222,
+        "sha256": "653cd28915280477b48ab82ca20a515dc424197d0a40758cfc0eb3e7d0006765",
+        "git_blob_sha": "13965e9674382a2e792a0db629699d521d14ab26"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/03C.jpg",
+        "bytes": 1057195,
+        "sha256": "6291c9e5e3e683b51fe762ee93eefe5d3cc93c32003dae4135aebec50eecbf84",
+        "git_blob_sha": "49c50e1217132ac89f10e2ccba42337381cb47a6"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/03D.jpg",
+        "bytes": 1141842,
+        "sha256": "d8ea5b3fb912b7ba8d59806aaf7e7566b8108f64685e339aa679ed593d0842e9",
+        "git_blob_sha": "6bcf96ed6726a4890f336f92e8f9f8012f1f58c2"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/04A.jpg",
+        "bytes": 1157537,
+        "sha256": "785a2a2265f0ead27b541abb67da2e48d9ab59dd6ab39e2d737fabbf5f185c81",
+        "git_blob_sha": "fae10d8db919d1446ecd3af9c04ae35b5b898157"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/04B.jpg",
+        "bytes": 1017627,
+        "sha256": "fd37e318ededecc8da619f1aa6bfce02d08e9f6d6dd8b2d998821c3679028e4c",
+        "git_blob_sha": "f6bc578aaf5021609718948a3a1fdb01fc471e6e"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/04C.jpg",
+        "bytes": 917431,
+        "sha256": "d0642272c433e45e6e833901d0d6f6e528b5716517994a692ee4d9b6372fe6b0",
+        "git_blob_sha": "44f3d3bb443dca0a818cc64ee23aec28e0d2e29c"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/04D.jpg",
+        "bytes": 931635,
+        "sha256": "1684c76af4d9aefc203727573692553dd244a21ad8289c5c5e8080c097fbf4c2",
+        "git_blob_sha": "945d6719a1b0f71e88b7bf8c229d7efee57eb95a"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/05A.jpg",
+        "bytes": 1049990,
+        "sha256": "307009e46e6ac976bcda43b91471c48d08077778c3744c243e2b369c7cd7f72a",
+        "git_blob_sha": "db9d67d4425dcd644475c9bfc57c39735e1d20dd"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/05B.jpg",
+        "bytes": 1127116,
+        "sha256": "ea5b8c3fe2a401c3cb755a502b375f0b6c0152a08ae5e5a3a28366824aa4439b",
+        "git_blob_sha": "81ea4900302e96ca4b039d0a76e2bf59fc92aa53"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/05C.jpg",
+        "bytes": 1206322,
+        "sha256": "4ee47893e59001a8f3e0fc39f4728db8632fa7cdb3c14e8216d642c9f7d19d7d",
+        "git_blob_sha": "fd6e71683913586556b766fcb476396ff7eb6460"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/05D.jpg",
+        "bytes": 1027242,
+        "sha256": "5e6d8a95cc46ebd85d842c8746cb37c98f3dac248d07bb4f6f03ea5ca36f6227",
+        "git_blob_sha": "f8cca6c72bd15a9dea85dc2fc1721707ec018016"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/06A.jpg",
+        "bytes": 914868,
+        "sha256": "fc9b740dcfc6164c004a730d1c804add83aa4469d7972c6a72facde045e4e0f8",
+        "git_blob_sha": "081ac4664ce8b1fa514d1954a057b5dc403ea6f7"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/06B.jpg",
+        "bytes": 1203160,
+        "sha256": "916c59f2a1c921b755f9aa99738206223eed2758d74bb4532c3a1612bf668cd8",
+        "git_blob_sha": "81b19b00ecfdfa2c039ee8c5b1f08f8daa424087"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/06C.jpg",
+        "bytes": 1139378,
+        "sha256": "4c15b0c56ff37a429b2ea2e0ef9e6aa56042b1dd602d44fff4220052d40f56c1",
+        "git_blob_sha": "477986ca4420acf533dbbde141ae3f96321d0882"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/06D.jpg",
+        "bytes": 1125249,
+        "sha256": "eac41ee7ea47dcf40dc38976e11406bb999a81b4e8acca43b2fcee3509368952",
+        "git_blob_sha": "387ab4ab5eea5f086664f82241f3c14fc95a8811"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/07A.jpg",
+        "bytes": 1124334,
+        "sha256": "a9f5bbc2c3140ef93b6f90f14afcb973995d037d762582fea4bba9c05c164d4e",
+        "git_blob_sha": "d0c79ed48a16db291d633137f47c83b31da6d8f9"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/07B.jpg",
+        "bytes": 1207644,
+        "sha256": "b10d8de999463e8d477f83ae845619fa06bc473e412f1c2e8cf6b3db40dc3095",
+        "git_blob_sha": "0e6a98f06564dd28106c5310bc0812e305befd66"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/07C.jpg",
+        "bytes": 1257844,
+        "sha256": "3e48248081ce9ce21be9a1cc4a06aaa397a5bf09aa090ceeb0bef00b951d3b89",
+        "git_blob_sha": "92b97ea701965af9ac2cba543176560c71162d57"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/07D.jpg",
+        "bytes": 1161769,
+        "sha256": "a394acc37638ce7afc30d13c0a5f23533184bbe7bfd9c7e6d1c6bd3bf6ad3181",
+        "git_blob_sha": "55032ae90883d099ce12c94d6ad9f08225f2073a"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/08A.jpg",
+        "bytes": 1116050,
+        "sha256": "85654f0d8c8fb5e2256bb464b606617bae940c4361b659c859d2d882f91b9dac",
+        "git_blob_sha": "59854ad6e46e373c09b3aca0835c80682b15d85b"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/08B.jpg",
+        "bytes": 1121658,
+        "sha256": "32d946549b1f72f25634ff55a759e56122ad1d8e4eae0061c5f8097d09c3671c",
+        "git_blob_sha": "af56e9e4425d7834bcb2686c3f7b89fb8b035582"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/08C.jpg",
+        "bytes": 1166404,
+        "sha256": "aba84e309d851a45c19249593ada4a0380e9e23404c8923fef36ee0cf9efdf92",
+        "git_blob_sha": "0da4bdf7dfcd8fd2b914e881c0d0d7040099ca86"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/08D.jpg",
+        "bytes": 1184452,
+        "sha256": "40b14e7784004414c20f58e58ee0b778de2e50d9d9a5b03540700940c4990a79",
+        "git_blob_sha": "db0a35e01b1e99c010d9be3e5b097d620f1d7da5"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/09A.jpg",
+        "bytes": 1138866,
+        "sha256": "4121c737bbb00c5c16c3bba9eb9ae78e51139d9197280521aa8407da4c2cb415",
+        "git_blob_sha": "97aeb39eff681e9459dd64342593c4f0d8874492"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/09B.jpg",
+        "bytes": 1230377,
+        "sha256": "69d700511eb30cbd20557fd00b6d78e2e1245598ea8b9778823f8b75b55665ae",
+        "git_blob_sha": "f5af5610e541b6ca161759d7bb6366dc2eed35ba"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/09C.jpg",
+        "bytes": 1136195,
+        "sha256": "1bfdc9dd37ee1ad07b170576161f1c27f9fe5a16d0d994a062205bf3b0d6c08f",
+        "git_blob_sha": "a841545eb88eb02a9164832fae40f64969aa343d"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/09D.jpg",
+        "bytes": 1124398,
+        "sha256": "4b5ea4ff7c1a984dd43910e45ef567a4d17ddbf54c8a6133e0bce3a990c228c0",
+        "git_blob_sha": "3179c73c34ab78756e51084a10a2982ec609c83f"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/10A.jpg",
+        "bytes": 1191716,
+        "sha256": "c1ffee0a47c05fd9284526742c25c16a467545b227e5b8178437fd2d8090d88f",
+        "git_blob_sha": "e6fff1d36d5d0374870102cb45a2686f3f3fe17a"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/10B.jpg",
+        "bytes": 972251,
+        "sha256": "daaaed7f75170af8cf20b2ad84eeff25f5e5e801dcecb5096a46346292dd0310",
+        "git_blob_sha": "c8d749c1463f887e76593b3540276851c57b0375"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/10C.jpg",
+        "bytes": 993257,
+        "sha256": "7074b2861fed21a2fe204a8e07986172fcfe447cce111554b96cae7defb74f13",
+        "git_blob_sha": "113b347f58f72944d7f39304bc6300dbdacd007f"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/10D.jpg",
+        "bytes": 927638,
+        "sha256": "d69427aa632b2a952ca9787f61ba53850485abf027c888cb52dd675a3a500db4",
+        "git_blob_sha": "6ef5ce75a2c6f9c4bccd52e95344e442a2259a83"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/11A.jpg",
+        "bytes": 1104029,
+        "sha256": "4c4053fdccd9bb071d493dbb6f524de80dfdee57b73a11f2b7b441829250155c",
+        "git_blob_sha": "88beb77cd56a53ced62ebca85b798aa79c930129"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/11B.jpg",
+        "bytes": 957750,
+        "sha256": "ff8459d0e4e10d09828fca44d26c7fc6ae1f49b4824dd98443f82800e5a2d171",
+        "git_blob_sha": "4327298c09c49c21ce543d203fcfc52deca4df5c"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/11C.jpg",
+        "bytes": 1102544,
+        "sha256": "9cf2da66bbacd8aac65bd1be1ce847345e6a912c1382d073607f83cf42035d29",
+        "git_blob_sha": "6d66c7dd7f6a14fe97cfa0369bac1f65af4e0683"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/11D.jpg",
+        "bytes": 1132797,
+        "sha256": "dcf2a29431bccc6cd836b65f8f0be8cbefb382bc014b26f436e155d4eab2d78f",
+        "git_blob_sha": "3d1fe34c74fec84a5069082d73797376569c754e"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/12A.jpg",
+        "bytes": 1132794,
+        "sha256": "39e91d7d924b805e8e53eedd316d5bdaa18c46d9d7ea778e42a0baedca0268d0",
+        "git_blob_sha": "83c3c23055f2cd988b6a32b6ce76008b62b57de9"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/12B.jpg",
+        "bytes": 1122497,
+        "sha256": "36be53ed33076dfbaff1a9840e8f7ea6fa94297a3ac5111f0454cddb8fc458fb",
+        "git_blob_sha": "873c3c69605f871e7c73a42837772cb2570053f2"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/12C.jpg",
+        "bytes": 1104532,
+        "sha256": "21f567d689f15b9f22e7d382b149ea1e35ecf9bb7ac192469a0a185920ed3705",
+        "git_blob_sha": "deccfc89820be99cce244f36349570cd91a2caf6"
+      },
+      {
+        "path": "三国演义/修订/049-赤壁火起-v2/原画/12D.jpg",
+        "bytes": 1026207,
+        "sha256": "eea0ab3ab92156c9872facc4d6d7d5c4df9a0e8f42b587a3ee9771db75ce54e8",
+        "git_blob_sha": "cb1d417be6afed3f99e24686e7c3c40b84976739"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/049-赤壁火起-v2/pages/01.jpg",
+        "bytes": 448575,
+        "sha256": "c9eecc40b64403326110a21c4c0842f81043b323fec022aa85133e090c8d9bee",
+        "git_blob_sha": "14a5e4e9b56487f1f4e0b73e9341228afe995bd3"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/049-赤壁火起-v2/pages/02.jpg",
+        "bytes": 572763,
+        "sha256": "6c8facd519dbc3b6ef572ecab93713750b515d990a3430e8a380757813c8e15d",
+        "git_blob_sha": "fc169ef0504d0bc3005047686424a5b43f8ffbd8"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/049-赤壁火起-v2/pages/03.jpg",
+        "bytes": 557261,
+        "sha256": "80b416eb19048c99e96f669064b2591b207918b9b82a00d7fa3b68aee9af82f4",
+        "git_blob_sha": "522b9a4b5954926163fdb4ebcc19b675c8f65963"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/049-赤壁火起-v2/pages/04.jpg",
+        "bytes": 485547,
+        "sha256": "ad1ebd1a344aa58ab610eb08fa0f351abe3956a377e364c72691144eb69b973f",
+        "git_blob_sha": "02aad199b1884205b3695fb90c576df2875a185a"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/049-赤壁火起-v2/pages/05.jpg",
+        "bytes": 544704,
+        "sha256": "668a21b319351b27a75e15fb737ba5f819e21581237bf5b59527536d145e7af6",
+        "git_blob_sha": "c772b8cea4b58db91b5cde94523f5b07ded77dee"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/049-赤壁火起-v2/pages/06.jpg",
+        "bytes": 528868,
+        "sha256": "584f596752ebbf827ec81bdcef6a3181e10d602ee8e7c3c921d48bfcbd73f4b7",
+        "git_blob_sha": "a8aad688ea53a1bda6fe5be4b3e984078696edce"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/049-赤壁火起-v2/pages/07.jpg",
+        "bytes": 555146,
+        "sha256": "e54c377d87a2f824859f9e192c74c2eca86a091dd6f94a76c0a93f83ed5fc8e0",
+        "git_blob_sha": "a09f42a59bc81fdf5617055382ad291dbb7e8f56"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/049-赤壁火起-v2/pages/08.jpg",
+        "bytes": 567448,
+        "sha256": "eeacc09bb9efcdb469a9b15b45a41114ed273e87884c81497d58f51f8bf31c1e",
+        "git_blob_sha": "30f97abd316cb4ee423fee3d4bc601d72009e0db"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/049-赤壁火起-v2/pages/09.jpg",
+        "bytes": 559404,
+        "sha256": "4b5c75e290868e73f0e0d0cee72373dccab685af1884ad8a24d6a18d7cc1dbff",
+        "git_blob_sha": "4aa48e09372d549f61671d65d71e272110d2576e"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/049-赤壁火起-v2/pages/10.jpg",
+        "bytes": 486662,
+        "sha256": "90a3bdf17756eb98de8e16832919067b482a4f87a27c8b89143fc3fe62dad03c",
+        "git_blob_sha": "6afd6ee03b91f2057d1d06dae651eaf1ce3389ee"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/049-赤壁火起-v2/pages/11.jpg",
+        "bytes": 521073,
+        "sha256": "ae5b46b3d19426d8aeb2d376f99842bc1c4998ec3bc52904b5311ae90f1c0b7f",
+        "git_blob_sha": "e9c2d0e34fc83672fcfb00982baebdfca25f0e92"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/049-赤壁火起-v2/pages/12.jpg",
+        "bytes": 524902,
+        "sha256": "ba35343cb8386e1e04fcd6a4dfe11d7560533c762de92b061f3f9f8b77d62a3b",
+        "git_blob_sha": "434588877a100680baca29e451e853cca7ee5502"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/pdf/049-赤壁火起-v2-a4-reading.pdf",
+        "bytes": 8525069,
+        "sha256": "fa8f927735626f654008f2fd769ad436e40a1cd69600fb80e25b82e633b09932",
+        "git_blob_sha": "72a6dc5c41076eba524d38fbe4e0f1d031e3a30e"
+      }
+    ]
+  },
+  "reading_asset_name": "sanguo-v2-049-a4-reading.pdf",
+  "reading_file": {
+    "path": "三国演义/修订/output/05-赤壁争锋/pdf/049-赤壁火起-v2-a4-reading.pdf",
+    "bytes": 8525069,
+    "sha256": "fa8f927735626f654008f2fd769ad436e40a1cd69600fb80e25b82e633b09932",
+    "git_blob_sha": "72a6dc5c41076eba524d38fbe4e0f1d031e3a30e"
+  }
+}
