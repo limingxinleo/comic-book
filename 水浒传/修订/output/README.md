@@ -46,7 +46,7 @@
 
 - [第020集《义士尊晁盖》V2](02-智取生辰纲/020-义士尊晁盖-v2.md) · [12页阅读PDF](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-020-a4-reading.pdf)
 
-## 第03卷《武松行侠》 · 7/10重制验收通过
+## 第03卷《武松行侠》 · 8/10重制验收通过
 
 - [第021集《宋江与阎婆惜》V2](03-武松行侠/021-宋江与阎婆惜-v2.md) · [12页阅读PDF](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-021-a4-reading.pdf)
 
@@ -61,3 +61,5 @@
 - [026《武松设祭》V2](03-武松行侠/026-武松设祭-v2.md)（12页阅读PDF与无损原画直链）
 
 - [027《十字坡遇张青》V2](03-武松行侠/027-十字坡遇张青-v2.md)（12页阅读PDF与无损原画直链）
+
+- [028《施恩说快活林》V2](03-武松行侠/028-施恩说快活林-v2.md)（12页阅读PDF与无损原画直链）
