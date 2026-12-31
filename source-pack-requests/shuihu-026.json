@@ -1,0 +1,365 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "shuihu-v2-026-art-and-reading.zip",
+  "pack_sha256": "001efecc8218bb3c187ebe6a9c9a62c510eb475f40e3876af5e0baf7af2a2a08",
+  "pack_bytes": 55797587,
+  "manifest": {
+    "schema": 1,
+    "series": "shuihu",
+    "episode": "026-武松设祭-v2",
+    "volume": "03-武松行侠",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/01.jpg",
+        "bytes": 894286,
+        "sha256": "4ce5886f2908184ba9f53ecc1ae4a206e69e97157354f8f330a23c0a40619ce0",
+        "git_blob_sha": "c3d8e0714a617f38aab2f1a7ca6525ff2f2ff13b"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/02A.jpg",
+        "bytes": 955157,
+        "sha256": "e0076bf0bfc998c3764cb3a3c3b2be0548f77b42b525308ac1b485d70146fc19",
+        "git_blob_sha": "6c9bcc03a028cf9ad048b71dabf006f465e11b40"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/02B.jpg",
+        "bytes": 792373,
+        "sha256": "27bde348cb90f3e95f9785d3f9f7fc5b4924471edccfb8fff7d2fc440f661c3a",
+        "git_blob_sha": "dbacbf87c1f4c599cc8a6bb8ea844790dfe96898"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/02C.jpg",
+        "bytes": 835354,
+        "sha256": "ea932bd41c47056e35ee4c70aae59229ed98b0373b95f7a5e2126da4ec2c812b",
+        "git_blob_sha": "0ecb5ad9ecd14554f7143421725f593de844614b"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/02D.jpg",
+        "bytes": 942524,
+        "sha256": "ee1ae914f210e07a80d1d59a8bffcaf80ba05a89f1aac9099f152fd5190e15f8",
+        "git_blob_sha": "4565ec6af31553205386255a6daaf82bd4de3135"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/03A.jpg",
+        "bytes": 885855,
+        "sha256": "92600c6caef48fbbe4e3c2010da55081aefe8754ff02065c25ab0c98592c9c80",
+        "git_blob_sha": "31082f95ded992df92aaa27753d9742d838ca898"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/03B.jpg",
+        "bytes": 1003288,
+        "sha256": "a157c7e9380757ee9ffbe3986f8e9701841c6fcfc395cbc37f202e1af4464340",
+        "git_blob_sha": "355531f49f1fd75371a635fac13c8981d944e524"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/03C.jpg",
+        "bytes": 986735,
+        "sha256": "4ecf9bfe240784dfde5f5691a4cea8cb839c70b88bff2aaca9cebed5940c0844",
+        "git_blob_sha": "3b68191c345d28db188b361f46305189012c7ce8"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/03D.jpg",
+        "bytes": 954390,
+        "sha256": "a95095411aabc96d6f37618974274dd1d221b6edf642c9df47963f9734c3f7b2",
+        "git_blob_sha": "78a590eb238e1e6007f1e6484b9dc882cad6f367"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/04A.jpg",
+        "bytes": 978878,
+        "sha256": "dfea47ac6a08df27454779fe4043781f158a0b4226bb2064ceb13eb91d1b6dc6",
+        "git_blob_sha": "9263c743d40ce37f4acf962f73cda3e74992ce28"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/04B.jpg",
+        "bytes": 952960,
+        "sha256": "514d6b42908363a33169bf0dce1dedc769d649d66036cf92921c629b6dc4f93a",
+        "git_blob_sha": "cf8650696cf0654e0157a8ff1cb86b79b08c25c6"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/04C.jpg",
+        "bytes": 817400,
+        "sha256": "392f7a5378e60f3170fcb2594b966d51e0d82f33a53ba54878159ae5d42fd04b",
+        "git_blob_sha": "bd6cb349d46c641afe9b50aad03b207b4c706b2e"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/04D.jpg",
+        "bytes": 1053318,
+        "sha256": "0d730bb0c82fbba3eb26ca469ec1d85a96c799a803b78c062eb5ac12ea09ed72",
+        "git_blob_sha": "700711c4f528b09aea12d8c13e0bd63b449d2895"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/05A.jpg",
+        "bytes": 1010221,
+        "sha256": "4fadd87a23582bec07a862c80599647b4ed3b6178a3333e78ae28d1a1881582b",
+        "git_blob_sha": "38fb8000674697d9fefed6aa1a74908b583e14f6"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/05B.jpg",
+        "bytes": 779976,
+        "sha256": "c3ddebeb0fab4ed62a9d3f809ff978f2b09b1c47fce2c61b3b8a53f624724eff",
+        "git_blob_sha": "33291013e62a1e63b0d8b8d0afe067bb6343287b"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/05C.jpg",
+        "bytes": 734656,
+        "sha256": "d76fde30fb2f22ff2746c4688f4033215ee200f1a6c72abaef5400dba1766f12",
+        "git_blob_sha": "00c0fcb4832ecc937b20d57fc826708bf88c7ad2"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/05D.jpg",
+        "bytes": 885012,
+        "sha256": "b7457c7ad39f8cb13c8165bb74c044b7f63951eb84cabc007c2edeceae1b539c",
+        "git_blob_sha": "5876013926b6509cb6fea835414035152ccd0306"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/06A.jpg",
+        "bytes": 830456,
+        "sha256": "f23bce945961fb71cf52880f6696034582111e477b706bd99333ea7d0a729c63",
+        "git_blob_sha": "e21019144c0d4620656009213ea9bdecb200f9cb"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/06B.jpg",
+        "bytes": 1070580,
+        "sha256": "4851946b97dc9d985083b42ad5508fc09f2d9cf5dbe8af95392750e151b4c58b",
+        "git_blob_sha": "6bb6fef77e5e9a4e19ecc2a8f7b5b489df04b69e"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/06C.jpg",
+        "bytes": 899362,
+        "sha256": "eec413e1556d1ac6c58aaa434cc1ccc2446ce7a13560ff9dc6feed188014a069",
+        "git_blob_sha": "46f4a6ce0da7e8dacc8bac46ee6422574d8d1d8f"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/06D.jpg",
+        "bytes": 1038633,
+        "sha256": "b22a3e371256546533f7c400d9833d776e0adef2faaf8fe5674c06e40e2e7ad7",
+        "git_blob_sha": "da2be8202a992f8e3cd93743cd81cd0e913d2ea6"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/07A.jpg",
+        "bytes": 963036,
+        "sha256": "4656e402d3fef23bbe067dcf3eaf9e3202962e99ffc2eac08938d088c553c717",
+        "git_blob_sha": "30fcf6d0339f1bef5d3a88f8125a9b18f0724a49"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/07B.jpg",
+        "bytes": 953434,
+        "sha256": "7d272d9c02e144c96700c8a00d8d3c7016f676194ad360b28aa82fa0f5ad82b0",
+        "git_blob_sha": "175b8125699400af561b2e186cc1b1b8b10e7b09"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/07C.jpg",
+        "bytes": 1022940,
+        "sha256": "2753811d95525227905f3973088181c8ec0f931d14a9b5192e4cce01d6768019",
+        "git_blob_sha": "4b65201f109d78e7f07b9c82b3ba8dbba3284729"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/08A.jpg",
+        "bytes": 1027099,
+        "sha256": "954122538e6e1f8e95190ac9a6a3b13e241efac6ae49f61ca1a4abc5cdea8ef0",
+        "git_blob_sha": "eeebc1199d3a5b4964bc8b91128fc4479c1d4059"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/08B.jpg",
+        "bytes": 1031692,
+        "sha256": "2d7492d4d9a2728a5649c2496cccee3cc8fb419b68d1f3f76cdef20baef8cbac",
+        "git_blob_sha": "b31d275e41cda16ea5c87c019745c9a597e6b3f2"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/08C.jpg",
+        "bytes": 989465,
+        "sha256": "4a00cadcc0dd0d972c0e127f06abc86d2b2988ca4bd5a55296634ab2afc95c56",
+        "git_blob_sha": "329008b3dff030df20c6bcf1e77429b3719a4780"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/08D.jpg",
+        "bytes": 1018057,
+        "sha256": "d1e72e5512a6d0e3e0a4a2973a8546fd838c333f7c160707c0eb815a3cc73891",
+        "git_blob_sha": "400944fab10677cf7b5c92e535d37b43e29b417b"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/09A.jpg",
+        "bytes": 855005,
+        "sha256": "92885c4838b3456a397c0ac28db86df569cd122c0bea2ba0459726deafcea81d",
+        "git_blob_sha": "e188f33a5aeecd7e7eec144cd7421a814ad1b02a"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/09B.jpg",
+        "bytes": 891815,
+        "sha256": "6d3624385df26c1bf36092014d0b75aa2c25425f2aedaaf0a8d5982d3ac9b39d",
+        "git_blob_sha": "3c20373cc28a6ffd619f303de3ecb8f68c7211ce"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/09C.jpg",
+        "bytes": 974091,
+        "sha256": "a76a60c89a2bf64105faa56990bd8f0d99c00d67bb1aae3b6c52a912358280b0",
+        "git_blob_sha": "e65bb4af9c21cfd3ac3ec699185c8ade47ce3514"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/09D.jpg",
+        "bytes": 1063152,
+        "sha256": "cc3af4db85ce41de6afa6439d3af41e51bfaa241ee6f0fb6cc90bb252a559cb6",
+        "git_blob_sha": "2434f237740492c96e2411ed51c352bc0c93f3da"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/10A.jpg",
+        "bytes": 1046062,
+        "sha256": "9e5eacda53f1cb91632cd20b91072d50d00d5101a611835b55dbe3c892bdb946",
+        "git_blob_sha": "d2d5f21300bf76da2f8aab4c7101251a870f7378"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/10B.jpg",
+        "bytes": 1001904,
+        "sha256": "af4e5b11fd3937792673dc7e13fc394c59b11426eca45ea461b3fdafd6f12f7f",
+        "git_blob_sha": "218c8e95342899ed86247f5af9d6e698f006ee9b"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/10C.jpg",
+        "bytes": 821244,
+        "sha256": "2fd021111ce12c3f632605ffbf53e4e521daae0bc0bc49db460fad384c73fbe3",
+        "git_blob_sha": "dca8669a729210d683661720419be01de5eafdd4"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/10D.jpg",
+        "bytes": 1018909,
+        "sha256": "49ba2c8e48b35c78a5471370983e7cc6f989357f4fd073c2eac2d04ff9d3cb01",
+        "git_blob_sha": "641dc98ad1eb17001680a7626421a98d4b1aed53"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/11A.jpg",
+        "bytes": 957968,
+        "sha256": "ef091c78b1373a4e0bd06e2140e3199885a1d9d4eec6bf4e88854e746a9300ad",
+        "git_blob_sha": "feb143be1bc32c9e1e97380f5f25eab15a9fe8a5"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/11B.jpg",
+        "bytes": 928397,
+        "sha256": "71a73d127735d2480503690a96f47652fbd9d7a083c6155642d7048ba4bfcc6e",
+        "git_blob_sha": "6d71f96a45baaa3a3381c4c33fc0a3d7660f42e7"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/11C.jpg",
+        "bytes": 897983,
+        "sha256": "bff8ff7d3996274f7345867830d11d80e094673162bd4bd677ec2126ac94a4f6",
+        "git_blob_sha": "da4c7357b540901123339142c540044a31ddfcc1"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/11D.jpg",
+        "bytes": 1143236,
+        "sha256": "d7a0f88396ece024c12611a09741ceb304e64391dd03b6957746e46c0e53ee95",
+        "git_blob_sha": "39e1a70b6714f2f51df42fbb348dce8edbed014c"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/12A.jpg",
+        "bytes": 920174,
+        "sha256": "19581825f78f8c885dd13193aeba95c3e49067edc5ae651246a2c16668ad9985",
+        "git_blob_sha": "0df6241c13f4902a1bcec5ca4227d78aa303cb1a"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/12B.jpg",
+        "bytes": 895840,
+        "sha256": "106d23fb29098d23d3f34751f7c765da232b39f8f705e968f27739c4c095dffa",
+        "git_blob_sha": "ac0dd977b4380e2841cf6c2d524af2a7f2f30222"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/12C.jpg",
+        "bytes": 978827,
+        "sha256": "9c0a7404ddd483fc8246b8e6c3c846d86c846e705c1e47d7bf7d2464f3803ed8",
+        "git_blob_sha": "d228c89231a0235dac996d78e8b7f37ff80f437f"
+      },
+      {
+        "path": "水浒传/修订/026-武松设祭-v2/原画/12D.jpg",
+        "bytes": 1024351,
+        "sha256": "9023aaae2cffd18f9e0cc2f0c24a756cb01f6483fe5a6e64e64fbcf5c20d5287",
+        "git_blob_sha": "14c3f9fcf154d70320616dc03e511dff4b74a30d"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/026-武松设祭-v2/pages/01.jpg",
+        "bytes": 402072,
+        "sha256": "c250deceeaac7e9be9d5f2689df1d8a8c5b18ea2ec228384358e37ec02ad5d9f",
+        "git_blob_sha": "bea8e894a46873f39d4f30bccc63d69e3ac92d58"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/026-武松设祭-v2/pages/02.jpg",
+        "bytes": 454563,
+        "sha256": "fbdaad1f015d790b25618c901d4aa02a845703b1e102522a40b1d00877a613a9",
+        "git_blob_sha": "01e37640e2c0104eb344c4e7e8288be1ad3e1a76"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/026-武松设祭-v2/pages/03.jpg",
+        "bytes": 507025,
+        "sha256": "7ef43caacfde1078f98a3b68ff56f4d2d5bf228709fe77489fba9010ae450734",
+        "git_blob_sha": "6594ab60d8e072599771b2d592b9b726f98f382f"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/026-武松设祭-v2/pages/04.jpg",
+        "bytes": 520446,
+        "sha256": "e0f71c214388e07dad1ebd8d0b3659129070a962f679de83c1d75a05bc847b3e",
+        "git_blob_sha": "a3bcb43b0cc3a345152a9872ee374f74ac728eda"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/026-武松设祭-v2/pages/05.jpg",
+        "bytes": 487632,
+        "sha256": "59c7c5cd5a69e1b6f3897ef116685b050757a115ba6b43767a25644a009ad12e",
+        "git_blob_sha": "f23615164e3b1646761b4e94fe7398f8334c1ba8"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/026-武松设祭-v2/pages/06.jpg",
+        "bytes": 505301,
+        "sha256": "04725b6b74738306132597762c463d8ef759d2f90189a026ddc474d13982d011",
+        "git_blob_sha": "ffef85afc580d4235dba85aa20a0d481dd0891ec"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/026-武松设祭-v2/pages/07.jpg",
+        "bytes": 530382,
+        "sha256": "544a904499f94cb103d77176de15030216549c5d164a805f0f48abdae7e4a6fb",
+        "git_blob_sha": "bec0f60dde17c1e2fa2ae607c6f44841ab8f4e7e"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/026-武松设祭-v2/pages/08.jpg",
+        "bytes": 544750,
+        "sha256": "e4f4a002f8501f156f5d9beb45e18549f5ba7f2b152b0f8e0b2d636559325093",
+        "git_blob_sha": "cc298b060f8976ef18f785cc4219c664b1964d16"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/026-武松设祭-v2/pages/09.jpg",
+        "bytes": 502516,
+        "sha256": "277695c31144627694155ea11fc74c400fb507b1f3f260af302db9eac7045820",
+        "git_blob_sha": "5124a0ce1f15248ef960179ecca3100302a8d59f"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/026-武松设祭-v2/pages/10.jpg",
+        "bytes": 524641,
+        "sha256": "d9266248425b2b2b25fb4dc31783bfe5a66c1e4f00e6a9e1480ec895c25c1317",
+        "git_blob_sha": "3a7f6233872c761f8967b8fe8551e2b022dd26d0"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/026-武松设祭-v2/pages/11.jpg",
+        "bytes": 506882,
+        "sha256": "799e2264895e26e9998fd54ad87a688d30bfe6588ec154ed1009d9dd5a4e00af",
+        "git_blob_sha": "787da766c39b9c858129823af271b2600af277ab"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/026-武松设祭-v2/pages/12.jpg",
+        "bytes": 493945,
+        "sha256": "90e31bd59b2c62ed5c3118b757972c06d8c1ea85b30f3d0c9eaa440eed7bda45",
+        "git_blob_sha": "6c66c011bfae9e6f9ca70b1e23da818bb1673054"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/pdf/026-武松设祭-v2-a4-reading.pdf",
+        "bytes": 8067985,
+        "sha256": "ce3f314da71465e782e1777d1a37a55f71d92294f38118c326913cb6043548ad",
+        "git_blob_sha": "885c1aa005e53b2544f08239002e6d92332b79b5"
+      }
+    ]
+  },
+  "reading_asset_name": "shuihu-v2-026-a4-reading.pdf",
+  "reading_file": {
+    "path": "水浒传/修订/output/03-武松行侠/pdf/026-武松设祭-v2-a4-reading.pdf",
+    "bytes": 8067985,
+    "sha256": "ce3f314da71465e782e1777d1a37a55f71d92294f38118c326913cb6043548ad",
+    "git_blob_sha": "885c1aa005e53b2544f08239002e6d92332b79b5"
+  }
+}
