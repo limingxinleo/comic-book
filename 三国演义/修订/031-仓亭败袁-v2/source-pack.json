@@ -1,0 +1,371 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "sanguo-v2-031-art-and-reading.zip",
+  "pack_sha256": "262e4ffe8e6fd1918f22ec09b5f530452fc4d7c2e919d57b7c841de7157722be",
+  "pack_bytes": 67300608,
+  "manifest": {
+    "schema": 1,
+    "series": "sanguo",
+    "episode": "031-仓亭败袁-v2",
+    "volume": "04-卧龙出山",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/01.jpg",
+        "bytes": 1230438,
+        "sha256": "9590c443ffa4d75f5c6a35ba5fdff1b0d06eb126bc475a0b921cf3cb5ec87f86",
+        "git_blob_sha": "c243c56ed3f6b96748db6e67a0665204168a0c01"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/02A.jpg",
+        "bytes": 1189007,
+        "sha256": "60de03318f255c76015f6fb21d9bc14fe5979ab430899db90c032c0c76f734ec",
+        "git_blob_sha": "50815ac5bafb5c7a5289685ac0f52669eed07206"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/02B.jpg",
+        "bytes": 1062188,
+        "sha256": "e42e9cc07ac17b4ba17ed9161bdbb5ed101e5e80e1da0cc811521e4e1973faac",
+        "git_blob_sha": "cf2a16d97df01b58525bd3a07de41b2789cb1843"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/02C.jpg",
+        "bytes": 1203263,
+        "sha256": "79881eb0740a4269632eb6dca9e4666f2c477f18adfb1a2fdc16fe08be178956",
+        "git_blob_sha": "ebfadb0486b0a8c981e0aaa0ececbc8cc7f47788"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/02D.jpg",
+        "bytes": 913773,
+        "sha256": "432779750cb4893b1e7ba2fe0a03aeacb0e284f04b7f60c7a934ba5c975bf51f",
+        "git_blob_sha": "6b22003b4ac45273f54a2819a9f6af6d70d40476"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/03A.jpg",
+        "bytes": 1123879,
+        "sha256": "d973b3e054d323de1819931c875cc6a6d07c50563ab82dc9346e62a5b815bf2e",
+        "git_blob_sha": "ee25be23b2e401f5deca0ae97da0c2642450f8c0"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/03B.jpg",
+        "bytes": 1178523,
+        "sha256": "7c43720ddc64e23d8f0ef45fd1eea6b938e350e55a289de0af9c16334d6ed25a",
+        "git_blob_sha": "719f1c31e5927d02e01028666f705a029e2b0a29"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/03C.jpg",
+        "bytes": 1282395,
+        "sha256": "0a2aeb2f163f2c91bb8bdadfb469baabac6d153d03ad6fd02dd8eb840346d7ad",
+        "git_blob_sha": "a80d2a75128cdd30b18020bc1af39f08d0d13859"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/03D.jpg",
+        "bytes": 1162661,
+        "sha256": "0b5c9778a4939da706b49fecd3eef46ff796e71287fd2b5f49b9c99d9e2bd8ea",
+        "git_blob_sha": "3f05e13c96c431e4c8b94deafab46b4037ae3045"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/04A.jpg",
+        "bytes": 1176312,
+        "sha256": "eac39087210e51e04f0c2803b68a7381d0593d3829651d518c8a60247bcab554",
+        "git_blob_sha": "dbb472f7a5a05120e2cab3c74a7d82aa5e286d7f"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/04B.jpg",
+        "bytes": 1186044,
+        "sha256": "22609b7c539495a4223df48be43afcf6b1572fb6cbf2bbfc0e9f42e54805ea05",
+        "git_blob_sha": "c695a047108b9e3c66702e0ee1f9dc2c4b4ab767"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/04C.jpg",
+        "bytes": 1301830,
+        "sha256": "621f261f4cded6088ef6d5b0e63d127dd8c2ba1288402fb3d7ed4bb353be306b",
+        "git_blob_sha": "56ba7583f636edce5648552e393b219c8a027e60"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/04D.jpg",
+        "bytes": 1151171,
+        "sha256": "c66e0062bc67ea4b3807bbc539ca240e45b95438e24be64aecd0afb629b8f0bd",
+        "git_blob_sha": "9f2806ca14272a69ad1499d0bea063c29c0317d9"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/05A.jpg",
+        "bytes": 1158124,
+        "sha256": "9bf463a9d892432d3076c0cc4cc347b28fff28cb5a52dbe1b1e3aaa5ef930646",
+        "git_blob_sha": "667e7096c5483b1ab5740fbb3871643093b0ebeb"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/05B.jpg",
+        "bytes": 1151909,
+        "sha256": "9378193980b4852827049acde63278abb258e340c51856edac3cd837e7b147ee",
+        "git_blob_sha": "a44889018ad5389f88efdd536bff56dcd4a1b46a"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/05C.jpg",
+        "bytes": 1045698,
+        "sha256": "07226e5dbdeacb61b523e080b1a00704512c32408c83244fd9dd8e5956b3f74d",
+        "git_blob_sha": "ec7092551a0e880b3203cfe587880431cb6d52b7"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/05D.jpg",
+        "bytes": 1150287,
+        "sha256": "c57457d72ae63f556e94a33313b2c531251679863f7eb97e3afb45414373d10f",
+        "git_blob_sha": "99e5eb20832e8514fb4d698bb11a7a30f0aff067"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/06A.jpg",
+        "bytes": 1284581,
+        "sha256": "a49a8417c896fdf5077abe5c84d8c46edd050337f81e9c7f337daadc12ed4df0",
+        "git_blob_sha": "c437fd4efc21945e7ad1b73f708dbcc52483d6a9"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/06B.jpg",
+        "bytes": 1068849,
+        "sha256": "88856c1b9ec6d28357385e1e4352b7958050480a9d05559897a76c946935ac06",
+        "git_blob_sha": "9a830610b38639dd0b394e889a9ff24601833363"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/06C.jpg",
+        "bytes": 1148678,
+        "sha256": "cb0068e38557c9fd3b7a4bdb228defed2768ed34f33cc9bec428c339b8ec5a84",
+        "git_blob_sha": "4fc96cfb2fe69e6df74d5e5955872153e73b6379"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/06D.jpg",
+        "bytes": 979194,
+        "sha256": "388b025b3f1211e23b7bec7391b83e3e4cda25ce9eb2470d89830fb431e40939",
+        "git_blob_sha": "2a26f28c4c76cd08a52bce477b0b0091962ed21c"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/07A.jpg",
+        "bytes": 1086757,
+        "sha256": "f3bdcfe9e8ff546c9bbaefde6054d10ce7fb7efb5193061657c31811909a5c88",
+        "git_blob_sha": "196bda9f1f21bc0a577a381a078c6c50a9f0fb48"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/07B.jpg",
+        "bytes": 951664,
+        "sha256": "02373123ec1f11288408cedecd4af59287b46c734aeae49d2ba915ca3dd78161",
+        "git_blob_sha": "ccf748c91968e8c0d651538d100f515688fae48a"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/07C.jpg",
+        "bytes": 1194855,
+        "sha256": "443f97dd3515ce9bfa13b12756f8997ea9d92a78a85fc65e48c81c8d187cebef",
+        "git_blob_sha": "082eaa0c53354ddae5ae3fe313232a00a159cc18"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/07D.jpg",
+        "bytes": 1062259,
+        "sha256": "a05268d1ba696aec1dea99b8c933acbf48af5a8a63b65dd0798a0a0c96a1e2a3",
+        "git_blob_sha": "9d789398d8cbd5b1bb2b8d27a077c2c65f4cb5f7"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/08A.jpg",
+        "bytes": 1282674,
+        "sha256": "afef767de40405d07a9443bcada7026b1075e9c6dd192b8d061757dcc3806f8f",
+        "git_blob_sha": "02b489142eafa791a68d0c85d3bb0eda13fa8b2e"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/08B.jpg",
+        "bytes": 1231231,
+        "sha256": "05e02c4aefc8084edc9b29496e084a63ba43d9ae3e35a8a3761658aa08478a46",
+        "git_blob_sha": "c41ad495cc7fe78a69466697c522025787ed0343"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/08C.jpg",
+        "bytes": 940200,
+        "sha256": "51c89b14f66505be2abd2bafefb47645780a2fd639a17cb4a6effb55698ef5d5",
+        "git_blob_sha": "3844c6bd66f68956d41c4f15dfa84520651d3b28"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/08D.jpg",
+        "bytes": 1218278,
+        "sha256": "02b489a7c839bb39e4a4a23fc0dc2be4949061d3fcda1935f55bb5f03060e8bb",
+        "git_blob_sha": "ea80e53d3747f0cc5e72952cc5481b6edcf9bf27"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/09A.jpg",
+        "bytes": 1152490,
+        "sha256": "5677c8b49599728eb662eb9213b11532f148109d17154a4b06a6e1476fe7c5eb",
+        "git_blob_sha": "e9785500bf26a09b2535a17d27be89a8d2a87465"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/09B.jpg",
+        "bytes": 1108861,
+        "sha256": "c338a83846d1671b993624bf16d038e0307fa62ab13913407e4eeb034f2568c0",
+        "git_blob_sha": "10cc0fea553f56c59eaf20b499cdec525a3e4df6"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/09C.jpg",
+        "bytes": 1014924,
+        "sha256": "8015299d90f9a4f1aa9001f1f76b56a80cf790e307ad24af652e39010941b0e5",
+        "git_blob_sha": "f98e45b1f01bf10519d540361f802b96e351e670"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/09D.jpg",
+        "bytes": 1107033,
+        "sha256": "f0ac6ec22deca8ab885bf687463fbe59b7ada8500eda2adb84b320a7e0f5aa0e",
+        "git_blob_sha": "6f4e5d6877a81de456cd404f9e19e789231f62f0"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/10A.jpg",
+        "bytes": 1132714,
+        "sha256": "e591bc4c3dc05e765bb4ce6223b22d4e86548dc1375014012cf7f1adf0bbdf3a",
+        "git_blob_sha": "d827686d9fb6e2b1fd7ed494d8ca01a305903eac"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/10B.jpg",
+        "bytes": 1045281,
+        "sha256": "08f8045f02addf9731af04fd522dbdfa1cd9eda1b0485938608fed52ea41ff76",
+        "git_blob_sha": "756f32dab2e3eaa8a5bd90fd6d21d8b5d2409451"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/10C.jpg",
+        "bytes": 1027707,
+        "sha256": "551410c4366a6601a53f5f5ef96d7606e7fc0b663bfd699072f05b25663c4c99",
+        "git_blob_sha": "3bca6f7895bd555a3484113472501e758fcc24d7"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/10D.jpg",
+        "bytes": 1057280,
+        "sha256": "052c2f2067206529b69fa192d989236d7825651733ee823b22cdc4f553f5f4cb",
+        "git_blob_sha": "67743d92395a21698b121b98950515eac05a6fe2"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/11A.jpg",
+        "bytes": 1031444,
+        "sha256": "e62f5fd6071a36153141f3fecdd5f10f544f59c388f228465606c4e3dfd649ac",
+        "git_blob_sha": "9342ac728b73af42decf8e640b0747809dd01b51"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/11B.jpg",
+        "bytes": 1140439,
+        "sha256": "50f2ca4784717a9680b31ba27b03fc5e46dc0cd638470eec4fb750b7d05fc817",
+        "git_blob_sha": "133f6df650c4531995dda48fa35ec50e95270464"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/11C.jpg",
+        "bytes": 1180781,
+        "sha256": "8fbf1703714447c1b0c0392eca1d9f1906d8d6bb288d684328ed742124df0ee0",
+        "git_blob_sha": "0f99419a730e976822283f84521ff52f2f8e8f5c"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/11D.jpg",
+        "bytes": 1123936,
+        "sha256": "67376b62d6c73e9c6621b35dd50f02e3ab993ddbefb638ef3463a6784ebe5072",
+        "git_blob_sha": "45fa9411205bf1246568dad826b25fd60de3d002"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/12A.jpg",
+        "bytes": 1007633,
+        "sha256": "ce69a4f376cfbdf414fe129898c02dec20943be505d2d37634cfb6a7107326e8",
+        "git_blob_sha": "346f8090f85c3f247172b62b000088ae8f56292c"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/12B.jpg",
+        "bytes": 1266076,
+        "sha256": "cab7fa594696c64ccb99775fb4f661b542672654134dc7929f04a053736576d0",
+        "git_blob_sha": "68a2ae54308d6b8ef1cb05c3631283a472c9a46e"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/12C.jpg",
+        "bytes": 1160168,
+        "sha256": "e841cb187a3c67304790aea637e5da5df54b2182c185a058537ddd71c749d521",
+        "git_blob_sha": "fc104abdaa1a42fabc6eb3ffd71d83b27e7171b6"
+      },
+      {
+        "path": "三国演义/修订/031-仓亭败袁-v2/原画/12D.jpg",
+        "bytes": 1200707,
+        "sha256": "a7e83bf0d3f3ee1c0767590b708c47705ef73eae33e084ac7b2c9ad4cc912f1e",
+        "git_blob_sha": "32cfe49dfe3b2e0dc5858bba3b6d60df79c6ce3b"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/031-仓亭败袁-v2/pages/01.jpg",
+        "bytes": 525236,
+        "sha256": "99bd9f5928dad0cab9b0e8c07d432192dd4587f35aca4806f1194882bd2e8fdb",
+        "git_blob_sha": "913ae8267157d84c4ecdaa12ce8b541a8774158f"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/031-仓亭败袁-v2/pages/02.jpg",
+        "bytes": 538321,
+        "sha256": "2f4998916ef7c960ce4b5075baf74bbaf49ba5563ae89f81359b9db40cd12d51",
+        "git_blob_sha": "43cd15cb3bf25afbfa37e20679537446cdc2f891"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/031-仓亭败袁-v2/pages/03.jpg",
+        "bytes": 640814,
+        "sha256": "50ec670a4133c38fbcd5fbc0cbf7d9997f2d3f437c020102eea4302840ad8e54",
+        "git_blob_sha": "ca1cf3ca7334811690c988626b16ab667a449476"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/031-仓亭败袁-v2/pages/04.jpg",
+        "bytes": 614017,
+        "sha256": "46479cc886b042135661c9a07905c41bf102147384dec359e984350e1c263b92",
+        "git_blob_sha": "92201b210c556ded83af67306fd5f3917d8fe5a7"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/031-仓亭败袁-v2/pages/05.jpg",
+        "bytes": 583355,
+        "sha256": "45b5c209de93b0cb74fb86ea33bf0724a5bb3f12c19795e1a430f251e4b7d792",
+        "git_blob_sha": "1c7c6956f137ac4d05de8bfbc85ee018636a91a1"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/031-仓亭败袁-v2/pages/06.jpg",
+        "bytes": 606950,
+        "sha256": "441b1bc9c3f0f40c69a32b1b18d0627f1acd1f352e75e832c18e7475a782be63",
+        "git_blob_sha": "76cb6f3c6144872abc8d60051b57c89ab3dcbf49"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/031-仓亭败袁-v2/pages/07.jpg",
+        "bytes": 585328,
+        "sha256": "b53942740e47090f19419ac4354c95ba4c3320a179dd396af66a3028eeaa2920",
+        "git_blob_sha": "8c1f58bbc0dea2813989da5440b661e37c27d61b"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/031-仓亭败袁-v2/pages/08.jpg",
+        "bytes": 630395,
+        "sha256": "0ff76bb6e93effe32874790c1d76b19c03883c70f4f1d72819972a4d6d8329a1",
+        "git_blob_sha": "5badca03df1c229132da4910299512b29eb1524c"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/031-仓亭败袁-v2/pages/09.jpg",
+        "bytes": 615097,
+        "sha256": "162a3ffbad48fca612be0e4c952418747061ffb408686eb88eff03074d8b8c9d",
+        "git_blob_sha": "3bae7cb1d695213addf350dca8e3389ef2ef6405"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/031-仓亭败袁-v2/pages/10.jpg",
+        "bytes": 587760,
+        "sha256": "18b7a43541b266ed10666cffbf01cbecd7640bbf5096b41287844a7bba6e3df7",
+        "git_blob_sha": "ccc8d5aa96a12a594f7dd8fdae5e75386ed07d65"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/031-仓亭败袁-v2/pages/11.jpg",
+        "bytes": 586448,
+        "sha256": "34d4915313439db83a584421eddcddf853b2b18c09e032a8397776764e63efa4",
+        "git_blob_sha": "648cbfd01f60619d7e4373d02fdc483d722588c6"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/031-仓亭败袁-v2/pages/12.jpg",
+        "bytes": 608496,
+        "sha256": "7b6576b11ba018b78b47f35e049ffc64e0ccd444bf6f21c08bf8eb8ffc23838a",
+        "git_blob_sha": "2c858501ac9df2b951ae2d5b8b90b3b16783009f"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/pdf/031-仓亭败袁-v2-a4-reading.pdf",
+        "bytes": 9279905,
+        "sha256": "95a0720ba244aaa417d8ec74905cb51c834e9daeab6865194e5f45231db6feb4",
+        "git_blob_sha": "c9a013cba64c741caef8774bb9f37d667b189e82"
+      }
+    ]
+  },
+  "reading_asset_name": "sanguo-v2-031-a4-reading.pdf",
+  "reading_file": {
+    "path": "三国演义/修订/output/04-卧龙出山/pdf/031-仓亭败袁-v2-a4-reading.pdf",
+    "bytes": 9279905,
+    "sha256": "95a0720ba244aaa417d8ec74905cb51c834e9daeab6865194e5f45231db6feb4",
+    "git_blob_sha": "c9a013cba64c741caef8774bb9f37d667b189e82"
+  }
+}
