@@ -1,0 +1,371 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "sanguo-v2-048-art-and-reading.zip",
+  "pack_sha256": "92b2c4364520799e4025a333df7d9b799e20dd47b7512cab9e9ccf2901517d27",
+  "pack_bytes": 63676960,
+  "manifest": {
+    "schema": 1,
+    "series": "sanguo",
+    "episode": "048-横槊赋诗-v2",
+    "volume": "05-赤壁争锋",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/01.jpg",
+        "bytes": 1010806,
+        "sha256": "6c57813b4902c60ab4f72a47022e067a95f8f2f3ee4dd01dd62bff1355499dfa",
+        "git_blob_sha": "f4393691f13c0b78d929fa56569e2dc65fa85dd9"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/02A.jpg",
+        "bytes": 1094961,
+        "sha256": "b310b610afa86d05a3ba4220b1fd8b40a2a2411b24210a372cebbe2300482bf6",
+        "git_blob_sha": "e8cba57f7ac5e20199dfcb015b4b68f3c3897685"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/02B.jpg",
+        "bytes": 1011509,
+        "sha256": "942bf1e46a58f0114f52bccc475ec681e4f98c50cf5bc1f5280d8d3f527f6d00",
+        "git_blob_sha": "5ff198a72b0df03c099bb4afa40be5c84a018d4a"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/02C.jpg",
+        "bytes": 953459,
+        "sha256": "89bc6e9af6ae7b503f1898dbac692f1714ea7358b273ad71718370851297f71d",
+        "git_blob_sha": "b63bed6e114c47e21483518e61adb17280879b7d"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/02D.jpg",
+        "bytes": 1074052,
+        "sha256": "47ed696e31b17942a5cb86449893d6ca70b2e66b447b34f92077868838bd5b2a",
+        "git_blob_sha": "8c5de6a9698e422f8f84c94eeaf4707f5af78a53"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/03A.jpg",
+        "bytes": 1171070,
+        "sha256": "54d838da3a4f58694cbe0a86e9acbe01d1f5df777e949b7073b76b0b60349233",
+        "git_blob_sha": "4c69ba28d853b5acb6dce4ece20f7100f2ec3e55"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/03B.jpg",
+        "bytes": 1044843,
+        "sha256": "296754774442f63b7c0c142cf3fe297e56bab5a30b77798afe374fe91ef83458",
+        "git_blob_sha": "4717e41ae4741943aea20d228c7ad78baf496cd3"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/03C.jpg",
+        "bytes": 1138929,
+        "sha256": "83bf1df9a9b85348de0fba8cd5ab6cf29bacbdfb90f8555ab9d9b91640017622",
+        "git_blob_sha": "598d7f9255b30f674c458edc58ddc0a317c44a86"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/03D.jpg",
+        "bytes": 1107375,
+        "sha256": "546e6319049949882f6551d4be471617afeb7640b212c9097d577d4714387478",
+        "git_blob_sha": "d78298af48099077b72d91ec5d98b56b30226569"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/04A.jpg",
+        "bytes": 1212720,
+        "sha256": "396848a98821a803933b972a0aebadbf7ec86cb814db592a976480343d985317",
+        "git_blob_sha": "9c367b95d52f5fe6fcec1a18627c73baedaec64d"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/04B.jpg",
+        "bytes": 1213260,
+        "sha256": "1e9eb3fe3c648f0848766ca595a5303ad5875d9052f64c51e990879c7c44bde4",
+        "git_blob_sha": "366f9608c7fedf2a327ff5cbf1bd8e1b6596fe31"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/04C.jpg",
+        "bytes": 1007357,
+        "sha256": "cf25aed29b871c24000a5568c160f0c778d941886484f34b19f031dcf57ce5d4",
+        "git_blob_sha": "8002631904a39e1033d33eeec69ca1784a2d6413"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/04D.jpg",
+        "bytes": 1132393,
+        "sha256": "3a766e54ab101340feadd1ae33bfb96b3c0afc0edbc9c0db4a0dcb9831744c2c",
+        "git_blob_sha": "b64d5a184a935390be123f0c5906d6964bd6cd1d"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/05A.jpg",
+        "bytes": 1091215,
+        "sha256": "ad3be4f652f5a7a7ce22fd63136b5bb0a0820aed0e028cd3cf44a166c31cf4d0",
+        "git_blob_sha": "24d570a3b62a6f89288c645cefdc22f91e07dcfd"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/05B.jpg",
+        "bytes": 995602,
+        "sha256": "710f88a87db74891e99fa6f8e6f41102dd9016f1fe01289c5b27bd8ced3bf380",
+        "git_blob_sha": "1936d76d0968bec651495828797edfb7c71c776d"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/05C.jpg",
+        "bytes": 901505,
+        "sha256": "dfe55704dc8737981a7a767f554f0db305c16bba82431b0729dadcd40345e299",
+        "git_blob_sha": "f00fd18a88f4c090fda137367c27a22281b77c26"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/05D.jpg",
+        "bytes": 1183884,
+        "sha256": "563b689abfeeb6de1d15bd42c69d3017eb2d3fb03674a71a52b24cf66cec45cc",
+        "git_blob_sha": "c0a932ff9e0b92d7c07346e65cfafebd2e0fcab7"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/06A.jpg",
+        "bytes": 1105361,
+        "sha256": "f4b488dffb0118aa4f4b881adbf8707d0be70fb780b6b036048740f286c9b0fe",
+        "git_blob_sha": "6983e55bb29e0462f5328f6f965349e59ba306c9"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/06B.jpg",
+        "bytes": 1210989,
+        "sha256": "39e64eba7d361008baede3065da0b3da580300f2c180917f683842ec0b9850fa",
+        "git_blob_sha": "faa30f1eef523b6cc747bcb5821265c3668e7177"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/06C.jpg",
+        "bytes": 995176,
+        "sha256": "28df9acc2c65ea3f18e3120a36a8cc214aabfab18d8b15d8121646d1a2918fd5",
+        "git_blob_sha": "5b79d26474abb09f8ec4d899696e13c29692d5c9"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/06D.jpg",
+        "bytes": 1019325,
+        "sha256": "1901adb2d906b1736f128f8e02b67fe8ac34a579dfbce01708a5e0496e6d6f93",
+        "git_blob_sha": "5452de191fec72cc04087736f170d6794cc3bcac"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/07A.jpg",
+        "bytes": 1112950,
+        "sha256": "1743e939738529b370f6e462cbabf5bc7fdb37ebc15f9016050e67860caad815",
+        "git_blob_sha": "7309efaef861509b829b169deb0033652cd5aceb"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/07B.jpg",
+        "bytes": 964953,
+        "sha256": "7b01d89349175e103c7e7e0e911df1e8933e9801d554121b270fa944b0ff447c",
+        "git_blob_sha": "31e000d8fdb524bdd4cdcbc82f70b4979b194fe9"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/07C.jpg",
+        "bytes": 1142157,
+        "sha256": "f5d3a51379cd397c6dd68ccb00d60dd97b2662710da3a292d7553e03d34bc083",
+        "git_blob_sha": "9bb9755a70b735630848f5797f8f0989361aec73"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/07D.jpg",
+        "bytes": 965352,
+        "sha256": "58ea1d05d515cf1bf71e3f5ed7561243cb208c1388fe5015986412377fc601a8",
+        "git_blob_sha": "3cf9f58e5fab5cf538f17b387a479b227734aaaa"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/08A.jpg",
+        "bytes": 1218881,
+        "sha256": "a5e8046da77a9079333fcbaac24b798356393dc744a53e816b3a3ad311674b52",
+        "git_blob_sha": "25b276fbe18e16aea7436fffdce86f3a0c894f2a"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/08B.jpg",
+        "bytes": 1004843,
+        "sha256": "81c80a289bcd72bc92d77347dd6ac448240c474fd5128c151ab67d86a1dbeef5",
+        "git_blob_sha": "2c477d96756dffb34116b7dc1820254806ae58de"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/08C.jpg",
+        "bytes": 1093949,
+        "sha256": "18373b602fe069af8d8656b7858274525211cce54cc51bd100078ef624a89e10",
+        "git_blob_sha": "ce33b4f65b37441a5733c8b6d0bbbb118ab07e49"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/08D.jpg",
+        "bytes": 1050521,
+        "sha256": "71ccf86f17823b8c0092ad0117eae7ec2478c2bf7e6f73906099f5c810153071",
+        "git_blob_sha": "589cb5524fbc1d740451719c7b523ae5bc0e8e7b"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/09A.jpg",
+        "bytes": 1034518,
+        "sha256": "a0518466f613a4d5f007a36a6a9ce5dd5d81dce7c55fb5c70a5ab914f4468e0b",
+        "git_blob_sha": "2085bef524be4d787b008ae291bbca888a93e73a"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/09B.jpg",
+        "bytes": 1038296,
+        "sha256": "731bb0892964843a925f121906e42d2089c6dc88215c42af50d65e27f5287f79",
+        "git_blob_sha": "2758178a0b258b3a9a40dc41d0565ac81b7aaf31"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/09C.jpg",
+        "bytes": 1369699,
+        "sha256": "2cc13b1de10d7d6024fb096005cdde9323d01279cfb6315584b4a32a2313932c",
+        "git_blob_sha": "6d2be45cc38851fb7c3df9837755057c410e8255"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/09D.jpg",
+        "bytes": 1151183,
+        "sha256": "9a0e1f8047472fca7fffdf3f6cbd9f4ef3867c33681938a65ffbd72018ef2646",
+        "git_blob_sha": "1ccc0a7475d1b3c33ebb150bf233375d0dc5c9c5"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/10A.jpg",
+        "bytes": 1246885,
+        "sha256": "097a1663452a158118f1bc02e7f80b8cd31d2896887d165c93c65c01333c1871",
+        "git_blob_sha": "a10c65eaa545be632c9845159888579a31560b89"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/10B.jpg",
+        "bytes": 1185382,
+        "sha256": "a2ec50dcd66e72d0b80693437849ebebb966b648c0e878d51ff82c83ccf5b24b",
+        "git_blob_sha": "bb254d3724b15fa22be35ff994ead6bcc75fd91a"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/10C.jpg",
+        "bytes": 1162427,
+        "sha256": "3214fa81cff80a425f657da0656c7d88bea8ad3317d7899aea040e04300e596b",
+        "git_blob_sha": "ced28787b33005e2fb35fcc5cceabdcc605be698"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/10D.jpg",
+        "bytes": 1170721,
+        "sha256": "3b574b01bd35fa385d585be335aed22f5879ba6712700012a02ee737de8a8ab0",
+        "git_blob_sha": "6efb3f86e9c04f1ba097d0717a73c8b07dcfdfbf"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/11A.jpg",
+        "bytes": 663839,
+        "sha256": "728873c00e0aecb2862c843db29dba2691cc86b0e82968b998e8fb3d94517d86",
+        "git_blob_sha": "d3f8de0a6e10d4cb52f691a1a79e65e2dc75e325"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/11B.jpg",
+        "bytes": 1062279,
+        "sha256": "064166292237f39986ce81e9454bfc97bb563849b599482b5459b7162b697c3b",
+        "git_blob_sha": "51c4cee9e9676d850007122975bcb361e229dee4"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/11C.jpg",
+        "bytes": 1159874,
+        "sha256": "10eb446c11a41883d55a889f56a261518cda617d9a96880899e72af8f6377a7d",
+        "git_blob_sha": "4e41941a9eec0d4f60471b707128ecbeca3adc70"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/11D.jpg",
+        "bytes": 1086810,
+        "sha256": "af4f989671666de540529072b42d02ba7e904f45d07770ebbc46a51dd0170985",
+        "git_blob_sha": "262f417ba0f3d35a243b41a2b7ea49f8023fa6f3"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/12A.jpg",
+        "bytes": 1142706,
+        "sha256": "a4666f11ab318faa40f307dc90b7a40029de48daaf55a041db9fbb82d700f501",
+        "git_blob_sha": "40e7c7e0029bfb05bfde88727036dbfe4d891dd3"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/12B.jpg",
+        "bytes": 916521,
+        "sha256": "e8f2d57f65cbaab2f76cd22661ab7dbcfe3428b7b3d424fff937be0931b78062",
+        "git_blob_sha": "0581415d1b15b07d9460e4fc8def5cb2e565a2df"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/12C.jpg",
+        "bytes": 1072871,
+        "sha256": "7c66c5db97ad002e11eb8f6871906af1090d97f2062a42cd7d4b40bd738b9cb4",
+        "git_blob_sha": "9f02f1d0863c9a8a79625d590dab13b00923dbfa"
+      },
+      {
+        "path": "三国演义/修订/048-横槊赋诗-v2/原画/12D.jpg",
+        "bytes": 1165683,
+        "sha256": "be4a1abb4127736f812e9869643232edd84e1b959dc64a1c9bb5f8f2e2987847",
+        "git_blob_sha": "79532708ca07bd85e5f5b7a636a3affd0ea56513"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/048-横槊赋诗-v2/pages/01.jpg",
+        "bytes": 385658,
+        "sha256": "ed748b24db494bbc38b4704666e135337b14ff2392f479d90adca0be2081a870",
+        "git_blob_sha": "806214aa9fe1c392cb36012040ea42af2fab2c71"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/048-横槊赋诗-v2/pages/02.jpg",
+        "bytes": 515161,
+        "sha256": "e07329dd6fe2579edc2ea1fb64bc8665217ec8c44be8e8b7cdc492cc30d9c71c",
+        "git_blob_sha": "ba1b447fce3027169377f05125f87c33b3974d39"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/048-横槊赋诗-v2/pages/03.jpg",
+        "bytes": 549729,
+        "sha256": "dc20efecd72e2f8608d21a07086b280e3ba59caaef1efacd935c7cd3faaddc99",
+        "git_blob_sha": "2d930823bd2ca51f0eb91b5852642ee7abdfcc2e"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/048-横槊赋诗-v2/pages/04.jpg",
+        "bytes": 525360,
+        "sha256": "87b603bbc93c7896e91dbcd2fba0a7a6dbbf3d31ee95cc58f7201909bb9bb54d",
+        "git_blob_sha": "fe8edfabc5157b2e8c231d45723943f6f3b44252"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/048-横槊赋诗-v2/pages/05.jpg",
+        "bytes": 528478,
+        "sha256": "e17266ac1da73e2fd80a19f85eb741848126ab2a15a652cda0a898da74ee0ba8",
+        "git_blob_sha": "8021a907b20012077adba03c5466c3f74497079f"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/048-横槊赋诗-v2/pages/06.jpg",
+        "bytes": 532537,
+        "sha256": "14251acae830cfdd100677ece58b2a09bd69789fbab8bb40fff1f6f935e57cd8",
+        "git_blob_sha": "0476a902c96e8d79664f575288393ce07a19b704"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/048-横槊赋诗-v2/pages/07.jpg",
+        "bytes": 520920,
+        "sha256": "1fe539725ced309f2b75727ac910646ec65560a43b15f9d5814dea89b1c8e617",
+        "git_blob_sha": "ab15266caa11bea440b3a4ddac5d992325de0d47"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/048-横槊赋诗-v2/pages/08.jpg",
+        "bytes": 548748,
+        "sha256": "aa89dac343c6285d50171d927dce6f2dd8300ae356debda4163c4a1f7bcbb3f6",
+        "git_blob_sha": "fb35be5cb4d1c755a340800303d30f447bfde552"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/048-横槊赋诗-v2/pages/09.jpg",
+        "bytes": 544543,
+        "sha256": "e964dcf8f1bd3af4020fc69687137717797fe4f8782f95e6c6e1be26626d1592",
+        "git_blob_sha": "03dbda4d58682a183b1ff8753048e908afb11cf2"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/048-横槊赋诗-v2/pages/10.jpg",
+        "bytes": 582626,
+        "sha256": "87aad074fa0120e121edfaad4dccd13cbb0442e603251ccb64e8896c6ee0b459",
+        "git_blob_sha": "1e9efa579354b19c2c67643db6f6ef04d608dfaa"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/048-横槊赋诗-v2/pages/11.jpg",
+        "bytes": 528194,
+        "sha256": "dce3cd6f1721a512b7a0eb59d030554ba753888ec9fe4382796a3b92a8cf106c",
+        "git_blob_sha": "543d33aea7890984bdabc8497880138c94dfd0bc"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/048-横槊赋诗-v2/pages/12.jpg",
+        "bytes": 553856,
+        "sha256": "b9b4a14b47e1c6b9273488055662289875c09da28612389be7da4a6b5948b812",
+        "git_blob_sha": "9095cf7d7d0ec072bbd8530cd1047b950ee1a171"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/pdf/048-横槊赋诗-v2-a4-reading.pdf",
+        "bytes": 8477773,
+        "sha256": "84c4e9f88134ac1f27278b52968d7bb40d5e79e56b60f3248817ec619416869c",
+        "git_blob_sha": "89e884c3321428574662ea7623679c06b68df4ce"
+      }
+    ]
+  },
+  "reading_asset_name": "sanguo-v2-048-a4-reading.pdf",
+  "reading_file": {
+    "path": "三国演义/修订/output/05-赤壁争锋/pdf/048-横槊赋诗-v2-a4-reading.pdf",
+    "bytes": 8477773,
+    "sha256": "84c4e9f88134ac1f27278b52968d7bb40d5e79e56b60f3248817ec619416869c",
+    "git_blob_sha": "89e884c3321428574662ea7623679c06b68df4ce"
+  }
+}
