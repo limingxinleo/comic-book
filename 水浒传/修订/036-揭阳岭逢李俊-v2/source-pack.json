@@ -1,0 +1,365 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "shuihu-v2-036-art-and-reading.zip",
+  "pack_sha256": "ff7e960588c7e69ae90955cd7d22b0529bbe0e5e9ea2654ddcc91df507471ad6",
+  "pack_bytes": 59913933,
+  "manifest": {
+    "schema": 1,
+    "series": "shuihu",
+    "episode": "036-揭阳岭逢李俊-v2",
+    "volume": "04-江州聚义",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/01.jpg",
+        "bytes": 1044014,
+        "sha256": "7ad9b4212c6069e2f635447b5e764a882061f0f7256d628eef62d178bc44007b",
+        "git_blob_sha": "d859bc681de700543a5994ea0bc891859bd11288"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/02A.jpg",
+        "bytes": 980033,
+        "sha256": "bea4f4a4be3333cb0cbfb9c83c06de87138e3c73e71b30b5139b05446628971d",
+        "git_blob_sha": "f2c0a7fa58e20fb9dbf84cf127962f6b59d57021"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/02B.jpg",
+        "bytes": 958215,
+        "sha256": "8ad6345e2053eb4bcdc602d6299ea2cd6fc1846c367b14ce8be1c62d96bdeea6",
+        "git_blob_sha": "8678fdf89fefc4323bbba81a3a7e058410ae2fb6"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/02C.jpg",
+        "bytes": 883940,
+        "sha256": "b67f3b4b32b25692e4b9b9067e7c7ea5bd936b50e3924c6ad98a97404da49bd7",
+        "git_blob_sha": "e780304082aaf2eeeeae6314eb842c15ac5ed624"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/02D.jpg",
+        "bytes": 997720,
+        "sha256": "b72db38f401dc186da5e4e7a5ea4bb95a59059976d84a304f2e2dc107ec0c999",
+        "git_blob_sha": "1263119b0b0696145fa1cef158458b643b718280"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/03A.jpg",
+        "bytes": 1024319,
+        "sha256": "833356707195564b5ac654a32e8bd63cd0dc165d6753180cd24be25af6749ef2",
+        "git_blob_sha": "a917913f9af84796755c072f3463226e4eb085e1"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/03B.jpg",
+        "bytes": 886452,
+        "sha256": "acc3b0cf2c327475e98820b3439f7ab8cf3d1a9868eb233d9dd0ab6e63ce20e9",
+        "git_blob_sha": "23e170ee95e148c51acb71ebaec1de082c73647e"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/03C.jpg",
+        "bytes": 927733,
+        "sha256": "23e6d1d02e68d78b0b56acdfa039458e45ed7aac22d172cef0e10cb7cd8873dd",
+        "git_blob_sha": "d0c75114aa09d7a1f292d61c8d798ed219b7a440"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/03D.jpg",
+        "bytes": 1056872,
+        "sha256": "de8e1418db92951b81dee0784adcaf342fc08dfc9f80a7df357b1db9c38dd613",
+        "git_blob_sha": "46c3c7400ce641a3476edd91501c733aed006f7d"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/04A.jpg",
+        "bytes": 870737,
+        "sha256": "f97ffa819a792e91260b41d8bd25aaf916174c565cc168373d37323410068d70",
+        "git_blob_sha": "688f7fcc8a8eae257ef9db227e7c062c3a24b1c7"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/04B.jpg",
+        "bytes": 1115619,
+        "sha256": "213efb64fa8b135b0b225bdf386dc3bb7afbf847d787941f06ebdd6424138e3e",
+        "git_blob_sha": "94c89a4a509a92d14cff1e551533fd91a8a07153"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/04C.jpg",
+        "bytes": 1030177,
+        "sha256": "824394aec875e403f44fb9fff7990b02b8373eeffcfb35bb5921059bc90c9eda",
+        "git_blob_sha": "bb7caa6ad01ab7e0225da138b990fabc906553cd"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/04D.jpg",
+        "bytes": 1141735,
+        "sha256": "9654a0a2efe4857779dba1ce3f3f2ea692752d479a6bb87fbacfd2bc30a25ab1",
+        "git_blob_sha": "dbaffc93da27211b91976006a8b36eeba1f3f55a"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/05A.jpg",
+        "bytes": 1093748,
+        "sha256": "8eab7418c5791cf40163daffdb09d7be87eabf805992dbfedc2acc5084f5fa70",
+        "git_blob_sha": "1193ccbf0a305c9d8746be9e9aae9ac827c82463"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/05B.jpg",
+        "bytes": 1028532,
+        "sha256": "eb661213bec1f5c2e14bfbf1aa688189714ac78ae62e036772acc09454884725",
+        "git_blob_sha": "b6cae54dcf0d5522602f3a272b84a2f2fb0a9cae"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/05C.jpg",
+        "bytes": 1016330,
+        "sha256": "fba049016cdcba2265ecc3bdad8dd1c0493a67377fa25d31569f39b0acc8191b",
+        "git_blob_sha": "c449a7f2d92dddf48c80dabf45a690d438e23c8f"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/05D.jpg",
+        "bytes": 1099951,
+        "sha256": "823da0387cd503811bf129f318c7953d4ad67cc941592364df335ed173936a4f",
+        "git_blob_sha": "cc5ba8d44aa5036287f8191e665f79d516e990f6"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/06A.jpg",
+        "bytes": 1062907,
+        "sha256": "063f5fda82e5276ee375cd1bfaef4da05663e2bb93aa23d2de486c9e4bf24749",
+        "git_blob_sha": "a692491c52b2d082412b60a78a486d208904bc35"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/06B.jpg",
+        "bytes": 1131063,
+        "sha256": "c4dc1b33170d1cbb4d8686f9030f841218125c354c0f7d8e7f95d59a1753bc22",
+        "git_blob_sha": "32404f1114f32a79c254e3aefed8ecc773f34aa2"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/06C.jpg",
+        "bytes": 1084517,
+        "sha256": "d000ec4b895157364c9459a4a63ef008b55f53a1329b9e9534ec107302329667",
+        "git_blob_sha": "877e7352ec800cdf4b1fd40f88ffec899e90349c"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/06D.jpg",
+        "bytes": 1089074,
+        "sha256": "8a2586c0fc79237302fac1984732ed990ac1ca331843f712502d40ce1420c0cc",
+        "git_blob_sha": "eec22006e32cf92d67a94b59e896765412f5ce87"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/07A.jpg",
+        "bytes": 1106525,
+        "sha256": "61ac5d516b0c3cbc78be3fb53b5e83227794f92d18dcb612bfdf3b9cd52ab1bf",
+        "git_blob_sha": "641e75370baf324940fbf51fed64afd606ccd48f"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/07B.jpg",
+        "bytes": 1062923,
+        "sha256": "08ce9c14bad79dfe6d81c0879d3d71f612254879e1499f76b4f19215fc34f79b",
+        "git_blob_sha": "f18560c3b3911c7ec18d580de14ff2724363d8d6"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/07C.jpg",
+        "bytes": 1129044,
+        "sha256": "580f9022c92f9fad1ca8a2f4a3574af704b3ac55ae3dbe41192285197572940a",
+        "git_blob_sha": "374af7b4813afc60a1cf41ce667b913e72744fe6"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/07D.jpg",
+        "bytes": 1092104,
+        "sha256": "691f7253916c6e08810763c0273a8958dc13d7470e82c884709f7c4beef86559",
+        "git_blob_sha": "99094e5f94fdce712038a2c1d68092ffb86c2a7a"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/08A.jpg",
+        "bytes": 1192148,
+        "sha256": "1a05810231be0d0de6781829009245455c9a41bbc0459dc092da6c1d50eea527",
+        "git_blob_sha": "2d637bf72ad319d573f8cce85fb3aa4f45819db7"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/08B.jpg",
+        "bytes": 1144799,
+        "sha256": "064bd4e05e332cc940963673df31dc579c5594b70724522434fe50829b78f44e",
+        "git_blob_sha": "3b14642e554cf9da504e1f41610f3ef9a9618f1d"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/08C.jpg",
+        "bytes": 1062893,
+        "sha256": "da0322b501f48f19351f4752f3a0d2db0ae0caa07ed60d6df7b16c58337671bd",
+        "git_blob_sha": "fd35775a6c70b9fa4c69047a1ad8503049d44e01"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/08D.jpg",
+        "bytes": 1184410,
+        "sha256": "8f081ca6e013e2726b11cabad31000e1797e81c140f7dbaa6ac776d57d0242b1",
+        "git_blob_sha": "997e7854af26b712e1ce09c2c8f911c89424e8ed"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/09A.jpg",
+        "bytes": 1108308,
+        "sha256": "87e27d9bf391ae7067f893f5286868dd7a0c277c8642404fce2829e097a0d855",
+        "git_blob_sha": "c5d53708ea607e8cb8785bb6e374a84e990cf673"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/09B.jpg",
+        "bytes": 998425,
+        "sha256": "129167bcb00d909b0d256c4dfe0effa1ea622f070faee3659cd441e37b775564",
+        "git_blob_sha": "5ad042e48d511fee834c01a13bdbf898a34f15c0"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/09C.jpg",
+        "bytes": 956457,
+        "sha256": "f69262f1ffbce93b067c73cd33c7aba093ddd0a426177bc7f4fe8c7fdf3c24af",
+        "git_blob_sha": "f6427726a309c724ad56d59712e7c434327ce1b8"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/09D.jpg",
+        "bytes": 953514,
+        "sha256": "3bdd611b1db59702dd38678014da2dfcbe5dadbbc26a2e9ea967a57654b09a1b",
+        "git_blob_sha": "88b1fb27d152432fa7018deda1808776771be1f1"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/10A.jpg",
+        "bytes": 794746,
+        "sha256": "f7d371c13fc569793d4cbaa7270495a2e573b5a77a893e98d951992dd5bc70a4",
+        "git_blob_sha": "0bff86bd131c6e3e0a993e017e441e1cd2a70862"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/10B.jpg",
+        "bytes": 907731,
+        "sha256": "797e0297111187ba35839983d137cfb3b80b8f36ac6b4f2b9d9fae3d90cbed30",
+        "git_blob_sha": "c8c4814aa5933b7ca3d961597f6d9f49545a72d0"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/10C.jpg",
+        "bytes": 1052756,
+        "sha256": "41caa68130eb69a3ba4d9ede6ddff88b04436e14ca8b0064976421b9420f85b1",
+        "git_blob_sha": "b5cf385993acd91efcc2ce386ef48607e5516f60"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/10D.jpg",
+        "bytes": 1089630,
+        "sha256": "cf072f131bc4e8d8278d138a3605fd33ea9fc10760e5e6a22e96d15ee687c23f",
+        "git_blob_sha": "fe7a6564eeca5c7c5706e73d7e000a2d2e6e9144"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/11A.jpg",
+        "bytes": 989911,
+        "sha256": "af99c0f515181b58ce6969833ef92e88c2a1b5fc8e2a13cfeda0ab293617fcea",
+        "git_blob_sha": "1b88f3f0b9b7dd3289c400b9940f0e0c8a5b965b"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/11B.jpg",
+        "bytes": 936163,
+        "sha256": "36573d661a824f489224bb2e3f3a6419c536f8885263512949b87d7b5f1b4f4f",
+        "git_blob_sha": "9fb5835c9559b0692a1553dcad3732d7f488ab77"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/11C.jpg",
+        "bytes": 1210045,
+        "sha256": "658312a8998f4c28dfa5152e0a9a33a45c7d4445b4b0248fa15bb32e9cdefca6",
+        "git_blob_sha": "cd77b910d7f37a31dcc3081e217700f28808d952"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/11D.jpg",
+        "bytes": 1011719,
+        "sha256": "336a864930020d0d1008cb3c5554d64879da4dae95da977b77a085fac364329f",
+        "git_blob_sha": "133212fa090efd8caf56899e7defeefb6c98a25f"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/12A.jpg",
+        "bytes": 921406,
+        "sha256": "c0cc46cf1e43a215bb28f7730abb96c9ed30e73ac7884321bfc0c90e0586e43a",
+        "git_blob_sha": "2fe45c36f568aabf8398b7e7dd734af7dd9d570c"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/12B.jpg",
+        "bytes": 983071,
+        "sha256": "d57bf1a410d543c7e9f4ca4273f90c4801467ebaac129617812208347f178395",
+        "git_blob_sha": "1a753595e3e4db7f30b011d2b7088ae9be07283c"
+      },
+      {
+        "path": "水浒传/修订/036-揭阳岭逢李俊-v2/原画/12C.jpg",
+        "bytes": 972777,
+        "sha256": "b866eb8f1fb73623625836aaa5fd05da35c65b67e0fcb211bb2459678ba438e1",
+        "git_blob_sha": "04f2a9ca079811628fe6b00e5be27175e394c67c"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/036-揭阳岭逢李俊-v2/pages/01.jpg",
+        "bytes": 418800,
+        "sha256": "85a2e0f55796b179860e54a2b97579315caec6c4eb6a0886c09234c5ce8c0388",
+        "git_blob_sha": "040480dbb56b56b6ac7572b4d08ee4a0e1e4eb08"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/036-揭阳岭逢李俊-v2/pages/02.jpg",
+        "bytes": 462943,
+        "sha256": "90d32264d88d411d7f14789631945fb691b8bea2408f4d46daa1295490b832ea",
+        "git_blob_sha": "6c5b4602fcd228171e95be43b38bd1f5cb1d4eb5"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/036-揭阳岭逢李俊-v2/pages/03.jpg",
+        "bytes": 518862,
+        "sha256": "632411ec11f68a0eb01a511de22bd1d7e381294a36ac418a16dc4fd5460a2b27",
+        "git_blob_sha": "4326c4d51934fa467832ab2f2c6c580c05362816"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/036-揭阳岭逢李俊-v2/pages/04.jpg",
+        "bytes": 532073,
+        "sha256": "b60ed5fd38fb2c2a2455bc5735f91af02f035d34ef80fc1729fb3ef9b7890b8d",
+        "git_blob_sha": "11bf697d3324e23e118f25999d2c312ea701bcb0"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/036-揭阳岭逢李俊-v2/pages/05.jpg",
+        "bytes": 550923,
+        "sha256": "3c005a9b71bc4fca835ef17995696676ba7ec1060523340dd2eccdeda6905c7d",
+        "git_blob_sha": "4fa2b38172d4caeab1039fac4baff9b15906187c"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/036-揭阳岭逢李俊-v2/pages/06.jpg",
+        "bytes": 558390,
+        "sha256": "154bca12120b5af4f5882f92ba938f9b3309b239b9ea5dbfb67bee844cbda704",
+        "git_blob_sha": "747232d0e0f29de4810b85b0e181577a88d69394"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/036-揭阳岭逢李俊-v2/pages/07.jpg",
+        "bytes": 572355,
+        "sha256": "5f01203c2d4027999f62a798efb40ad42f07d00f2f6ede3ec6e29bf46fd4e8a7",
+        "git_blob_sha": "9bd9ebc13d38faccc234e2f9efd9d48dfc3d5a90"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/036-揭阳岭逢李俊-v2/pages/08.jpg",
+        "bytes": 573208,
+        "sha256": "f9e9af217aee4e8740b7d00382d6e931b7ae4d811d9941b1669dbafb16ce6265",
+        "git_blob_sha": "e1ac6e7ef673422449b617f88291b6e10d6acdbf"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/036-揭阳岭逢李俊-v2/pages/09.jpg",
+        "bytes": 529079,
+        "sha256": "6e72694abfceb020963ad7ddbced303a5ca06f0d44f0c3536a65e8fd3604f237",
+        "git_blob_sha": "63df47ad6951d74e5f7b84c35380060d60221a6d"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/036-揭阳岭逢李俊-v2/pages/10.jpg",
+        "bytes": 498501,
+        "sha256": "a4a45b9708d2938a077b8d5118451b31edb4a3c3d77eae526e9e0f376ba2d54a",
+        "git_blob_sha": "251c7d98ea68029f6d552915eba5b459281e4bf6"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/036-揭阳岭逢李俊-v2/pages/11.jpg",
+        "bytes": 548053,
+        "sha256": "3ec85d53c4532b7a83b719a312cb16ad5cf54e0ff4b876fe602dd35e31218d5c",
+        "git_blob_sha": "2185c272d82bc58c55f74f880ad2356ca8e2435f"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/036-揭阳岭逢李俊-v2/pages/12.jpg",
+        "bytes": 520765,
+        "sha256": "1daecf0fdbc1df2e00e1c0b155124e7a2100f97c7bbe18ab95eed60487cdd265",
+        "git_blob_sha": "707510787ac014229fcce87a85b17dc592dfe9e6"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/pdf/036-揭阳岭逢李俊-v2-a4-reading.pdf",
+        "bytes": 8220392,
+        "sha256": "24708275f7a3dc55ee20b34cd8793e8d77ba922fb1af645dfe146c7c649fefc1",
+        "git_blob_sha": "8a6e804490bf5a69e5cbac3ae168dccedffd6a05"
+      }
+    ]
+  },
+  "reading_asset_name": "shuihu-v2-036-a4-reading.pdf",
+  "reading_file": {
+    "path": "水浒传/修订/output/04-江州聚义/pdf/036-揭阳岭逢李俊-v2-a4-reading.pdf",
+    "bytes": 8220392,
+    "sha256": "24708275f7a3dc55ee20b34cd8793e8d77ba922fb1af645dfe146c7c649fefc1",
+    "git_blob_sha": "8a6e804490bf5a69e5cbac3ae168dccedffd6a05"
+  }
+}
