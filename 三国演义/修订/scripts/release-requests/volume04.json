@@ -1,0 +1,66 @@
+{
+  "volume": 4,
+  "verified_source_commit": "e378a2771c8340f3096594fc430924d102efcc46",
+  "legacy": {
+    "tag_sha": "f7dc6c7f9db0fe101a39455692e046db4213a177",
+    "release_id": 502871404,
+    "assets": [
+      {
+        "name": "sanguo-031-cangting-bai-yuan-a4-300dpi.pdf",
+        "size": 37568136,
+        "digest": "sha256:b9e1d812f6cb2571d2abae0cada4fa1da9176b7598a772dd7262e50ae3b7fadf"
+      },
+      {
+        "name": "sanguo-032-jizhou-yizhu-a4-300dpi.pdf",
+        "size": 37656771,
+        "digest": "sha256:55c3e896d8c9a65ad5e39f3213c7e568cfbc5a184076a250979b2fb47fa12aff"
+      },
+      {
+        "name": "sanguo-033-ping-liaodong-a4-300dpi.pdf",
+        "size": 36932077,
+        "digest": "sha256:d172e7b33f55bc5dc929fa299b9ff5a0f08bbc66cee75e549bf691b4a240ce21"
+      },
+      {
+        "name": "sanguo-034-yuema-tanxi-a4-300dpi.pdf",
+        "size": 37408738,
+        "digest": "sha256:9e98cf86bfa48827785c1fa4059e2f8235755e0e1eb79ada2219338880a9660c"
+      },
+      {
+        "name": "sanguo-035-xinye-fengxian-a4-300dpi.pdf",
+        "size": 36797492,
+        "digest": "sha256:b644545f33430849e15313a5cd11f37c2d83458a64e408caf90ebafc9b332d81"
+      },
+      {
+        "name": "sanguo-036-xushu-jian-kongming-a4-300dpi.pdf",
+        "size": 36181672,
+        "digest": "sha256:d5dbe7f3a441facea1064409aba73f3f15132de22bd03648fb20a07aef7b035d"
+      },
+      {
+        "name": "sanguo-037-sangu-maolu-a4-300dpi.pdf",
+        "size": 38306007,
+        "digest": "sha256:367d8fcab76d66691a65990987e7f37029b4df51d60c86641808ca0d3f4275e8"
+      },
+      {
+        "name": "sanguo-038-longzhong-dui-a4-300dpi.pdf",
+        "size": 37581476,
+        "digest": "sha256:94c52958c6d04b2d3fd70ce71985477360f64793ae8b34ca907dc17faa4fe68d"
+      },
+      {
+        "name": "sanguo-039-bowang-po-a4-300dpi.pdf",
+        "size": 37812267,
+        "digest": "sha256:78bebdb4cd5ae299ee30b1345b6dc66ad2d164fce627b4666f37527fb364fbe0"
+      },
+      {
+        "name": "sanguo-040-huoshao-xinye-a4-300dpi.pdf",
+        "size": 38825503,
+        "digest": "sha256:d92f7ba0eff5db22e3bd8e4600147bb0501c731d984046e1acdf82aff74a8599"
+      },
+      {
+        "name": "sanguo-vol-04-a4-300dpi.pdf",
+        "size": 375045221,
+        "digest": "sha256:2e876d0e31ca750f43e2ca7213a46c9c1fe54b4d050706b8170012ebe3e5d695"
+      }
+    ]
+  }
+}
+
