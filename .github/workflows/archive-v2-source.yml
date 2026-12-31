@@ -1,0 +1,41 @@
+name: Archive verified V2 original and reading assets
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'source-pack-requests/*.json'
+permissions:
+  contents: write
+concurrency:
+  group: comic-v2-source-archive
+  cancel-in-progress: false
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          sparse-checkout: |
+            scripts
+            source-pack-requests
+          sparse-checkout-cone-mode: true
+      - name: Verify exact archive request
+        id: request
+        shell: bash
+        run: |
+          set -euo pipefail
+          mapfile -t added < <(git diff --name-only --diff-filter=A HEAD^ HEAD -- source-pack-requests/)
+          test "${#added[@]}" -eq 1
+          request="${added[0]}"
+          [[ "$request" =~ ^source-pack-requests/(sanguo|shuihu)-[0-9]{3}\.json$ ]]
+          printf 'path=%s\n' "$request" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Rehydrate only checksum-pinned Git blob data and archive it
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: python scripts/publish_v2_source_pack.py "${{ steps.request.outputs.path }}"

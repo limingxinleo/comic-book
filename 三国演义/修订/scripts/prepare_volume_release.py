@@ -20,6 +20,7 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT.parent.parent / "scripts"))
 from check_v2_story_acceptance import validate as validate_story
+from hydrate_v2_episode import hydrate
 FONT_SHA = "b76b0433203017ca80401b2ee0dd69350349871c4b19d504c34dbdd80541690a"
 VOLUMES = ["乱世初起", "群雄逐鹿", "官渡风云", "卧龙出山", "赤壁争锋", "荆州争衡", "蜀地立业", "汉魏更迭", "托孤南征", "北伐中原", "五丈星陨", "三分归晋"]
 
@@ -72,6 +73,7 @@ def volume_spec(number):
         checksums = expected[ep.name]
         if len(checksums) != 12 or not all(isinstance(s, str) and re.fullmatch(r"[0-9a-f]{64}", s) for s in checksums):
             raise ValueError(f"Invalid print checksums: {ep.name}")
+        hydrate(ROOT.parent.parent, ep)
         validate_story(ep, checksums)
         reading = ROOT / "output" / volume / (ep.name + ".md")
         if not reading.is_file() or reading.stat().st_size >= 10_000_000:
