@@ -1,0 +1,365 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "shuihu-v2-028-art-and-reading.zip",
+  "pack_sha256": "f9c45800461b01f67a2068815701ad2bb73f8ccf186390e487251c28c17ad0f7",
+  "pack_bytes": 58385762,
+  "manifest": {
+    "schema": 1,
+    "series": "shuihu",
+    "episode": "028-施恩说快活林-v2",
+    "volume": "03-武松行侠",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/01.jpg",
+        "bytes": 923335,
+        "sha256": "a5336871df5f986ca324bb6e8e09f3c9b5be648be79025408b17125d9780ed17",
+        "git_blob_sha": "fd6838fbd4f2d0a2176695a652ffffff16732860"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/02A.jpg",
+        "bytes": 1104147,
+        "sha256": "200bb431a0ec319f11d615adb962c8ba76490e5025d2c8151469df40a51401cb",
+        "git_blob_sha": "6d9362474e8f680b4362dcbdc003bab1f9bfa01a"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/02B.jpg",
+        "bytes": 1038075,
+        "sha256": "c14e183b5bfa4686bc57d01c6fdb4eef790e16b9433cff006d1cb7708d8af282",
+        "git_blob_sha": "bcdaf59b85073d666c3dc6110de30465de51208c"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/02C.jpg",
+        "bytes": 1082484,
+        "sha256": "b2d94c35ecf4ca944c3fc13e3f39740b02e9b09dd83fa870c75c117ae0dedce7",
+        "git_blob_sha": "41081a1deec990ed905cc4561849b3c4ac6b36b7"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/02D.jpg",
+        "bytes": 1034943,
+        "sha256": "a87d856ccd42d76ca5855ad25881a0b0839cfb5faf203ddb8cca3e728f3c8a65",
+        "git_blob_sha": "c369113a19b3fa61b43b60e980ae49c42aded54a"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/03A.jpg",
+        "bytes": 1040281,
+        "sha256": "3e0d794a5e4cd9a6622b303f4ce4c30cdcdab5d5a16cc23dd3cb6a08263520bc",
+        "git_blob_sha": "20564bbc3cc8cd587b19849ddc6cc0aff6912c78"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/03B.jpg",
+        "bytes": 1071995,
+        "sha256": "2b159325c176737f48b635017db1559e7473b5cd8344e248cb27a3958a6864f9",
+        "git_blob_sha": "d2b470420c94448c23632e8ee474c7964cf1b145"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/03C.jpg",
+        "bytes": 1011489,
+        "sha256": "67918fc5a799b171c9b2b7f355a3cb323f1fbaf2718d0cdac80fc789716ef1f6",
+        "git_blob_sha": "382d6754d596e03af11c9683eb9e5b6435d966a5"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/03D.jpg",
+        "bytes": 1123447,
+        "sha256": "88ebdb11fd37999a15450a414f8cde728500831f082dd8edc339b912d6e79edc",
+        "git_blob_sha": "f3d48527a6dee838711ce35297a31fd21d66bf82"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/04A.jpg",
+        "bytes": 982572,
+        "sha256": "1262beda3f6211f06064921e468dfa56e59bfa5589a19b84bb03be9100c2ac87",
+        "git_blob_sha": "b8bc79e0c7e5e3ec04f30a6f9151ece35e12461f"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/04B.jpg",
+        "bytes": 1092949,
+        "sha256": "5abe750d74c109acb29e55a97c159ca8336a90e6ed8b12df1d7c54083518017e",
+        "git_blob_sha": "9c3e47b9e923af18582e0fde38ee1473e4bae436"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/04C.jpg",
+        "bytes": 980642,
+        "sha256": "075324bc5c220e64dba87523acb85059cc17190ef550c7ac009f23b0ea1ab35c",
+        "git_blob_sha": "4636ad87a99d5f14c83dfdcce0054c03ce99f59a"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/04D.jpg",
+        "bytes": 1093279,
+        "sha256": "18b53d3df48eff775c42720341b3abd02ba4ac5c924bc68200da94294c341546",
+        "git_blob_sha": "e6d60c2c8d06404f7168db9e6d3b086e9893076a"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/05A.jpg",
+        "bytes": 1014023,
+        "sha256": "cf073f6b6e52e73e2aaa1ebe178f7ffac25f896a8d386e65055694d765ea481c",
+        "git_blob_sha": "afc67e1de107c779855bfa7ca1771a92ae7ee2bd"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/05B.jpg",
+        "bytes": 952890,
+        "sha256": "9d2c5f60e35d82d4ff14033f622adbce4f72822ba422ffb1f9d0e36fc10dd5b2",
+        "git_blob_sha": "edbeaf0b3f13c7a6ede2a4082cf7164d7dacca07"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/05C.jpg",
+        "bytes": 975004,
+        "sha256": "c8be01fe168070da806f9be2f29445ae9b74d6f584ec322c8035437f16c041e3",
+        "git_blob_sha": "84b63221edd91778bdc9bb30ba00aae036c0181e"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/05D.jpg",
+        "bytes": 1016394,
+        "sha256": "148915837be0c4da3d26fc3b4e191acb10d0e6d5f4d9eb6b5c151ae078d16633",
+        "git_blob_sha": "f543bf81e8dcc9467d6d03ffd7741e5c2ecf211b"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/06A.jpg",
+        "bytes": 1052856,
+        "sha256": "ddd0a2e99ca969a0dc9f07c0b8606fea0b434a18e3a8aa6f16096a504ed89083",
+        "git_blob_sha": "6713d9182c026102c5835f16b556bfee4efce503"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/06B.jpg",
+        "bytes": 994603,
+        "sha256": "f888123650093662313bee021a25c81964223a53cb79d5ea1af103c93b268455",
+        "git_blob_sha": "0448a2e40093aa3f7c364a53d702a79e07b117b9"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/06C.jpg",
+        "bytes": 1020075,
+        "sha256": "bb724f33ce3bf25cf37470a66fdc2a88040405ca3b5c7e0ca7d0b27c295da87f",
+        "git_blob_sha": "987115ef162f5867f752c7349b633bc6206276c5"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/06D.jpg",
+        "bytes": 1088868,
+        "sha256": "446ddee80946cb8510f37e19593dd8892e5a92530e58bd7a2095543efbbba11b",
+        "git_blob_sha": "aaf94a425a5ef24ca90d44f2058a6e3abd309df7"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/07A.jpg",
+        "bytes": 967430,
+        "sha256": "96d68bfcccd5b480c77aca99c255acb235bc9c38ec2f1eda7f766e87a025f0b7",
+        "git_blob_sha": "0bc53731830fbbe3692197c2de5e61bfc4d7d9e4"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/07B.jpg",
+        "bytes": 964566,
+        "sha256": "010a4870e5071436ed28ef029385b3352a79b9c19e8220b08961592d15f24cac",
+        "git_blob_sha": "efa7b5751debcc9850d129341d23aeb6bc7e80e7"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/07C.jpg",
+        "bytes": 1006330,
+        "sha256": "7cc953a2bd1b5b30a7667199e79d5a22383fa48575c1639a85ae4b3a43d2d6f6",
+        "git_blob_sha": "aac7b441f07590f322ba8926bb6b22ba92f6fd23"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/07D.jpg",
+        "bytes": 990441,
+        "sha256": "b43ad976aa3c37d6f6cf3ec772656fdb086fd7a3cca303aae255af34416667f8",
+        "git_blob_sha": "ceacdd3acfef5ba412169c1a6d88f3d878c6eb6c"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/08A.jpg",
+        "bytes": 928976,
+        "sha256": "3da0c8ff6fc9bcd16c8dced09accf9a5416054a9bf34e030acd5e126e8d2b96e",
+        "git_blob_sha": "2b9dc9d42010f6a729f3f1277fd4592a00860b0e"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/08B.jpg",
+        "bytes": 1023166,
+        "sha256": "a0f1676fece3381e83ca2b0fde55ed314b66ea4ae71c9a089b8e3575a538231f",
+        "git_blob_sha": "75e840b89fa4cc7d7c817912b9b96ad59ff0acc5"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/08C.jpg",
+        "bytes": 908683,
+        "sha256": "b78695964e866c15ad59f2739fcaca98656f2403befe9a7b99d2671b92a4b880",
+        "git_blob_sha": "4ea75e83e2860f19121dbecb1a37b178104d4f91"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/08D.jpg",
+        "bytes": 913500,
+        "sha256": "35b2808902a2d2894a1d7359b1d6e1c529845c53c6bd4e912f89323f9d12bab6",
+        "git_blob_sha": "16ceb21ed1eb652466f27bffa67890cb31691d72"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/09A.jpg",
+        "bytes": 952970,
+        "sha256": "31c6d7ac260b79a84b1406f93b3162c189f51c1733119b1e4f7d90cf80ee1ca4",
+        "git_blob_sha": "7b8646bef5234827fcb08ae927af9d366859a9e7"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/09B.jpg",
+        "bytes": 972008,
+        "sha256": "de84d74bc1a5b01f85919d268591da5f59d9fa31402fb3fb1d688ed23a6514a1",
+        "git_blob_sha": "26c28c15a518e9fe2404b8aebc16ea1609add579"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/09C.jpg",
+        "bytes": 1177859,
+        "sha256": "7949be3eb1736c350a05aad1c172f190abbfc80359e51a55ff335f52c322fa22",
+        "git_blob_sha": "5e8ba9d2711665915c19feb53f63f0c0af7342a6"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/09D.jpg",
+        "bytes": 933721,
+        "sha256": "ec9a9f07ada6d49fef1b4a0bcaccab4a2eea68c2081605ceb5e6071081dabdec",
+        "git_blob_sha": "c7935a970f5d056cf9b964ac73bffcfb21aeba32"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/10A.jpg",
+        "bytes": 876872,
+        "sha256": "82344cfe028c7f0aabba05b388e9c1274f8f6213992b33854077253a9163e112",
+        "git_blob_sha": "aae4bf1e655fe62cee0be26feb84b1f9af9c0142"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/10B.jpg",
+        "bytes": 1027159,
+        "sha256": "74aa4cf15ccc14c60a772fcfb1c80a9cf2d6527268dce2628762d695b3e2b259",
+        "git_blob_sha": "6ec2144e2fbc177dae7e22f2d9dd8a946574d8a8"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/10C.jpg",
+        "bytes": 983460,
+        "sha256": "45a67eb1a557a1ab7e42c5c1088391d580ed5153dad4086440cdd1982f8d3f5c",
+        "git_blob_sha": "c7994cf9d9f1ee3c4c8af63a0ed9bae275bc24aa"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/10D.jpg",
+        "bytes": 982928,
+        "sha256": "761c85f0d4fabf7799932c6138c8f63ddaf2ac60ba9ebfa68a2329fed2327856",
+        "git_blob_sha": "3198a0dcef18ec967aaf6af166ee2422176894b1"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/11A.jpg",
+        "bytes": 1040669,
+        "sha256": "e1f4e10c5ecad648ff0456ad7c9bc3a11b8ac2e32a5574691bd3e00369f2fcbb",
+        "git_blob_sha": "60a879975583b78dc0aa62659683e8caf390e794"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/11B.jpg",
+        "bytes": 993412,
+        "sha256": "7ac561ec4a38393d37ab7501b47153c6d55eddfadd0fff5d5096beae0d22a36d",
+        "git_blob_sha": "b71e17fac0e07273540bfa9cdc7d029de4b58ad2"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/11C.jpg",
+        "bytes": 900990,
+        "sha256": "233fe9c410df5bccd6c231589f2b3d3db5eff8346ebd91c3aa1cc6785e5ec32f",
+        "git_blob_sha": "57a411b6871d5976bba449c3bc1a10cd9c164645"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/12A.jpg",
+        "bytes": 1021253,
+        "sha256": "b2f66546ede26117a7855fe21cd7327a9187c4d70298ca92f238b750ad517092",
+        "git_blob_sha": "62528aa3d777a608c4ad82c9ccebedd0c7372896"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/12B.jpg",
+        "bytes": 1005730,
+        "sha256": "694d35aa4fbcaab6021116160fd456fc3d406ba9939012352afdb306462137a1",
+        "git_blob_sha": "379f008443335cee1a640f294e51203462b439ae"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/12C.jpg",
+        "bytes": 880985,
+        "sha256": "c95f53f76c240fdf46913d25902d76427d7557acedfe7891e579adae3f07d573",
+        "git_blob_sha": "7f89cabd960767633404618b04eccadde45fa86a"
+      },
+      {
+        "path": "水浒传/修订/028-施恩说快活林-v2/原画/12D.jpg",
+        "bytes": 854216,
+        "sha256": "de57bd9abf0fd260f64359bd34be350bc7fd0d78d1fd87830a0b5e3465876bdb",
+        "git_blob_sha": "7c0024a301d9036854f1e0568306eecf9c4d44ee"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/028-施恩说快活林-v2/pages/01.jpg",
+        "bytes": 389302,
+        "sha256": "dcb5b5bac85775941b2e882e8a446a79cd66c981fc42e44f0ce912fff546e6e9",
+        "git_blob_sha": "0645662856ca7a09693ab64b5403a6ea842cacfc"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/028-施恩说快活林-v2/pages/02.jpg",
+        "bytes": 540256,
+        "sha256": "80d415d401650be2d7f63fb3a894fb77daab5408114f8927fcff967ab06d9264",
+        "git_blob_sha": "4fe138019de0d448c6038656a21c097a15f7921e"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/028-施恩说快活林-v2/pages/03.jpg",
+        "bytes": 559954,
+        "sha256": "4e5f7f77f797dee69b6e2f93b2624f334844dc4ab389120efd2315d8ccad2df0",
+        "git_blob_sha": "545e08a92854bb0d1e3bf81eb266dd2d62bf2044"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/028-施恩说快活林-v2/pages/04.jpg",
+        "bytes": 551425,
+        "sha256": "62b06aca362c0b516a14bc53dcc3717145738d83c5968b79c9373bb75dd12c73",
+        "git_blob_sha": "8e21552cbb01069d96731d4e382fdadf647e4d2e"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/028-施恩说快活林-v2/pages/05.jpg",
+        "bytes": 530414,
+        "sha256": "c8d54bcfc782eacf116b8cfb02432ce1f2e99570465eb47d3427469c535a1875",
+        "git_blob_sha": "7641a87265cf9152a98f314b1f4e4a2bf1e722e4"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/028-施恩说快活林-v2/pages/06.jpg",
+        "bytes": 555524,
+        "sha256": "8db5d92899aa3f667fb44b48fc3fefd858ead8ad0cabaa4b929e54541f6ca5bc",
+        "git_blob_sha": "f878d866a84d3b38779315323db8e5c1a27431cc"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/028-施恩说快活林-v2/pages/07.jpg",
+        "bytes": 520488,
+        "sha256": "6b5f37be3104876a3c8371ba7a740208a61ec7b640e933f92ca018d40bcbcaf5",
+        "git_blob_sha": "6ce234de8dfa85bab5069f0760ff943ef27c7d11"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/028-施恩说快活林-v2/pages/08.jpg",
+        "bytes": 499323,
+        "sha256": "318c20c4dd3002fff4ec31a30c139011d099141cb1709187828420893add510e",
+        "git_blob_sha": "1e8ee07704a31d18b23fd5c6c58239a98ce8a14d"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/028-施恩说快活林-v2/pages/09.jpg",
+        "bytes": 534774,
+        "sha256": "9ec3197f7c8238261320b1b707b174e158e9fd4dc69fbe645c9f1fef783da7b5",
+        "git_blob_sha": "e330596f871c764729ba3c2e6233ac711dad71c1"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/028-施恩说快活林-v2/pages/10.jpg",
+        "bytes": 521681,
+        "sha256": "82020d103c1ef0035b4ad15db4bda17497eede1697ab1c5be55bb6bd6bf349f6",
+        "git_blob_sha": "32e1906288b88fef0d49da6dacaa5e6c97ed62e9"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/028-施恩说快活林-v2/pages/11.jpg",
+        "bytes": 512781,
+        "sha256": "b3c9a4ac48882561eac4ebd8f5853fb2874617bd9ca97fad35a99322677612dc",
+        "git_blob_sha": "3aefd8482c7f104ba91ab59c15d6fbd29982e23e"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/028-施恩说快活林-v2/pages/12.jpg",
+        "bytes": 525728,
+        "sha256": "7b19c4be46940118ded924a3f453ab356904423b5f878fe5d3d5cc99801f05a7",
+        "git_blob_sha": "fc267e7265a79a51a10424d821bcfb944a6b9426"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/pdf/028-施恩说快活林-v2-a4-reading.pdf",
+        "bytes": 8118046,
+        "sha256": "02c69fae4ed9443cefa56635825286dd948d9a7d4f9e901316d7b1148b68208b",
+        "git_blob_sha": "14255d233f4ee63e04545e27bc66fadd8e1fea05"
+      }
+    ]
+  },
+  "reading_asset_name": "shuihu-v2-028-a4-reading.pdf",
+  "reading_file": {
+    "path": "水浒传/修订/output/03-武松行侠/pdf/028-施恩说快活林-v2-a4-reading.pdf",
+    "bytes": 8118046,
+    "sha256": "02c69fae4ed9443cefa56635825286dd948d9a7d4f9e901316d7b1148b68208b",
+    "git_blob_sha": "14255d233f4ee63e04545e27bc66fadd8e1fea05"
+  }
+}
