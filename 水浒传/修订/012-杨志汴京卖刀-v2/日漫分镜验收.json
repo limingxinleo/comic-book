@@ -1,0 +1,286 @@
+{
+  "schema_version": 2,
+  "episode": "012-杨志汴京卖刀-v2",
+  "approved_sample_commit": "a0884a96f133cc6a396589a05d8c874c5c7b4c88",
+  "storyboard_sha256": "4305024251f512966e045638cf0c1d2e273cff8fb386e8f91557c629b362b892",
+  "independent_rebuild_matches": true,
+  "reviewer": "水浒制作逐页目视复核",
+  "pages": [
+    {
+      "page": 1,
+      "print_sha256": "5d307bc5fc3435c46a4cf7dbe7c01d36d1b632a8f4ef28606a8091b75e0d1115",
+      "panel_count": 1,
+      "layout": "封面单图",
+      "action_reaction": "67A白缎征衫杨志，天然左颊青记，天汉州桥主题。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 2,
+      "print_sha256": "04f534367d77d691d7f0a74fd91942d64bd8cf6d7041fef3715b46e0ff65eab3",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "承接行李纠纷，林杨两成年文学争执动作与反应，王伦劝止，杨志自报身份。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 3,
+      "print_sha256": "31a87d081ae04835c073fa2e31cc25a3ed84d6f03de2f9c6a1bbfa6b4531fd50",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "杨志讲三代将门、花石纲失陷和欲回京复职，王伦想留人、杨志婉拒。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 4,
+      "print_sha256": "055d315ca2c9bfab089f335638d736590f01108bd5c236f031a3d56db80135a0",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "告辞梁山，林冲正式第四交椅、朱贵第五，杨志赴东京。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 5,
+      "print_sha256": "0aef5a22f2953931db3985089716de2cfeacaf142bf9c207ad49741fda842050",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段不等宽反应格",
+      "action_reaction": "高俅拒绝复职，杨志感叹清白名声与生计困境。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 6,
+      "print_sha256": "7aca35d685c421d6f71919afa787cd883da7e80d0ecef9b4f4402771659932fa",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "盘缠尽，杨志决定卖祖传宝刀，马行街后赴州桥，闭鞘仅文学物件。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 7,
+      "print_sha256": "c962aaf90fc659b9cb9ac7558d30d05b1dccc9830acc4ccba75701aab0815e91",
+      "panel_count": 3,
+      "layout": "三横格不等高",
+      "action_reaction": "牛二蛮横纠缠、杨志不愿争执，成年人物对话和表情。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 8,
+      "print_sha256": "550bf1392a387bd56914361d4781d17281d4d93f66d64fccdb116f2f9fe7745a",
+      "panel_count": 4,
+      "layout": "上不等宽双竖格＋下双宽格",
+      "action_reaction": "成人纷争动态拒绝反应、牛二死亡客观结果，杨志自首不连累邻舍。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 9,
+      "print_sha256": "f4d253ddac1ae62f2945cbbd1135800158e9f1f4291417a8ef64d959e9e88298",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "滕府尹审理，街坊作证，六十日后发配大名府、宝刀入库。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 10,
+      "print_sha256": "e2ddc9fe7124db45ddf0ee1cc114cdeaa5985accb777b32a3cdb5dcfe6d6e8fb",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部并列竖格",
+      "action_reaction": "邻舍帮助盘缠，张龙赵虎安全同行、抵达北京。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 11,
+      "print_sha256": "553b0b6000dad480123efbd438fe0ceb8a28f796d19ba1136e61c31531470b06",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "梁中书认出杨志并欲提拔，成人对话和授衣。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 12,
+      "print_sha256": "51522b5beda6292debb1b50647435dea66bc1a1ee77ff4f25137c9f9353e9168",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "二月教场，梁中书与李成闻达、周谨初登场，67B杨志试艺前站立，未提前比试结果。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    }
+  ],
+  "mechanical": {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 48,
+    "narrations": 7,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 326,
+    "narration_chars": 79,
+    "page_breakdown": [
+      {
+        "type": "页",
+        "title": "青面大汉",
+        "line": 2,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 37,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "杨志身世",
+        "line": 13,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 33,
+        "narration_chars": 9,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "辞别梁山",
+        "line": 23,
+        "dialogue": 5,
+        "narration": 1,
+        "dialogue_chars": 26,
+        "narration_chars": 9,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "复职无望",
+        "line": 34,
+        "dialogue": 4,
+        "narration": 0,
+        "dialogue_chars": 39,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "祖传宝刀",
+        "line": 43,
+        "dialogue": 3,
+        "narration": 1,
+        "dialogue_chars": 25,
+        "narration_chars": 10,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "牛二纠缠",
+        "line": 52,
+        "dialogue": 4,
+        "narration": 0,
+        "dialogue_chars": 23,
+        "narration_chars": 0,
+        "art": 3
+      },
+      {
+        "type": "页",
+        "title": "州桥风波",
+        "line": 60,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 26,
+        "narration_chars": 8,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "公堂自首",
+        "line": 70,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 26,
+        "narration_chars": 17,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "赴大名府",
+        "line": 80,
+        "dialogue": 5,
+        "narration": 1,
+        "dialogue_chars": 23,
+        "narration_chars": 10,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "梁中书赏识",
+        "line": 91,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 49,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "演武在即",
+        "line": 102,
+        "dialogue": 3,
+        "narration": 1,
+        "dialogue_chars": 19,
+        "narration_chars": 16,
+        "art": 4
+      }
+    ],
+    "failures": [],
+    "mechanical_pass": true,
+    "manual_visual_review_required": true
+  },
+  "reading_jpeg_sha256": {
+    "01.jpg": "98667fbdb689ed26623c0537d453e1a5cc5e16aec9e7ed374c3443263a4e5353",
+    "02.jpg": "259e18e761fe52e81d6314fd1f3f578954b58aa42ec1b1c3a09d67e343830063",
+    "03.jpg": "dcf245a66300e3a29a06e72c8a7a05e8481a3ce47500484e414d09036fe7f253",
+    "04.jpg": "b34102331e7aa2a53586a45fe8e6bd03d2185d9adc85938f6bf29054206bedb4",
+    "05.jpg": "f48cec9a67b84f1a90c0067e54b3b06a1a860352173fd1b8975527de5a4363d4",
+    "06.jpg": "111f18e2f0f9d04717f7ce8f1ee7bb44ad185ddd3800b7c964f924017aceac93",
+    "07.jpg": "62250abda4dc79c5fba192b3ff2151a2363aecb3c3fd214e76565171b9c93a0f",
+    "08.jpg": "35643ee8cb72b5b7887be0720d36bb3d4f219ba5f32be467aa6568a4d0ec973b",
+    "09.jpg": "2f6144ee59a1fc1cbc5eeb4c578f69c131de8e37e8465db3d7ac4eec2010fc79",
+    "10.jpg": "0be4e257d339c9d6bb809ccada042d61067fc6821ea17cc0a090a3f85bd6662b",
+    "11.jpg": "c992e1f916e49dd29be5f99d085d9464be4dfbd0f52dbfbea58dfed1038f4a4f",
+    "12.jpg": "26371767da2d1a9e412b6157172935cd4d0b955ecb3654f5286e4b1c90075345"
+  },
+  "master_sha256": "718fc02ebe454f79c34ef70721405a959b39a0acb5cf7174c1e48ae1094ba112",
+  "reading_pdf_sha256": "4640889bc39828a1e92da75ff50e5e69080c43d18125e62a1d02162d3c0a8961",
+  "master_bytes": 41938347,
+  "reading_pdf_bytes": 7026293,
+  "root_reviewed": true,
+  "root_review_note": "正式300DPI PDF全12页逐页实际打开；杨志固定原立绘可见青记与衣冠，初遇林冲/卖刀冲突的动态及成年人物反应、公堂自首与末章赛场衔接均可辨，祖传刀封闭、无重复底图，气泡归属与剧情正确。"
+}
