@@ -1,0 +1,366 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "shuihu-v2-032-art-and-reading.zip",
+  "pack_sha256": "72805209c412793c2c0a27e6b897b8eac3788a9359eb8eb5f42660c145630787",
+  "pack_bytes": 63048605,
+  "manifest": {
+    "schema": 1,
+    "series": "shuihu",
+    "episode": "032-锦毛虎义释宋江-v2",
+    "volume": "04-江州聚义",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/01.jpg",
+        "bytes": 1219403,
+        "sha256": "c08131c72f3a5cb8bbcf996b070a96f1e098eb332808ac2fc9ae6d13e26f1dda",
+        "git_blob_sha": "79f2332374ea57309fef74a44ffdaffd2199a2a2"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/02A.jpg",
+        "bytes": 1090534,
+        "sha256": "82998c242cdcc840ed67c04cc74e03b5f89d0c5085f7f3d8480c6521fecd70ef",
+        "git_blob_sha": "4f3ffcdd312d4853eac349a999a40259f9336920"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/02B.jpg",
+        "bytes": 1107608,
+        "sha256": "29ee5101a585aa78fa0502db31836eb2ac1d67c63f1c32f62890a758e8cded19",
+        "git_blob_sha": "8bd6d50a208e3ec0339765c5e2d11a936d3c99ae"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/02C.jpg",
+        "bytes": 1154641,
+        "sha256": "56452032c43ed927a5753fb9ce228d6386f1bc6dc9c1b00e41157d964c3b8bd2",
+        "git_blob_sha": "81b9c182b04848e772cc421e11c28987e121610a"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/02D.jpg",
+        "bytes": 1026383,
+        "sha256": "e2647166a2a60d658c1c8523d9c07664d4e52a0d66e4a30f831d2d4c15d1dabb",
+        "git_blob_sha": "d9a24462c57faa5f803b7d41052275c248a120b1"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/03A.jpg",
+        "bytes": 1186438,
+        "sha256": "3fc0d2abe75adbbc1a2e47fcde91e62d136d7d395d9629addf43a31d692e0e75",
+        "git_blob_sha": "f87ec74e32345475365e8098c0443ca5f307e2cb"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/03B.jpg",
+        "bytes": 1041961,
+        "sha256": "6d27347aff88726ee78bf1046d96c7a7f8c21aca111dc1dea49f87ef877363d1",
+        "git_blob_sha": "062b99f6556d2cd94998e446b8bc6c48be044a64"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/03C.jpg",
+        "bytes": 1111730,
+        "sha256": "37103f45e22f444f805a367e7e391a86b4bbbe25f44af74f52b12f62ad9e1fd2",
+        "git_blob_sha": "5d57ff837ef92294312b49c442a66b0be791a48e"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/03D.jpg",
+        "bytes": 1160993,
+        "sha256": "2fbc227fd734fa3c58101ffde32fca5b775e0baa434699fe8e812a8daa3e7ed9",
+        "git_blob_sha": "de7b76128927f5444e3fdad687bda2e8bb7c2815"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/04A.jpg",
+        "bytes": 1125209,
+        "sha256": "7986a82c039b0f095b9b4375a7392786780e59fcf53dce0a51fb73dd83028478",
+        "git_blob_sha": "ac866010496b61b46371430fb5cc807f64dd5917"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/04B.jpg",
+        "bytes": 1016581,
+        "sha256": "57b50e7a580edd633ab1b274ad90a187c95ddc74481a6003113624d0b9fdaedb",
+        "git_blob_sha": "d7dd44f1742d73b84f78a9044720e0318837941f"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/04C.jpg",
+        "bytes": 1115461,
+        "sha256": "61852055ad7f4ce0233b866ce1061a5fddcbbc40e0c3e55c47e5bb3b4d3866ce",
+        "git_blob_sha": "5d354f5bd06cb9b6bed3287f360e371dfa75333f"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/04D.jpg",
+        "bytes": 1090759,
+        "sha256": "0bc58b44f65d32ab50e920eab04b14baff505e6e67206cff90c533fcd009403e",
+        "git_blob_sha": "2c03c252500273c7bae4a935b57e6103429f43fc"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/05A.jpg",
+        "bytes": 1137003,
+        "sha256": "1a3063ead0b70b4c0a60acb6d2c8d9edd2ad9ad48abb27f3781af9afb2580de1",
+        "git_blob_sha": "43b8b6ebd4b68a59e6f03eca9706761cb8cc05cb"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/05B.jpg",
+        "bytes": 1263880,
+        "sha256": "5ae9b7b315b88bce372d918858eea1af83b7b8a44971cab83b704afae15338f9",
+        "git_blob_sha": "84cb3fa2fc898b2a4d80502cc069c2eca674116d"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/05C.jpg",
+        "bytes": 1246434,
+        "sha256": "9a24cb703e67cddfc3614875548169ac1451a54b3e00c439b1b8382c804bb0c3",
+        "git_blob_sha": "f1bcb89805c10eb6ab804409ab81ac0fa977b883"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/05D.jpg",
+        "bytes": 1065258,
+        "sha256": "a8cb3c24e4f676215743a495e640b6f1f4ec0a8f4272f2b2ffe8ba6a7536c33c",
+        "git_blob_sha": "e02fc0027caffa43c991baa6290a0dcd3eb47b3b"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/06A.jpg",
+        "bytes": 1192756,
+        "sha256": "a8f09475f43d816c672e555721c491df85f29a48b15cd71162bc1c146156f239",
+        "git_blob_sha": "d04f6ca793a72e599f688e5e1501997a5251af50"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/06B.jpg",
+        "bytes": 1019344,
+        "sha256": "500a0add9c9b3f794df9790f65c77bf6bbbcef3d010802dc677c1e991f41599b",
+        "git_blob_sha": "74a3783e4ebc046a9e7d77aea85e08e3e50dac56"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/06C.jpg",
+        "bytes": 1238185,
+        "sha256": "66635473b6d11f2269223af838f550d59ab9432052708c961a96691a5e09539a",
+        "git_blob_sha": "f90549fcdc0f064552c487430316ee1d595599a7"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/06D.jpg",
+        "bytes": 1050028,
+        "sha256": "633bd14a9361f780b447b2d761a904c295888039599c57647bad5a4297ab651d",
+        "git_blob_sha": "f663842c819b5fc52e741c9547c0643fd3953719"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/07A.jpg",
+        "bytes": 1238052,
+        "sha256": "0d55948459fed1f96dacf0f9b32efe527cc4525da1685b212a58ba3a45a25540",
+        "git_blob_sha": "c97ed39b4e7290a7d9e1963b77d6d8f4278e5448"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/07B.jpg",
+        "bytes": 1174713,
+        "sha256": "7ff7af1bd13deecb838fdd7a871047d832489184b34047bc9f74a71fe0fd2fdc",
+        "git_blob_sha": "5a2c64d36ceb5ace760404ae78bca510f1ac1755"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/07C.jpg",
+        "bytes": 1167621,
+        "sha256": "e9e6f54c98842ea584f0b0612b7fb600f11cfebbd5007d047a06d85da6824e4a",
+        "git_blob_sha": "6277a829a9174680be564ff73cbb9a30ae19b8ee"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/07D.jpg",
+        "bytes": 1341019,
+        "sha256": "7a38780f848b57f54100f4bc121e4c58905efa88f5620dafa6031cec9ad68ece",
+        "git_blob_sha": "10b4898a4544a2b768f0cf6bf8b9d7f276259335"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/08A.jpg",
+        "bytes": 1251956,
+        "sha256": "62b21cc5c2707d515cb1374c1852378c3ff7e61d315f5e5c694959a2093ba212",
+        "git_blob_sha": "c52bd533c251b0179ed3eb1aa26d16986dd6b008"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/08B.jpg",
+        "bytes": 938791,
+        "sha256": "dd839b3bde3766f32a2cbcd3ac30219ca74caa06d286ae5b880854f565eb40ab",
+        "git_blob_sha": "44743d4e6d0ce50cc10b003860adbf55328d6bdd"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/08C.jpg",
+        "bytes": 1222137,
+        "sha256": "24665f787f82e0aa91df8519d3ad79cee1c23375fdfdfdc0485c8dde41e4cdda",
+        "git_blob_sha": "310b5580c88d4e128be54deb2bb1941f06270a2a"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/08D.jpg",
+        "bytes": 1068681,
+        "sha256": "d59d401b933339557d46f8bf44e88c3b2162fb48e9c29d681ba4d713fd1fb564",
+        "git_blob_sha": "d40931e27fc4e960142b3f419e4c4a73f0db075a"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/09A.jpg",
+        "bytes": 1298617,
+        "sha256": "661436c4125c92556a4ddbcdb64664a9be94c226952c5dac30c46571c7fc9f5d",
+        "git_blob_sha": "8e45bae3ddf6f8faab6a2f69ade92886e3af59ed"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/09B.jpg",
+        "bytes": 1170250,
+        "sha256": "334d603fb62b278d3f48ce621792a25b4d5fb2889e7df167224dc7ff7d91451d",
+        "git_blob_sha": "b52edb8d9778992f7135e8fa8448a8951b42a77f"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/09C.jpg",
+        "bytes": 1030902,
+        "sha256": "b4ece42fd10aef44421cb4c50c7ceb7ff0ec69aba80577ac7cb56b7d9a532260",
+        "git_blob_sha": "ac7f63e48e75f0a95cfcd8b0fcc4fada6efc4fc5"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/09D.jpg",
+        "bytes": 1212168,
+        "sha256": "22b46ac307a136f983a8761eddc4da8ec4778bb9b7d7d631a6839e93d420e0ce",
+        "git_blob_sha": "0ee621b5cf4714a8b8553f7a623fdc74b2b8441f"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/10A.jpg",
+        "bytes": 1114740,
+        "sha256": "ada4ef0f67d9ac53d81270a214c4cabfc1cdb9e8731791ff4615758627689b2b",
+        "git_blob_sha": "b9a433460c3fb69a3324128fc859bafaee26b83c"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/10B.jpg",
+        "bytes": 1037493,
+        "sha256": "002a51eac319378c74febccde4d1abf50dc3283abe31d48ff018263ce89a5955",
+        "git_blob_sha": "a8dd961837d6765939355e6858384ed9bb997045"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/10C.jpg",
+        "bytes": 1049214,
+        "sha256": "a2d4ddcb8d22396585226b4e4c4ad72987d56bb6b55e3f4b64c0deec614f7010",
+        "git_blob_sha": "5f01783f9350555cb60dc3bee53057c2644afd7d"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/10D.jpg",
+        "bytes": 1124693,
+        "sha256": "364dc5dd1ad9c26d4469dbcce88ab153bb39e2f98e3fb0e21b8dfe2d90c51405",
+        "git_blob_sha": "8ae64849b84fa404f67350b4ab965b65ef90b288"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/11A.jpg",
+        "bytes": 1149458,
+        "sha256": "5f95210d3f97ded05a96ddc9bfd67fdd6089aaa908a1d44e49b00d0e28359ff3",
+        "git_blob_sha": "bc78d69860cba6cc1d927cf9dbe4768886ff997b"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/11B.jpg",
+        "bytes": 1152676,
+        "sha256": "ff6355badfbde5bc9c3341c7129969322527f45db74f3f184825a676fe0b6f41",
+        "git_blob_sha": "9dd12f00dfd1c7e6d7f1ef4ef372b7f7e0cdd432"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/11C.jpg",
+        "bytes": 1105573,
+        "sha256": "52a35fdf591bf9d65f5ce749dc340c7a3d5c6ef4954198632d12388dc942f626",
+        "git_blob_sha": "6c30a1eb9e98603517d909d32e8815d0e6ea0c1b"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/11D.jpg",
+        "bytes": 1080107,
+        "sha256": "529a9533e01185e35c2baffbc494a718a770b4b4494b15f7758f85588840a36d",
+        "git_blob_sha": "d07a315d9a3e5393480172014d99118612487794"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/12A.jpg",
+        "bytes": 1201102,
+        "sha256": "472baa614f3690bc19ef0dcea48fbd08dcddefd6fdaec20c07ce7298251541f6",
+        "git_blob_sha": "1987cf07f8167897f3e12b5b6c82ca1988e2746c"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/12B.jpg",
+        "bytes": 1172826,
+        "sha256": "bfea00d5282214a06358c6c9032ec0978900abd9054632dfd621831e94f16f32",
+        "git_blob_sha": "03cc0ee48b864426fe264843248594346f68c429"
+      },
+      {
+        "path": "水浒传/修订/032-锦毛虎义释宋江-v2/原画/12C.jpg",
+        "bytes": 956630,
+        "sha256": "89f4159cbc32108f5f9205019e72f44df7415fc14c17b99b87ccea9d5a896af7",
+        "git_blob_sha": "f289df977ebdb6164d6d12b7be77bbfe0dad0e0b"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/032-锦毛虎义释宋江-v2/pages/01.jpg",
+        "bytes": 408240,
+        "sha256": "39e9a7ac926bd98ef81325481767151b947797eef891413a52972508c3a7740a",
+        "git_blob_sha": "b5017932abaa8b5bfbc02f9d3d01489afac72b51"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/032-锦毛虎义释宋江-v2/pages/02.jpg",
+        "bytes": 422664,
+        "sha256": "16f00d0b80ccf15d69ed735ce871c2ae6b171ce4860e26b952ef7b4bfc434a9d",
+        "git_blob_sha": "9d801ba5cf27eb4a5213e1bb067e0686b7da8e82"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/032-锦毛虎义释宋江-v2/pages/03.jpg",
+        "bytes": 489306,
+        "sha256": "c9996ff749e6ee953dd75f3d3ccb2736b285a3a3680f07d3a529032e94e23cfa",
+        "git_blob_sha": "14f5040c60e9a9809cf832d3bbf3c7f1b5667b90"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/032-锦毛虎义释宋江-v2/pages/04.jpg",
+        "bytes": 454762,
+        "sha256": "f392ba3c9d279e738ed1cc546b0833cd1144c01890e081f05cb4604182440b82",
+        "git_blob_sha": "ac29a131841d785ef5127c0b71e4a9f0601bb698"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/032-锦毛虎义释宋江-v2/pages/05.jpg",
+        "bytes": 464648,
+        "sha256": "6af2780384fd57e6652578fe9f93ceac2711e5443d9d292264628dc29a74c7c1",
+        "git_blob_sha": "19e34b9dc3001fd4b5597cbaebaa83d661cdf3da"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/032-锦毛虎义释宋江-v2/pages/06.jpg",
+        "bytes": 457225,
+        "sha256": "4d0ff8f657a23e1cfda77a1b14e33a4708cf937cd5a90caea0da0119aa628503",
+        "git_blob_sha": "36fb4aa544980cd7626ecd99b2069b9b9427216d"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/032-锦毛虎义释宋江-v2/pages/07.jpg",
+        "bytes": 479997,
+        "sha256": "22c79adfbc51069b7f81d537f32edf66574539da3ee9ffaf443bf436e783fb41",
+        "git_blob_sha": "f1d5d089110b5fb36601841cebe334a121f77f18"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/032-锦毛虎义释宋江-v2/pages/08.jpg",
+        "bytes": 452418,
+        "sha256": "e273a7f77c7958624d1f3152c2eda8bb74e554bbd3746df04112a18ce591ef55",
+        "git_blob_sha": "2129d423a72882fa14c17e40e60b73f01d760782"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/032-锦毛虎义释宋江-v2/pages/09.jpg",
+        "bytes": 489185,
+        "sha256": "0e98187cfc5e7021d7e4767415dfaeb5c1b4fc9d3b7a5bd253a64a68615e2808",
+        "git_blob_sha": "e4f91c6046f19422ecd5f3e460bb1b4359ff3dd4"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/032-锦毛虎义释宋江-v2/pages/10.jpg",
+        "bytes": 462266,
+        "sha256": "4be1fd728ae28dd426cc31af671b0007da522daa4af33cdac8d4773002c08f89",
+        "git_blob_sha": "4fc794c3b7161159f75a31255e07528ef39c2918"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/032-锦毛虎义释宋江-v2/pages/11.jpg",
+        "bytes": 472992,
+        "sha256": "948e67551f947584527cf9e42bb0ac16bd2141299ffaccadde829d674808d5a9",
+        "git_blob_sha": "4c794178d377583b5f9fbfaccd8a3544dc48619d"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/032-锦毛虎义释宋江-v2/pages/12.jpg",
+        "bytes": 478161,
+        "sha256": "d9b60fb08159c7e084de2d1872a5b96af0561052db2d56cd651a4c416ff961d1",
+        "git_blob_sha": "2030a2489631f0df35f02918d7508d74d3c72c10"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/pdf/032-锦毛虎义释宋江-v2-a4-reading.pdf",
+        "bytes": 7571806,
+        "sha256": "330764e512d0e34ae762ae32e2d171295103156bb59de2098d7c54af8cf594d2",
+        "git_blob_sha": "6d0e01531bc6d9e2211781fa79eb87152eefa6da"
+      }
+    ]
+  },
+  "reading_asset_name": "shuihu-v2-032-a4-reading.pdf",
+  "reading_file": {
+    "path": "水浒传/修订/output/04-江州聚义/pdf/032-锦毛虎义释宋江-v2-a4-reading.pdf",
+    "bytes": 7571806,
+    "sha256": "330764e512d0e34ae762ae32e2d171295103156bb59de2098d7c54af8cf594d2",
+    "git_blob_sha": "6d0e01531bc6d9e2211781fa79eb87152eefa6da"
+  }
+}
+
