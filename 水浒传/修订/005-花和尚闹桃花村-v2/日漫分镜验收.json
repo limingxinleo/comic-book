@@ -1,0 +1,286 @@
+{
+  "schema_version": 2,
+  "episode": "005-花和尚闹桃花村-v2",
+  "approved_sample_commit": "a0884a96f133cc6a396589a05d8c874c5c7b4c88",
+  "storyboard_sha256": "c0fd757a8de2f38bec9633921a4f80d9a82cea60afdd240af717b5189c77128c",
+  "independent_rebuild_matches": true,
+  "reviewer": "水浒制作逐页目视复核",
+  "pages": [
+    {
+      "page": 1,
+      "print_sha256": "8f3cda63a568993becd63f5345ca6377e39c3cb9c1574b831768a98e59c1c9c4",
+      "panel_count": 1,
+      "layout": "封面单图",
+      "action_reaction": "鲁智深同脸短须旅服和桃花村春景。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 2,
+      "print_sha256": "5f5de498ce785308b2109d9225af44a121fd768156d2c7db3ab6fd927ec4af6d",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段不等宽反应格",
+      "action_reaction": "智真相赠书信与偈语，智深礼拜，赵员外修亭后的完整建筑。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 3,
+      "print_sha256": "ff667654b6dc520240b17bc338656f3a69bcd88579981c5a7cb73d44eb734f38",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "鲁智深日暮见村、庄客为难、刘太公庭中相邀。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 4,
+      "print_sha256": "38facc6f83bee493dba3c455df758246fe5ea9ec71f463f5ff9f5317e13fc40b",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "两位成年人饭桌谈及婚事不情愿，老者忧容与鲁智深决然回应。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 5,
+      "print_sha256": "6c4520e367c6e9ff8dddcf7bceafd0f926c66bd4ba710fea36202516048e6aad",
+      "panel_count": 3,
+      "layout": "上宽主格＋下双竖格",
+      "action_reaction": "周通红花帽绿金衣骑白马夜临，刘太公为难及周通的疑惑。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 6,
+      "print_sha256": "8a16a264802de364d2b355f2fb947f90cffbe96e623b33bb72fa5caf7b79c20c",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "鲁智深与周通当面交谈，文学冲突成人挥臂与惊退动态，无伤口及接触细节，周通夜中跑开，太公与智深交谈。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 7,
+      "print_sha256": "1a8435f700bc32fb18909ac189b0bd34d50269e12a1887c3dd1d0e29c64332f0",
+      "panel_count": 3,
+      "layout": "三横格不等高",
+      "action_reaction": "周通向李忠诉说，李忠来到村中惊讶认出鲁达，两个成年故友相敬。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 8,
+      "print_sha256": "55f85003df891553b78becedb54df9ba6c4364ef1548c6d7527ff8d9bfd83948",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段不等宽反应格",
+      "action_reaction": "夜中故友同刘太公坐谈，李忠说起山寨，智深劝休婚事，李忠相邀。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 9,
+      "print_sha256": "0893f2a5576facb2ba0b55d9b108d198bbe7bc0b09243b40f4a2e67c975c967a",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段不等宽反应格",
+      "action_reaction": "李忠在寨中引见周通，鲁智深劝说，周通承诺，礼物归还。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 10,
+      "print_sha256": "c9c57a9139694b55706bea6993880581bc232234f45085bcaa2f01deca70849f",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "李忠相邀留寨，鲁智深拒绝，并反对两头领以他人财物相助。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 11,
+      "print_sha256": "5c7d030fa46621e59f16af89f60813e53920eb368db70536b6394adfa5ecd170",
+      "panel_count": 3,
+      "layout": "上宽主格＋下双竖格",
+      "action_reaction": "寨中空席、金银器皿不见的文学结果，周通惊讶及李忠的平静回应。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 12,
+      "print_sha256": "32cc83300111b6b31f455a9898c72962127072406217aa9cd917e29ca186130d",
+      "panel_count": 3,
+      "layout": "上不等宽双竖格＋下宽主格",
+      "action_reaction": "旅途中成年鲁智深休息，远山铃声，面向夕阳前行。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    }
+  ],
+  "mechanical": {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 49,
+    "narrations": 5,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 479,
+    "narration_chars": 51,
+    "page_breakdown": [
+      {
+        "type": "页",
+        "title": "长老赠偈",
+        "line": 2,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 44,
+        "narration_chars": 13,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "桃花村投宿",
+        "line": 12,
+        "dialogue": 4,
+        "narration": 0,
+        "dialogue_chars": 44,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "太公忧愁",
+        "line": 21,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 60,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "小霸王到庄",
+        "line": 32,
+        "dialogue": 3,
+        "narration": 0,
+        "dialogue_chars": 23,
+        "narration_chars": 0,
+        "art": 3
+      },
+      {
+        "type": "页",
+        "title": "花和尚震退周通",
+        "line": 39,
+        "dialogue": 5,
+        "narration": 1,
+        "dialogue_chars": 40,
+        "narration_chars": 9,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "李忠来问",
+        "line": 50,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 59,
+        "narration_chars": 0,
+        "art": 3
+      },
+      {
+        "type": "页",
+        "title": "故人叙旧",
+        "line": 60,
+        "dialogue": 6,
+        "narration": 1,
+        "dialogue_chars": 63,
+        "narration_chars": 4,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "婚事休提",
+        "line": 72,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 56,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "不愿落草",
+        "line": 83,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 52,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "寨中空席",
+        "line": 93,
+        "dialogue": 2,
+        "narration": 1,
+        "dialogue_chars": 16,
+        "narration_chars": 16,
+        "art": 3
+      },
+      {
+        "type": "页",
+        "title": "远山铃声",
+        "line": 100,
+        "dialogue": 2,
+        "narration": 1,
+        "dialogue_chars": 22,
+        "narration_chars": 9,
+        "art": 3
+      }
+    ],
+    "failures": [],
+    "mechanical_pass": true,
+    "manual_visual_review_required": true
+  },
+  "reading_jpeg_sha256": {
+    "01.jpg": "d032e1465024ffab7604b65de1fb9c480b837d40a804ea2d4e7aa1f668ecb0ab",
+    "02.jpg": "091c41d162be09db8c84317add844c61a9f8d4564c8dbe3fb3a6f369ccdc2e43",
+    "03.jpg": "c49cba102e468c3e98edbf1a1294d69589fd658aa292fe14598ba21f761eb7aa",
+    "04.jpg": "1102f43ceb73d34f94b57f936aa3dcd67efb4e9e21b93db2d9b213c2805aecc5",
+    "05.jpg": "f0ed3bc1a681f153d98d3cfb81d3a7d67dd76297d4ef02e80571f49daf90a03d",
+    "06.jpg": "0f4c9d99ab9d7406a7b2d94c9de946d3c3b7e230d988d85bffe11096c7eeae60",
+    "07.jpg": "da00efa84a3062a2d1e13285fb9bc05068b85b89626d2d8043e156483b2105d3",
+    "08.jpg": "19ace85bcf66ed231224cec1990dfe21fc7f6e1e9078e00aa3dff5bd09033f13",
+    "09.jpg": "d0b02eae0744e3976aa415a8cf15371f87c427673f54c24b382796e7abf3b8a6",
+    "10.jpg": "7d937f0856f6786209e1a21e6eeba52e0bb21f01722d1b0ce367766164b5ef8f",
+    "11.jpg": "824e99def5ffeec52621430f0607ce04edca80d68a15587228ee27fc10b2970c",
+    "12.jpg": "5020ce5c71c06db458c0323dd47a31aeffc138efbf19de7514339ad7616fb419"
+  },
+  "master_sha256": "d7234eb1e58bfdfa36d83cea3ce2881c175b847c54e2e14804c0f89d5659d384",
+  "reading_pdf_sha256": "8f3a93678e6dc106d414513ad56bf8d6868089ce7e6f2ab18edcc96a718f0566",
+  "master_bytes": 42624509,
+  "reading_pdf_bytes": 7081029,
+  "root_reviewed": true,
+  "root_review_note": "全12页实际300DPI根亲验；p06名场面文学动作与周通反应鲜明，人物原脸、日夜场景、气泡与剧情连续，双独立构建嵌图和阅读JPEG逐页精确相同。"
+}
