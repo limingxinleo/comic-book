@@ -1,0 +1,371 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "sanguo-v2-024-art-and-reading.zip",
+  "pack_sha256": "1840e420750699bf56504f8939a39fcbd880cfed54da2267a5c51043aa0ba1c7",
+  "pack_bytes": 57730483,
+  "manifest": {
+    "schema": 1,
+    "series": "sanguo",
+    "episode": "024-刘备投袁绍-v2",
+    "volume": "03-官渡风云",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/01.jpg",
+        "bytes": 977455,
+        "sha256": "00a87dd7735b60707b30065c34d6a79b0d7f81ec1d9e4fd433d15ba674c796f9",
+        "git_blob_sha": "6a7ea43b76af144340ef850dce6a4a2ff57221c2"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/02A.jpg",
+        "bytes": 943839,
+        "sha256": "ec75c8aa96ebc5e4bf3a623760e84371f9c01feaec2f608de52f792dd61d69dd",
+        "git_blob_sha": "df1e77f2ba52cd7e1d4dbc83ff262cfb704c5e2c"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/02B.jpg",
+        "bytes": 1144479,
+        "sha256": "51493998f6ee143207c4c32874d42b9f628c7816b0806b97dbeb3437e2b2f3a6",
+        "git_blob_sha": "e9b0992e4e31d42490b84cf66c4c9bc71db214c5"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/02C.jpg",
+        "bytes": 913254,
+        "sha256": "66adac167b440a0d55b5b8e57756ae744f9a1f889e298defba66f6c453e07163",
+        "git_blob_sha": "82d3d46848bf6d299a0f9d5d58dc781da437c46d"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/02D.jpg",
+        "bytes": 984989,
+        "sha256": "f459c0662b6595a546c74940f10639e0bb1f59dd3bddd0b692734e140afc6327",
+        "git_blob_sha": "a85c6808aa570d9d7da5a933891c35553aeccf18"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/03A.jpg",
+        "bytes": 1165261,
+        "sha256": "64a24f0ff96a8660023f0a4ce5524e8e0f53bb5e10df851bbc1c4917819a8485",
+        "git_blob_sha": "863fe8a6407b33185852863d18b682b9975cd94b"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/03B.jpg",
+        "bytes": 1018268,
+        "sha256": "53fc2f38f2cca23e569a4669f36d9d3a48027c384924357f32dd8308812a5f66",
+        "git_blob_sha": "126f35778487982a10719ddae3ecb4515236542c"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/03C.jpg",
+        "bytes": 856913,
+        "sha256": "0ddf0b69b05be5aab4be0673d2c96c828e1415c547b4b8151bf071e05b373ef2",
+        "git_blob_sha": "9c4499455a631986eeb694f073bdc419e8115b1f"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/03D.jpg",
+        "bytes": 1169923,
+        "sha256": "25ff404aa19db3305eb25b819a103630061c13ccdf453dbffc0d1b33b40292fd",
+        "git_blob_sha": "ae1b91a257d5ce94e866684658df5ff9ce1066e1"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/04A.jpg",
+        "bytes": 1051286,
+        "sha256": "0aa8bfc46a8cdad1d02639438d4b9ab4412382074334e6b347af8a3f566fcfe5",
+        "git_blob_sha": "28d60428dba3fd0129978fcd2bb0b9f12afd3fea"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/04B.jpg",
+        "bytes": 767676,
+        "sha256": "88b8a03c9fc94fe788bf851d3302b3ec269c8c6bc2fa7c874a794d3ce8821144",
+        "git_blob_sha": "5583e125c3ade0c7965a1bf7729edaa37d348ee8"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/04C.jpg",
+        "bytes": 737462,
+        "sha256": "96ca393ef03e2a1c08b5b723e99460782f3aade77ad5ff05e61b21cacf4af1ac",
+        "git_blob_sha": "9ed10899eba5384269680d53463a8fbe530e6782"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/04D.jpg",
+        "bytes": 916781,
+        "sha256": "f3a4265be8900d6e6ff3513af561426eb6175555e07a2fdeff6f4af64b3abf01",
+        "git_blob_sha": "2e7c815cc61f429db71e19340e6f5bcd617cdd4e"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/05A.jpg",
+        "bytes": 1057218,
+        "sha256": "9009274a2805177c8003dc90d6ad02708722c76203de39e41637c71077837153",
+        "git_blob_sha": "3ff9d890c8d95e69380ed07217b8a3439cc2a554"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/05B.jpg",
+        "bytes": 1064051,
+        "sha256": "bbd4e31ccd5b41ba69df24ffbc58cffdd283a47d94509e4e838a5ebe8700cd39",
+        "git_blob_sha": "8b09a73e1a751b1d0dad0663a6817e4e2e2de182"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/05C.jpg",
+        "bytes": 1108253,
+        "sha256": "7660e15852d790464cfdf31f4ac8dfe23961cb0a42c46c1e60451bf5a2433a96",
+        "git_blob_sha": "c1dbabdcfa876419d0a948bebc291e686869961f"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/05D.jpg",
+        "bytes": 991854,
+        "sha256": "cf87927f89c628e7432c25111d83a4490ca49c70e84231f270c0d6ff8bc903cf",
+        "git_blob_sha": "4c823b1b0fa1b4152581d5d3089496e341631e68"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/06A.jpg",
+        "bytes": 952996,
+        "sha256": "652a01be32cb2bb16b9af08b1570d307f2f6da6aabe1dc57306bae3feed5882a",
+        "git_blob_sha": "f5fed25e04b69183db69988758b40ef0e5a1a45c"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/06B.jpg",
+        "bytes": 790802,
+        "sha256": "79d8e11a92c8464e2e4ce4002a84a8f1fa39bfd5873a3023557fc0b6cd142359",
+        "git_blob_sha": "cc76136b0710d04551df664fac3fdfbca9f3f4b7"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/06C.jpg",
+        "bytes": 852337,
+        "sha256": "e36e02f0d21db159ecdbaa908f639f1b8bc203ef0b1940cd75521da77f32af5f",
+        "git_blob_sha": "106d290c513e09cc45c233741faa9753ad5c7692"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/06D.jpg",
+        "bytes": 975701,
+        "sha256": "f80f34053738dbd3fb4a694b805d7c3ee2478358201a8ceb4557e958acb955cd",
+        "git_blob_sha": "a54f07ff71591cced7485ac31019b8c6c260f74a"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/07A.jpg",
+        "bytes": 965944,
+        "sha256": "15d3be96ae9a2f7fe358d26395923c3188fc3f8de05a16eaae2a51dc5dffe4b9",
+        "git_blob_sha": "78b7f3640968c40320f27b9abff3382c00ca019b"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/07B.jpg",
+        "bytes": 914078,
+        "sha256": "61d599adc54f48b71bdd662cbca7f368f8d10af65a1b9e3b29a28eecd521b67e",
+        "git_blob_sha": "81266851b149f57c6c1d762f47d81a8933eb3e29"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/07C.jpg",
+        "bytes": 961815,
+        "sha256": "95f367c590a7446164303ad877303c6b294d718169a0898b420a5ab85d327691",
+        "git_blob_sha": "f1a935199dbed187daec88be0ab2cc954b40b997"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/07D.jpg",
+        "bytes": 1022826,
+        "sha256": "bd0e0f2de894cd0908ca4496e74a8b7c7253b87af8992710c96b5c1c6581adb7",
+        "git_blob_sha": "99832a326580baf103f62a36ac2fa10a666f8c09"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/08A.jpg",
+        "bytes": 1097086,
+        "sha256": "b7f54423c45c67f789be5471b2562a2c8e646cc113096a637a98d8e15b277947",
+        "git_blob_sha": "cb9ac5d90a3dd02be7d0cfeec7d61c7681f41a66"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/08B.jpg",
+        "bytes": 1036142,
+        "sha256": "f35481d86ffa926bfe218dc0855aafab6bb2b12851611506a673f99615aecf39",
+        "git_blob_sha": "2eac9faf8da58b9c2073dc11343ef632a7db8001"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/08C.jpg",
+        "bytes": 897302,
+        "sha256": "9eb50c9ec72f3bfbb204e094737b700471ddd2ee20c551b87641981ecc3a14ee",
+        "git_blob_sha": "aa1d78b932da1e29ec40ff7275f458f0f95de308"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/08D.jpg",
+        "bytes": 1125280,
+        "sha256": "303051e0d5b2ff95a0dfc5eb04e58d4f77767987657b8c519336ed612fffb7af",
+        "git_blob_sha": "51b24c9c53089486fd1cd450fd9c533b4e77b68d"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/09A.jpg",
+        "bytes": 1012010,
+        "sha256": "77dddf74463846c4f7c30d39eb5a6d7999e3996d3dcc57f73b1f445ec623515c",
+        "git_blob_sha": "99b33328fef47eee47459c2c7548e40fc49fddce"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/09B.jpg",
+        "bytes": 939114,
+        "sha256": "185c2ed78955fd4ea2a23ef66f4789d258df5af8e0d9c16a682d18ca94c34463",
+        "git_blob_sha": "81e791e8101fe5b98a2ff506541f24e8b8fabba2"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/09C.jpg",
+        "bytes": 750676,
+        "sha256": "afd9302998784fc4022e5150dea676d27a7cdafbb313f1fc7bb6b52924489608",
+        "git_blob_sha": "3f35549c9d457c296541d0fbe691d5e94f85ffc7"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/09D.jpg",
+        "bytes": 924865,
+        "sha256": "401a49974d639cb6dd0f5d68a9d75faa7b9110ee876e4a1d9c85b8bbc8833078",
+        "git_blob_sha": "4def704e4b95aa09bfb7dd55318596e592baf603"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/10A.jpg",
+        "bytes": 1051950,
+        "sha256": "6501a8c3dd90f4da5d0a315a9f2d2b9f86ca99d0610390f5ad643c274f699e66",
+        "git_blob_sha": "8eb5b28ae90cd04ad724b8d823a946705c634e6a"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/10B.jpg",
+        "bytes": 952536,
+        "sha256": "f2e740f3e577c539187fdfc136659d4757430f8d08eaa4c302059077476a4b76",
+        "git_blob_sha": "f574c52b7c636019daa4e1fc7c391a605d3e3a71"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/10C.jpg",
+        "bytes": 827592,
+        "sha256": "df3c88df118e22ef61c8048a48e5188ea700b814052150fd0b3500816a2a351b",
+        "git_blob_sha": "c24090106f75752faef0e0950a753743c3ca704a"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/10D.jpg",
+        "bytes": 1134063,
+        "sha256": "f2191cb09dca5b4aa3b73b6a6f261192f9b7f62adc5cd133ab864ce296a35592",
+        "git_blob_sha": "41cb33ad7cf8998b317c16d2c43d3ea04a67d6a8"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/11A.jpg",
+        "bytes": 1131430,
+        "sha256": "62efe932091fd3f131c2679fe1e91c35a4a6d6f32546eafcf80c9d767cb2cdf9",
+        "git_blob_sha": "dd7a2ff84295a3aef3f7efe2f04b4615bb2fcb8b"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/11B.jpg",
+        "bytes": 786474,
+        "sha256": "92a7739eafefa679096774c07eeac8c50191114e8f603f8fb6aacbafa3f47259",
+        "git_blob_sha": "f11ab10073f729cc4c8f8eecae0105aa75def0f2"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/11C.jpg",
+        "bytes": 874392,
+        "sha256": "5d0dd95b82e67e067b213462e76b3553d0c9b22adb5fc38181de38991517433f",
+        "git_blob_sha": "0dbce5683bb7b1f5060fc8ab4332cd8c8ad50837"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/11D.jpg",
+        "bytes": 1143525,
+        "sha256": "567a2e91816e4a9d7b879c4a0819b39d29d8ac3e2503c676a51af5776e4a5dee",
+        "git_blob_sha": "8991987e80e306aa4a2407454998eb3fd3bb9238"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/12A.jpg",
+        "bytes": 1061682,
+        "sha256": "af0f556b6cc8261d9d0d309b9821d31a3408a16570223289daa3e649551f53ec",
+        "git_blob_sha": "550ac0574e1e9336102613104d9ffa0f4a27ee0b"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/12B.jpg",
+        "bytes": 629946,
+        "sha256": "39b757c4e460b83a7cc42fcc523789b5bf3c12a5d8f1d0fdb682cf6a9fd87acb",
+        "git_blob_sha": "fe48583128eebd93a846af7662ccb9f65dde406a"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/12C.jpg",
+        "bytes": 689549,
+        "sha256": "3fff35730062e6db178839611bc5c2088cf76838de44c03b9937937ab6df3567",
+        "git_blob_sha": "b4d92d322399eabd520fd3c7770910ad3a373f20"
+      },
+      {
+        "path": "三国演义/修订/024-刘备投袁绍-v2/原画/12D.jpg",
+        "bytes": 1022891,
+        "sha256": "8e3c1e413211360c89b2a7241025714171483e3eae7d8409ca17e735566b958b",
+        "git_blob_sha": "25da98451d66e3712e8526cab1e82d7acd9824af"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/024-刘备投袁绍-v2/pages/01.jpg",
+        "bytes": 487610,
+        "sha256": "10203eafae31ee0c389f8a7dc244307c35737036923c2a7d4c0f6f0f24ab505d",
+        "git_blob_sha": "127abe27b65dae8fc7ed7e725a9040831626c9e8"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/024-刘备投袁绍-v2/pages/02.jpg",
+        "bytes": 525163,
+        "sha256": "2eb56e1b79dcf69c18c4e98cafd9a599412235081c5405b00fae67cbc3371b29",
+        "git_blob_sha": "96a3f9dcd986bfd022ab4f39bed0720fce727722"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/024-刘备投袁绍-v2/pages/03.jpg",
+        "bytes": 545787,
+        "sha256": "3edadf49f05fd6b62902e75183f27de49f4b48289a5b365075061a9de333f8c5",
+        "git_blob_sha": "ad2455e3ce87d037a9ef6baecfb6e13a88214932"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/024-刘备投袁绍-v2/pages/04.jpg",
+        "bytes": 455106,
+        "sha256": "b773799cebb85becefac683274c7572c43ecdfbecb4ec389b57b948f8402dada",
+        "git_blob_sha": "0ae8f0c379a4013954ffef1ad5d501c2402fc6bc"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/024-刘备投袁绍-v2/pages/05.jpg",
+        "bytes": 522829,
+        "sha256": "5981b93691c40b162b0de2d611ad77f72b4abb7fea247c14d8c65bd9da4551a5",
+        "git_blob_sha": "8ff22a26958b332124cfc61e6a147a276d7e7772"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/024-刘备投袁绍-v2/pages/06.jpg",
+        "bytes": 486552,
+        "sha256": "7c4c12a26ae9f3cdf4935afbe2b24ae4451bd751b9e07bd3b7842ff7553b385d",
+        "git_blob_sha": "118067cf07dde3196db2ca49667444f8a849e3cb"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/024-刘备投袁绍-v2/pages/07.jpg",
+        "bytes": 508749,
+        "sha256": "19d41d299cdd9b80b3dc558a28d7934a33a5ab4418ba4b55816045bc5d9b9af9",
+        "git_blob_sha": "39b4bc740296933887c5d2e4140ae5b5f4f1ab75"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/024-刘备投袁绍-v2/pages/08.jpg",
+        "bytes": 546172,
+        "sha256": "600923dc1be752132edc63b0dc61a94f576b4bfee93dce06f3f4d9cc0ba38b53",
+        "git_blob_sha": "efac7418c7f6a22fcc82a9d86d22a87908f2990f"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/024-刘备投袁绍-v2/pages/09.jpg",
+        "bytes": 443592,
+        "sha256": "8d246f22dea3d26a81d5bcf906b93aace43e5b83114f740a3109ac7fa232b43e",
+        "git_blob_sha": "401673629f62a375969673ade3242999dd9a4e0b"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/024-刘备投袁绍-v2/pages/10.jpg",
+        "bytes": 534295,
+        "sha256": "ce6a3106039fe15ce4d4cbdf17e4e604a849e4110f0c59da87f4ec8e124d82dd",
+        "git_blob_sha": "ff8e3c1f6eedfa36026dd94ac54f1589c04d6349"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/024-刘备投袁绍-v2/pages/11.jpg",
+        "bytes": 505009,
+        "sha256": "370a252e3cfc1efdb9efb4a1779917ee57a1bbb863eb68c152e142aa8b5f9bd6",
+        "git_blob_sha": "bc3ecb55d31ec0eca4a14076dd075c14c02e8406"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/024-刘备投袁绍-v2/pages/12.jpg",
+        "bytes": 470348,
+        "sha256": "08492e208254cb16ecf2aa310ca1ab260d1d92827450f762775dfed5bf2d04ad",
+        "git_blob_sha": "7b19d39325bb10545233c8c63a99d14baa2769ed"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/pdf/024-刘备投袁绍-v2-a4-reading.pdf",
+        "bytes": 8280512,
+        "sha256": "74cf9463b1013a52c2ce001f49b9b6bacd9998b9316ea82bdef55427662aa472",
+        "git_blob_sha": "d72ff825a49ea6ed554437dfb46a9544ba183ad1"
+      }
+    ]
+  },
+  "reading_asset_name": "sanguo-v2-024-a4-reading.pdf",
+  "reading_file": {
+    "path": "三国演义/修订/output/03-官渡风云/pdf/024-刘备投袁绍-v2-a4-reading.pdf",
+    "bytes": 8280512,
+    "sha256": "74cf9463b1013a52c2ce001f49b9b6bacd9998b9316ea82bdef55427662aa472",
+    "git_blob_sha": "d72ff825a49ea6ed554437dfb46a9544ba183ad1"
+  }
+}
