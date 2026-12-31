@@ -33,7 +33,7 @@ jobs:
           printf 'path=%s\n' "$request" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: '3.12'
       - name: Rehydrate only checksum-pinned Git blob data and archive it
         env:
           GH_TOKEN: ${{ github.token }}
