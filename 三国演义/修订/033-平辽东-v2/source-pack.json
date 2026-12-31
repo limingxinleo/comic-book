@@ -1,0 +1,371 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "sanguo-v2-033-art-and-reading.zip",
+  "pack_sha256": "f7f08e377f3dd39e66dc793b87be7332c6507302f67c500a06491820eb4299f9",
+  "pack_bytes": 64687854,
+  "manifest": {
+    "schema": 1,
+    "series": "sanguo",
+    "episode": "033-平辽东-v2",
+    "volume": "04-卧龙出山",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/01.jpg",
+        "bytes": 975031,
+        "sha256": "c30bf86319b5d70c4f601f3f5756722dc5670838a63a1dd6a825d79b6745481e",
+        "git_blob_sha": "fd7a1a445c4953487514162f9a0087ceddf2fada"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/02A.jpg",
+        "bytes": 980446,
+        "sha256": "0affd43dc1a7a7bc822dab25a0a5d9753fbf67af2c1c46fabcadf4c490124027",
+        "git_blob_sha": "e24d598927e75a7bfdaa959b0cacd5f85aef27f4"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/02B.jpg",
+        "bytes": 1200821,
+        "sha256": "9e50b802f0fed8301d0396ba34d36b8b656b9280e3551030f5a536f995f634c5",
+        "git_blob_sha": "db23613504a9656e706a242d24588a3279e48e68"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/02C.jpg",
+        "bytes": 1112794,
+        "sha256": "83b03f4f506175c0b211a3ee660a2d84dcef47a98e2bee7e3515a8f2a7ec3c81",
+        "git_blob_sha": "67e4ff5d6dba9d83e897c7f0b419ab7ffd0496aa"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/02D.jpg",
+        "bytes": 1148549,
+        "sha256": "96c633303c88b664f9a6120a3ecd78751d3c86c13b0779dcfaf83ffaf9268c5d",
+        "git_blob_sha": "191f56f5c2d79dff027865a6cc6a778cb234650a"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/03A.jpg",
+        "bytes": 1201702,
+        "sha256": "62016d12783cbb21d9760f35ec7e099ee004713becdf18010423f14a0057b042",
+        "git_blob_sha": "1c6d8248cca1199dcd55088a04182c833888edb0"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/03B.jpg",
+        "bytes": 1032304,
+        "sha256": "7c726e10f86ef08dfb82cf49dcef98a300fda9634fbafc9ce112b70f560f923f",
+        "git_blob_sha": "ed77d1c762bded2a1fc729707adc98013b4edc15"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/03C.jpg",
+        "bytes": 1334393,
+        "sha256": "3a05d24310eef70fa484515edb1d844627b6af199dc14d7a5a522d08a6777b03",
+        "git_blob_sha": "ca57fe1d7d9bd464ae8b16b66ec1a8b4486103b9"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/03D.jpg",
+        "bytes": 1146626,
+        "sha256": "40737c00ee22f070ef0856d76e20986c6bb4cbcc0f72997f9f0e34d60ac93540",
+        "git_blob_sha": "e3a04ef2db7e80a1575d740dacae7b5962d5fec2"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/04A.jpg",
+        "bytes": 1176889,
+        "sha256": "ef0ea04773d0e7c6ee141606b6e7db107c6769e571ef0c6bc68471440b8bbc55",
+        "git_blob_sha": "9c65ca09effb6ee2ec6049f9d249f1072eebe81d"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/04B.jpg",
+        "bytes": 1036508,
+        "sha256": "5661c2f355cfef597cd9c2c3e194c90783596e1011931060d013107880006c48",
+        "git_blob_sha": "135d343885b360394acfe3790fb0392a8d3561cb"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/04C.jpg",
+        "bytes": 1167296,
+        "sha256": "fdad2683c1449ec732fe30e9b25d32a379f9c1dd4555ec1a9d62fc2786c72eea",
+        "git_blob_sha": "bdfa374c4d6c0d11f19c8eac60c23dd9ac94bf7e"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/04D.jpg",
+        "bytes": 1099588,
+        "sha256": "93a2f6214b728cbfef82443de38df355f6e67ba28682f4e81a73707259124f28",
+        "git_blob_sha": "4d6e4c0d16c268efc713129fd448d459941f1619"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/05A.jpg",
+        "bytes": 957054,
+        "sha256": "b005b6b8dfcadd84f33d2a6655976ef6cb2f0f3ac6136328c7ead64b1901ed84",
+        "git_blob_sha": "ba17c10a804ff0f4000c66aa900bef97cf022cc3"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/05B.jpg",
+        "bytes": 1220816,
+        "sha256": "efd1fd74be0e219367523069ebd73b0a46653be75d10c37cc092f8593b3fa054",
+        "git_blob_sha": "57cd7e81bed6e154d8aac46909099d27bc90467a"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/05C.jpg",
+        "bytes": 1126592,
+        "sha256": "9ea0a1d179f98b36ad675c92419440b1a53717bb7a19b4b91adcf50e8dd5239a",
+        "git_blob_sha": "e6180d79787b981f226b98cbaf1a4d35281bbf2a"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/05D.jpg",
+        "bytes": 995642,
+        "sha256": "6ecb96a7410b0d6ba7e91e28cd6fc2f49cabdf1bc603e9b3ecd5882c030b8f13",
+        "git_blob_sha": "7a4ce0e6316888832c741fb01051fae48a0b5a5b"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/06A.jpg",
+        "bytes": 942136,
+        "sha256": "0a8ed8f205a168d379b6d50f20cac9277f50dc38b4aa9ea8d7d8c38412b7deed",
+        "git_blob_sha": "e98d2611bae7bb2e8f7e4e0275e99014232c9eea"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/06B.jpg",
+        "bytes": 940147,
+        "sha256": "13f1d3cd58fd9eb65249108d227a2ca75fe2afed5e4a07589b7f93609d34bbf9",
+        "git_blob_sha": "de74d228c65cced3fd5483818ae0cbfd3e417ac5"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/06C.jpg",
+        "bytes": 1155969,
+        "sha256": "84cc3f5544665066e09db16753150e7a0b92e0da633199cbe61edbe0e8de463f",
+        "git_blob_sha": "a3a97c7c7325e78e09cdef3144640787e04f38cb"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/06D.jpg",
+        "bytes": 1115145,
+        "sha256": "917d1479eb321972c952c8d664b76ed48da84cd99df78a27d1fe0e7027c78c01",
+        "git_blob_sha": "39a77781a24ea8d8853e1684840541d10ea0eecf"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/07A.jpg",
+        "bytes": 1230844,
+        "sha256": "6ccc8d5ac6e4099d88224f5fc31a8a6454e6517020436a975436ff887e3aa0cb",
+        "git_blob_sha": "8fe6a217f3efa2ead573a24d3380cf30d4cc0068"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/07B.jpg",
+        "bytes": 989396,
+        "sha256": "75c7a968c1bc020ceae38c6560cc60e21af738de10f2d87c8a6095f8d5574d67",
+        "git_blob_sha": "e443f9d6e31dcd186b26bb21c00ca100efaea3c1"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/07C.jpg",
+        "bytes": 1101268,
+        "sha256": "99ecf2b83f3b06c87ba5a7e0aaa350041bf64fd44c1e36ad07acb46d15d1280e",
+        "git_blob_sha": "7dd8b4c825309fd4b84f397a79965fccf3f1614d"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/07D.jpg",
+        "bytes": 1007949,
+        "sha256": "a77ad1cd5bcab904b8759ed59a648d994b5a538d67b41c4bedeff876a4a6e811",
+        "git_blob_sha": "19d14c38c7d0ffbae19d68dcdaf30f44fe43da0e"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/08A.jpg",
+        "bytes": 940242,
+        "sha256": "55485de9b373845abb8cb9c76fa89e78ec1f965eeb5c6076e51299a6c641696a",
+        "git_blob_sha": "6c60930a8db2e4eeac4961fcc9bc2cfe25aca18c"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/08B.jpg",
+        "bytes": 1061577,
+        "sha256": "b0ca5e5e67339b1bb14fe64073826774a9a3ada3dc526c37a54c4f6d8283b1a6",
+        "git_blob_sha": "9614954fe989db65738a604219e719b83238c6d1"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/08C.jpg",
+        "bytes": 1231369,
+        "sha256": "8ad8e60d4fd4ea608fd3c4ac6715e9a5d516fda399c9298bcec6c7e585b9321e",
+        "git_blob_sha": "c6a715ab548baa598deb29065c88d5aa37edf47c"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/08D.jpg",
+        "bytes": 1106806,
+        "sha256": "b6bc2bb04f146bb26f957094b50b7c9d515ec9f3a282f9c8390ac61596870666",
+        "git_blob_sha": "d44701be89d7e6aabd03f35abe2418a698f50ec0"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/09A.jpg",
+        "bytes": 1018244,
+        "sha256": "9925218a34699a16f505b6104328942952095ecd0b196cbdfc7f0ee84dea9f2d",
+        "git_blob_sha": "a323ee1eb77b15f5eb716d8b8af52f0c51060f4e"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/09B.jpg",
+        "bytes": 1124213,
+        "sha256": "97b8026dfef91848013409af5859ca74d7b66995e565db8d87eb5a9a6c18f936",
+        "git_blob_sha": "d0527ebf97c6b1e003b4eb9b898cae33bf6f277b"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/09C.jpg",
+        "bytes": 1041145,
+        "sha256": "1033847906381748617fdbf9cbd184d14d9c25f0184592d2c7588c80724bc492",
+        "git_blob_sha": "2d2d10a4a48de3b383a0de7e7a517e0204af61b7"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/09D.jpg",
+        "bytes": 1096005,
+        "sha256": "4651c0eddd2bd86c3a6b89555fb02286ec275af4081b4936c64fb2b9bb914d9c",
+        "git_blob_sha": "0994259aa649a5008aac93ed344aa94990d24e98"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/10A.jpg",
+        "bytes": 1225272,
+        "sha256": "05732d1a76b68808716ea346d98e577313ab9f62fcb049dbaa0a78b040ab19c5",
+        "git_blob_sha": "430569648c71b1205dc31b9150fd5213d8994770"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/10B.jpg",
+        "bytes": 1081257,
+        "sha256": "91eea6aee1a221f045a4eb978cda25b5ee9508e0d053a1bb3dbeebef10601735",
+        "git_blob_sha": "b7f0fca269040f0587a2d2f19f2816d436119f5e"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/10C.jpg",
+        "bytes": 1261891,
+        "sha256": "6b9bb1d0f782a6c9c6d2316cba4788405ea5c0c490ec09abc3295d1a14c4157e",
+        "git_blob_sha": "67608be31436a75918749d27e53640429796ba6b"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/10D.jpg",
+        "bytes": 1010611,
+        "sha256": "6f0705659d8b619baab5e1fd2fec859b6afe69d434d0f71802e47d80db3f5b41",
+        "git_blob_sha": "91b480cfa6762ba6111c8ecaece2a9f4fecd9840"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/11A.jpg",
+        "bytes": 1018161,
+        "sha256": "3abbdba987e576f18fe720c7eec85b8734edbea01311c739eec1c5d66585c923",
+        "git_blob_sha": "c62d6eb77bc6304a7da2cca07e4f323105c0efc5"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/11B.jpg",
+        "bytes": 1101575,
+        "sha256": "c79d9f71c3428470ef19beba8fbe9e23054dad47d4cebf6e0a47e9d4f1c4ea6e",
+        "git_blob_sha": "130ae83bf4b6a00e3467d9e2bd6b32b40f367e84"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/11C.jpg",
+        "bytes": 1182281,
+        "sha256": "c0e0835b0a8b078c509d0d0096c64adfb0493de74c8afc6f30f6d5400666d9e0",
+        "git_blob_sha": "1335af51dd9274f2d345b6653a770788523362e4"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/11D.jpg",
+        "bytes": 1040153,
+        "sha256": "c4ecd883b137a86958021c245d48caa83cdd4fd3187405121d6dabe05cde12e4",
+        "git_blob_sha": "b5a40ed461ec7c55b077e4b547828b986eda9ea6"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/12A.jpg",
+        "bytes": 1005910,
+        "sha256": "d9daa51eb475ac446b8f5ae4d744d6d41649467de94f5806184849e416c4ff4d",
+        "git_blob_sha": "3dcdb4fa14b72e524df3389718fcdf496c9078cb"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/12B.jpg",
+        "bytes": 1069871,
+        "sha256": "4b5670926b07025fcee1afef8e855beccfe38a0f9f8fef784acd62c68d1bb5e9",
+        "git_blob_sha": "39b30d3da29fb9c5e1d8f0df29255cf546d176e7"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/12C.jpg",
+        "bytes": 1173834,
+        "sha256": "53be9f6264d871ac4cc28d45aee906081c84328e0544487de853284efbf49c08",
+        "git_blob_sha": "0d14c894af66fcd57e8b641f9a2bf8c4fab78689"
+      },
+      {
+        "path": "三国演义/修订/033-平辽东-v2/原画/12D.jpg",
+        "bytes": 885468,
+        "sha256": "695bf1723c52057724ca80b192fbb508006201f59ef573033d5ab40be567fff3",
+        "git_blob_sha": "0095d770656ef1db54bcb8b05558778eb73a27b7"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/033-平辽东-v2/pages/01.jpg",
+        "bytes": 428593,
+        "sha256": "e6fc19f1c1f5d9ef649386ff70bab860bf4d949d0930af7e5f72d1cb88f6f7e8",
+        "git_blob_sha": "35e91e12dca5483d4c75daa78abb21530ee7009b"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/033-平辽东-v2/pages/02.jpg",
+        "bytes": 595594,
+        "sha256": "b40c93db143afd98697e2e27efc737ece6c2fad35fb2b718b0d8805aaeefc9a8",
+        "git_blob_sha": "4a706c3bcf25f6003363dd3f67f7cf30589b266c"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/033-平辽东-v2/pages/03.jpg",
+        "bytes": 616017,
+        "sha256": "73f312366c2ec8cf67ef949885e9ac7f8daa9505e2472a15dcd55716f41e32e0",
+        "git_blob_sha": "94cbdd46d3a4dc5956af4951d203dd17874126c5"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/033-平辽东-v2/pages/04.jpg",
+        "bytes": 602762,
+        "sha256": "b522fe5f2e9d5c8bab6191ce7ff81b72a42f40015d569576c03b8b935e4fa942",
+        "git_blob_sha": "d5c0bdd737e8007b3296539bddff2a1fffbbbe9b"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/033-平辽东-v2/pages/05.jpg",
+        "bytes": 566836,
+        "sha256": "19a662cf9303d0fb69c0d9d391848a26f520acc9ee552ed175e4a217c3fd64e6",
+        "git_blob_sha": "d33164032921904646969844344685ae0b3bbb80"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/033-平辽东-v2/pages/06.jpg",
+        "bytes": 573769,
+        "sha256": "3deeeeb23fd01f1c9ed82b1cc419a4f93f1ed3886c689b7d8d0db872a0c25b80",
+        "git_blob_sha": "be4c7304865880450650f2ed660aeb774bdcf1c4"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/033-平辽东-v2/pages/07.jpg",
+        "bytes": 581457,
+        "sha256": "3e619e4358eaddd232552f0acc3846951699729afe96789b7ed034614a33d986",
+        "git_blob_sha": "c9e35c2f3683e6b5321fc78bf5cf25477a454625"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/033-平辽东-v2/pages/08.jpg",
+        "bytes": 580238,
+        "sha256": "549fccaf443aaf0805d8c3f4304d31c2e7d9502e7bd2c7c4a676086f4f85989c",
+        "git_blob_sha": "a583f9399b57e249f559e0f46921111cfd342ff1"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/033-平辽东-v2/pages/09.jpg",
+        "bytes": 571066,
+        "sha256": "48d3a2080948ce8389560be71bfd68b84d2b719e6670a9aa8d47049a2c72668a",
+        "git_blob_sha": "5268c164304a670d3838a93c9265505da102510c"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/033-平辽东-v2/pages/10.jpg",
+        "bytes": 593791,
+        "sha256": "bd4ddbfe587500017d0e7dfcfbf4f218be4a3f3cf4ca578e624af92a06b0722b",
+        "git_blob_sha": "4e9d5af73378bfe04a2cdd2ae96cd2b61fbcf178"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/033-平辽东-v2/pages/11.jpg",
+        "bytes": 567696,
+        "sha256": "a5e2c34ec372c96cef56679e9ea99e6d16b9acc9cfbaaf69f73b7707598f8280",
+        "git_blob_sha": "b8d2e51cdb4f4e62b62e85ed324e49250c83c54a"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/033-平辽东-v2/pages/12.jpg",
+        "bytes": 537768,
+        "sha256": "14788d4989b365352198aea06380917152a2c5d160aa18bdecf1d1985b577dd4",
+        "git_blob_sha": "d7a95d2865870e305ecee9d81aeb63d1a850b2c1"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/pdf/033-平辽东-v2-a4-reading.pdf",
+        "bytes": 8776717,
+        "sha256": "be4799561f81d536d1c2ff16f7c0fb7b9a34718f5323546a7a744e5b2affe7e2",
+        "git_blob_sha": "247cdca0a1b5ca446168ee14b3e3ef300770658e"
+      }
+    ]
+  },
+  "reading_asset_name": "sanguo-v2-033-a4-reading.pdf",
+  "reading_file": {
+    "path": "三国演义/修订/output/04-卧龙出山/pdf/033-平辽东-v2-a4-reading.pdf",
+    "bytes": 8776717,
+    "sha256": "be4799561f81d536d1c2ff16f7c0fb7b9a34718f5323546a7a744e5b2affe7e2",
+    "git_blob_sha": "247cdca0a1b5ca446168ee14b3e3ef300770658e"
+  }
+}
