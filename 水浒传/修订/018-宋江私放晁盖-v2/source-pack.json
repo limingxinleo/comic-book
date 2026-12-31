@@ -1,0 +1,365 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "shuihu-v2-018-art-and-reading.zip",
+  "pack_sha256": "6f8b86785f61e14e144ce78d8fddee481794166525c1e597d398c7b290dfa17e",
+  "pack_bytes": 52867057,
+  "manifest": {
+    "schema": 1,
+    "series": "shuihu",
+    "episode": "018-宋江私放晁盖-v2",
+    "volume": "02-智取生辰纲",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/01.jpg",
+        "bytes": 1129552,
+        "sha256": "e707b426d6ebce217335ef7cf9945eacc62d40822a4d13f1223fc66542f16038",
+        "git_blob_sha": "3751d33da558f7c3631206086af73824a2511d81"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/02A.jpg",
+        "bytes": 938763,
+        "sha256": "3c15f6a18aeb8811829742b84795f47af7f0e9a894b8e3c4e953b3f2f07e1262",
+        "git_blob_sha": "ab42ffe6c9449c0e8cabf596a287ca61a5629430"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/02B.jpg",
+        "bytes": 748434,
+        "sha256": "78c3859b1f905e20e7d91b7d6bfce8b65d07fa71a8b836d4526da2a9fea474b9",
+        "git_blob_sha": "3a35afb07aa7a2bb8178700b6f6c687aaeb0edcb"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/02C.jpg",
+        "bytes": 848517,
+        "sha256": "f7b546e27478e44a656f1fa59277c6152493a64cc9f2b56f81013ca58aca1ab2",
+        "git_blob_sha": "ee00a8742079a34eb28a067cc9fbaebb10f926ed"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/02D.jpg",
+        "bytes": 968065,
+        "sha256": "6378e3d095d918a2040b62d506c10d61b783a64876998adc4a7ddd16b4294f38",
+        "git_blob_sha": "b061c73f1ed1970c3404468a54aaf2ed1336f7ef"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/03A.jpg",
+        "bytes": 819722,
+        "sha256": "d0e2b3e6406b6e9d02d8d4b51f74269c2b00c47a761385d6855c273131d3a6d1",
+        "git_blob_sha": "b2801ddf7e23b914bf799341ae01011968f67b75"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/03B.jpg",
+        "bytes": 942168,
+        "sha256": "6caa91f2506b1e0edf5e495b7bf9151746b21e9ae586f5cf74758fa2d3753ee1",
+        "git_blob_sha": "c0f909a0bbab706d345ee4672ebf5bc2f0652885"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/03C.jpg",
+        "bytes": 889970,
+        "sha256": "a56cddced6945b9eeb5004439a9be63ac2b7ea5093eec28f9c00d91567da33bb",
+        "git_blob_sha": "c3a46c35e2e557e6dc2f63666263a9d6374f8562"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/03D.jpg",
+        "bytes": 793390,
+        "sha256": "d76dadd1bef67d74f42e195fbb84657db359e36b57eb82e49e10a17af209f328",
+        "git_blob_sha": "ddcd7481016390bdad05b1a7d0aab1e2209911a1"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/04A.jpg",
+        "bytes": 950677,
+        "sha256": "eadca4287265657d40dba5675af07769598b6b90a9755341587a6d197cbae8d3",
+        "git_blob_sha": "c8c56869b3e0c4508ef62ff63454b9f72d714863"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/04B.jpg",
+        "bytes": 900258,
+        "sha256": "904bfc44bfaabbb65aa83be9dcfb30198d65a569ea282291a9d99a2865e278e8",
+        "git_blob_sha": "967c6b013b9dcee46bf88a0ec5bca18025643893"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/04C.jpg",
+        "bytes": 829185,
+        "sha256": "ca0169958e3c6196e8e01786c4116ddc3cceb227a4ff21d520775f79150920e8",
+        "git_blob_sha": "334ab60ece78f9ec1752ec1290f33a6b8215fc5d"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/04D.jpg",
+        "bytes": 869712,
+        "sha256": "0da135d2eb0ea52e2e4f4cb47ac8d7f473de9c5c150980f5810e311bc1af56ce",
+        "git_blob_sha": "f04a410dfb7e9973855ac8dd5744c60909b5ea1a"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/05A.jpg",
+        "bytes": 881343,
+        "sha256": "6f7e343df3cb7984b1571c672373bb0af3bf1e0f1dcd1f5aae1780f31b692a4d",
+        "git_blob_sha": "31e37cb2c9d4dfe99235d164e572db1eb21f3d1c"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/05B.jpg",
+        "bytes": 857940,
+        "sha256": "da0497471376391fcd249fb1bca5739f8a78b2114c92a5dfca5899b363b227c9",
+        "git_blob_sha": "bfd81a90464f9fda4164e13d0e990cfb9f6df0e0"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/05C.jpg",
+        "bytes": 851657,
+        "sha256": "27df79ea1aad89e253b345b1ae91c190ab4296f305acf3e99495c3bec186c162",
+        "git_blob_sha": "ec0595b4c0b4fabdd1bb4dd9a127a97502738e42"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/05D.jpg",
+        "bytes": 830545,
+        "sha256": "d47dd9978eb03cc6b369c8994677c205c8652051c6c13ee587b095a4eda391c3",
+        "git_blob_sha": "0adb8f90185fee4eb6ffeffb681f6bc0fafe085e"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/06A.jpg",
+        "bytes": 1051316,
+        "sha256": "55f96fe9e35774896ffa820efe5b09f325184253029061fb1c85a66561be230c",
+        "git_blob_sha": "ce6f71fbbda6554b29ec24a629408cf9e4378117"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/06B.jpg",
+        "bytes": 833749,
+        "sha256": "397fce4159851b0666c7803faa2833930ce552e986739e37d939b61773292ce4",
+        "git_blob_sha": "87cbe56a10ce5bbea381ca0a5f6d8f8584e9c726"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/06C.jpg",
+        "bytes": 1068569,
+        "sha256": "bce89c0b9cac54264381065294345b3c6f1a4dc1b840ed80b82d086dd0a13634",
+        "git_blob_sha": "30dedf789b4611d74352359ec184636a3f7b1488"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/06D.jpg",
+        "bytes": 1096828,
+        "sha256": "5aa1f3291d73a7d41f0e6a2bb7ce089d503faaa96e8c37d0d9c69c01fa6d171c",
+        "git_blob_sha": "1550e7fcef4ded05405e05c923aecce936c32d02"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/07A.jpg",
+        "bytes": 1181678,
+        "sha256": "bb32d3e0c8a44c866ebaebab79ec45453781a683c426a46a5fd074dae606ca74",
+        "git_blob_sha": "4cc2b77f63b2dcde0e996e59223e58dc93568130"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/07B.jpg",
+        "bytes": 1070291,
+        "sha256": "5079d6933e7dd007269ee2d5843f70660a9950085316175c2877b14eb37c4d2b",
+        "git_blob_sha": "81a03651e666b2a76ef96db4c4b18cd42351dabe"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/07C.jpg",
+        "bytes": 940767,
+        "sha256": "a8e2617a5581b9d7b02e3821733d8ef1458495e37b27c2c1050771bb8a4b728d",
+        "git_blob_sha": "abcf4d74a986667e77c6f3d791f9cb27f4980fd4"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/08A.jpg",
+        "bytes": 953833,
+        "sha256": "a6fc4f3ba879bbb329b48d334c61da59224ca8a60d9027db5deb469bf2f0de5c",
+        "git_blob_sha": "9b6a9b5c7a0e63289851c9497abd91002a86156a"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/08B.jpg",
+        "bytes": 897009,
+        "sha256": "16b854c6858e3c1e0aa038367d8ea368cd0468733e97ceae877d8e5c7be22015",
+        "git_blob_sha": "262fe4c9f723558a025ca27019327e17adbe6c1a"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/08C.jpg",
+        "bytes": 980751,
+        "sha256": "79082e960be4c2a6dd03ffb2777dabe6f13d63f2d011c26dabf6f962fb2497ce",
+        "git_blob_sha": "d61addeeec478ebb758b1f3d6e4dbb04c7d284ae"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/08D.jpg",
+        "bytes": 929754,
+        "sha256": "58ffab43f145a96efc3d50b2df1aa0d15ae9bda5fcd8606c8157c146e407e72c",
+        "git_blob_sha": "daed9e4c584e16cdce164f57185ee2c983b9e1fc"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/09A.jpg",
+        "bytes": 866095,
+        "sha256": "62c7171042a99389a0cce688f9008b9afbc14baa627bf8e28a7a6206baf87803",
+        "git_blob_sha": "b036d3bc7f1e8ac1934af8af65c749456e62a685"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/09B.jpg",
+        "bytes": 944324,
+        "sha256": "b1540346d6f81d789e769228b7ff7caedc9f7e09c636fc1a868ad10f04429da9",
+        "git_blob_sha": "8bf768a0e1f8502be7d465776b8163aa60e4302d"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/09C.jpg",
+        "bytes": 837862,
+        "sha256": "27185353a3ed41115ccc2fe7822ee64dc8f891e2ef6c1629b56cf52b1b5b93d1",
+        "git_blob_sha": "68c8b8f63b3ab46e08406bb91ee36a8f619ad922"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/09D.jpg",
+        "bytes": 854788,
+        "sha256": "37602e58f746d4f5885179d24e8df1ab48e9ab07e27a1263b038fb6d88f9b88d",
+        "git_blob_sha": "1e5ee72d38312dcdf799d6500f06085cdddabbf4"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/10A.jpg",
+        "bytes": 930207,
+        "sha256": "336b67f43df7cb47169b7777323ee78908c6ea2a3cfe7f8b7aa330b39211b6e5",
+        "git_blob_sha": "1f1dec9dafdd28f745150a406c946222978dbb44"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/10B.jpg",
+        "bytes": 819715,
+        "sha256": "ff7667fd713ddd9c4a9f694a91455a829760c0cbe19e18ef9a7d59747d407f7a",
+        "git_blob_sha": "864bb20fdae2191a0d435d316d28de897b017627"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/10C.jpg",
+        "bytes": 1096769,
+        "sha256": "eee4514c1437edda5f85e1a34314c0f43c900fdd4cd574ff174137357bedfc87",
+        "git_blob_sha": "fe76b1d181d451a09378888ffc051b91817e4c9a"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/10D.jpg",
+        "bytes": 880823,
+        "sha256": "6b49e50598fcb1789476374054d0261bba993a5fcfc7238931720d63562c3e43",
+        "git_blob_sha": "bc8d445465ae5b6f3bd2106d827eb98e21ff9c8a"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/11A.jpg",
+        "bytes": 891428,
+        "sha256": "840497f2e8f4ed1c700ecae5e6b6c8538b8cc0da304dd8526ef12b501aa173cb",
+        "git_blob_sha": "ea966be793b153464bdab503b714be9afbfecf55"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/11B.jpg",
+        "bytes": 747626,
+        "sha256": "d48decd0339819bb82af7f46c4e3946abf03ddc57f5f794a582cc2d3af3cac0c",
+        "git_blob_sha": "e427faa00005fe398590d4d4c410c7b9fbb18bb9"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/11C.jpg",
+        "bytes": 928727,
+        "sha256": "18478a81563973bc4da1fae229b71f8bb3716f2bdeb619aa1c71cb39f7f28eaf",
+        "git_blob_sha": "70e4ade3b78af32282028225d85d3aef82555888"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/11D.jpg",
+        "bytes": 850961,
+        "sha256": "a241232385a05660a19461420d09f6de306bacd917b508dd041deca0fca93f25",
+        "git_blob_sha": "7a0040746d0ef51cbb0699d5490640dbeacb729d"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/12A.jpg",
+        "bytes": 903304,
+        "sha256": "71c6c29f89db480e49ea28aee514d72dd12eaa1786065663768fd169e3ae645f",
+        "git_blob_sha": "824e5a2632aad6674ea20b96575363b2cc86b1a5"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/12B.jpg",
+        "bytes": 889430,
+        "sha256": "aaaceef2785bf737be84ed79c171652470fce011f79cc56c9cb863b7ae2a6f40",
+        "git_blob_sha": "5855cd1a5342a422a5817e1e8dee92f7f243ac65"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/12C.jpg",
+        "bytes": 868474,
+        "sha256": "a26ffd89e8cccf2ec8a1741b8796915523289addf6abc3e7aec4a532e3a3e10e",
+        "git_blob_sha": "ba36425758a6ba811cc62496130e4c45fae42a57"
+      },
+      {
+        "path": "水浒传/修订/018-宋江私放晁盖-v2/原画/12D.jpg",
+        "bytes": 798953,
+        "sha256": "0325443a98348e254418103740ca0c8cfb3fd767de75c2f96ab665153f2ebaa6",
+        "git_blob_sha": "a35f961e0fe7cdc9164ebfff15f99e214e054283"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/018-宋江私放晁盖-v2/pages/01.jpg",
+        "bytes": 451091,
+        "sha256": "00ea96955f31c16f9ba61c51defc4ec37c3fc838b7896a32fd4e897779b63021",
+        "git_blob_sha": "f5193d470afa4df65338d749a6bedbceaf63d9c3"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/018-宋江私放晁盖-v2/pages/02.jpg",
+        "bytes": 402985,
+        "sha256": "8105b27fb22a9b6821321fefa09f620a3bbbf1600c78424276c0398a47f8b264",
+        "git_blob_sha": "f77742b180de02215088cbccf84a1c68a21b639e"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/018-宋江私放晁盖-v2/pages/03.jpg",
+        "bytes": 400767,
+        "sha256": "6e8b2020e2a99e31e108057d68c8a7f6b6ee46141d7398f9048702f63575afb4",
+        "git_blob_sha": "46d174a1a48159e994c96af1a31d494f3b14e39e"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/018-宋江私放晁盖-v2/pages/04.jpg",
+        "bytes": 464804,
+        "sha256": "0ffd8b3097367c2d5e7256d0ea1208141fc4f22dc268b09e8447d5e36ca48969",
+        "git_blob_sha": "12875d9300f9817e1bbfddcd836badaf36ed5bad"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/018-宋江私放晁盖-v2/pages/05.jpg",
+        "bytes": 419458,
+        "sha256": "bd039611a907715f2c906ad7d930e33abfb1c22bc5e3c1dc053d4b80981b8940",
+        "git_blob_sha": "ca0895180af051241b4df51fd5015f796c1b1497"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/018-宋江私放晁盖-v2/pages/06.jpg",
+        "bytes": 494460,
+        "sha256": "3dbfcaf15ed678dde7735bdd98f9f0a7a1e57ed8e3aca64af9221e69f295f0df",
+        "git_blob_sha": "705958e22f584f3f6ae9a9bdca7d189c2665948c"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/018-宋江私放晁盖-v2/pages/07.jpg",
+        "bytes": 525585,
+        "sha256": "caca10552c21fa537c9fe6e88f2c9dcada9837109466d87a146f0b35c1f5f5af",
+        "git_blob_sha": "75f0dd5926a256d38e75bef6b7166164a3a7bf74"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/018-宋江私放晁盖-v2/pages/08.jpg",
+        "bytes": 475196,
+        "sha256": "1bf66a373cb0429cfec5923b452f45bc79976410b1624e81658dd83693bdc6ad",
+        "git_blob_sha": "3b016ec1b60ab7b9fab0fcef6b215ddc8ac760e5"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/018-宋江私放晁盖-v2/pages/09.jpg",
+        "bytes": 439623,
+        "sha256": "a046489e309b5a727d17e8e4a526551875f11eb4e12c4f2ce9030c59313df1b4",
+        "git_blob_sha": "f06369f495d3d04bac9e194e74eee45acba5cdd5"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/018-宋江私放晁盖-v2/pages/10.jpg",
+        "bytes": 451800,
+        "sha256": "4d341763147305e8e3c2fa78216864a377cc34d826c802cbe74f82da140ac757",
+        "git_blob_sha": "1ea3e5aa433592be90029e13b1e7449cf8972085"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/018-宋江私放晁盖-v2/pages/11.jpg",
+        "bytes": 409695,
+        "sha256": "ad6311909bf471e771b2c4fdd916ee9ed1eae6c5ab4a008dd9cc0548e8bcdeb7",
+        "git_blob_sha": "245ddfd98ef95a0917371b5a6070c6ae143fe183"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/018-宋江私放晁盖-v2/pages/12.jpg",
+        "bytes": 430118,
+        "sha256": "ec8ab5b49a71befd83e65d37254b3e52a656ad31229abfcf21e8183efcd250a7",
+        "git_blob_sha": "dfc7a8e52ac29048ad567546d1a4f42e3a32a39c"
+      },
+      {
+        "path": "水浒传/修订/output/02-智取生辰纲/pdf/018-宋江私放晁盖-v2-a4-reading.pdf",
+        "bytes": 7313050,
+        "sha256": "0292ca91f6125d6ee2f5700dd8eff3cc4d9141fcff012a55a195ad50bc6313cc",
+        "git_blob_sha": "f56d0a32f6f35aed2194a256bd2a0275c4bfc8da"
+      }
+    ]
+  },
+  "reading_asset_name": "shuihu-v2-018-a4-reading.pdf",
+  "reading_file": {
+    "path": "水浒传/修订/output/02-智取生辰纲/pdf/018-宋江私放晁盖-v2-a4-reading.pdf",
+    "bytes": 7313050,
+    "sha256": "0292ca91f6125d6ee2f5700dd8eff3cc4d9141fcff012a55a195ad50bc6313cc",
+    "git_blob_sha": "f56d0a32f6f35aed2194a256bd2a0275c4bfc8da"
+  }
+}

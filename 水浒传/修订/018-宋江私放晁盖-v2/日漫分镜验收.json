@@ -1,0 +1,286 @@
+{
+  "schema_version": 2,
+  "episode": "018-宋江私放晁盖-v2",
+  "approved_sample_commit": "a0884a96f133cc6a396589a05d8c874c5c7b4c88",
+  "storyboard_sha256": "a907a7472e0d5436898be7588a763776c4f4aec00185f17ce164d428b0d5f210",
+  "independent_rebuild_matches": true,
+  "reviewer": "水浒制作逐页目视复核",
+  "pages": [
+    {
+      "page": 1,
+      "print_sha256": "10037de55f69134dd4699e7c0d4b0e365c53c6a2fd992723d2237799f09b731c",
+      "panel_count": 1,
+      "layout": "封面单图",
+      "action_reaction": "宋江原105深靛青袍、矮壮自然肤色成年短须，晁盖朱雷同脸封面。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 2,
+      "print_sha256": "d4af75a78c5d6385bcd42ca8f6a825ec6af7640a0d42ea1ad8d16e900a4ac448",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "何清向何涛报知晁盖白胜相关消息，兄弟禀府尹。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 3,
+      "print_sha256": "0b29278d2a6525eb4146285c8cb7ea38bc429a2a1cc17380c0bd5932ea9ddfea",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "白胜和成年妻完整衣服、安全情景，官府实际问话及供出晁盖的文学结果。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 4,
+      "print_sha256": "d08cb4165e133811c38d11f439fceda399f07cc794c2840e20aa07914e608f76",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "郓城首次宋江出场，及时雨孝义黑三郎，何涛茶坊相识。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 5,
+      "print_sha256": "8fb9b94b0e4ce361de40de76d789ad5df7f95021069846d2e9071dac3f7f2da2",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段不等宽反应格",
+      "action_reaction": "何涛与宋江谈生辰纲，宋江惊讶晁保正涉案，成年真实反应。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 6,
+      "print_sha256": "24de506772b69d9fa5199dbf0ae45c89a91bb5d9ab42b41eaabea23ef2b8969b",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "宋江亲至晁庄告知涉案消息，与晁盖吴用公孙胜刘唐相见。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 7,
+      "print_sha256": "31f42c12cbbb9ce0f68b3a7b67dfb0327fa342253c9421893f5225703dbda318",
+      "panel_count": 3,
+      "layout": "三横格不等高",
+      "action_reaction": "晁盖与吴用、公孙胜、刘唐谈处境，念宋江交情，决定离庄。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 8,
+      "print_sha256": "0e07b3850f03a9408ad54b0624b54d681ef0f30525eecbeff29fc93ea46d74ff",
+      "panel_count": 4,
+      "layout": "上不等宽双竖格＋下双宽格",
+      "action_reaction": "时文彬、宋江、何涛官厅，朱仝雷横受命，县尉查案。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 9,
+      "print_sha256": "abd6584ddf493df648b67bc647df06c7dbba676dfcd277b2afbad9dd064f8d47",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "东溪庄事后烟霭或烧后空庄，官员惊讶未获，无危险现场。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 10,
+      "print_sha256": "1ae8f09dc2c5ca08a304fccf0928ee780a0b86f9f154fefe82e93ef15b00c198",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部并列竖格",
+      "action_reaction": "朱仝与晁盖文学同场成人对话，雷横念旧，两都头事后回报。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 11,
+      "print_sha256": "c3379b139860164a1ebdf66f9d7ac1fae3ae578342ba946349975445c8bd6ff4",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "宋江为无辜邻舍说情获释，庄客提供名字客观结果。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 12,
+      "print_sha256": "d2075d99a295dd1163a4389dc6d8dbe61e8a55f935b8d5342205d0d18c9a60aa",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "何涛禀济州府，白胜供明吴公刘及阮氏姓名，继续查办，未提前下一回。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    }
+  ],
+  "mechanical": {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 69,
+    "narrations": 3,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 422,
+    "narration_chars": 37,
+    "page_breakdown": [
+      {
+        "type": "页",
+        "title": "何清报知",
+        "line": 2,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 43,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "白胜供词",
+        "line": 13,
+        "dialogue": 6,
+        "narration": 1,
+        "dialogue_chars": 28,
+        "narration_chars": 7,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "及时雨宋江",
+        "line": 25,
+        "dialogue": 5,
+        "narration": 1,
+        "dialogue_chars": 29,
+        "narration_chars": 18,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "闻知晁盖",
+        "line": 36,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 32,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "宋江访庄",
+        "line": 47,
+        "dialogue": 7,
+        "narration": 0,
+        "dialogue_chars": 48,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "风声紧迫",
+        "line": 59,
+        "dialogue": 7,
+        "narration": 0,
+        "dialogue_chars": 46,
+        "narration_chars": 0,
+        "art": 3
+      },
+      {
+        "type": "页",
+        "title": "县里公文",
+        "line": 70,
+        "dialogue": 7,
+        "narration": 0,
+        "dialogue_chars": 40,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "夜中空庄",
+        "line": 82,
+        "dialogue": 5,
+        "narration": 1,
+        "dialogue_chars": 25,
+        "narration_chars": 12,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "两都头之心",
+        "line": 93,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 41,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "邻舍获释",
+        "line": 104,
+        "dialogue": 7,
+        "narration": 0,
+        "dialogue_chars": 41,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "再追线索",
+        "line": 116,
+        "dialogue": 7,
+        "narration": 0,
+        "dialogue_chars": 49,
+        "narration_chars": 0,
+        "art": 4
+      }
+    ],
+    "failures": [],
+    "mechanical_pass": true,
+    "manual_visual_review_required": true
+  },
+  "reading_jpeg_sha256": {
+    "01.jpg": "00ea96955f31c16f9ba61c51defc4ec37c3fc838b7896a32fd4e897779b63021",
+    "02.jpg": "8105b27fb22a9b6821321fefa09f620a3bbbf1600c78424276c0398a47f8b264",
+    "03.jpg": "6e8b2020e2a99e31e108057d68c8a7f6b6ee46141d7398f9048702f63575afb4",
+    "04.jpg": "0ffd8b3097367c2d5e7256d0ea1208141fc4f22dc268b09e8447d5e36ca48969",
+    "05.jpg": "bd039611a907715f2c906ad7d930e33abfb1c22bc5e3c1dc053d4b80981b8940",
+    "06.jpg": "3dbfcaf15ed678dde7735bdd98f9f0a7a1e57ed8e3aca64af9221e69f295f0df",
+    "07.jpg": "caca10552c21fa537c9fe6e88f2c9dcada9837109466d87a146f0b35c1f5f5af",
+    "08.jpg": "1bf66a373cb0429cfec5923b452f45bc79976410b1624e81658dd83693bdc6ad",
+    "09.jpg": "a046489e309b5a727d17e8e4a526551875f11eb4e12c4f2ce9030c59313df1b4",
+    "10.jpg": "4d341763147305e8e3c2fa78216864a377cc34d826c802cbe74f82da140ac757",
+    "11.jpg": "ad6311909bf471e771b2c4fdd916ee9ed1eae6c5ab4a008dd9cc0548e8bcdeb7",
+    "12.jpg": "ec8ab5b49a71befd83e65d37254b3e52a656ad31229abfcf21e8183efcd250a7"
+  },
+  "master_sha256": "3249c861e29eaa1ea4c12d4768c64d63d9b9e34b4ba5730a3317824cc94d50cd",
+  "reading_pdf_sha256": "0292ca91f6125d6ee2f5700dd8eff3cc4d9141fcff012a55a195ad50bc6313cc",
+  "master_bytes": 45418981,
+  "reading_pdf_bytes": 7313050,
+  "root_reviewed": true,
+  "root_review_note": "根实际逐页亲验正式300DPI PDF全12页，何清何涛相见及白胜供词、宋江固定青袍脸型与真实访问晁盖告急、众人商议、县公文、夜中空庄后的三人实际反应、朱仝与晁盖夜间相见及雷横情绪、无辜邻居释出、追查续章均清楚。角色和气泡归属准确，无不法操作方法，双独立构建逐页精确。"
+}
