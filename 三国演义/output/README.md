@@ -1,6 +1,6 @@
 # 三国演义 · 全集阅读目录
 
-> **第一卷已升级为V2，可直接打印。** 其他尚未完成重制的旧卷不建议打印；[质量复查报告](../../质量审查/2026-12-31/README.md)。
+> **第一、二卷已升级为V2，可直接打印；第095集亦有独立新版。** 其他尚未完成重制的旧卷不建议打印；[质量复查报告](../../质量审查/2026-12-31/README.md)。
 
 [全集规划](../全集目录.md)
 
@@ -20,20 +20,20 @@
 - [009 长安之变 · V2](../修订/output/01-乱世初起/009-长安之变-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/01-乱世初起/pdf/009-长安之变-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-01/sanguo-009-changan-zhi-bian-a4-300dpi.pdf)
 - [010 曹操兴兵 · V2](../修订/output/01-乱世初起/010-曹操兴兵-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/01-乱世初起/pdf/010-曹操兴兵-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-01/sanguo-010-caocao-xingbing-a4-300dpi.pdf)
 
-## 第02卷 群雄逐鹿
+## 第02卷 群雄逐鹿（V2已发布）
 
 [高清打印（300 DPI）：合订本及十个分集](../第二卷打印下载.md)
 
-- [011 北海解围](02-群雄逐鹿/011-北海解围.md) · [阅读版 PDF（180 DPI）](02-群雄逐鹿/pdf/011-北海解围.pdf)
-- [012 三让徐州](02-群雄逐鹿/012-三让徐州.md) · [阅读版 PDF（180 DPI）](02-群雄逐鹿/pdf/012-三让徐州.pdf)
-- [013 献帝出逃](02-群雄逐鹿/013-献帝出逃.md) · [阅读版 PDF（180 DPI）](02-群雄逐鹿/pdf/013-献帝出逃.pdf)
-- [014 迁都许昌](02-群雄逐鹿/014-迁都许昌.md) · [阅读版 PDF（180 DPI）](02-群雄逐鹿/pdf/014-迁都许昌.pdf)
-- [015 小霸王渡江](02-群雄逐鹿/015-小霸王渡江.md) · [阅读版 PDF（180 DPI）](02-群雄逐鹿/pdf/015-小霸王渡江.pdf)
-- [016 辕门射戟](02-群雄逐鹿/016-辕门射戟.md) · [阅读版 PDF（180 DPI）](02-群雄逐鹿/pdf/016-辕门射戟.pdf)
-- [017 袁术称帝](02-群雄逐鹿/017-袁术称帝.md) · [阅读版 PDF（180 DPI）](02-群雄逐鹿/pdf/017-袁术称帝.pdf)
-- [018 夏侯惇奋战](02-群雄逐鹿/018-夏侯惇奋战.md) · [阅读版 PDF（180 DPI）](02-群雄逐鹿/pdf/018-夏侯惇奋战.pdf)
-- [019 白门楼](02-群雄逐鹿/019-白门楼.md) · [阅读版 PDF（180 DPI）](02-群雄逐鹿/pdf/019-白门楼.pdf)
-- [020 衣带诏](02-群雄逐鹿/020-衣带诏.md) · [阅读版 PDF（180 DPI）](02-群雄逐鹿/pdf/020-衣带诏.pdf)
+- [011 北海解围 · V2](../修订/output/02-群雄逐鹿/011-北海解围-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/02-群雄逐鹿/pdf/011-北海解围-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-02/sanguo-011-beihai-jiewei-a4-300dpi.pdf)
+- [012 三让徐州 · V2](../修订/output/02-群雄逐鹿/012-三让徐州-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/02-群雄逐鹿/pdf/012-三让徐州-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-02/sanguo-012-sanrang-xuzhou-a4-300dpi.pdf)
+- [013 献帝出逃 · V2](../修订/output/02-群雄逐鹿/013-献帝出逃-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/02-群雄逐鹿/pdf/013-献帝出逃-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-02/sanguo-013-xiandi-chutao-a4-300dpi.pdf)
+- [014 迁都许昌 · V2](../修订/output/02-群雄逐鹿/014-迁都许昌-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/02-群雄逐鹿/pdf/014-迁都许昌-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-02/sanguo-014-qiandu-xuchang-a4-300dpi.pdf)
+- [015 小霸王渡江 · V2](../修订/output/02-群雄逐鹿/015-小霸王渡江-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/02-群雄逐鹿/pdf/015-小霸王渡江-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-02/sanguo-015-xiaobawang-dujiang-a4-300dpi.pdf)
+- [016 辕门射戟 · V2](../修订/output/02-群雄逐鹿/016-辕门射戟-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/02-群雄逐鹿/pdf/016-辕门射戟-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-02/sanguo-016-yuanmen-sheji-a4-300dpi.pdf)
+- [017 袁术称帝 · V2](../修订/output/02-群雄逐鹿/017-袁术称帝-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/02-群雄逐鹿/pdf/017-袁术称帝-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-02/sanguo-017-yuanshu-chengdi-a4-300dpi.pdf)
+- [018 夏侯惇奋战 · V2](../修订/output/02-群雄逐鹿/018-夏侯惇奋战-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/02-群雄逐鹿/pdf/018-夏侯惇奋战-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-02/sanguo-018-xiahoudun-fenzhan-a4-300dpi.pdf)
+- [019 白门楼 · V2](../修订/output/02-群雄逐鹿/019-白门楼-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/02-群雄逐鹿/pdf/019-白门楼-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-02/sanguo-019-baimenlou-a4-300dpi.pdf)
+- [020 衣带诏 · V2](../修订/output/02-群雄逐鹿/020-衣带诏-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/02-群雄逐鹿/pdf/020-衣带诏-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-02/sanguo-020-yidaizhao-a4-300dpi.pdf)
 
 ## 第03卷 官渡风云
 
