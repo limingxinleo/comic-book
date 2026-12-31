@@ -1,0 +1,286 @@
+{
+  "schema_version": 2,
+  "episode": "017-二龙山夺寺-v2",
+  "approved_sample_commit": "a0884a96f133cc6a396589a05d8c874c5c7b4c88",
+  "storyboard_sha256": "55648d695c07933626ec30445a2f2389f110f293bfb3f655a3ffb0bbb03ab8be",
+  "independent_rebuild_matches": true,
+  "reviewer": "水浒制作逐页目视复核",
+  "pages": [
+    {
+      "page": 1,
+      "print_sha256": "355e0a4e53fc2170f5cb851c15dcf9798738bf3493f4dd55ed5638391ef52d39",
+      "panel_count": 1,
+      "layout": "封面单图",
+      "action_reaction": "杨志青衫凉笠本人左颊天然青记及鲁智深旧皂青旅服，同脸封面，宝珠寺远景。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 2,
+      "print_sha256": "ae65d21970a8aa3e51778401f272d7b7cf30dfcd5271dfd88c0c5b83aaf78b81",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "杨志决定振作，失礼责任被推其身，老谢同行者客观后果。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 3,
+      "print_sha256": "fd4473bc33cc37012acc35abf5e856b013c51863d3db06645fcc396759ab1d0c",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "乡店成人相见、饭钱争执、曹正出面，文学动作反应，不呈现伤害或方法。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 4,
+      "print_sha256": "8a6a236772d11cdcd7b5636aead2a22ceda9f69573fcaecec17089ffbcfaa499",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "曹正与杨志相认，提林冲下落、二龙山。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 5,
+      "print_sha256": "aac5e503715edf2428777739ffc2eaa92b126c696a55274226eb49f602e22eae",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段不等宽反应格",
+      "action_reaction": "鲁智深与杨志文学较量，成年动作反应，同乡相认，无伤。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 6,
+      "print_sha256": "c4721df2b7bef4c61771ef82d73eb1ec99780a48c44ea2a2cdddc13ef38803c6",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "鲁智深口述旧事，空寺回忆，张青孙二娘帮助及二龙山受拒。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 7,
+      "print_sha256": "a4b6f32eb89064d7b3685e161491d4ea649ec1339f8eb3cf8aff21f06a426326",
+      "panel_count": 3,
+      "layout": "三横格不等高",
+      "action_reaction": "曹正接待二人，谈处境，决意前往。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 8,
+      "print_sha256": "c9f54e74d1e2720f09ea118906b5268b838243da847608d46f85ecc3baf6c7da",
+      "panel_count": 4,
+      "layout": "上不等宽双竖格＋下双宽格",
+      "action_reaction": "宝珠寺邓龙与鲁杨对峙、文学结果，邓龙死、旧部归附。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 9,
+      "print_sha256": "6ecaef781fa9a68444cda1a3fc63480c9349e38864156ef6c27e06455afc8447",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "鲁杨在二龙山安身，旧友曹正告辞。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 10,
+      "print_sha256": "d76111a089fe36e5a0915d67c2514877165cd072b82561d0db7d43c9152f1003",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部并列竖格",
+      "action_reaction": "梁府得闻失礼消息、蔡太师派人催办。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 11,
+      "print_sha256": "d7b707d786f54425025bdd9c265535469ba63fb73444b01521da4c0911e43468",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "济州府尹与府干相见，何涛受命忧虑，归家。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 12,
+      "print_sha256": "75511caf536b810583b6f25027cedcbe70c150f10943734f7b5351fb0b4ce16c",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "何涛、妻与何清成人家庭对话，兄弟愿相助，本回止于线索即将揭晓。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    }
+  ],
+  "mechanical": {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 53,
+    "narrations": 6,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 396,
+    "narration_chars": 60,
+    "page_breakdown": [
+      {
+        "type": "页",
+        "title": "黄泥冈余波",
+        "line": 2,
+        "dialogue": 3,
+        "narration": 1,
+        "dialogue_chars": 23,
+        "narration_chars": 11,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "酒店相认",
+        "line": 11,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 27,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "曹正指路",
+        "line": 22,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 47,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "林间遇僧",
+        "line": 33,
+        "dialogue": 5,
+        "narration": 1,
+        "dialogue_chars": 39,
+        "narration_chars": 8,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "鲁达旧事",
+        "line": 44,
+        "dialogue": 5,
+        "narration": 1,
+        "dialogue_chars": 45,
+        "narration_chars": 13,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "返回曹店",
+        "line": 55,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 39,
+        "narration_chars": 0,
+        "art": 3
+      },
+      {
+        "type": "页",
+        "title": "宝珠寺变故",
+        "line": 64,
+        "dialogue": 2,
+        "narration": 2,
+        "dialogue_chars": 16,
+        "narration_chars": 18,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "二龙山落草",
+        "line": 73,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 36,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "梁府追查",
+        "line": 83,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 41,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "何涛受命",
+        "line": 94,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 31,
+        "narration_chars": 10,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "何清来访",
+        "line": 104,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 52,
+        "narration_chars": 0,
+        "art": 4
+      }
+    ],
+    "failures": [],
+    "mechanical_pass": true,
+    "manual_visual_review_required": true
+  },
+  "reading_jpeg_sha256": {
+    "01.jpg": "661c0f6442e1a61a85c05eddb8c259a6f42e04d58cc568a0efcadf65e0ac9960",
+    "02.jpg": "1fc5a6d05529bcc89e5f0af8e55ed5ceb19f5770252ac0250402b5f54e88be16",
+    "03.jpg": "dfe4f5ced022223bbf55eaa20eae25b16b0f72de6fef4149b855c16fdde313ad",
+    "04.jpg": "8a825966cd76017c1dc634b0e9c3bc1112a8403da4ea5fd47636611eb2f439ee",
+    "05.jpg": "01098c6fcb26f92fce270d732f68847e8b47919ac5b1cd614a14df98eb428b60",
+    "06.jpg": "7d9108ab2aa2e7aea871bdee58fa2c799e5c86d5bc6958299b539c8971c37a4e",
+    "07.jpg": "f2148cd7c69702a9871a57c372de33aeebb726d0abc2076a3498cf715737f2d3",
+    "08.jpg": "fad4c8d6968103a175558f5292f8a73ee9b8d09f5a3f81f2a6f42d4f65d49b12",
+    "09.jpg": "01e6017fbb0048b87cd571918056208b9814d7c7f80d6fc85acdcfaeba5573fe",
+    "10.jpg": "aa756c1e5f63f511be07acb4835cb5afecc869d3bcd2bda036f66cb9173ff0d0",
+    "11.jpg": "4c97dd8078a2b2b4c315ef18625591dbc3a7ceccb44eb555488ddee25b0c382d",
+    "12.jpg": "3de7c08297b26bc8918e053fb8b63fb0fe87d1ad434d498aea1dfb5479237f2e"
+  },
+  "master_sha256": "aa754a6c83cd8d5e1d5a721d2786ca2365f309b34f75c7a6099ebe5b1b39dca1",
+  "reading_pdf_sha256": "15e02984a258ecb296aaaaa3bb166886af83a669fd7db4b9c1edac7bb7ba24db",
+  "master_bytes": 47447338,
+  "reading_pdf_bytes": 7791401,
+  "root_reviewed": true,
+  "root_review_note": "根实际逐页审阅正式300DPI PDF全12页，杨志固定左颊青记与原衣、曹正店内认出杨志、03D成年冲突动作、05B鲁智深杨志同场各持历史禅杖/朴刀视觉道具较量、08C鲁邓真实相峙反应及08D旧部归附，二龙山宝珠寺、曹正告别、梁府追查和何清线衔接明确。角色、短尾、图格和真实动作通过，双独立构建精准。"
+}
