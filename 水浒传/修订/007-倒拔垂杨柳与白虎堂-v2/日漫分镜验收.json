@@ -1,0 +1,286 @@
+{
+  "schema_version": 2,
+  "episode": "007-倒拔垂杨柳与白虎堂-v2",
+  "approved_sample_commit": "a0884a96f133cc6a396589a05d8c874c5c7b4c88",
+  "storyboard_sha256": "469748a08828755756cabedd4d781c234981a88a8bd05db6861d7dff11f30985",
+  "independent_rebuild_matches": true,
+  "reviewer": "主助手 root：逐页实际300DPI印刷PDF独立目视复核（12/12）",
+  "pages": [
+    {
+      "page": 1,
+      "print_sha256": "7414898f539a31a4f25679dae0ff03fa530e83961be39036fe6967743e615810",
+      "panel_count": 1,
+      "layout": "封面单图",
+      "action_reaction": "成年鲁智深和林冲的原脸衣冠，菜园和节堂意象。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 2,
+      "print_sha256": "efdc16372c021385b52ec31c27a6ffa8afa7deec5193cb1b321d7fdd9a0b18b0",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "邻舍来贺，成年张三李四惊退动作，后续歉意与鲁智深回应。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 3,
+      "print_sha256": "ec5c33f7210bbc1c59c5051f6f55cf9d9d7005c1ea1005598804cd22a90fd9ea",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段不等宽反应格",
+      "action_reaction": "鲁智深谈自己来历，邻舍拜服、次日聚会。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 4,
+      "print_sha256": "d110d3285e838c32a1197d95c642110a4f10584c417d93e416ef8dc931f900d1",
+      "panel_count": 3,
+      "layout": "三横格不等高",
+      "action_reaction": "柳树上鸦鸣，夸张文学拔柳动态主格和成年邻人惊叹。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 5,
+      "print_sha256": "8e4a52986125c4cc78e2bd5736bf6c087ee465f80bd1d2f179095a5a13634272",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "林冲喝采、互通姓氏、智深认识令尊，结义。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 6,
+      "print_sha256": "4b9de8d15e45fb187e22781afc568eb0d75d6441a66d950c15c129f2adc180c5",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段不等宽反应格",
+      "action_reaction": "林娘子安全客观陈述岳庙事件、林冲愤怒、夫妻沟通与鲁智深来相帮。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 7,
+      "print_sha256": "41e5c728d0ec187b0fa0862902954045a101bbb53e1c97ab8b797f824b1745f2",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "陆谦日常访问，林冲叹息、陆谦假意宽慰，突有消息。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 8,
+      "print_sha256": "f8e5db21a21dc1a586ad82842dcfd0a44f0ea673d05c08349b9f6832029b08fe",
+      "panel_count": 4,
+      "layout": "上不等宽双竖格＋下双宽格",
+      "action_reaction": "林娘子安全回家，林冲因陆谦背叛而受挫，空门无人及妻子安慰。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 9,
+      "print_sha256": "3fed3769eaa42fd50c45d04365515b0153870b2f76bb55f47613d98feebc4344",
+      "panel_count": 3,
+      "layout": "三横格不等高",
+      "action_reaction": "鲁智深访林冲、二人同行消愁，高府另有筹谋的结果性对话。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 10,
+      "print_sha256": "7357b402f12c5d8ce40d72889c8122f819c54123763e55aada7ce380d9f46165",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "街市两友相伴，宝刀出售完全封闭，林冲欣赏并同智深分别。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 11,
+      "print_sha256": "5211f0e51a6936a65e39982c192546611141786de5c5da08b6e6adc3a8caa6c2",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "林冲宝刀置于闭封处，成人信使来传召，林冲困惑误至节堂。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 12,
+      "print_sha256": "13bac81b42d1f4d6115f3433468c871397ed239fd7c067f2c335c4a519581b3c",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "高俅责问、林冲惊讶、再辩、高俅命拘拿，停于本回悬念。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    }
+  ],
+  "mechanical": {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 55,
+    "narrations": 4,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 512,
+    "narration_chars": 43,
+    "page_breakdown": [
+      {
+        "type": "页",
+        "title": "菜园初遇",
+        "line": 2,
+        "dialogue": 6,
+        "narration": 1,
+        "dialogue_chars": 43,
+        "narration_chars": 13,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "邻舍拜服",
+        "line": 14,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 60,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "倒拔垂杨柳",
+        "line": 25,
+        "dialogue": 4,
+        "narration": 0,
+        "dialogue_chars": 29,
+        "narration_chars": 0,
+        "art": 3
+      },
+      {
+        "type": "页",
+        "title": "豹子头林冲",
+        "line": 33,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 64,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "岳庙风波",
+        "line": 44,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 61,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "朋友相访",
+        "line": 55,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 33,
+        "narration_chars": 13,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "陆谦失义",
+        "line": 65,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 43,
+        "narration_chars": 11,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "相国寺故友",
+        "line": 75,
+        "dialogue": 5,
+        "narration": 1,
+        "dialogue_chars": 42,
+        "narration_chars": 6,
+        "art": 3
+      },
+      {
+        "type": "页",
+        "title": "街头宝刀",
+        "line": 85,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 49,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "误入节堂",
+        "line": 95,
+        "dialogue": 4,
+        "narration": 0,
+        "dialogue_chars": 36,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "白虎堂惊变",
+        "line": 104,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 52,
+        "narration_chars": 0,
+        "art": 4
+      }
+    ],
+    "failures": [],
+    "mechanical_pass": true,
+    "manual_visual_review_required": true
+  },
+  "reading_jpeg_sha256": {
+    "01.jpg": "d7286afc1b8cd26b9bfc570795310823e95c8a4a0945fd7c4f8e550c1351d4ac",
+    "02.jpg": "f679d42c92bddc790ea5363baf770f297f14f98f1b22c850dd1874ba3b12f398",
+    "03.jpg": "d1bf016c4b91f446e9b5c576f2bf5a163d41e62f27f5294384b4d251d1750b47",
+    "04.jpg": "6c944d3432a48b9c26ae7bbe3ba886d3a160dc83ed2664506518ab7bad612952",
+    "05.jpg": "e916f3020fdc2ff7ac4b5eccd5a1cb1fe3a954f53a0d7f98e0e7bb22f765bfd0",
+    "06.jpg": "a7955aa0b7bd255872bc2eb9c1c59325e65d208188ade094991b4d19a4a0943e",
+    "07.jpg": "644c4c9a0572afdef53bd66e534f4e41c35da8dc5e12e5ab49f8f5aeeb94fec1",
+    "08.jpg": "e9a95018f056e39bd820111cce4f0494ecbd07a58a502710b2415778cbd65e80",
+    "09.jpg": "19988203d34f96137d7732c66ea8996a64791537872138cd3e5239a719b9a060",
+    "10.jpg": "5287169c491dc5580d8450647d7ff1449f6596c26fc5a6960bc507a046d77865",
+    "11.jpg": "5f9af232f1fb1d33ceb74ad5eddb51475e77016205bef211eed53c5ee9d9c61f",
+    "12.jpg": "278e016620eb586ed78be2a05040fd8fd9fe033d874df47f854c30323583089b"
+  },
+  "master_sha256": "56b5767abe486fce5f1ec3ffd7052293701f5cc07d78a1fbd146a9ef36675bc0",
+  "reading_pdf_sha256": "b6884277838e625a131cde6c8fd27cbda31408545f08a4679205a1ac919f5f2d",
+  "master_bytes": 46025993,
+  "reading_pdf_bytes": 7720738,
+  "root_reviewed": true,
+  "root_review_note": "正式300DPI实际PDF十二页逐页目视；第4页巨树根球与承托动作，第12页高俅斥责与林冲惊讶反应、角色原设连续、气泡尾指向正确。双重建及阅读JPEG一致。"
+}
