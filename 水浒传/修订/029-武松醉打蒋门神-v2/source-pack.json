@@ -1,0 +1,365 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "shuihu-v2-029-art-and-reading.zip",
+  "pack_sha256": "574dcae680356622ebcfae74a614e7ec92fe1161b6fa9c3dea39b7c884e6c29a",
+  "pack_bytes": 58937475,
+  "manifest": {
+    "schema": 1,
+    "series": "shuihu",
+    "episode": "029-武松醉打蒋门神-v2",
+    "volume": "03-武松行侠",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/01.jpg",
+        "bytes": 1045828,
+        "sha256": "82251d8a404f8725f7be4b5f57668a453091dc57c71eb38dcc31fc3d6e0baab4",
+        "git_blob_sha": "1e8ababbd801ea8de9ba9d6c7a339c7f91bf31de"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/02A.jpg",
+        "bytes": 968464,
+        "sha256": "eb6c01fbc78875ee3547bf79e54d1127482d274eff03b6f84bef95d056520ddc",
+        "git_blob_sha": "67035e9a482071bc52951cca3dc3bc759c7e780c"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/02B.jpg",
+        "bytes": 956242,
+        "sha256": "47ee6d7339b0fc74141fa118c9cbdf28fcb4e1d1609b6486069f22784624fde7",
+        "git_blob_sha": "476b1f0a589ecdd32387a6c80cfa16e834ef6a48"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/02C.jpg",
+        "bytes": 1193240,
+        "sha256": "17b3d3e32f90c49d8070cb70d6b42c1c0e24355dfc9ad4105d0f6741503cb7fa",
+        "git_blob_sha": "b1f452fb2e8c2beaa056a1f9fed51430274f710e"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/02D.jpg",
+        "bytes": 910030,
+        "sha256": "c9e9593d00171cfc6f66a43ebd94e6ea80d0d47a2740ac4977d28942f7dbfb17",
+        "git_blob_sha": "f8f5740da2136c6ad39b60e1f7128f04f3635dfb"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/03A.jpg",
+        "bytes": 975314,
+        "sha256": "e15afc4de5b54dcfc56f1942668a72aef01b8bf21bc18af27e01b877b9cd3be6",
+        "git_blob_sha": "2858a0a2b1d345b0495866a515b4c336efb852c1"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/03B.jpg",
+        "bytes": 1019163,
+        "sha256": "10ff4b1d084d6d3741662084a9fe1dcdcff50732025181127cc6585fccb614a7",
+        "git_blob_sha": "fc0943aad6e6b609c81abc384d1fdaaf2ab86067"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/03C.jpg",
+        "bytes": 1031599,
+        "sha256": "733b9eead117fb07592a493288c95aaffd6f44cc70fdfca3e0475094bc8f0a8d",
+        "git_blob_sha": "fba9518b7cb5aab140d7ea063791dd630602d3dc"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/03D.jpg",
+        "bytes": 973283,
+        "sha256": "2627a180da99ce69312aff16c0930d2d0f926381d73b29e9a16f7a0dd274c202",
+        "git_blob_sha": "e6fd8d0c9ecefebb4e46ff87ff241e9f0ee784f1"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/04A.jpg",
+        "bytes": 900103,
+        "sha256": "56d1221ad90eb015cbe9cbb3db04844d92986f4bc515ef5b0fb1e44f7b4b9652",
+        "git_blob_sha": "ec05e49afab6c78f2cf14b75da04809d3478bc09"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/04B.jpg",
+        "bytes": 913621,
+        "sha256": "116c9ccf9c85db4ace2c086bb475c4ad7bc1dbf92e9d226a1211e05f26b6bd9e",
+        "git_blob_sha": "d221fd3bceaa86550cb1b17962b6be7fceaa63f1"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/04C.jpg",
+        "bytes": 890899,
+        "sha256": "ecc0068f24c77467b9f2edc745c2e9b2c8cf8394dadeb9dc212d6f2113a13a6f",
+        "git_blob_sha": "2b1316f1246b5d37347f697277da7ce65497aead"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/04D.jpg",
+        "bytes": 1037677,
+        "sha256": "7936bf43c3f6d515a94bbfbf9a8f9b36e8e56dc27271b204dc8a1fda940605d1",
+        "git_blob_sha": "4bb4f7e90ded94ad0f8f30f4cea5d355136ebd55"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/05A.jpg",
+        "bytes": 1104061,
+        "sha256": "cd45ebcdffc4424d377e0d256f29aed9631ac0a661abd893124db94b8a98a84a",
+        "git_blob_sha": "2fd0553d7d98c830b6b94252411de34910c70dc9"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/05B.jpg",
+        "bytes": 934657,
+        "sha256": "c687fa3523862f983d512c0fa5e4b67c665feb01978cb458142869a0ec6448a1",
+        "git_blob_sha": "2f99f60d7f8c2e90a5fe580f15989e35d895489d"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/05C.jpg",
+        "bytes": 983305,
+        "sha256": "806557b94770a880e36a5441a98dff85801cb67ba9bcb58e6eac330fdc7c598a",
+        "git_blob_sha": "c07e1b7d507f1aa38908d3f023832acc1173cc91"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/05D.jpg",
+        "bytes": 996242,
+        "sha256": "2ef5b237d80f9d4e838acae3a06ddf8c50aab507deeae64c21b38e2d566b5b86",
+        "git_blob_sha": "0c56a32bd7e9cf4bbde95fadf4ab2367f233c628"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/06A.jpg",
+        "bytes": 969982,
+        "sha256": "a2e842d8fd0955fb2a46e75b9ce95ff1a7e741267b9b9647d3b62066fc874d23",
+        "git_blob_sha": "e37be0950b0d64d7e8bfe90d5101719c40d9829e"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/06B.jpg",
+        "bytes": 1017884,
+        "sha256": "6074900d5da6b8fe7693146a971baf15a33317aac8cf902c1773d1aada3ae096",
+        "git_blob_sha": "f254e09d861e4ce854b945be93bc80c2140f1f72"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/06C.jpg",
+        "bytes": 1039554,
+        "sha256": "f8fb3a6ee8c764b1e3bfe42c928cca898798c74bd45c8356cb2c776002f95848",
+        "git_blob_sha": "99ef1ff349f48168aab4877d4dc3746f2b3c8129"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/06D.jpg",
+        "bytes": 1026798,
+        "sha256": "72719cc5f0f31c1bacfa100c1e8dc68eebfbd9ab137aef24dc9f75c91a421c73",
+        "git_blob_sha": "1d9ab2c5eea523b75f81ca3ffe881d40311fd01a"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/07A.jpg",
+        "bytes": 924838,
+        "sha256": "575029147fd25d5648902d3e30975fbfd6e71d8b2eae9a972f018ba1c1e9b95d",
+        "git_blob_sha": "0da6bb1502ec72600ce8c21b84ff158968ae1190"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/07B.jpg",
+        "bytes": 904266,
+        "sha256": "ef4d12922d6ccabf0c6249d55d9e16642a8e18de86059f4d4e55f327057538e1",
+        "git_blob_sha": "f0c1feee217fc87d31dbb8ca2db3fd69e60b0a56"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/07C.jpg",
+        "bytes": 972581,
+        "sha256": "7e6b4ccf68e17d385f2ae97344d8e8cb5cef10e5473034dca2ebeb1b0193be3c",
+        "git_blob_sha": "472c720ce7439e53298c87996ed086c9db0ee23c"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/07D.jpg",
+        "bytes": 1154516,
+        "sha256": "dac9747f910e6ab28f2e2f4838885393ca515d0282c70c33ceb452848fd7c057",
+        "git_blob_sha": "c1b154815ae256d4c8647a074e0fbb67af40aace"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/08A.jpg",
+        "bytes": 1069233,
+        "sha256": "98915684bccefe8cbff4aff4188893580a24d9505872f36850e58431e8f59bef",
+        "git_blob_sha": "5c41e59f51314c565889439308e10eb13412f474"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/08B.jpg",
+        "bytes": 1061662,
+        "sha256": "d1ce39c435927f67a2d2fbbb7108d9f33642c810672f243a33fc23e9dc6bb9c1",
+        "git_blob_sha": "d700880dd38c6ebb0dcc99fb6cc610413a535ea6"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/08C.jpg",
+        "bytes": 1294182,
+        "sha256": "1cc90b1a88834289f51724406ff951b048080ba20f0987f646b2308c3e11caba",
+        "git_blob_sha": "159b6980202e96b72328f9eeb2bfc26cf656ad8a"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/08D.jpg",
+        "bytes": 1003312,
+        "sha256": "2edfb0b6acd4e502ef9f4813dadd92d11f90c8d744be1d30825c003171b4a07f",
+        "git_blob_sha": "1d7323c163c84cfa2c102f0ad9c1364746bc4c52"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/09A.jpg",
+        "bytes": 1144390,
+        "sha256": "23a6fd5c0ae4f3936e749fab9c01e980750a8494aa7c50a88ef78cec7045c18c",
+        "git_blob_sha": "02ba9c65338083014a543e0f1d6edb3a2cf6ec82"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/09B.jpg",
+        "bytes": 1012981,
+        "sha256": "e047a56bc5904cedf7a6220c044d6aebcf048b9a64438c396c2c174395ac29fd",
+        "git_blob_sha": "946372a2de0bcccced968ef73967b61643912861"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/09C.jpg",
+        "bytes": 1090215,
+        "sha256": "fa5858e3ffb440dc443668d0902f0bd2ab6c3d067fcd37ff31e21922109cfaea",
+        "git_blob_sha": "9a6afaa8afc3193efc2cc9101080d296f85f8bb9"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/09D.jpg",
+        "bytes": 988756,
+        "sha256": "bf03de53efdf6466ae1566a82d066dee3f8dfb649d5b8c3a2c90ea29112527e5",
+        "git_blob_sha": "ac3d076867a941b4b8e7e2fc177b9fc76ee24d10"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/10A.jpg",
+        "bytes": 883377,
+        "sha256": "96744d53e0eccb016d25b2377427958da2d2771c1a76a32cd065a2b1c76cc472",
+        "git_blob_sha": "cde88fefc00556fbbd74b7569e1b1460f79867db"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/10B.jpg",
+        "bytes": 1146613,
+        "sha256": "e5d616250c947cf57468aa36b8d73bb8f6c5c662dd0707f9c643ccbb21f6be6f",
+        "git_blob_sha": "e254eb057ba7a6794c55ba7560d93407ea51d57e"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/10C.jpg",
+        "bytes": 973157,
+        "sha256": "dfe4fa7ee82da8092b59ca4ece016f99f3e033d1dd1fcc9508f5a3ed96d57aed",
+        "git_blob_sha": "a0ff12784679d0b43c2ced5d80386a49db971bb3"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/10D.jpg",
+        "bytes": 995736,
+        "sha256": "4f6a8c0e24f1f24cc840abe17c6ad91b23b06ca2cd941efddf84415736da1d8a",
+        "git_blob_sha": "fa18a6b781e9afe1523866bd200b0544eb0a6e27"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/11A.jpg",
+        "bytes": 1036047,
+        "sha256": "9757d66ba66a59dd0174c5407fb2ca6cf21203451b13902f9a3a1b4815d0e5c8",
+        "git_blob_sha": "d0d5a7c118aff27ac8163824767de6d2a210bbb2"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/11B.jpg",
+        "bytes": 964060,
+        "sha256": "a2457128e24ae79df8446e33238a53e38ed7ccf4020182ff4d9b0a0c30c6ad73",
+        "git_blob_sha": "c62d29e345433cbcd4fe6393f3b0be38a2f9fd97"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/11C.jpg",
+        "bytes": 1033344,
+        "sha256": "43cd735cfd4efac871fd87f19abeac94e4ba7793c578d2431dc1207d158b3c78",
+        "git_blob_sha": "b374221fbfec29c680f4ea7269dd39fc4e1a78e3"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/12A.jpg",
+        "bytes": 997439,
+        "sha256": "6ba89f5649e6ba9588c462236ff3d135a408029652facd8b6aa28fa037069c24",
+        "git_blob_sha": "35f59fd734d963df499d31ffd7c9d59df80003bd"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/12B.jpg",
+        "bytes": 901080,
+        "sha256": "47149aed1a9de09975e366ece2264433003d9d451798f9714487409e7739a298",
+        "git_blob_sha": "e2119d3892fed5b88b1635cba2250b8f0d419e2e"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/12C.jpg",
+        "bytes": 982272,
+        "sha256": "6750c60fe41a08503522fe96ef1459040c50bfe59582c2bedbf2d6d4da7fad58",
+        "git_blob_sha": "3b3ffd012329a72bde2a46dd45edee02e2b1bfa7"
+      },
+      {
+        "path": "水浒传/修订/029-武松醉打蒋门神-v2/原画/12D.jpg",
+        "bytes": 995494,
+        "sha256": "54ab110fd9ea19cf6ab863062e78bf872f09cea03bc8ab4c511d8def053f0439",
+        "git_blob_sha": "44a6800d5aab1bbf935b3246eac54889cc11c8b5"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/029-武松醉打蒋门神-v2/pages/01.jpg",
+        "bytes": 447280,
+        "sha256": "b9ef6363f7a5999ce6f2b54f7ea49ce6f6567e63313fa60cbb12a2a6e554eb16",
+        "git_blob_sha": "f494afcd097d1941c5dd95dc2bd93ebaad24ed5a"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/029-武松醉打蒋门神-v2/pages/02.jpg",
+        "bytes": 531955,
+        "sha256": "5d6d18a3b55ddc0c284b3cc30085696a04d5bec84509d57e89e50516f96423cd",
+        "git_blob_sha": "eea62c3736c298ac1758d90284ae75939b0d848f"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/029-武松醉打蒋门神-v2/pages/03.jpg",
+        "bytes": 531829,
+        "sha256": "26f06dc57fdd5de159973678ea47960c002fbc0ca8d2c5eeeb049a5b3f6b6809",
+        "git_blob_sha": "7d46d288c1901f6d7e1d06437a13a0d592a51b13"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/029-武松醉打蒋门神-v2/pages/04.jpg",
+        "bytes": 497179,
+        "sha256": "d1dc65b436073272d32e3297499a3978a35c1de2b3b78598ebef439c529ac06a",
+        "git_blob_sha": "8018b6926bda2c1a14b1294ee2dfd5b6260a22da"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/029-武松醉打蒋门神-v2/pages/05.jpg",
+        "bytes": 557723,
+        "sha256": "ee7285063d4df5a280899e9066af2282bb6881ba2158b375438133ec51878268",
+        "git_blob_sha": "34c662a6060609eebfab3d2757ec97d8bcf14136"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/029-武松醉打蒋门神-v2/pages/06.jpg",
+        "bytes": 523351,
+        "sha256": "35ad4e1f3ad2c9c0b496b4e714773f04cd9060a645431b638bf1e15d0e5b8412",
+        "git_blob_sha": "319fa387107fcff99db5c41931bdb8b72948a01f"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/029-武松醉打蒋门神-v2/pages/07.jpg",
+        "bytes": 517245,
+        "sha256": "d2170001354565467685b4cf7dc4f7c17229eacdc5b886b5564e0260865ed2cf",
+        "git_blob_sha": "89befc160d42c21b75eff4e45ba2776e2f98bd02"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/029-武松醉打蒋门神-v2/pages/08.jpg",
+        "bytes": 570786,
+        "sha256": "9b37aef9292487b1e31dbca971cca0d9c9542f1dea99960d4abb87f800204851",
+        "git_blob_sha": "a8bd8ea2e39a96d9e62498388fe8c6485d14ea1b"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/029-武松醉打蒋门神-v2/pages/09.jpg",
+        "bytes": 562624,
+        "sha256": "456e968f3d264f250e196c0e5390de50ef282484828d6a8df9ce2c44f4ec46fb",
+        "git_blob_sha": "859372588bb0259e976294aa5ceb6378aeefd6d8"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/029-武松醉打蒋门神-v2/pages/10.jpg",
+        "bytes": 547433,
+        "sha256": "a9ee72a59e487bfde910d85b5b387bb277e7f943cc5fdc7d6a1bef7726793f96",
+        "git_blob_sha": "fbb03ed29d272d47489702b226e1fa96c71a44a1"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/029-武松醉打蒋门神-v2/pages/11.jpg",
+        "bytes": 535329,
+        "sha256": "6f0f52147200c2e0edc67e2abe3d0461f74f5bf36ad90af2fb1f876260a29611",
+        "git_blob_sha": "6dbc3d3459bd12bebba862a139c3e66d917a9f3e"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/029-武松醉打蒋门神-v2/pages/12.jpg",
+        "bytes": 518770,
+        "sha256": "c0033522deb6765e9cc2cedfb7464dd868ac15fa55ce560ef6a82959c25f9556",
+        "git_blob_sha": "6da1f5cfb4e16d3c9f2e98c9931d4557593454bd"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/pdf/029-武松醉打蒋门神-v2-a4-reading.pdf",
+        "bytes": 8153569,
+        "sha256": "d317dd3cd5e6c44885c4f1fe9d774c49218ae0343c6481a7633afdd3dcea36e1",
+        "git_blob_sha": "aa11616baf42ba4db78d5987723a8301df880e79"
+      }
+    ]
+  },
+  "reading_asset_name": "shuihu-v2-029-a4-reading.pdf",
+  "reading_file": {
+    "path": "水浒传/修订/output/03-武松行侠/pdf/029-武松醉打蒋门神-v2-a4-reading.pdf",
+    "bytes": 8153569,
+    "sha256": "d317dd3cd5e6c44885c4f1fe9d774c49218ae0343c6481a7633afdd3dcea36e1",
+    "git_blob_sha": "aa11616baf42ba4db78d5987723a8301df880e79"
+  }
+}
