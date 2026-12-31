@@ -1,0 +1,371 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "sanguo-v2-028-art-and-reading.zip",
+  "pack_sha256": "82aaa96e32f0c96c4131c5f84dfe896c61c7cfa6d109babd08d68cf1a465a901",
+  "pack_bytes": 69825162,
+  "manifest": {
+    "schema": 1,
+    "series": "sanguo",
+    "episode": "028-古城相会-v2",
+    "volume": "03-官渡风云",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/01.jpg",
+        "bytes": 1245976,
+        "sha256": "dcfc98a215867b5b21bf509e115d55aa28780a290fcb91332557a35607df3370",
+        "git_blob_sha": "98bdda31b5bacd062e24df0e0f65f940eee4f4d9"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/02A.jpg",
+        "bytes": 1259050,
+        "sha256": "8457f897cbb1f213b29b6bec4d188599fbfa55c8d67189615e0a77eb51e2da59",
+        "git_blob_sha": "866a938dc2f7e59bd272679ac617e6449de924e8"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/02B.jpg",
+        "bytes": 1183310,
+        "sha256": "9ecb6582c4ef03cecdb98a132392d1f619248121e4038d3959bae6c44500c32f",
+        "git_blob_sha": "3ce3b8374d8123bcba005b5a7ad5298e1c0e5868"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/02C.jpg",
+        "bytes": 1128317,
+        "sha256": "ec5bf791b979987e9684b9f46e6af5a0a0aec93919db0f034cee1d64adcb7e9a",
+        "git_blob_sha": "8ec650ed799402b874a10676c67a33974c690b87"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/02D.jpg",
+        "bytes": 1138943,
+        "sha256": "f8fdcd5d2afc2f400d1b14c34e53721b45748fc3236325feaf77f5309ee3248b",
+        "git_blob_sha": "705d41e16b057c6c8d8ec530db7103f40f9c1dd3"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/03A.jpg",
+        "bytes": 1188449,
+        "sha256": "ea58b66bb11b224bed27e3c0689c2f7390beb7369c24947b03c8f2c3e71bafa9",
+        "git_blob_sha": "e94e5db231625492c498054d4774515a5f90f951"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/03B.jpg",
+        "bytes": 1093544,
+        "sha256": "8df6b33095bce73b92e0d3bedba788cc907af1d1398acff4b2459b80668fbdc0",
+        "git_blob_sha": "1098a6b884fefbfb4a656d556383c57934182bb3"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/03C.jpg",
+        "bytes": 1139884,
+        "sha256": "901637a9ba9647e6674eb1ccf90591c0b7415b97f739bc6aa25471516de6a119",
+        "git_blob_sha": "d3a3be2b63c59f41eeeb7141d3fe1a187c2bd0a6"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/03D.jpg",
+        "bytes": 1135368,
+        "sha256": "bbe99a9d2c1d19e9a15bba19a810b5825e716b740eb26b98b1c0fa83635c7f64",
+        "git_blob_sha": "9821206e5d5ecf9701411b1603fac70818975dca"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/04A.jpg",
+        "bytes": 1173874,
+        "sha256": "639fb602675aa1504f9701b357ac7c6ae3480f9d5139c52b7d0680bc6974e1f2",
+        "git_blob_sha": "69f4a4c1e2f02c28653b75eabd876195f91aa78a"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/04B.jpg",
+        "bytes": 1122228,
+        "sha256": "66c256d9fe7cb534b6f902108deae0cb5c04dfe385112ea749b0063023dc07de",
+        "git_blob_sha": "22e1c34cd868dc35c734330c51b8a857a8826b03"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/04C.jpg",
+        "bytes": 1182962,
+        "sha256": "4ff27c94192a624d7201e4a982c45c3cd84213e4ce75bc407bc49e6a3b8d112b",
+        "git_blob_sha": "b12573e8c5b8512c3f8553754a830606bc048e5c"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/04D.jpg",
+        "bytes": 1229980,
+        "sha256": "25cdb6176a71f6724375f7e6b28d85a1a46a3d71e1a58b15ac637648bf2a14b8",
+        "git_blob_sha": "a34fb199c80829813166e3e83a2dec49943caea6"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/05A.jpg",
+        "bytes": 1203460,
+        "sha256": "fee9f612c850e7053b9a2f5ff42106da5b7ca9d4385cefb0b1c5de9ddf2f6813",
+        "git_blob_sha": "8271b4a11f8f18d291044364052f8bfdef9f6385"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/05B.jpg",
+        "bytes": 1159675,
+        "sha256": "0d7e291f61e8d88c0dd66fbc9f9a71166be20fb734575c48ef85101d21aac252",
+        "git_blob_sha": "33e85ff7d46b9a5dcfc2a327c5f9967092ad7f66"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/05C.jpg",
+        "bytes": 1195017,
+        "sha256": "0d626679e07c3e28cab62e6c277e8a94406982a33b48e3f2b320e5929e9fe892",
+        "git_blob_sha": "ad493f10637d8c39ee49ea322941376a7119488e"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/05D.jpg",
+        "bytes": 1189592,
+        "sha256": "4b5584fc343708666edadaafd42eca61394949daf7b9d1829b47a25315d1f1f6",
+        "git_blob_sha": "b0b316d676fc2f6bd79fd846bd85c47e0c177e47"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/06A.jpg",
+        "bytes": 1140931,
+        "sha256": "3d71b3697c641880f097a8643ab6357c70ce0bdee5110c4fb1bf5e1f14658020",
+        "git_blob_sha": "95c9993b51e34128e083430b40b4cc2d83b06c36"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/06B.jpg",
+        "bytes": 1173125,
+        "sha256": "b392cfc730791568538f5fce532c05f76e1fa8ed9bcd05a41705261f3cecc9fc",
+        "git_blob_sha": "84889c8e287af1741c600a70b7d35d69644b3371"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/06C.jpg",
+        "bytes": 1284238,
+        "sha256": "adcbf557ee5ce5beb25ca65173a012a24ccdc895359432bab64914252a7eb8dc",
+        "git_blob_sha": "9da9ae8e9e1b9d0205770e58d5bad6d1633e778f"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/06D.jpg",
+        "bytes": 1088477,
+        "sha256": "3de037ef864a261d4c8d761b9212389f363eaf6832d28b524a25dffc97709fbb",
+        "git_blob_sha": "2fcf06d8fb94a17e234fa5a05d7ff626989e1958"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/07A.jpg",
+        "bytes": 1127667,
+        "sha256": "d9c0ebd9859fd26707ae615ca8308266af794e01edc97095036204916aaf99e1",
+        "git_blob_sha": "fa25e8cf942540f67566b3ea68b10112a12a1d31"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/07B.jpg",
+        "bytes": 990003,
+        "sha256": "2dbacb9804fb6ebe8cef1bc92e49817b77bed34581948b2096a1a7538a8b185c",
+        "git_blob_sha": "f02500646afd6b2c313edb3d16163f0737276882"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/07C.jpg",
+        "bytes": 1310068,
+        "sha256": "428011c61db0f260780c7bb761d42f7d6aef140d5ed0973e55ee1f2401481e00",
+        "git_blob_sha": "5a5d57a9efaebbe97d6d2ab629491e4128f1b31d"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/07D.jpg",
+        "bytes": 1096547,
+        "sha256": "35c9a2613963aa0c922eaf94c5f8d5e5636822e031e2434d9c6cc59bdb89759c",
+        "git_blob_sha": "fb1f5286b541d5b90c219df35399a94ff60ff4da"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/08A.jpg",
+        "bytes": 1177553,
+        "sha256": "3ee56c540f2918d3ce01b7f0db93b766f40d9eeb754bdd44ade5683c91d59999",
+        "git_blob_sha": "12ac23a3a667b9bcff74e3270dc450aa678fdcd7"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/08B.jpg",
+        "bytes": 1207924,
+        "sha256": "ffba28e6021998ba48d6202d8f102ad8fe1b3b3319b932141868ff4bdaad2562",
+        "git_blob_sha": "d316fe2341ae4654f1ca35368feccf195b649ff2"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/08C.jpg",
+        "bytes": 1249840,
+        "sha256": "82c8194d47ea9062f8fb361b2c004c5eda4f4767c956cc774f654d1f4a64d2f5",
+        "git_blob_sha": "da55cd3506304a886c01694279c5bdbd7ad34ac1"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/08D.jpg",
+        "bytes": 1156964,
+        "sha256": "780f90a6923626c7478cfc6851ffd87166593573d15bc4e74f1fe46cff8e41c8",
+        "git_blob_sha": "ebde0f90378547ea1ec578cd025104536d49a817"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/09A.jpg",
+        "bytes": 1205459,
+        "sha256": "6bd5289e6b36cdcbd1edc6892b036b04165387aa33c0f90ce3e229b8767de036",
+        "git_blob_sha": "db48c8c1d5f2d2f92a69af90f4f150526c373c75"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/09B.jpg",
+        "bytes": 1080160,
+        "sha256": "d25d92bb751381b569164da0854392193fa2288509fc02f0b90f8e5fdbf2304b",
+        "git_blob_sha": "8030677dc90eabf90a4383017cb087545f1b1d92"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/09C.jpg",
+        "bytes": 1061492,
+        "sha256": "301cedc9cefe491eae8fde907715e85d58157bfd67b0040b3eb0b48b53b05c17",
+        "git_blob_sha": "3435f6baa4d8e6ce04124ecd5f5018c7476ee67b"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/09D.jpg",
+        "bytes": 1101719,
+        "sha256": "3481eb627f347cfd1b6ea583d282d5c78392d73f4cbee60e9cda57654fbc4c04",
+        "git_blob_sha": "6751333c1a9ec76e9cbfafb2551a3ffd54171cb3"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/10A.jpg",
+        "bytes": 1136749,
+        "sha256": "c906d18274ec35d3443426f7558b79ad23902377bbcab3cc8fa586e07e11fff5",
+        "git_blob_sha": "004e7f988dc8ead1c2cd97e2b03fade86859647e"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/10B.jpg",
+        "bytes": 1226624,
+        "sha256": "7e2d8d6f43f852defc611bf59ebecd3272c1f5461fc2149b74665bea7218e3ed",
+        "git_blob_sha": "46e1ae9c5fcdcce4947bb22e1c40310ac52228d5"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/10C.jpg",
+        "bytes": 1141326,
+        "sha256": "480c578203c4080db8219263dafb4997490f872ed8b98bb946492215fa34ad31",
+        "git_blob_sha": "164a5ba5fdaf81b500cad0ca72455c71967dc015"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/10D.jpg",
+        "bytes": 1061309,
+        "sha256": "be7e60b3ff8c6aed28cc339e99508e3b443c746a25b6a3dc6c10cd8ece54f10c",
+        "git_blob_sha": "95f6228a3d6a55a72d1f4b05ba5464c1d0a950a6"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/11A.jpg",
+        "bytes": 1221088,
+        "sha256": "fb358f16506593a12df747b8e83ee23f98fe4fd6264edc47024dfd977ceca684",
+        "git_blob_sha": "19a3f093e8986025a511fd41381ac0aff7c00d65"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/11B.jpg",
+        "bytes": 1221759,
+        "sha256": "74b28518977015aeb8953495d4a2028921a92515d3980853a8fee5afee2113ba",
+        "git_blob_sha": "816d5efcbfd2be7b51e5c6c30aa83f12537a3c08"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/11C.jpg",
+        "bytes": 1194998,
+        "sha256": "3f0ccdd90282a17e15534cfc804610afffd0c93d8fe3950212f5f18c9972c035",
+        "git_blob_sha": "e8504e5c938f5a124d4d7bc82a405c180246adbc"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/11D.jpg",
+        "bytes": 1264928,
+        "sha256": "e927eaaba42b023bb3d8aaa34ca9eb525a5d04ddbf00ce51d9d531df4fc5d9af",
+        "git_blob_sha": "ff9b9f5292d8dcd0c9fc21dbd1b3fd7a6c4575e0"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/12A.jpg",
+        "bytes": 1196903,
+        "sha256": "95e62ea5176e07845e498157b312062389c8563ca1d4592e716642b74081f6ad",
+        "git_blob_sha": "66f9e3bd7d0836b461477df8dc589f7edfb96a97"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/12B.jpg",
+        "bytes": 1111559,
+        "sha256": "eef06fb6dc4842c379621c83f89f84f8a2ca72418fd3f032c2b05c0ecfe17a9c",
+        "git_blob_sha": "cc0f5a254be535d4366ef324386ccfe8cc25ee11"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/12C.jpg",
+        "bytes": 1243666,
+        "sha256": "31e53540104a081a1b306e088ff3b43f8fdc9eaa92c60964b0e1876c3d94e6f1",
+        "git_blob_sha": "ab74c329f4de5ca2a023503648aa67784f22cfce"
+      },
+      {
+        "path": "三国演义/修订/028-古城相会-v2/原画/12D.jpg",
+        "bytes": 1159820,
+        "sha256": "271608132a4a58d45a28612fe9e189359fba51224c9c808209f10fa74451cad4",
+        "git_blob_sha": "625594c4ad874b07727a4a255146b721040ea5dc"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/028-古城相会-v2/pages/01.jpg",
+        "bytes": 538706,
+        "sha256": "ddc8c29df225f4835ce11ae9dc55f96a94a694eb47d9e8b652d48e2a887a9359",
+        "git_blob_sha": "02815de636ee14ddf1ab76cd91929ac0ec9cce77"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/028-古城相会-v2/pages/02.jpg",
+        "bytes": 623955,
+        "sha256": "a3d15945edcb23db54cd7fd4a820c98fcf68bd00488712afb577d7ddfda202e1",
+        "git_blob_sha": "6ae4f6c9244588b452e565f7551f1fa86ef938ad"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/028-古城相会-v2/pages/03.jpg",
+        "bytes": 603517,
+        "sha256": "4459f11881302e80efdcfe575e67e86bf31551b2b10f0381b7c238ba8913fa41",
+        "git_blob_sha": "2139b0c04e4214373b43e95a6fc829ea22834c07"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/028-古城相会-v2/pages/04.jpg",
+        "bytes": 647005,
+        "sha256": "e0c9688d7126f8e432d3c35af00b322bb56c23370e66ab7547f4f662fdaf6ce4",
+        "git_blob_sha": "940cf888eba9d58bd36882dbf50cbecdf383d42d"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/028-古城相会-v2/pages/05.jpg",
+        "bytes": 636076,
+        "sha256": "6f09e5318e5d183c73b9451a9d1aa7ee50085d7140dc635c5d6d22d947f3e5ea",
+        "git_blob_sha": "b0250d4a9386ca7e1751fb0c92e133c9ea1d3b3f"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/028-古城相会-v2/pages/06.jpg",
+        "bytes": 610226,
+        "sha256": "24943317f576708dc6900897be529db0632da190ccf4225902a4afcd48c421ce",
+        "git_blob_sha": "8ca491afcdf0f75baeb56fcd1e1d62b530e09f80"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/028-古城相会-v2/pages/07.jpg",
+        "bytes": 597897,
+        "sha256": "bd0f5268405138444da4b6fc0e6d67746edd69f6a807c4f66b32d9891ab5b203",
+        "git_blob_sha": "1c94722bbe159c9062cc4f17889737b82d22479c"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/028-古城相会-v2/pages/08.jpg",
+        "bytes": 632620,
+        "sha256": "6f936ae8f3948cd613c51864f3822a1f11cf04260d8ec74888266aef49ed8347",
+        "git_blob_sha": "39f6f11939ba0247e4a35ce56b9cec9b4a80da82"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/028-古城相会-v2/pages/09.jpg",
+        "bytes": 599704,
+        "sha256": "cf9d1582c548b71bce472ea0b8e16147e61c738277f6b2986d68e0e5298a10fa",
+        "git_blob_sha": "dee8a26e9553fc35aecf6f03847e53ea4531b875"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/028-古城相会-v2/pages/10.jpg",
+        "bytes": 608697,
+        "sha256": "aa90f423c997a215f8716af0b888bb97d217b48b57d20a8fc874019a131bca5f",
+        "git_blob_sha": "83e9e73b56606204e8fc1fac163e12c071f07ec0"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/028-古城相会-v2/pages/11.jpg",
+        "bytes": 648709,
+        "sha256": "ffc057135a261666d1b1f0cb1d5251c1616322187550e5043ac86324652f8aa4",
+        "git_blob_sha": "454e75a06ca730e6d75f84d30f359e91e93f33e8"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/028-古城相会-v2/pages/12.jpg",
+        "bytes": 636018,
+        "sha256": "7d8bc61056273c76b792f397747523e9acfd47c8efd9e07869de33297618495e",
+        "git_blob_sha": "4be93fe2423a29dcbc83dc6e061cf2637a5e97ec"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/pdf/028-古城相会-v2-a4-reading.pdf",
+        "bytes": 9815214,
+        "sha256": "3a0614959f5f3593e20b67478fa39145610ad07ceb21d38492c7696dc2b6aa0f",
+        "git_blob_sha": "4dac65b6e7d085dcf7ca4252fef59e91308f0036"
+      }
+    ]
+  },
+  "reading_asset_name": "sanguo-v2-028-a4-reading.pdf",
+  "reading_file": {
+    "path": "三国演义/修订/output/03-官渡风云/pdf/028-古城相会-v2-a4-reading.pdf",
+    "bytes": 9815214,
+    "sha256": "3a0614959f5f3593e20b67478fa39145610ad07ceb21d38492c7696dc2b6aa0f",
+    "git_blob_sha": "4dac65b6e7d085dcf7ca4252fef59e91308f0036"
+  }
+}
