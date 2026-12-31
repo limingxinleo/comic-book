@@ -1,0 +1,286 @@
+{
+  "schema_version": 2,
+  "episode": "006-瓦罐寺风波-v2",
+  "approved_sample_commit": "a0884a96f133cc6a396589a05d8c874c5c7b4c88",
+  "storyboard_sha256": "48f1f2027886615a0243ea3a75f9e4ad96d092f0d52eb7321792ea0f9c024ae6",
+  "independent_rebuild_matches": true,
+  "reviewer": "水浒制作逐页目视复核",
+  "pages": [
+    {
+      "page": 1,
+      "print_sha256": "e918e6c2488ce3bc1b68e94d0006b2fb025df8335ecaa5cb0e825c8a5a1a6bce",
+      "panel_count": 1,
+      "layout": "封面单图",
+      "action_reaction": "鲁智深旅装与史进白衣同脸，赤松古寺封面。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 2,
+      "print_sha256": "9039a8dc84525abeebf4b061655fe34ec302151819c2e663170a6f42fcf4ad9d",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段不等宽反应格",
+      "action_reaction": "循铃入败寺，门前智深问斋和老僧的困境。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 3,
+      "print_sha256": "6c6e4d30f9a977cdc35483e60fbb67b9e93bbc5dfc9f5b2bd6bba9cd01355faf",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "老僧诉说，智深发现粟米粥，听原由后停食。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 4,
+      "print_sha256": "08a23a8410554e0acf152a8deae1bc0207650db532486682b8be6d36d8f2a623",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "丘小乙出现，崔道成与老僧各执一词，智深由疑转明。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 5,
+      "print_sha256": "dd3a98656d82fc6c790ef9f2611dae80887983aecf600b9e1e34a154043886e3",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "成年鲁智深、崔道成和丘小乙剧情冲突中的独立动作及失利反应，远离后思念包裹。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 6,
+      "print_sha256": "66569a42d7fc45fce8c343f8fab939ca1c013ae11b02b50d1e753e1dcdee8d31",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "赤松林中两个成熟成人意外遇见，先惊后认出。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 7,
+      "print_sha256": "cf5f949393955f1228257ebefc0e4664b6b67b4271046b11007fae713999859f",
+      "panel_count": 3,
+      "layout": "三横格不等高",
+      "action_reaction": "史进与鲁智深相叙，成年史进原白旅衣，寻王进未果。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 8,
+      "print_sha256": "a3fdbad8247ccc74f30856cd9dfabc913996f2ec85cf2e1714c35e8d2e7b259c",
+      "panel_count": 4,
+      "layout": "上不等宽双竖格＋下双宽格",
+      "action_reaction": "史进提供干粮，鲁智深回神，二人同行回寺。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 9,
+      "print_sha256": "3b4dc9eaf8dd2e591d2c024787651dc626a8c4197f5870a0498e95a9dd0c0436",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段不等宽反应格",
+      "action_reaction": "四成年人物再返寺文学冲突与惊退反应，寺中悲剧客观叙述，二人已在安全远处。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 10,
+      "print_sha256": "7180fe570bc33e82f7d8ec1a768790892e67ed77ca806b50be9859632c58cc62",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "村店同食，史进回少华山、鲁智深赴东京，岔路送别。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 11,
+      "print_sha256": "d16890456d1d96e1a7382ef856295c8c4bb1254c0fb9ef36dfc0e460c575d456",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "东京市景，成人街坊指明大相国寺，知客传信。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 12,
+      "print_sha256": "a8f9e9b2c6534b9befba69c59c2063fab6c68de95e4faadc890a457f651e1c3c",
+      "panel_count": 5,
+      "layout": "上宽横格＋中段双反应格＋下双宽格",
+      "action_reaction": "智清与知客向鲁智深交代菜园职事，智深到园，成年邻人假意来贺，悬念止于动作前。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    }
+  ],
+  "mechanical": {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 50,
+    "narrations": 5,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 474,
+    "narration_chars": 61,
+    "page_breakdown": [
+      {
+        "type": "页",
+        "title": "山中败寺",
+        "line": 2,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 35,
+        "narration_chars": 9,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "一锅粟米粥",
+        "line": 12,
+        "dialogue": 4,
+        "narration": 0,
+        "dialogue_chars": 51,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "各执一词",
+        "line": 21,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 59,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "瓦罐寺首战",
+        "line": 31,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 35,
+        "narration_chars": 10,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "赤松林相逢",
+        "line": 41,
+        "dialogue": 4,
+        "narration": 0,
+        "dialogue_chars": 28,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "原来是史大郎",
+        "line": 50,
+        "dialogue": 4,
+        "narration": 0,
+        "dialogue_chars": 44,
+        "narration_chars": 0,
+        "art": 3
+      },
+      {
+        "type": "页",
+        "title": "故友回寺",
+        "line": 58,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 41,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "败寺之悲",
+        "line": 68,
+        "dialogue": 3,
+        "narration": 2,
+        "dialogue_chars": 28,
+        "narration_chars": 34,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "岔路分别",
+        "line": 78,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 43,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "东京大相国寺",
+        "line": 89,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 41,
+        "narration_chars": 8,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "菜园职事",
+        "line": 99,
+        "dialogue": 7,
+        "narration": 0,
+        "dialogue_chars": 69,
+        "narration_chars": 0,
+        "art": 5
+      }
+    ],
+    "failures": [],
+    "mechanical_pass": true,
+    "manual_visual_review_required": true
+  },
+  "reading_jpeg_sha256": {
+    "01.jpg": "eb110bf4ee26fb6d8c54d6437ba07046f8e10f15005e4e62532e22560ca82f09",
+    "02.jpg": "05710ea53205d25b6ce518a5468a9e5d5bd965e32c4bf8f4d7734ec427811af9",
+    "03.jpg": "ad80253f2056776fbefd378076a6acb6386bbae0518e9a1ee76196c6541969e7",
+    "04.jpg": "023895bd9357fe17be9d9587260b59d7d0d21f5bd7aa2f54223ea2f6c32afe0d",
+    "05.jpg": "92c3fcb5b92d952299339cac92b91064bc3a9d36da9ec32672ffcc41e33c01ba",
+    "06.jpg": "e38c589565192b4fd9cdebdf230dd264ed48052819b8b4270a178ef46a732e5c",
+    "07.jpg": "e957308798d26eeb961b84e28efc4674230226489b6bf9b546497ceff0fd5f1d",
+    "08.jpg": "0b8d328faf38bd05a187ff65c3cb6e929e9df63c4ffe62ad1a9ec7d434fd5e25",
+    "09.jpg": "4a8f1c86b90cf9f756da1bf8932b69e88e70c493f51098c8402cf38a5d4cf74a",
+    "10.jpg": "85c7429d21a322d20071051f8c855b4418900eda726027f212a58fa15251e556",
+    "11.jpg": "60bbd3ab6e6298870dd1bf0d951d72a9e3648c5d069bad3813992078bb63b9ec",
+    "12.jpg": "78e41c78274710abc75ef40bc57662c66b3883c3babeb72411e6ab05027a0c77"
+  },
+  "master_sha256": "a6ed28f104e418e27066787668fbfe5fe7726a00e068f64a1e77b995509342f4",
+  "reading_pdf_sha256": "f9d6fb23dbdfd00476cef1eddc837abb8fd56a433c4356c01088af93f252a4a8",
+  "master_bytes": 47630530,
+  "reading_pdf_bytes": 8121166,
+  "root_reviewed": true,
+  "root_review_note": "全12页实际300DPI根亲验；p05、p09独立动作反应主格、鲁智深和史进原脸衣着、场景季节光线与叙事连续，双独立构建嵌图和阅读JPEG逐页精确相同。"
+}
