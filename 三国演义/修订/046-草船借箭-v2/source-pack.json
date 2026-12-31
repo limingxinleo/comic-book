@@ -1,0 +1,371 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "sanguo-v2-046-art-and-reading.zip",
+  "pack_sha256": "62a193f39ed15c940c0e71889411c8f7458587206f852c0e40be7d9aecae494d",
+  "pack_bytes": 64768300,
+  "manifest": {
+    "schema": 1,
+    "series": "sanguo",
+    "episode": "046-草船借箭-v2",
+    "volume": "05-赤壁争锋",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/01.jpg",
+        "bytes": 1052729,
+        "sha256": "265b2793ea55e71aa1b121653e7153c29a47ab9b793b2f3b32a03d0b4d0e65b9",
+        "git_blob_sha": "ec212df8a1393d529abfa2b5f688729828786c64"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/02A.jpg",
+        "bytes": 1157166,
+        "sha256": "37ff52cbdfd2119d70156bf118ca01c869c9d27d00a8d850444d8ace8fe4ce6a",
+        "git_blob_sha": "28f6aed21d64c71b4e8e6b658e9656353f8bd7aa"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/02B.jpg",
+        "bytes": 1227437,
+        "sha256": "5f1042049ebc67ae1374238abc5b50af3e6cecded162f016bab36b541019a711",
+        "git_blob_sha": "dfcaa4aee6ff7cabf25fd04ef26c67a054c6d7e1"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/02C.jpg",
+        "bytes": 1228222,
+        "sha256": "8f3b08fdbb7fcb53aa2fe792679cb637b571078393831756c50141570889fa4f",
+        "git_blob_sha": "631644042d8ec4bb9daf69187561ecc1847b0a3b"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/02D.jpg",
+        "bytes": 1115964,
+        "sha256": "d08517de9929a743e3199427f84911da543cccb5443e45b36f949c3794d315eb",
+        "git_blob_sha": "5dc4f8180f9bdd08110f1b2df3266e9bdcf7f931"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/03A.jpg",
+        "bytes": 1167515,
+        "sha256": "c68601a5e8b3de0d48c40e3d8e255e8fcf9aff1dcbe03408099ce9ca1079d4bd",
+        "git_blob_sha": "d4ab727410253c9a80a6dfd985a754f623fa076a"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/03B.jpg",
+        "bytes": 1004825,
+        "sha256": "12f1411cd581f84c1b313e06b72f1604f1c8f2512ba1917b772e8ec8f9c48a9d",
+        "git_blob_sha": "58fdc90ebddf2ac766b2ac8983238b44257f12f8"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/03C.jpg",
+        "bytes": 1123218,
+        "sha256": "f63712ccafb4af9bffc69b3eddca32e2f906e1e604a043c9791f689a36e6149e",
+        "git_blob_sha": "bb30878fea99b75b915b28cf3cef34e07e3afa6f"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/03D.jpg",
+        "bytes": 1062151,
+        "sha256": "e49fbf65dc7b158432f8168f047552f6f95ac83a53a8ee4d8aa026a904e4ce31",
+        "git_blob_sha": "b56ea61b5d1d33aea3ee5c147c913302abefd6a9"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/04A.jpg",
+        "bytes": 1008054,
+        "sha256": "2b9cc05ee2febebbe2ddf876bbf1c6d70c2a10bdcbd3bf1b0f995b7b03474c6d",
+        "git_blob_sha": "9f81b0f0e94db2cde5cdf6185e00fab0e39c268a"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/04B.jpg",
+        "bytes": 1008634,
+        "sha256": "f1b53dbba4b3b85918709b384fa0e86daaf5717403c843027c2912b12e7a600c",
+        "git_blob_sha": "af6e9e6163ae22da5ea45ce9f4b12ef9ac7cefab"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/04C.jpg",
+        "bytes": 973509,
+        "sha256": "d2f9fc9e27aa2a1d48ffb68f0c109a79050280770e945dd5e5a213995058a2f3",
+        "git_blob_sha": "bee1feff2090f3c657d86cdadf5a4d4965c065a5"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/04D.jpg",
+        "bytes": 1146993,
+        "sha256": "cfc9303da2d3818909793846babb2c1a81d3f3bf92edd1c926a573fb483de88e",
+        "git_blob_sha": "dd09bc255c504a10f672b1aac4210daab0890013"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/05A.jpg",
+        "bytes": 718420,
+        "sha256": "8c4ad50388fba7ec1476eba8b4491b0c6396be27f1820f14e52c64dc91984a9e",
+        "git_blob_sha": "4f2a1accc0d116d39c0bc4e1198b307bc38d549c"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/05B.jpg",
+        "bytes": 1062947,
+        "sha256": "829da82bcf698b71660d2740b1cf6ef4a77cd0b52c97acc4829cde11450b795d",
+        "git_blob_sha": "7495239e5a11f0d84edf3f4fc20e63665ec116af"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/05C.jpg",
+        "bytes": 926617,
+        "sha256": "bd067a60b2133d3d350a99f914c0fb7d8f7e9df0d22d43f9fc08e76f6b7fdf1b",
+        "git_blob_sha": "16d003c03077d572c1b316e9493f201d1e36ea3f"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/05D.jpg",
+        "bytes": 1058653,
+        "sha256": "1515b4f041580cb94302ad43bd1706b3736bd24f70f52d6e315c311a0f9b6033",
+        "git_blob_sha": "9c77e8d86524db2cd59f8ed3d2fa9642df5ac82b"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/06A.jpg",
+        "bytes": 1056150,
+        "sha256": "8cf339598366fd7a4d9484a4149370dcf28c631c5590cb882cca595f4169bab7",
+        "git_blob_sha": "02fe7196016e181cd4823acc020057f4df940e5a"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/06B.jpg",
+        "bytes": 1064863,
+        "sha256": "f3694fd5f254b327c16cd66fe1ab66c03e08c92bddd16d018761ec7580848b81",
+        "git_blob_sha": "8084594224133ec4ccd56e10d50b79646673927e"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/06C.jpg",
+        "bytes": 1214020,
+        "sha256": "e645b97e24887b500b96ee921fe281e74d0c4001d05fd07d4da7311ba304afe7",
+        "git_blob_sha": "0e76770c72d4b15b8dd77dbdb69b54b54ab5a335"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/06D.jpg",
+        "bytes": 1002225,
+        "sha256": "965adc9affc8346fbccd85d99ee62e77575a84474292b9096ea569226acbfbbe",
+        "git_blob_sha": "4c2db94455e713d2654ebc3af4fc9a1c246a0e72"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/07A.jpg",
+        "bytes": 1191610,
+        "sha256": "f972041bdbf9ecfc5a442b17c37a6ee7d48427446deaaa0376ca3cd7b8943b29",
+        "git_blob_sha": "6c16fb5f30d60bf4733ef642ea7b65ac006c9c39"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/07B.jpg",
+        "bytes": 1089051,
+        "sha256": "cfc6a8d1294521ced4633a8e41842fe6e66018ee7d91306be9e2b9966c733a4a",
+        "git_blob_sha": "9a64cd1212c27c890996bf9b046f1db866641cb4"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/07C.jpg",
+        "bytes": 1229035,
+        "sha256": "42e6f82d5f77962c2210da3a83f07f4519a5f6d472433813eb179052955e0635",
+        "git_blob_sha": "f0581626e735051e91c39eebcb808e658237bdff"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/07D.jpg",
+        "bytes": 1208346,
+        "sha256": "419917deb7dcb564363a6629fbb8dcc74c6b754885cc5d776cd59b8e513d9512",
+        "git_blob_sha": "b0bdf28d4cb02eb0888c5e60a60a57f943c8cc24"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/08A.jpg",
+        "bytes": 1141363,
+        "sha256": "c57cc65684dc78c4bd0abf50f1d0881e47b81ab4270d81b7c14d6e3aafe4d265",
+        "git_blob_sha": "40012b19c368a0241375dc106033f42e735cd89d"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/08B.jpg",
+        "bytes": 1137960,
+        "sha256": "d68c238021ff402a4d6cd9c97ffc3e461e9a7638516460752b1b157bfa75f8da",
+        "git_blob_sha": "79d064b4cbfcf8839cb7f6a065e5bd9f5efd1dc4"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/08C.jpg",
+        "bytes": 1186507,
+        "sha256": "411583da15dedc3e20d5eef7181fa375dcc18c56631d37a9f86091e334213591",
+        "git_blob_sha": "be68a8c29a2dd9da272d12ae798292aa5a4b94e4"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/08D.jpg",
+        "bytes": 1047974,
+        "sha256": "c2c5ecc03d07fd3b875052b7e50670b4089af8112cf2a88818034808a0eb2643",
+        "git_blob_sha": "980822949e8320a33bd52679dd9ef3796b030292"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/09A.jpg",
+        "bytes": 1206595,
+        "sha256": "0e17ed4d96a88a02bae9bfbb00cb9968afbbd6103b3b24bd34cfe2edae3cec27",
+        "git_blob_sha": "06a13d7ef3e754c8ac22a0b278dbb2be745ea7ce"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/09B.jpg",
+        "bytes": 1086248,
+        "sha256": "6376cbe98eb7aa3b960d66c840cd561535ab2d90b43a7e4923f71fd82180414b",
+        "git_blob_sha": "2b0d8dcb2ea822482a3f0a72100efdba0ebb3018"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/09C.jpg",
+        "bytes": 1114504,
+        "sha256": "1d564388cdde73375c02286fadb8a17704e4d7f1499d445aa8a9a1b9e57d7a90",
+        "git_blob_sha": "efe71b4f471540407619d14d2bc07e079f31447a"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/09D.jpg",
+        "bytes": 1139181,
+        "sha256": "b30a5a8920942c91b65c3a47712cb3ee3c24d85e522d6250575a9abb4042332c",
+        "git_blob_sha": "45b07998768afbbca3220fe4ca2f6bf8acab845f"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/10A.jpg",
+        "bytes": 1180524,
+        "sha256": "56020cae98c75e45144020bf5826085cf7b2be95a1aec85c3ba3d7c4569d434f",
+        "git_blob_sha": "22abcdda5153013f4d31247cf7e9d0c5a648922d"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/10B.jpg",
+        "bytes": 1127824,
+        "sha256": "74e0f6b70a7be0ab1170fa44c5dd550f6a85ba86f61b51c3711b9e78455091eb",
+        "git_blob_sha": "a7bedfdb50d020248c6189b1a256fc164618eb9c"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/10C.jpg",
+        "bytes": 1174594,
+        "sha256": "022754ae5ae12d6446606f35dda045e8450d5002c77cfac4cb3c2fc0169dd8b3",
+        "git_blob_sha": "81ac6aabdeb257d58614b5bf3938bbb3f419eec9"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/10D.jpg",
+        "bytes": 1096428,
+        "sha256": "e419e88c697177a970ddba7dc17b5e0b49f1cf97909bd1d72848bd268150b8ae",
+        "git_blob_sha": "1b286c8986bf5e49124f3c4c53275762ca82470b"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/11A.jpg",
+        "bytes": 1294167,
+        "sha256": "a36490004cf346bebda68ca75fa52f775dfd9a3daeb2be7119d0f71cbe09f44f",
+        "git_blob_sha": "9b7d9da9fdd2e5b6d364bd9cabc78021b56b60a7"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/11B.jpg",
+        "bytes": 1160007,
+        "sha256": "2d8a583ee363bf56ef058b41d850fb8156147d091ed89ee7ebc58f0a5d684b4d",
+        "git_blob_sha": "926c82d74dcbec6909c24acff0c13600d1778a58"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/11C.jpg",
+        "bytes": 946949,
+        "sha256": "1625ea18bba7c512686fa5ee617a00c944fcaecdfd18c34c0f18d1da2b9544c1",
+        "git_blob_sha": "86649267b7fbca5d09ac310bc8ea23315ff952ec"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/11D.jpg",
+        "bytes": 1242283,
+        "sha256": "308e71c3d7518d9853363ff1bddd90155d16e84c67ba6e276b5c86c09709a248",
+        "git_blob_sha": "2d708f4fba827bf8a5e98a590b2c3f11e71d94c3"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/12A.jpg",
+        "bytes": 1148565,
+        "sha256": "295d7d1c35e2576c710d6845bcf28752421d461314f6353cf88b3ece61da3b2c",
+        "git_blob_sha": "ce498085c75b176400fadbdb084b8b724312d574"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/12B.jpg",
+        "bytes": 1114383,
+        "sha256": "796361bba60a8831641aa2c7bf5029054a29aae71fad02b3a878178f86301efa",
+        "git_blob_sha": "e2f5641a707119415a1db38f4ed354f1a45400aa"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/12C.jpg",
+        "bytes": 1171229,
+        "sha256": "1937b5620b9338d8e8cc961d4f53865ae05e4e3555e4c2e2d22e7a47ead8ce41",
+        "git_blob_sha": "8d3923c72fbd97ea92aa2dd529bbe55d2c4ca642"
+      },
+      {
+        "path": "三国演义/修订/046-草船借箭-v2/原画/12D.jpg",
+        "bytes": 1044293,
+        "sha256": "6fdf8f75bdc7c38ca4a0e26d4c1cd3ce6a5e93b169404a85e6b26e35ee4a30ab",
+        "git_blob_sha": "f7aae25b2c4d7d852f8f565c190c3bf79e7b6e05"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/046-草船借箭-v2/pages/01.jpg",
+        "bytes": 403343,
+        "sha256": "94202d22d2013c3d40a56bb13199a885f3c43e60101d06c31797e63da3be30fa",
+        "git_blob_sha": "c39620b98ea6465c4624cd827111c9fca06cebd2"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/046-草船借箭-v2/pages/02.jpg",
+        "bytes": 562458,
+        "sha256": "a3d92d3353ed93130d899baeed61bf66c33b52ca6a16df4461d03d50ccd813e6",
+        "git_blob_sha": "59e48f4b51235002ccf7324f70805de6ab27fd37"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/046-草船借箭-v2/pages/03.jpg",
+        "bytes": 540045,
+        "sha256": "1e86705d70192cb3e3aa6b7f6d8c66b9cb8582f4e0a07141a25cb066829c61b6",
+        "git_blob_sha": "d454a514178e232b38b42a46683bd8c977636bcf"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/046-草船借箭-v2/pages/04.jpg",
+        "bytes": 529187,
+        "sha256": "ee4fb03f156d6254c92751c5e2a78926d9927f3d48e6e56787281c02418daa64",
+        "git_blob_sha": "ec30db3d92cbbd610b3ba22bef3d3cb128ea8244"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/046-草船借箭-v2/pages/05.jpg",
+        "bytes": 437039,
+        "sha256": "9159c0aed5518435a56c742afaafc72a745fe0ac0510836b768cae65919b3775",
+        "git_blob_sha": "edfa5e8fc58ee15efd31e601d5f5d9a76f15b83f"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/046-草船借箭-v2/pages/06.jpg",
+        "bytes": 529585,
+        "sha256": "fb36c1d36f477049085b37f1e08eb01e0f866bf105ca61359513f5c90b994865",
+        "git_blob_sha": "2f0d4b27d678d42a9b5598385cebb60f3ee6d97c"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/046-草船借箭-v2/pages/07.jpg",
+        "bytes": 581292,
+        "sha256": "245df3e891ef0e9b9c8c7a366852106477ab7301db0d54bf6ec6fc08e993f2c8",
+        "git_blob_sha": "2d7e647b7d3439f0c6a5b53a2a1bd95f5d5c2982"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/046-草船借箭-v2/pages/08.jpg",
+        "bytes": 560313,
+        "sha256": "808d69f0f9e630ff68a4c5089aa971b0c4b53f69c56932f944345cf5218c1684",
+        "git_blob_sha": "bff8fe192787fce29788fa85e3b615069921d7d1"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/046-草船借箭-v2/pages/09.jpg",
+        "bytes": 575115,
+        "sha256": "6847b27d3beba8659b73bf48f22499a8c10f3ca168a73a6594c1209af7b0891d",
+        "git_blob_sha": "ab77b0c1e63fa3f14e052ddd06555c14dbb41e03"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/046-草船借箭-v2/pages/10.jpg",
+        "bytes": 540989,
+        "sha256": "6b552662044ff6baffb912215b8ac1cae518747b515a31dde7d8cb2b88a65874",
+        "git_blob_sha": "70f40a59b2e0ad9b3f13af52007eb03c021ec42f"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/046-草船借箭-v2/pages/11.jpg",
+        "bytes": 540035,
+        "sha256": "cb6d7a61a0f3afb1df76a22e7c6749851c4bd51c2e3304fc7f41ed173e1af3f3",
+        "git_blob_sha": "62d812f9a70499a14c4986aab4111250c7942d36"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/046-草船借箭-v2/pages/12.jpg",
+        "bytes": 541478,
+        "sha256": "3667e15154d52063443e12f188dc1da215b8139745d0c4500e99cd60d4cffd32",
+        "git_blob_sha": "dd73f0ff8f65e48fe22ce404920785043e121a6e"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/pdf/046-草船借箭-v2-a4-reading.pdf",
+        "bytes": 8543199,
+        "sha256": "cbbf032cdd2d8bbc129914c346144d00dad149083f750f582f21f95882da589a",
+        "git_blob_sha": "c765be8fe56866a366f271cd21800faf271413a6"
+      }
+    ]
+  },
+  "reading_asset_name": "sanguo-v2-046-a4-reading.pdf",
+  "reading_file": {
+    "path": "三国演义/修订/output/05-赤壁争锋/pdf/046-草船借箭-v2-a4-reading.pdf",
+    "bytes": 8543199,
+    "sha256": "cbbf032cdd2d8bbc129914c346144d00dad149083f750f582f21f95882da589a",
+    "git_blob_sha": "c765be8fe56866a366f271cd21800faf271413a6"
+  }
+}
