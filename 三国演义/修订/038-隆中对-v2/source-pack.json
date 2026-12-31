@@ -1,0 +1,371 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "sanguo-v2-038-art-and-reading.zip",
+  "pack_sha256": "52d2c3770cece86f18078ff5746fa98829d14127a4c179e0902f08b905fea92b",
+  "pack_bytes": 64478916,
+  "manifest": {
+    "schema": 1,
+    "series": "sanguo",
+    "episode": "038-隆中对-v2",
+    "volume": "04-卧龙出山",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/01.jpg",
+        "bytes": 1189881,
+        "sha256": "3a5ac72720919595ccb030c13006240e96064309076868466d498a1314e81b92",
+        "git_blob_sha": "eb9b4916b7f6e9b67511898f928d70388f91cffb"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/02A.jpg",
+        "bytes": 1166696,
+        "sha256": "03a365e65a1a97700e8dcd8d8eca7bab7c522bd43e27c8ea4a213e6de7c863d5",
+        "git_blob_sha": "595fa3bbdd1b6df4de38c9948ee357257303bdd4"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/02B.jpg",
+        "bytes": 1295799,
+        "sha256": "a469890575988f7de7738855c0abaff53ac6f4675d8fbc1ec37ab89ca9e93400",
+        "git_blob_sha": "a8e5e3490a78d9665c1e3ff54ae1df02fc46adce"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/02C.jpg",
+        "bytes": 1117141,
+        "sha256": "bf968086f91063daec058f5b6bdcbe98371d308688f85ec2ca572121005b3784",
+        "git_blob_sha": "7fa176b1ec552e459b91ddafe06f5f71f0a940a2"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/02D.jpg",
+        "bytes": 988258,
+        "sha256": "1b05f5f0232fc59caf0649218f877051121068b4e10418be7d63d4177340b0c0",
+        "git_blob_sha": "80e65ae2b6a8f3948bd43b648e18582732efee28"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/03A.jpg",
+        "bytes": 1084132,
+        "sha256": "f48f5bb3fe16a17bb4606ebbab9ed331672217439be3f3c57c3035cc54e166af",
+        "git_blob_sha": "c7caada1e1726676348422f9fec1a793f4e1df5e"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/03B.jpg",
+        "bytes": 1077151,
+        "sha256": "1020caee278660b8494b708614aa55320f4686260aebe5c26a4736c5c0a7b38c",
+        "git_blob_sha": "51a5dbc9cbd37a36a345984e57fdded13641d53e"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/03C.jpg",
+        "bytes": 1066158,
+        "sha256": "0a840487ab0e5d41091910cfce825b7b262ccbec93633c4c44c0b2234483e02c",
+        "git_blob_sha": "28a25df48c341a331ade3b4fdb17dbea900a4822"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/03D.jpg",
+        "bytes": 995347,
+        "sha256": "96690a6acfc708eb96fabc4f6dc1629663a4ba02403554b907d55d109602e0ea",
+        "git_blob_sha": "7907a5f6c54347a9bd78858cf8ad19cd4811a06d"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/04A.jpg",
+        "bytes": 1032798,
+        "sha256": "5cd27a4130c0cba694c7b4feb3df0cea3c53098244c6d2bd5b23a50b61cb60c8",
+        "git_blob_sha": "5bce534d5915f0502a19683e1aed8a5cebcd879d"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/04B.jpg",
+        "bytes": 1245270,
+        "sha256": "ed557cd7d56b79cd6a275760388bfb9a468c0802d400fede6f5def84df295c7d",
+        "git_blob_sha": "aa379bf49d3f1df0384e683ae47ce67ad7fa6bf6"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/04C.jpg",
+        "bytes": 960247,
+        "sha256": "a7e8b0c8827e25ed0d5ab190a55b5aa4094ba4c26c1a28c6717fdc8c0625fee3",
+        "git_blob_sha": "94fd814857a8b04c642b4971538154ffcdc97d39"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/04D.jpg",
+        "bytes": 970505,
+        "sha256": "660f3e2488ff97dcd34bdaccb66a44787e55e4e538ad4afcd46c6bdbdb5769a1",
+        "git_blob_sha": "55693e93d05be7df60ef1ff1097a3734e203f8d6"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/05A.jpg",
+        "bytes": 881371,
+        "sha256": "7f0c1ca4e7c076c5f69641bbc25ea49e5244ea3d12cc77b8753f05ba9fa0eb62",
+        "git_blob_sha": "e02679c821216d69f0acae214a55ebcf9d4044d3"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/05B.jpg",
+        "bytes": 1000166,
+        "sha256": "517281449b9755d9ced67db33088f7f73e7e0193665ffbcdb567c80efb5888d3",
+        "git_blob_sha": "8bc743ff2c715bfe36cb5b2d6345b8cadca6a0fa"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/05C.jpg",
+        "bytes": 1202707,
+        "sha256": "086c7cf69b9a56ea55fbe5351e47a3e1eca480096000df84fc56a3c9dbeac638",
+        "git_blob_sha": "5f84b46e050a3011e2a29709c26aae5a56387032"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/05D.jpg",
+        "bytes": 1144226,
+        "sha256": "dbcbf6aa38f97a1f1f90f39af7b83435a4901b76f7442f19a5b0e97ee1553331",
+        "git_blob_sha": "b0fde48e57d35ea8e8fe740476bcb87f1f54a48a"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/06A.jpg",
+        "bytes": 991840,
+        "sha256": "6d66511723483e146438b29bbaeb624a496fb16635f13a1e3f05354ac28f3343",
+        "git_blob_sha": "23d552d6321b953ff068064bea7e7197a001a70e"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/06B.jpg",
+        "bytes": 1118387,
+        "sha256": "c54e8ade0c83769e8269614ee96eb710fca12bbb90712eaa048ee23b4373c5fb",
+        "git_blob_sha": "08b19818af6bed9b579a9d671429c4b8f5735b42"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/06C.jpg",
+        "bytes": 1129362,
+        "sha256": "b80f5671a82302ddf09aa7968502891a4b286a1aa28819adf399d0221b9781ac",
+        "git_blob_sha": "c72f8560e0a1cc06fcdb2079848cde4ae138dd55"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/06D.jpg",
+        "bytes": 1213107,
+        "sha256": "019dbe32acbbad5dc6166d9d77e7cd31722238645c7fb4f31d29518f005ea7a1",
+        "git_blob_sha": "de25d1815b4b4303d357e7471614c9421af7fcfa"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/07A.jpg",
+        "bytes": 1197688,
+        "sha256": "1d022bb5c0164aaefc12276719e2baed9c7413df18e58e20c3718864db090206",
+        "git_blob_sha": "3a097963864d38e82356dbff58f50a2d7adbe642"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/07B.jpg",
+        "bytes": 1183316,
+        "sha256": "1230401925580c9414219590d8117b65c9cfc717d0fa92b26ceeefc2dd36e9d8",
+        "git_blob_sha": "58c33016d8c919b4ff48864fa894d494728a9860"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/07C.jpg",
+        "bytes": 983752,
+        "sha256": "53e1229d0723c58b243c292d3ed17e8db1ea55662d536a1af7f23e78ac7ee511",
+        "git_blob_sha": "7438874b491d68b80132b635911afc886c08ed0e"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/07D.jpg",
+        "bytes": 1136095,
+        "sha256": "db9e882eca02cdaeac20008bd3c4d4d363845ad1311dcd883eca966e85167a02",
+        "git_blob_sha": "4f80622a1c23b3fbd28d72c36458bce4ccea4875"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/08A.jpg",
+        "bytes": 1372025,
+        "sha256": "6d342afa00b2234efb7b333989d18bb3f77d012555b53cf6bbb164dae008a2f8",
+        "git_blob_sha": "f474dbe67e5b5b614cb4befebc0b3a0426e48c05"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/08B.jpg",
+        "bytes": 1150605,
+        "sha256": "0e1344db4cf25af7be4d0973bacca9b00294046715e862ea87ebdd8e8043d8b5",
+        "git_blob_sha": "519d41b95077eed85cb08df7be2d86ccef9b2020"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/08C.jpg",
+        "bytes": 1300760,
+        "sha256": "9fdf8431a2a07867d8da8e62f92348d085752da46450ac6288f000d1d440d0a3",
+        "git_blob_sha": "02439acbd4a2738fd50734f3e19406f62236af68"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/08D.jpg",
+        "bytes": 919597,
+        "sha256": "af466c74e28cd6fbe4104595f9a4c0174fc90957ebc530fb955c745f9fbd00b5",
+        "git_blob_sha": "94182b09f6032b1eff76849ceafb83e7c48cf1c2"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/09A.jpg",
+        "bytes": 1096455,
+        "sha256": "5f353821b246ea3f85b4c56e1d9d3e01c94a7d038d152ddcc935390c02c73ab0",
+        "git_blob_sha": "116c1de4934608c37ff8b211112e57b5a6dd5096"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/09B.jpg",
+        "bytes": 1094470,
+        "sha256": "14efe9756bed4f339a94e304af4494147bfe2876253c8efcc23a8aadac8d39da",
+        "git_blob_sha": "30520b04fe51cfd0102dacd4fb5d5debd9a2836d"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/09C.jpg",
+        "bytes": 1194946,
+        "sha256": "080cab3a563651b5364f843078781032dea6c5681954f8860ed87489bca9bc94",
+        "git_blob_sha": "53dee06c03cc2cc1afdb8ce75f2d15d31e70feb1"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/09D.jpg",
+        "bytes": 1193923,
+        "sha256": "56e5d2408b75c1a203dc7d185277a3ad0349268664c6172df2c6a56b1c65961e",
+        "git_blob_sha": "28ecf7389a20746eaf9bebaadb9d9c8a8d3abf26"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/10A.jpg",
+        "bytes": 1087767,
+        "sha256": "7fad73796a09ed3b8cd4a0c31a4defce4ad5e213c82c52721be47b4ab7617e70",
+        "git_blob_sha": "d10a60e467faf167e09622629597ceceb85258a6"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/10B.jpg",
+        "bytes": 1186487,
+        "sha256": "1f71b978fcf34e99c56742fa60a24f5979b6ad17a1d4604d028b9be267690da2",
+        "git_blob_sha": "b263e697ee58dff2d7894b90495914a7c15e64fa"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/10C.jpg",
+        "bytes": 1068163,
+        "sha256": "16754adf98be63f8c84d0b3ee3e330ef1116be4fbdd934c7a40ad04a889beffe",
+        "git_blob_sha": "994864ee2eaab5f7d1091ebe93e7c0ac6290ed71"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/10D.jpg",
+        "bytes": 991146,
+        "sha256": "049797eb0088773aeeb43eb0f2624f1320342b81b6ac7954391feda4fd997de9",
+        "git_blob_sha": "4bb5b20a704b57db823b4b68e8d73ba2d45f20ad"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/11A.jpg",
+        "bytes": 1078645,
+        "sha256": "de0e95d346bede6037bbaf1a542e5e9c0f6c040572cb42edd665c427cdc8c0e0",
+        "git_blob_sha": "a1ba6dceea24377228babee985cbd868b3957f91"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/11B.jpg",
+        "bytes": 1213935,
+        "sha256": "cb358619b468bb527db01b91ba0b4c43d035cdee4c406ce7f2e60c88f2f0f0d4",
+        "git_blob_sha": "c8d72422a3be4dc4a61fcb93dff7e0aca181449b"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/11C.jpg",
+        "bytes": 1086218,
+        "sha256": "ecf822e2e565f017d559a3376f9a1540bd7ffb52c8cb5959269ba86bbe7678d6",
+        "git_blob_sha": "b7da378327e119c7acc8202c2294b217295a5193"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/11D.jpg",
+        "bytes": 1024543,
+        "sha256": "7b157dd1db570eab6391d6b45bab07302a6ea7f0e49004b8bd59c0337afe7236",
+        "git_blob_sha": "9fcfc7533222f9c32c13aa875c364df07b3c4b52"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/12A.jpg",
+        "bytes": 1158912,
+        "sha256": "50d5356797ec084d3a153be164668a1aacbe8bcb861bc4e4b8cc74c9e8727c3d",
+        "git_blob_sha": "3da1c83408cba9707156c2c80086e91e7cf2c382"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/12B.jpg",
+        "bytes": 1030647,
+        "sha256": "48143ddcba34e00a64c890c37ac23ebe06aaa00e24771eb41d6ffc43e70bfba1",
+        "git_blob_sha": "f263b3a2543008ca844fc9480ad78f6806c823d6"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/12C.jpg",
+        "bytes": 1063423,
+        "sha256": "d0367cddbce3744a756eb6316aba081255393554d78565471b08a19b428ecd58",
+        "git_blob_sha": "0ea8d076506862f64ad0e5fdf8cbb0f1fd252c64"
+      },
+      {
+        "path": "三国演义/修订/038-隆中对-v2/原画/12D.jpg",
+        "bytes": 900671,
+        "sha256": "9a54f17d2d91e7a8a7b6229d49c1ff5e4c07a661d43a9450487cf72615ae4d30",
+        "git_blob_sha": "3880edbc060f26baaab8eab0591aab5e0730e7ea"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/038-隆中对-v2/pages/01.jpg",
+        "bytes": 479931,
+        "sha256": "35ed2a3edbe2699b53cc58647fa40edef5f099fadcc78c728204f728497b3a7b",
+        "git_blob_sha": "466db404ad2a5d3af8ea1b9fd0511f458f44fbae"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/038-隆中对-v2/pages/02.jpg",
+        "bytes": 555476,
+        "sha256": "8ff8c736c40c05c4507b65e556f35177b7027ab0cacd5a9ce560ad3192077fcd",
+        "git_blob_sha": "3e5e2fc33e1eb50f211567c9bbec9695bca01f77"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/038-隆中对-v2/pages/03.jpg",
+        "bytes": 533234,
+        "sha256": "c1c32af7620db5069fe285220884c269158f6de53e39cc17af7e12e2fcdee2fc",
+        "git_blob_sha": "2d327e357e208e11ea6e875c2ecdef784dbfc368"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/038-隆中对-v2/pages/04.jpg",
+        "bytes": 526961,
+        "sha256": "39dc4b8b6d6602d88e999e35149d08d0d150847764e34e23713ba4d9ed73e64c",
+        "git_blob_sha": "8cc53f16fd0ae072261d05945324c2ac124a4fc8"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/038-隆中对-v2/pages/05.jpg",
+        "bytes": 507653,
+        "sha256": "d131c879d2dbc428f6c1ca6283d502679c41471e758dc884b11a1a5e7e968f18",
+        "git_blob_sha": "4208f44cdd62a7beae6d05dd89cb2b07812249fc"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/038-隆中对-v2/pages/06.jpg",
+        "bytes": 552578,
+        "sha256": "384de1d4ccdf117fbd783a2452eb5c6ea1cee1d33c66684aa4e873fcc9653a7f",
+        "git_blob_sha": "b7389bffa35db0dfed6736216d5c300e6cc26702"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/038-隆中对-v2/pages/07.jpg",
+        "bytes": 569012,
+        "sha256": "27f2dc4ddc9a1c3eac5ed462e3023d207f474bb2e6ff9343672538ee4694edd9",
+        "git_blob_sha": "c8154ec96969d1b902c4eb93ac66c25ea06ea764"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/038-隆中对-v2/pages/08.jpg",
+        "bytes": 496791,
+        "sha256": "3aae381944c1304be93b26b075905e56bf459652733acaafaa55c3a00ed650bc",
+        "git_blob_sha": "239c384d5083ac43970ffa00214df586ab6e6b21"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/038-隆中对-v2/pages/09.jpg",
+        "bytes": 566703,
+        "sha256": "4d5ef26c92c5bcf71d0559a13d2adbcd287eebb284cb369b6a8fe7edc78f9d3c",
+        "git_blob_sha": "9bca415c77cee86254d665d9141b998635e75c4c"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/038-隆中对-v2/pages/10.jpg",
+        "bytes": 537708,
+        "sha256": "ac68d8e6befd5279d93761c3d155427a483b3bc0b309f1818348cabbeb9f0eea",
+        "git_blob_sha": "951b3e3de36e7966a291092ff8da0c3398087b90"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/038-隆中对-v2/pages/11.jpg",
+        "bytes": 550884,
+        "sha256": "04f28cec10e09d1d08927514888cbdf817eb0e0374df0b2da50707e80f28cdd9",
+        "git_blob_sha": "61543734d576f426a9983014319034d7ed1d4ecc"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/038-隆中对-v2/pages/12.jpg",
+        "bytes": 497877,
+        "sha256": "7a488425f9dce0be582ccfe383cab76df3f38c8d4aaf2a589ec3b302e72e716b",
+        "git_blob_sha": "562c4f9da85f20c75377d085fa6be3af16f5dfa8"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/pdf/038-隆中对-v2-a4-reading.pdf",
+        "bytes": 8495611,
+        "sha256": "a51c742ce4675ae66adb290d2c515a497805cafa11c0f24a0451f01b2d798002",
+        "git_blob_sha": "2430602e1abea29fd481ed0a6e77beaa1c49381b"
+      }
+    ]
+  },
+  "reading_asset_name": "sanguo-v2-038-a4-reading.pdf",
+  "reading_file": {
+    "path": "三国演义/修订/output/04-卧龙出山/pdf/038-隆中对-v2-a4-reading.pdf",
+    "bytes": 8495611,
+    "sha256": "a51c742ce4675ae66adb290d2c515a497805cafa11c0f24a0451f01b2d798002",
+    "git_blob_sha": "2430602e1abea29fd481ed0a6e77beaa1c49381b"
+  }
+}
