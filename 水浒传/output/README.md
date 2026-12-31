@@ -1,6 +1,6 @@
 # 水浒传 · 全集阅读目录
 
-> **第一卷已升级为V2，可直接打印。** 其他未完成重制的旧卷不建议打印；[质量复查报告](../../质量审查/2026-12-31/README.md)。
+> **第一、二卷已升级为V2，可直接打印。** 其他未完成重制的旧卷不建议打印；[质量复查报告](../../质量审查/2026-12-31/README.md)。
 
 [全集规划](../全集目录.md)
 
@@ -20,20 +20,20 @@
 - [009 林冲棒打洪教头 · V2](../修订/output/01-星落江湖/009-林冲棒打洪教头-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/01-星落江湖/pdf/009-林冲棒打洪教头-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-01/shuihu-009-linchong-bangda-hong-jiaotou-a4-300dpi.pdf)
 - [010 风雪山神庙 · V2](../修订/output/01-星落江湖/010-风雪山神庙-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/01-星落江湖/pdf/010-风雪山神庙-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-01/shuihu-010-fengxue-shanshenmiao-a4-300dpi.pdf)
 
-## 第02卷 智取生辰纲
+## 第02卷 智取生辰纲（V2已发布）
 
 [高清打印（300 DPI）：合订本及十个分集](../第二卷打印下载.md)
 
-- [011 林冲雪夜上梁山](02-智取生辰纲/011-林冲雪夜上梁山.md) · [阅读版 PDF（180 DPI）](02-智取生辰纲/pdf/011-林冲雪夜上梁山.pdf)
-- [012 杨志汴京卖刀](02-智取生辰纲/012-杨志汴京卖刀.md) · [阅读版 PDF（180 DPI）](02-智取生辰纲/pdf/012-杨志汴京卖刀.pdf)
-- [013 杨志北京斗武](02-智取生辰纲/013-杨志北京斗武.md) · [阅读版 PDF（180 DPI）](02-智取生辰纲/pdf/013-杨志北京斗武.pdf)
-- [014 晁盖认义东溪村](02-智取生辰纲/014-晁盖认义东溪村.md) · [阅读版 PDF（180 DPI）](02-智取生辰纲/pdf/014-晁盖认义东溪村.pdf)
-- [015 七星聚义](02-智取生辰纲/015-七星聚义.md) · [阅读版 PDF（180 DPI）](02-智取生辰纲/pdf/015-七星聚义.pdf)
-- [016 智取生辰纲](02-智取生辰纲/016-智取生辰纲.md) · [阅读版 PDF（180 DPI）](02-智取生辰纲/pdf/016-智取生辰纲.pdf)
-- [017 二龙山夺寺](02-智取生辰纲/017-二龙山夺寺.md) · [阅读版 PDF（180 DPI）](02-智取生辰纲/pdf/017-二龙山夺寺.pdf)
-- [018 宋江私放晁盖](02-智取生辰纲/018-宋江私放晁盖.md) · [阅读版 PDF（180 DPI）](02-智取生辰纲/pdf/018-宋江私放晁盖.pdf)
-- [019 晁盖上梁山](02-智取生辰纲/019-晁盖上梁山.md) · [阅读版 PDF（180 DPI）](02-智取生辰纲/pdf/019-晁盖上梁山.pdf)
-- [020 义士尊晁盖](02-智取生辰纲/020-义士尊晁盖.md) · [阅读版 PDF（180 DPI）](02-智取生辰纲/pdf/020-义士尊晁盖.pdf)
+- [011 林冲雪夜上梁山 · V2](../修订/output/02-智取生辰纲/011-林冲雪夜上梁山-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/02-智取生辰纲/pdf/011-林冲雪夜上梁山-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-02/shuihu-011-linchong-xueye-shang-liangshan-a4-300dpi.pdf)
+- [012 杨志汴京卖刀 · V2](../修订/output/02-智取生辰纲/012-杨志汴京卖刀-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/02-智取生辰纲/pdf/012-杨志汴京卖刀-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-02/shuihu-012-yangzhi-bianjing-maidao-a4-300dpi.pdf)
+- [013 杨志北京斗武 · V2](../修订/output/02-智取生辰纲/013-杨志北京斗武-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/02-智取生辰纲/pdf/013-杨志北京斗武-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-02/shuihu-013-yangzhi-beijing-douwu-a4-300dpi.pdf)
+- [014 晁盖认义东溪村 · V2](../修订/output/02-智取生辰纲/014-晁盖认义东溪村-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/02-智取生辰纲/pdf/014-晁盖认义东溪村-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-02/shuihu-014-chaogai-renyi-dongxicun-a4-300dpi.pdf)
+- [015 七星聚义 · V2](../修订/output/02-智取生辰纲/015-七星聚义-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/02-智取生辰纲/pdf/015-七星聚义-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-02/shuihu-015-qixing-juyi-a4-300dpi.pdf)
+- [016 智取生辰纲 · V2](../修订/output/02-智取生辰纲/016-智取生辰纲-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/02-智取生辰纲/pdf/016-智取生辰纲-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-02/shuihu-016-zhiqu-shengchengang-a4-300dpi.pdf)
+- [017 二龙山夺寺 · V2](../修订/output/02-智取生辰纲/017-二龙山夺寺-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/02-智取生辰纲/pdf/017-二龙山夺寺-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-02/shuihu-017-erlongshan-duosi-a4-300dpi.pdf)
+- [018 宋江私放晁盖 · V2](../修订/output/02-智取生辰纲/018-宋江私放晁盖-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-018-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-02/shuihu-018-songjiang-sifang-chaogai-a4-300dpi.pdf)
+- [019 晁盖上梁山 · V2](../修订/output/02-智取生辰纲/019-晁盖上梁山-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-019-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-02/shuihu-019-chaogai-shang-liangshan-a4-300dpi.pdf)
+- [020 义士尊晁盖 · V2](../修订/output/02-智取生辰纲/020-义士尊晁盖-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-020-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-02/shuihu-020-yishi-zun-chaogai-a4-300dpi.pdf)
 
 ## 第03卷 武松行侠
 
