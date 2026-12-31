@@ -1,0 +1,365 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "shuihu-v2-025-art-and-reading.zip",
+  "pack_sha256": "5c9b80cb73c993e53c08a57b686c5fe93ec6e0db7acb3604b7671a78d9bf846e",
+  "pack_bytes": 51235633,
+  "manifest": {
+    "schema": 1,
+    "series": "shuihu",
+    "episode": "025-武大郎遇害-v2",
+    "volume": "03-武松行侠",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/01.jpg",
+        "bytes": 890157,
+        "sha256": "311c272e040c153b144ddecd9da5dc051835c8922d2176aa5b3a645ad2134baf",
+        "git_blob_sha": "8f1b469800be25cb5794a5b55602bf46d6901c0b"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/02A.jpg",
+        "bytes": 1036057,
+        "sha256": "3fc5305bf92fb28b721cb77b6454ee3302d9c5eb6d91b5d0d9dd191b38d03fd5",
+        "git_blob_sha": "35ff48648ddca657f0f401640bcee0e337a56c5b"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/02B.jpg",
+        "bytes": 911157,
+        "sha256": "da703b55120280301daeede9f9f2465612a4798f2af52fc8dc1769c6e99bd9aa",
+        "git_blob_sha": "71880739a36e3f39099d4eaa8c527b76ba503640"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/02C.jpg",
+        "bytes": 934234,
+        "sha256": "b880f6910ff06817e989124abf0fd983910b872c083712031fd323ef9d6a4353",
+        "git_blob_sha": "189dd67fa52909cb58f728def25a6e7cd0b65fa0"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/02D.jpg",
+        "bytes": 844544,
+        "sha256": "2b977cbb833e51361fda499a0ffbc7e115b33a2c0742a1ebd68b0b8748e52352",
+        "git_blob_sha": "363ee056560c9484a1ca9d8fe2d83b348e71483e"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/03A.jpg",
+        "bytes": 807945,
+        "sha256": "1515717d01a9d62f159b773a8cb366dba3c64c80c635b6c9e3fef5186eca636a",
+        "git_blob_sha": "78ccb6a5147b34c0e286c70d9cec2c186193ebc0"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/03B.jpg",
+        "bytes": 859834,
+        "sha256": "df920f86a4807afd7a2b4c8702f46776fc040a6483294aa903104699913b49a7",
+        "git_blob_sha": "5816c135d3173c6318bc6c8461036a7775e22353"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/03C.jpg",
+        "bytes": 862491,
+        "sha256": "3733dbc138311d2e3fcc292ec9a4f1706dfd8b6e5169944e78396299278415af",
+        "git_blob_sha": "245ff6cd7c1c8c1bbb7fc672f086e685c4bdbcef"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/03D.jpg",
+        "bytes": 680806,
+        "sha256": "bdb959ede54b04d4af969f848c4300b35e99a458dec55e656aaa160cc5e880be",
+        "git_blob_sha": "ab539cda2b1539087bf1a957f895bc4faba910d5"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/04A.jpg",
+        "bytes": 998461,
+        "sha256": "9c056b87892df2e9172b02beb146fc0028e77034884b3fe8f07efbdf38f8d268",
+        "git_blob_sha": "1285a1fb08add3dcd00c4c61e2b22a1b7f65c97f"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/04B.jpg",
+        "bytes": 826032,
+        "sha256": "211dde0df80fdfc51b502ab6aa0497788aace366655c941857c5d3ba125f970d",
+        "git_blob_sha": "0e89c589dae639b6e938958d53e43c2b10ac4e9e"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/04C.jpg",
+        "bytes": 945650,
+        "sha256": "502351dd5044b93a8a8d061be8c5069297965d04ea038a9edb70cfc420366359",
+        "git_blob_sha": "fab4e4867f69f16d404fd1b80dd6931ef5b8643e"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/04D.jpg",
+        "bytes": 951917,
+        "sha256": "9f684028ad55a214fa4bd86c1c51de48d4c13153209e1d82cadde20edfe5a269",
+        "git_blob_sha": "3dc76b65d6d1649050fb40602700f3bc4d1a0ea5"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/05A.jpg",
+        "bytes": 969505,
+        "sha256": "05d592dcb4473b073ed25ec25bdd35443cd6d24222c6dd87752ccaa615fbd9be",
+        "git_blob_sha": "48a58103a2460078626927834f8e7722762ec033"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/05B.jpg",
+        "bytes": 890297,
+        "sha256": "923c3080b94b6691971e7db8e91fdef01f284d86ee090a427b4bcc72ee59feb1",
+        "git_blob_sha": "9a3cbff447945a38557d8f15fe4d83c3791c74d1"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/05C.jpg",
+        "bytes": 738807,
+        "sha256": "b32f7f129bd51a51064a1816e999f3caa27760b5f0350facf56931b14637d102",
+        "git_blob_sha": "9883526b4588f138a2aa91e4abe05796794cedb9"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/05D.jpg",
+        "bytes": 787686,
+        "sha256": "41c892f97dea2a602ea964f42948039220b7b3428916261b7c68a2daf6c1d655",
+        "git_blob_sha": "4099b1f090824862ebe353c3805c716c282b155b"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/06A.jpg",
+        "bytes": 879130,
+        "sha256": "4f92eeecb0de5e42c0d19e4d557cbcf16ff7f73007b312b2fb453797a637053e",
+        "git_blob_sha": "ecd0394651d9a8d0d1eba92312ca99737ee4549b"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/06B.jpg",
+        "bytes": 898591,
+        "sha256": "4b52efd12a358237d9355d1f5ef814df5b465a868cb7048321346af1605ba711",
+        "git_blob_sha": "41892c00a5b404a7309c93f56eb3ed2ee85fd2b8"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/06C.jpg",
+        "bytes": 832548,
+        "sha256": "fe19a23058b2793b3ca527d606b29a02853f0f3a8e85596c21bc52359a323b90",
+        "git_blob_sha": "01f52166b77d68e7d1a784cbeb7078b65733530c"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/06D.jpg",
+        "bytes": 941371,
+        "sha256": "8537ae0588576bb0a14f2a99a7fa2db40b4c6e623a538547bd2235903049298c",
+        "git_blob_sha": "1b7ae496c2cfea6aa9592824bb563f0864f0389f"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/07A.jpg",
+        "bytes": 785551,
+        "sha256": "db84e5022b351be2076474e6e1a6f0836e844dd3c9c036adbfec2f44221bedcb",
+        "git_blob_sha": "da2ced326305150d54bf9c830859c69a33617c12"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/07B.jpg",
+        "bytes": 920122,
+        "sha256": "69765b6b747ca15f3b8e3e4dcc65f44634f039b593dce8b8e00004d7ba9632a9",
+        "git_blob_sha": "4a9ad4fbd8194671b9a708c95a2b0009e57d68e8"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/07C.jpg",
+        "bytes": 993803,
+        "sha256": "a9508e0ee0747a942b09a7977e2ef2aaf2e823e24df82aff200b68cb3ef4d0c8",
+        "git_blob_sha": "f2b403e9b59f097258e300db92efd67d1cf863ed"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/08A.jpg",
+        "bytes": 743370,
+        "sha256": "aebbdbc34c3e0d14a8be05286950d4da489437447a359c6ab01a48e29de3b6f0",
+        "git_blob_sha": "8095843d115451a4da05936d8d889e26d3d7f681"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/08B.jpg",
+        "bytes": 823506,
+        "sha256": "34f163b3caba8612e17835f25faef84bdab2f9c5d0b21b25fb624f254421fa48",
+        "git_blob_sha": "efc28a98e1353d499dfc7c6711113eb62484b882"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/08C.jpg",
+        "bytes": 745495,
+        "sha256": "fa0e1543cd789f31a2e09f9aee5016295c28743d5a8826c48356d10289323570",
+        "git_blob_sha": "90e58689630b6875ca390a964c19ff4170504860"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/08D.jpg",
+        "bytes": 880203,
+        "sha256": "b6b93239b0dc74c3b4c8da62fb71727bf71b7478eb6c97bac401244fcc4f3545",
+        "git_blob_sha": "6b50d0443a992a5d2b87f33c19c75fe7d0dbe739"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/09A.jpg",
+        "bytes": 960594,
+        "sha256": "182e5fea3c930cfaad00062af8f54232ce085d577979eaad77ce516c873a5b51",
+        "git_blob_sha": "f6e764b63668d1e776d4c8671721e9bb96d03ad1"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/09B.jpg",
+        "bytes": 1020490,
+        "sha256": "da145ce55f7ec09c32b4c01a64a2c60efa13a541b8140c8aad27e2495dd33d60",
+        "git_blob_sha": "e381950edef04da394172b517770c42bf2d9f01b"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/09C.jpg",
+        "bytes": 908347,
+        "sha256": "c7dd4989835d400608164106158e6bf3fc41e9a93ad48f03fdc9f2b975113c9c",
+        "git_blob_sha": "416196ea0510dc5dda41fa580628056f4ed2a77c"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/09D.jpg",
+        "bytes": 1036707,
+        "sha256": "1ed66e016f438cfe1844833eb8d02a7b809110283446cfac3f5332515d8eee7e",
+        "git_blob_sha": "cba98aa6aff6fe0846a8ac51dbe9c88234822173"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/10A.jpg",
+        "bytes": 890726,
+        "sha256": "a016a0f61845b19bd9d990a38b9de27e12e6b442c0b2fed7f23b2b6e7fba865e",
+        "git_blob_sha": "9be40e8eb5f7fb45efc3ffc6e5513339890f48e7"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/10B.jpg",
+        "bytes": 779419,
+        "sha256": "62fbb8c02ce89d0b230abe543a5c021c8545ee6bf440d7dcc62321bc5ea49718",
+        "git_blob_sha": "b2ce2ffa553a5ec9c80fc3d493764ee07b1e90dc"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/10C.jpg",
+        "bytes": 963085,
+        "sha256": "08310e7676aa3e56dc7e557cca1f16900e421b19db6e16d59e4c0e4f1367c6c3",
+        "git_blob_sha": "cb9554095aab7378ba159b652d7ca6ba1eca8e39"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/10D.jpg",
+        "bytes": 897223,
+        "sha256": "9de5582a26756d46f53ffbdbb799048518a77e59747d0d9267db73fc63b39b77",
+        "git_blob_sha": "a8200ea1f826236fbd8ac414e0cd8b518b8e71ea"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/11A.jpg",
+        "bytes": 850687,
+        "sha256": "f2fc937d96a3159ef6d130a07a49c80a0ae6e744fc926b044d453b0f2d4f1d5c",
+        "git_blob_sha": "2c8c3b314a9d0ee751473cbccb89d717e24415c1"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/11B.jpg",
+        "bytes": 706386,
+        "sha256": "36e15bb712ba01e44fd68ea883505fee8485c7b7d65c5d217abf312c183a0879",
+        "git_blob_sha": "1e9bf609ba8d4cdcc1ddf59a34f91feb30268aae"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/11C.jpg",
+        "bytes": 701529,
+        "sha256": "0c77ca7e9772f40c435b0eaaaad5191fea019f50dc6da35ab9c25a9e124b1174",
+        "git_blob_sha": "82bb0a02701ee72f10d374fd55884ded2a4d545c"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/11D.jpg",
+        "bytes": 850757,
+        "sha256": "2052a1aa76ddd5bad2f22561483833cc6f6b75ce0cbcbb4a79d1adf124bef527",
+        "git_blob_sha": "0fad3add17e8c588b5f06c60541df43828140a05"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/12A.jpg",
+        "bytes": 860784,
+        "sha256": "631bb472d05b0399d8b14f519fd5481653e7764089278956b734b03bff7916b1",
+        "git_blob_sha": "fe555f5167bacd59503695ef7acdc7ef72039e79"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/12B.jpg",
+        "bytes": 790562,
+        "sha256": "d8c62c28e376f3872e58a7cbf64e81d2935aa9ac94a47e30e3c087b8e7e72927",
+        "git_blob_sha": "fd62cbf7946ba96f12f781f6bae28bcbed06b7dd"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/12C.jpg",
+        "bytes": 721768,
+        "sha256": "aae3b7cd2e5acc82faa86ebdfef62c039e6bb9739eb8968974843f475deef8e9",
+        "git_blob_sha": "6378e2fa3476b9765fc37fc95ec731af93dd1826"
+      },
+      {
+        "path": "水浒传/修订/025-武大郎遇害-v2/原画/12D.jpg",
+        "bytes": 847158,
+        "sha256": "fe4d2ae03cb5c53c0aff832d58313d994c6547333b9ca59c70da8db63f6ed77b",
+        "git_blob_sha": "ba739a4ae1bdbff8ea9fcdbe943514e3a020db35"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/025-武大郎遇害-v2/pages/01.jpg",
+        "bytes": 395753,
+        "sha256": "5f3130fcf19a9ac64b785db44098cf0ba87c496a79c74cce3d08d58d5dd67ccc",
+        "git_blob_sha": "04441dcee3405ad14c5f4444f5106a37ae757d87"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/025-武大郎遇害-v2/pages/02.jpg",
+        "bytes": 504959,
+        "sha256": "54fac4bb81d4fd4d939475ecec70e368f09224162e5c8ea3c53b331f9c53e3d2",
+        "git_blob_sha": "8a037a68d3658eac22857d7ccb167e584f0baf52"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/025-武大郎遇害-v2/pages/03.jpg",
+        "bytes": 432947,
+        "sha256": "772f549444767326220b49781defef1ac0568a3396ebadea10b596ca08e8e523",
+        "git_blob_sha": "33571edb91563301265d46a27ec6b6397ad0a1c5"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/025-武大郎遇害-v2/pages/04.jpg",
+        "bytes": 490888,
+        "sha256": "1cb7d32fba14541e59df8e9af64a920cc3afb80062d73377dfa3f98e209ff994",
+        "git_blob_sha": "e6ffcb1a3fb69413a83180d0599c38d9ed5b499d"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/025-武大郎遇害-v2/pages/05.jpg",
+        "bytes": 458746,
+        "sha256": "d9516c31d208ee6066c8e27923eb8573f0ea8e603df033975ded7a505799a07d",
+        "git_blob_sha": "5eeb09540c4ac17f62b0f49f730a7c04b6949a7b"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/025-武大郎遇害-v2/pages/06.jpg",
+        "bytes": 482118,
+        "sha256": "5619aed8d2d02231b45cfadfb1c861a95447ea8ec0a7dcffd1547a211ff5ebc1",
+        "git_blob_sha": "7179e8e9d1aca668dd761d69b1c3df0d2b515fa4"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/025-武大郎遇害-v2/pages/07.jpg",
+        "bytes": 464218,
+        "sha256": "1c0ffc76846e590c5723b5d3db3f658d65fa531b0b3d81b530dbed20d1301f5d",
+        "git_blob_sha": "83f0c80d6a2fef10beee2628a8b98959d47eb84e"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/025-武大郎遇害-v2/pages/08.jpg",
+        "bytes": 437480,
+        "sha256": "24f0dccaa64bc56066c7c6a1f797b16de97f92842ad0561ddff226ed3bce8dad",
+        "git_blob_sha": "0944e1de15a2db23a1fb1e49b0a319249b099e76"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/025-武大郎遇害-v2/pages/09.jpg",
+        "bytes": 527175,
+        "sha256": "2cd3cca262677d08b81802bfb792feb828bba05b21e1e3df32029440863af6cf",
+        "git_blob_sha": "c77c1e6b68c475afc30644ef44f3ea0b11229112"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/025-武大郎遇害-v2/pages/10.jpg",
+        "bytes": 477014,
+        "sha256": "20b0bcbb68950a9bd74a1e502a23852842f432bebf1edb293feb457c702e8cd2",
+        "git_blob_sha": "b8930e554a96a12cae62efd0fb4b1384c1e8a1dd"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/025-武大郎遇害-v2/pages/11.jpg",
+        "bytes": 426864,
+        "sha256": "2ba63a9783d546a2bc89453c36c63790f6d4b89b8479ed14a6f2a608198f7a71",
+        "git_blob_sha": "a6f8ac1b730cd8d8962291796b3e30c2587eefc8"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/025-武大郎遇害-v2/pages/12.jpg",
+        "bytes": 431243,
+        "sha256": "4d237c16461867d92514df22f7615a90ba290f3aa5cfa1924e5433ec9a48b23b",
+        "git_blob_sha": "3c02061786444f169c2ea177783d8725543e8dbe"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/pdf/025-武大郎遇害-v2-a4-reading.pdf",
+        "bytes": 7516880,
+        "sha256": "7228df057619e9433d6daf9f85b2198194c1526ce55c9e4d3b33153fbb563796",
+        "git_blob_sha": "06a362a38f100932a792a426a9e7bc656dd8b990"
+      }
+    ]
+  },
+  "reading_asset_name": "shuihu-v2-025-a4-reading.pdf",
+  "reading_file": {
+    "path": "水浒传/修订/output/03-武松行侠/pdf/025-武大郎遇害-v2-a4-reading.pdf",
+    "bytes": 7516880,
+    "sha256": "7228df057619e9433d6daf9f85b2198194c1526ce55c9e4d3b33153fbb563796",
+    "git_blob_sha": "06a362a38f100932a792a426a9e7bc656dd8b990"
+  }
+}

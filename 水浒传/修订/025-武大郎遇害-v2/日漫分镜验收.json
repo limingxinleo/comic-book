@@ -1,0 +1,286 @@
+{
+  "schema_version": 2,
+  "episode": "025-武大郎遇害-v2",
+  "approved_sample_commit": "a0884a96f133cc6a396589a05d8c874c5c7b4c88",
+  "storyboard_sha256": "7cb58c105cf351bb24763210f75b961a4d369ba49cee70c4eef66fccec5de639",
+  "independent_rebuild_matches": true,
+  "reviewer": "水浒制作逐页目视复核",
+  "pages": [
+    {
+      "page": 1,
+      "print_sha256": "ebf9543bdf600490b4e3cbe75ee19f7348945abc0fe137ad0edea067556ee15b",
+      "panel_count": 1,
+      "layout": "封面单图",
+      "action_reaction": "武大129冬日健康体面炊饼商主题",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 2,
+      "print_sha256": "67e79f206c699961e2cabb3bc2ff4171838b4b9d35bff0c8a71aa622509cde0c",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "郓哥133正常公开市场问候、卖梨与武大善意提醒关照及告别，未成年人和成人关系分开",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 3,
+      "print_sha256": "fb793bbeda61825eb01a68d407df7e0fbdd7f8f6623b0f50ce2009a959c3a3d3",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "成年街坊流言、武大疑问、潘金莲成年及夫妇对谈",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 4,
+      "print_sha256": "7179f9999ba527690d14f836b623fdff35af3d64e21ab94aa92403b88acdbc0c",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "茶坊武大质问、西门庆同场动态怒斥武大后退、两成年女性惊惧及事后武大受伤休养非血腥",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 5,
+      "print_sha256": "120c90f0990a2235bdfea39e3b4ddde6f850cea9f254ec653043d5c761f55d31",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段不等宽反应格",
+      "action_reaction": "武大病五日，惦念武二，成年潘沉默、夫妇真实表情",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 6,
+      "print_sha256": "5aed07d9b5da1d46e9b993e4bf355dcf96fe76a953d61f26c3bb38ed5a17bd3a",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "三个成年人忧虑、分开位置，不画具体害人方法",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 7,
+      "print_sha256": "3250584173f1733ace9f6f2936be8241083b35f5ea07591434dadd3cc9541508",
+      "panel_count": 3,
+      "layout": "三横格不等高",
+      "action_reaction": "最后武大念二郎、夜色客观共同谋害死亡、修复后真正空炊饼摊及寂静冬街",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 8,
+      "print_sha256": "f8f897ad427fe317f58ee6c521c01da94af835226d750a0284c815e0133ca0b2",
+      "panel_count": 4,
+      "layout": "上不等宽双竖格＋下双宽格",
+      "action_reaction": "次日130B素衣成年潘与邻人、王婆吊唁",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 9,
+      "print_sha256": "65bfd8887fadd5c763885f3a719aec1318ff83de6cdb98051a777a64c7e2f3b3",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "何九叔134原固定衣脸及街头西门庆来问",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 10,
+      "print_sha256": "f73f41de1d2bb95097ae2612df129ea6122839d9cd5910d8b2f931ad66e8936f",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部并列竖格",
+      "action_reaction": "公共茶坊成年对话和何九叔疑虑，无交易手法",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 11,
+      "print_sha256": "8f44e3dcfe95ccbb145659e9f233421d8bb111fcf6b5dffbb37ee5c3002bc169",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "王婆迎何九叔，成年潘同屋素服问答，11C精准修回普通木厅，真实疑虑",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 12,
+      "print_sha256": "3677463399b9102c3fe19ad7898bc176bea7816debcd4185d004920e2e2d37d1",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "何九叔惊惧、近脸、撑凳后果、邻人王婆惊呼，悬念未揭",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    }
+  ],
+  "mechanical": {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 42,
+    "narrations": 9,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 284,
+    "narration_chars": 129,
+    "page_breakdown": [
+      {
+        "type": "页",
+        "title": "街市问候",
+        "line": 2,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 37,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "流言入耳",
+        "line": 13,
+        "dialogue": 5,
+        "narration": 2,
+        "dialogue_chars": 36,
+        "narration_chars": 25,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "茶坊风波",
+        "line": 25,
+        "dialogue": 3,
+        "narration": 1,
+        "dialogue_chars": 26,
+        "narration_chars": 15,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "卧病五日",
+        "line": 34,
+        "dialogue": 3,
+        "narration": 1,
+        "dialogue_chars": 36,
+        "narration_chars": 10,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "武二何时归",
+        "line": 43,
+        "dialogue": 3,
+        "narration": 0,
+        "dialogue_chars": 24,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "悲剧夜色",
+        "line": 51,
+        "dialogue": 1,
+        "narration": 2,
+        "dialogue_chars": 8,
+        "narration_chars": 38,
+        "art": 3
+      },
+      {
+        "type": "页",
+        "title": "邻里吊唁",
+        "line": 58,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 31,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "何九叔到来",
+        "line": 68,
+        "dialogue": 5,
+        "narration": 1,
+        "dialogue_chars": 25,
+        "narration_chars": 13,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "茶肆疑问",
+        "line": 79,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 23,
+        "narration_chars": 13,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "武家疑云",
+        "line": 89,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 31,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "惊疑未定",
+        "line": 99,
+        "dialogue": 2,
+        "narration": 1,
+        "dialogue_chars": 7,
+        "narration_chars": 15,
+        "art": 4
+      }
+    ],
+    "failures": [],
+    "mechanical_pass": true,
+    "manual_visual_review_required": true
+  },
+  "reading_jpeg_sha256": {
+    "01.jpg": "5f3130fcf19a9ac64b785db44098cf0ba87c496a79c74cce3d08d58d5dd67ccc",
+    "02.jpg": "54fac4bb81d4fd4d939475ecec70e368f09224162e5c8ea3c53b331f9c53e3d2",
+    "03.jpg": "772f549444767326220b49781defef1ac0568a3396ebadea10b596ca08e8e523",
+    "04.jpg": "1cb7d32fba14541e59df8e9af64a920cc3afb80062d73377dfa3f98e209ff994",
+    "05.jpg": "d9516c31d208ee6066c8e27923eb8573f0ea8e603df033975ded7a505799a07d",
+    "06.jpg": "5619aed8d2d02231b45cfadfb1c861a95447ea8ec0a7dcffd1547a211ff5ebc1",
+    "07.jpg": "1c0ffc76846e590c5723b5d3db3f658d65fa531b0b3d81b530dbed20d1301f5d",
+    "08.jpg": "24f0dccaa64bc56066c7c6a1f797b16de97f92842ad0561ddff226ed3bce8dad",
+    "09.jpg": "2cd3cca262677d08b81802bfb792feb828bba05b21e1e3df32029440863af6cf",
+    "10.jpg": "20b0bcbb68950a9bd74a1e502a23852842f432bebf1edb293feb457c702e8cd2",
+    "11.jpg": "2ba63a9783d546a2bc89453c36c63790f6d4b89b8479ed14a6f2a608198f7a71",
+    "12.jpg": "4d237c16461867d92514df22f7615a90ba290f3aa5cfa1924e5433ec9a48b23b"
+  },
+  "master_sha256": "8a5a299392f07652a0d8a7ade96eb5ad46f1fd393050496d48e7614ec9c52aaa",
+  "reading_pdf_sha256": "7228df057619e9433d6daf9f85b2198194c1526ce55c9e4d3b33153fbb563796",
+  "master_bytes": 45606553,
+  "reading_pdf_bytes": 7516880,
+  "root_reviewed": true,
+  "root_review_note": "实际300 DPI最终PDF逐页目视12/12，1–6及7–12全部核实；07C空摊与11C木厅修复最终复核，全部文字、气泡指向及人物连续性通过。"
+}
