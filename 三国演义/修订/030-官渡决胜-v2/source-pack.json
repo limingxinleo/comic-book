@@ -1,0 +1,371 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "sanguo-v2-030-art-and-reading.zip",
+  "pack_sha256": "797c6d0cf4dc83ede6c107472730e414657209038b1772670a1ee177dd0e0a72",
+  "pack_bytes": 65175642,
+  "manifest": {
+    "schema": 1,
+    "series": "sanguo",
+    "episode": "030-官渡决胜-v2",
+    "volume": "03-官渡风云",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/01.jpg",
+        "bytes": 1233841,
+        "sha256": "0cc501781661d7236491c840f206031e0ba1dd746fa0eae1f55e7e1a301cf9d7",
+        "git_blob_sha": "35bb03de23c79c81ae0bf7010753f87787b93605"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/02A.jpg",
+        "bytes": 1095786,
+        "sha256": "f3448e4d79d851c6a4c7d35b7224a61dc97d3ad578853c9de89d53f88d307690",
+        "git_blob_sha": "70ecef6bfc6ed95a1710376359831670e2254acf"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/02B.jpg",
+        "bytes": 974840,
+        "sha256": "6518be36dd35904649faecaa3e3bc2b908d5f51fd3b11e83605b4e39c4a9a74b",
+        "git_blob_sha": "6e236499380c52e8b06cf850a9ef96a053e67e23"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/02C.jpg",
+        "bytes": 1099394,
+        "sha256": "62a43ae69667153b28eaa4aee0adfeb99f194370be034ff3dd7d06fa2cdc549c",
+        "git_blob_sha": "b312588f4f9ea5cb504e006d189c58b2b997dcbb"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/02D.jpg",
+        "bytes": 1131070,
+        "sha256": "2d39a4cb19bdbaa2ca257a24e356d9b973120ae52137de5e11c3fdd40e4b299a",
+        "git_blob_sha": "552acd76447fcd71e94db9359f3eaa8fd1d34cea"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/03A.jpg",
+        "bytes": 1070576,
+        "sha256": "bd95e5ebbf9ad0319015fd8aa804ca67ece4c3d8b5ab9f42ad20496b29d2e360",
+        "git_blob_sha": "582b2ab566b56dcf0c5052d56070f491a51762d3"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/03B.jpg",
+        "bytes": 1166539,
+        "sha256": "eb1a680353e1926f152335e8140a812c0e5ecb9d9e64df10aeb7c3e92de15f27",
+        "git_blob_sha": "eb488d6311c13e9ecf12a55f178c4924459d75a3"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/03C.jpg",
+        "bytes": 1279832,
+        "sha256": "eb2af6dfe16946be9a1ad3f8ae7ac855b4c5d7cce857534a9ed19d41aaf30f31",
+        "git_blob_sha": "ca308bb81f5f37bc1a59291c45690733b5b20c6c"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/03D.jpg",
+        "bytes": 1125242,
+        "sha256": "9e5d360d0abd08c16112f4f2adbcf196bd6f158390448a08a5c2b3d1f9b32fca",
+        "git_blob_sha": "49169a8de963d74f80c3707c2dc7b021ba8c6733"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/04A.jpg",
+        "bytes": 1184651,
+        "sha256": "f0721867a71329ad2530319faca69d11ae8596399c8a511f446869414fac2f5c",
+        "git_blob_sha": "3042ba7a80bf57d261bb8e7e4c3a557500e00fb0"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/04B.jpg",
+        "bytes": 1095734,
+        "sha256": "33ff10e916cb857e4b39ae590bb4916ff6088a87cb7ddd798940baac822c15cb",
+        "git_blob_sha": "fd21bd3061bdcf92c800ca2da84fb110b0315a7d"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/04C.jpg",
+        "bytes": 1097774,
+        "sha256": "f32c9dac1bdc0830e412011d63536786cc086a234cf185203006d21215849691",
+        "git_blob_sha": "387348e28a98410b27c1d4adbef3054294d83db5"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/04D.jpg",
+        "bytes": 1005580,
+        "sha256": "36848427f5f4b0482d6227c32c9324f0f16e95c713769496bf8ca5e433aabd9f",
+        "git_blob_sha": "04ce803c009183367e9386d0b79ea7af95164f48"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/05A.jpg",
+        "bytes": 950118,
+        "sha256": "51ecbbbd65312f01125a84f0e05aed7564204d0bea3a2f1e1b103eb9a4988bde",
+        "git_blob_sha": "9c9f7a4cbf000cd5bc1f143bbca05935b6623dcf"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/05B.jpg",
+        "bytes": 874411,
+        "sha256": "7c680e2545af43b5f6b02e24ee1492c132feb6dd07b47458fb17bf104541eefd",
+        "git_blob_sha": "25770fa1839b0e431c29870de268d652e8b57b30"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/05C.jpg",
+        "bytes": 1021049,
+        "sha256": "2d216f1955c9588db7ff3439006a636d80b92c14220fd31d12c53a2c07636dc2",
+        "git_blob_sha": "6445574ceeeb7d64fec52f5fac69c9d488d97086"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/05D.jpg",
+        "bytes": 1211170,
+        "sha256": "16876147c8356848b68ef703ffc891f4a0929a721e0471d69c1e86f438dba732",
+        "git_blob_sha": "2f0c312e7c7f9074cd95293257eb53634edf1e24"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/06A.jpg",
+        "bytes": 1062222,
+        "sha256": "c1f9a6b795472423019a37ba951af1d1ba6c171916815351bb5d14159cf76715",
+        "git_blob_sha": "e7af701a6963d5dded8efa951921cc7ae58f860d"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/06B.jpg",
+        "bytes": 999865,
+        "sha256": "26e44c70917e6aadfa26e11e89d9e94d3cdaa4b6b1be423b324c077555f600b8",
+        "git_blob_sha": "87786c7f8072d79eda2b912bc2e2c252464fe526"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/06C.jpg",
+        "bytes": 1017519,
+        "sha256": "8bc8dfbc38721a69331c9d592d84106ef5c4dfc424bd1f0a0637f21c2a093160",
+        "git_blob_sha": "5caaa6b26b07094261b67ca05c0257e17a6098c2"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/06D.jpg",
+        "bytes": 1138406,
+        "sha256": "cc8a3738ba682245188dff32222fe89c169913602c9ca481062d5a638496209e",
+        "git_blob_sha": "9607b7d8e6b70bd4f8363267744e3809aa61e8e5"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/07A.jpg",
+        "bytes": 1136365,
+        "sha256": "be7c59343cc871f5195564613c4b502bebe538271c0a5f4806a1cf1aa01096be",
+        "git_blob_sha": "285324d9af891115b7a82d90be47c3e3aa429c5e"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/07B.jpg",
+        "bytes": 964835,
+        "sha256": "f57ac591e9b432b3f5bbe5ba61efe058d9c83e3bce6adc32b091d07ac5d33544",
+        "git_blob_sha": "6ebbef506aca761a477bf0bc31df8c14c4b3f33d"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/07C.jpg",
+        "bytes": 1020540,
+        "sha256": "65d89375fdfdf659690828a1ec5e9cf0b55903a29f177892bb5a0cba957bd8e8",
+        "git_blob_sha": "4e70fc929b9aaeb89eb3fd1717106c7eefff24c7"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/07D.jpg",
+        "bytes": 1075393,
+        "sha256": "1488c1f458d2af6c72160378b3b7114297845b8166d31e9127cd041d0641dbf5",
+        "git_blob_sha": "af444d7649b10bc9ba035e9cf470f3d27d151b67"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/08A.jpg",
+        "bytes": 1100568,
+        "sha256": "2ddc46848ea11d8fe9f9c9fa4e9cb32e22b2ebd25272d0de02e567d7d29e4f8f",
+        "git_blob_sha": "4ca5e359843d4df4eaf5c74e4e90e4f860d797e3"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/08B.jpg",
+        "bytes": 1223332,
+        "sha256": "a8cf4d7d2ec902b7be2ae94380c2ab4b9745eee698854026d4dee7ca8f0aa221",
+        "git_blob_sha": "7278f825c6fb4caa02c8f0f2557702d321b867a7"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/08C.jpg",
+        "bytes": 1009025,
+        "sha256": "deaf0d28c8210fd043b22db31b88532c33dd29258b141067db92b1c16dfa532d",
+        "git_blob_sha": "264b4ac6f6720710b529289052be1357e2fb9917"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/08D.jpg",
+        "bytes": 1021523,
+        "sha256": "654f592f880e707ae4215ef115b7816ead5437a31c8aee1d0dbbcaa8fa4526f1",
+        "git_blob_sha": "3fafcbea8cecc4d11424c1400441b92d8af38aa3"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/09A.jpg",
+        "bytes": 1056078,
+        "sha256": "44c491fe81790d985a4fd2fd75a489a380f0562a350a17b4ba23dc124772d83d",
+        "git_blob_sha": "f3abc6b587d2ed92b5f6bdae11a77f11b485c20e"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/09B.jpg",
+        "bytes": 1002744,
+        "sha256": "8932ddba92cd93a31f5391be221d1e1a0b727cda35f5d5dff5d35d123ff788d1",
+        "git_blob_sha": "0ef20b045b0c1af6985798d404280867af5b75f8"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/09C.jpg",
+        "bytes": 949611,
+        "sha256": "da7453d72791df1bc044b215963598e764cbb65fb465581e141369e8e15d07f3",
+        "git_blob_sha": "41d8a2edbe5b6d05969a7fa6b1c9bff2ed89c30d"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/09D.jpg",
+        "bytes": 976814,
+        "sha256": "15e9338126bf4935adce417e33e55661baa91936c9277f07d8d158ed8a228194",
+        "git_blob_sha": "b39690c8f0d1d2b63e3db4912011802de7b7a565"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/10A.jpg",
+        "bytes": 1055040,
+        "sha256": "17f33a95165e4a891ba9e51d4473ba27efd4a61226b2161807b6a9348e947184",
+        "git_blob_sha": "8546c6af19e388b717fec5971e8334000ba37901"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/10B.jpg",
+        "bytes": 1300333,
+        "sha256": "05e4460d84df203d4097f61f06d63a2f1bdb1d98a97b3c2bb7a118044407850a",
+        "git_blob_sha": "66df5d824c9ce85e7ded6a27ca8d2a3a0f516a6c"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/10C.jpg",
+        "bytes": 1143142,
+        "sha256": "65a42c70b3f02fbb8ea7375fc0d0bddfaf522c0bd1388f15497dc152e610da11",
+        "git_blob_sha": "e1c580e0aa9704e94d6c7ac61e7a42a34e5989d6"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/10D.jpg",
+        "bytes": 1240009,
+        "sha256": "f6a4ae791b153eb89f91466fa6d01f931fd3daf0d60ddda977aeabd06115a25a",
+        "git_blob_sha": "f3565948218718464ee65de716b7dcaa48881c5f"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/11A.jpg",
+        "bytes": 1184826,
+        "sha256": "60804f0af007ecf8246f562343e9c4b4d83d0804954c6418ab36613e178e881f",
+        "git_blob_sha": "16d216e2a44ad5b02e3fd59640c67b8f399c7ea0"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/11B.jpg",
+        "bytes": 1128395,
+        "sha256": "fcd3810e9f207d6960c46992d2fc3025042cec9af46e8a02d1a1f7c74ce0107c",
+        "git_blob_sha": "f4862dae493ce540d6b16eb5eb953256669ab9d3"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/11C.jpg",
+        "bytes": 1037587,
+        "sha256": "5ec6ec1058eae7b571bbc70f20b88b9a14719f1a7f2de2922e0da5343ee66fb7",
+        "git_blob_sha": "2a0a5c89fa00cf282995452389f0b1923e4f1142"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/11D.jpg",
+        "bytes": 1014141,
+        "sha256": "d712fce796bc06908aa51168bf08b2ee63b861c8e1e2079bb5fc56b59471ce79",
+        "git_blob_sha": "3ad7e83299e3ec49b0be811a7a96b6bc6d8d3d89"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/12A.jpg",
+        "bytes": 978068,
+        "sha256": "28d2df97785721d69d4a2c43fae7811340aec86fec5a466b4531733e8997110e",
+        "git_blob_sha": "43aa84913dc6b80506521792771fab9c010d9b4e"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/12B.jpg",
+        "bytes": 979910,
+        "sha256": "3dafe216f6167d8e7f8f24cb0252ff86d790e38e98bf57558ade9cab91865dc8",
+        "git_blob_sha": "2e4cf6188a95d326d2fb97c99bffd7abbcb319f4"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/12C.jpg",
+        "bytes": 1299800,
+        "sha256": "a2d42d99ea3185b6c3bcbb2e8601752b68952519293c458ac3f2867d43a2cf74",
+        "git_blob_sha": "72b76bfc6fcf8f19aa44aa8186fbaca4129d5d57"
+      },
+      {
+        "path": "三国演义/修订/030-官渡决胜-v2/原画/12D.jpg",
+        "bytes": 1169312,
+        "sha256": "62889411c2b7ababbe01bba5e406f5c23bb8e5663efadaa9cbe41e1b1bc2ab94",
+        "git_blob_sha": "1aed30dcece7bf55f22dbabebf0f4215c4772cbe"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/030-官渡决胜-v2/pages/01.jpg",
+        "bytes": 514591,
+        "sha256": "36e02331a44f3ec653265aecaafdd95fa5939534672dcf23b102005463736c3f",
+        "git_blob_sha": "704f9c7c19f983c164639ed4dafcebf5cc9b826e"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/030-官渡决胜-v2/pages/02.jpg",
+        "bytes": 605601,
+        "sha256": "38b658defc863ff761fcca7f25bdd347c13def5a0b8a9dcae4581d985906dd65",
+        "git_blob_sha": "e31cc6bc7b42e4dd553e79e2cf7c6aebd5feaed8"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/030-官渡决胜-v2/pages/03.jpg",
+        "bytes": 621774,
+        "sha256": "a49bf525cd9f802ebbb30af87cd2d162443be7a5ae4a508bf0428f9a8b591c5b",
+        "git_blob_sha": "5fb622759e8fd6c47023e71e39464947699b7bfa"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/030-官渡决胜-v2/pages/04.jpg",
+        "bytes": 589695,
+        "sha256": "2ad95cd5afd2616aad5507a6d21869427b91ff0c68aa0c1b862de26778ca4f4a",
+        "git_blob_sha": "6d9ce09f02c6d63c088d479772895b33b4336a35"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/030-官渡决胜-v2/pages/05.jpg",
+        "bytes": 579302,
+        "sha256": "ccb000cd77eebf86940264a5cefdc068ab57c7d4fd81ec5d0feb5ae8f55e6c8c",
+        "git_blob_sha": "adfcad63545e5c5ac77f75eab5d87fb1fa859e39"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/030-官渡决胜-v2/pages/06.jpg",
+        "bytes": 602541,
+        "sha256": "904777e57986cf82cb2d74a07773bbcd6046908ad82b392c49af53adb2ed0a77",
+        "git_blob_sha": "e31df25f0be9c98fdead4403f1a6ce60a17fb533"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/030-官渡决胜-v2/pages/07.jpg",
+        "bytes": 589370,
+        "sha256": "f91aa44ee965d80bc60daf7eb945066fc1b6e10efd1e2cd5a9ff29cd9d8d11de",
+        "git_blob_sha": "e4c5d0a8dce9293b73b4654d645cf83a0537346c"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/030-官渡决胜-v2/pages/08.jpg",
+        "bytes": 593535,
+        "sha256": "addffafe0958dfb5a20a630c2c23f549c8483502f6597cc5744dcfff32265bed",
+        "git_blob_sha": "b75f83df66737c6160d16f7b91e76e5c11b4bbaa"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/030-官渡决胜-v2/pages/09.jpg",
+        "bytes": 562551,
+        "sha256": "e29c0b8c44d1290bec74070dc93828cd52e85f08a6c40a497cfcd0c29a6f37c1",
+        "git_blob_sha": "bcce00fbbaf17a7e675e1229c4f44cc8f1d356c8"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/030-官渡决胜-v2/pages/10.jpg",
+        "bytes": 644126,
+        "sha256": "2f0e14809dfe24e68b0b276d707f9eb315a2a5b748a3402deb314d22cdf2dc1c",
+        "git_blob_sha": "1eb16980807cd33d8e94db3e4ea4f8d520afa251"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/030-官渡决胜-v2/pages/11.jpg",
+        "bytes": 605059,
+        "sha256": "865a7621ecad07ab986a6ef3c013c369ef92885d8741468b318c300bef298e40",
+        "git_blob_sha": "6978b95eec40ef0bb6a45d09851a25541e12ee7e"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/030-官渡决胜-v2/pages/12.jpg",
+        "bytes": 603403,
+        "sha256": "207a62c3a9b4bc6251b76c0ed5886eb99b07dddd366c7a969bf15534d0fcfaf3",
+        "git_blob_sha": "8631b249c7ea31ac207de8d431806da16f74b9ba"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/pdf/030-官渡决胜-v2-a4-reading.pdf",
+        "bytes": 9136799,
+        "sha256": "0c6c309905fd429f106e984270e21679a9b82113109f4dbc617de0b2052e0ee8",
+        "git_blob_sha": "eb51dacf009ecf4df9eb53d567ab220cd35777bc"
+      }
+    ]
+  },
+  "reading_asset_name": "sanguo-v2-030-a4-reading.pdf",
+  "reading_file": {
+    "path": "三国演义/修订/output/03-官渡风云/pdf/030-官渡决胜-v2-a4-reading.pdf",
+    "bytes": 9136799,
+    "sha256": "0c6c309905fd429f106e984270e21679a9b82113109f4dbc617de0b2052e0ee8",
+    "git_blob_sha": "eb51dacf009ecf4df9eb53d567ab220cd35777bc"
+  }
+}
