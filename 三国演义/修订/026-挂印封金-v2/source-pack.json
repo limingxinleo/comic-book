@@ -1,0 +1,371 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "sanguo-v2-026-art-and-reading.zip",
+  "pack_sha256": "a35a4b872f3601ad1694b9305cbaefc389bd124dc5a91853161e9403adfb30f2",
+  "pack_bytes": 55498667,
+  "manifest": {
+    "schema": 1,
+    "series": "sanguo",
+    "episode": "026-挂印封金-v2",
+    "volume": "03-官渡风云",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/01.jpg",
+        "bytes": 1048144,
+        "sha256": "ac2fb4a14e17ab9ae1671bf314cdb774e24f19061862329c522825c0be39707a",
+        "git_blob_sha": "d1a06554ecae31db656428692793be588f7dedb3"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/02A.jpg",
+        "bytes": 842235,
+        "sha256": "a403ef08675c7032bbde5cc6558215ca04da7b82f7cfbe16055aa8909e0dc60d",
+        "git_blob_sha": "ea5567bbabb8d72c64ecf574cb433c45e06d2c62"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/02B.jpg",
+        "bytes": 853484,
+        "sha256": "23335a3e2d7709f8269376e347dc09097e48f496d95ee20163560e6cc35482e5",
+        "git_blob_sha": "6f980634da79ed4815632a4fb4040bd3cf3f58ef"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/02C.jpg",
+        "bytes": 898632,
+        "sha256": "5875780c490368665593f39d7a8c6992e5552a77aba8be0b40bfb6935e6728c3",
+        "git_blob_sha": "c349c0fc13da9840f00220af3aaee33b079b61bb"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/02D.jpg",
+        "bytes": 998493,
+        "sha256": "eb2c7a316d93a4a37a2ed1bf53e89f323294a4c5b79a8dcbeed88eef4e9f7b4a",
+        "git_blob_sha": "3178da4891bfd1b26e5bb46958c4dbe5a9ad956d"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/03A.jpg",
+        "bytes": 811034,
+        "sha256": "6f850a8ed472f9cecbd28c3bb2fa67e82273e197a3b7055c1ddbc3c5b1f7f85c",
+        "git_blob_sha": "553ccac55699fade981ef5ad43b2ceda4c00cd1b"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/03B.jpg",
+        "bytes": 856238,
+        "sha256": "1728fe563b322cd7c5956534688b8d0000a4c101576259738f52baa14a4d5bb8",
+        "git_blob_sha": "0c5a0f88695b5d1dbf1779f4fe0fca9ece7529fa"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/03C.jpg",
+        "bytes": 929055,
+        "sha256": "9784ccd8c0675ee4574b57a5fdfe30f620e5de2a1fef00f5eb56fd2e9107f67f",
+        "git_blob_sha": "9fcee4106d2998aad9f8edfcf990f56da8596ea5"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/03D.jpg",
+        "bytes": 1051981,
+        "sha256": "40c4fa59e154c228be44c9ec52c2a3799ca7da955f7e0a76060e09724ddb27ea",
+        "git_blob_sha": "0f62097e7813fb9e6b85c8a74a86d45c14aaec65"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/04A.jpg",
+        "bytes": 1063534,
+        "sha256": "aa98555f30641f9e422e914902b0963f23bc8e9bbf0332b424d0943dfe6fb869",
+        "git_blob_sha": "d6d158df666360982b6ec63b92c98e06252b04d2"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/04B.jpg",
+        "bytes": 1025519,
+        "sha256": "993d71620a4e730128f65f0c81ed44f77e15b778680017efa834625f99d32e75",
+        "git_blob_sha": "06247e66d20673d0702edfc1ffa34c90bba6893d"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/04C.jpg",
+        "bytes": 825460,
+        "sha256": "0f19136f67583d34dabc3ba203269478f0d66a328c5529eebbcac2921f6139e6",
+        "git_blob_sha": "0716bd34e63cbe06efa077a2e527aaba8c161471"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/04D.jpg",
+        "bytes": 1066190,
+        "sha256": "252472dc1ed9d5aeb0151e8d8cbc8cd3da24e3d58ecce5227c4cdce16ed93c8d",
+        "git_blob_sha": "047bcd5c58fac2b05d15ed7d6ad307000728baac"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/05A.jpg",
+        "bytes": 877887,
+        "sha256": "6e5b93af030db39fb1ac0ef77fc5ca6b28e91462e550b172868a5cd12b63e10e",
+        "git_blob_sha": "caa4504a6b6370520d1e8acba8ba0be1f551827f"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/05B.jpg",
+        "bytes": 1195401,
+        "sha256": "9aa075329fca0c893ef17e03674927ee5b40710942a5b445bd262bc180f598ae",
+        "git_blob_sha": "f916467abdd1db7980368fde0ad36263e5ce334f"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/05C.jpg",
+        "bytes": 793877,
+        "sha256": "69b66ee74f4afea1e22494c0f061bd9778af7bd5f017394101cfa9ddd8d11e45",
+        "git_blob_sha": "fc8a3a35aa9095096f19e0f3720b20b5de2a938a"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/05D.jpg",
+        "bytes": 886741,
+        "sha256": "c131576376252a9c2fc614c95548d7137a38beb6243c4b45a66f3ff88070770c",
+        "git_blob_sha": "565b50174a785bfbd27ebd4036119cc3dee88ef8"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/06A.jpg",
+        "bytes": 882220,
+        "sha256": "4c4a0a9c6b0bdc3fc8e9ff825e90bea5edcc8bd154362f6c9803e6187b4d178b",
+        "git_blob_sha": "a4e35b2a9bacf6f426debcfac36c111112ea5214"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/06B.jpg",
+        "bytes": 881194,
+        "sha256": "fa4f59ca953f9c5f631b2bb101c89a43cbe0ebe8b0983d7d3bd24f8e168f66ec",
+        "git_blob_sha": "081a907819a6c09823a03e7ae81033c96cabe586"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/06C.jpg",
+        "bytes": 817599,
+        "sha256": "40475761b4696f3f27564400a8a6f7e08201f194dc29494875f30e36945fee83",
+        "git_blob_sha": "769bda0b24381e05a45c76d5859ccc5222e6b8b6"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/06D.jpg",
+        "bytes": 1044255,
+        "sha256": "0f47243e1c04a9aeb05191ba2d91a9d6da4dd2a600a511ac01c7bf1505560645",
+        "git_blob_sha": "df189d7d819cf750e747cb05b5596c68aad614c9"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/07A.jpg",
+        "bytes": 883669,
+        "sha256": "0007e8e5a7b73f5e8270630e687cf7668238112b73ad024304e9a4f97cbcb26a",
+        "git_blob_sha": "e0972b1c16b773c338e7bdfad39388b6236cb335"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/07B.jpg",
+        "bytes": 735189,
+        "sha256": "b5e73497f583f822458a1416646aff6bb501aa9b6859a24e799dda0654c53ae0",
+        "git_blob_sha": "9f531a8cb7f391f3b973fe57c0b8466151280c21"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/07C.jpg",
+        "bytes": 868430,
+        "sha256": "7cb600ec14b4b07bf3ca50c4a169ddfbd8010ee91584281acee9da5e21db7572",
+        "git_blob_sha": "bfeab8dec9f533b7068d5eaaa82b32591eaf0c27"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/07D.jpg",
+        "bytes": 1227178,
+        "sha256": "d21fadf4beae076d33c277bf301c54271206d947ab866846601029f55c6b543a",
+        "git_blob_sha": "d6aaa6e1097f387eb1e7ce1513c4bfbe5ba129d5"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/08A.jpg",
+        "bytes": 712136,
+        "sha256": "c5afba35c824106ac3067dc6e2b448a1a11e86b358d005465ffa7c7f2695db3c",
+        "git_blob_sha": "b041241c241c9c200851af1a9a31ed667a9a36e3"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/08B.jpg",
+        "bytes": 937275,
+        "sha256": "776b0c330d49bf6624440a00b61b187ff319eb1d558e90ce8e4f7cf658b90bf9",
+        "git_blob_sha": "6e44923b6bb4d9107090013c14b59f991f493763"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/08C.jpg",
+        "bytes": 764655,
+        "sha256": "92b2fc3019ea78d16cce00a61ccffcb5423a4bc81106b6b97111d99ea5b5434a",
+        "git_blob_sha": "8738ab3a636bb67c68e9e46bd644accf4482c141"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/08D.jpg",
+        "bytes": 937147,
+        "sha256": "eb213a2c9432aaaa01d6575e07832b306155714a02f4ddabe73c3a81bb6a9a27",
+        "git_blob_sha": "3a76a3dccd187263304a7d780552465dedd0f872"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/09A.jpg",
+        "bytes": 899988,
+        "sha256": "eb640e7a96ce1b60edce6302bb331e3c618bdd11622444f40f46e91f36dc8e5e",
+        "git_blob_sha": "702a8b1303d499f5f0b37b2dcb26597906e7b773"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/09B.jpg",
+        "bytes": 744738,
+        "sha256": "07b08bf8c09b10bb13eaa863ec33e1976df7bf9fdfeda1732b1f7386f2b1c0e2",
+        "git_blob_sha": "6a7b9ecf75f29a195538b6a2e23fc18606d418cd"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/09C.jpg",
+        "bytes": 861252,
+        "sha256": "c9a1eacea1e24fd911041ac4912af18a1b41ba43147ffbb1a1692345f60b7db0",
+        "git_blob_sha": "cc23f941cda053b28d9d173910b19b5fa9023905"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/09D.jpg",
+        "bytes": 811195,
+        "sha256": "100b39ca9930e81a5d939c5a8160c73722d894609c3b5914eccfce78b34d9593",
+        "git_blob_sha": "323d0f2001f10c905c88f12aff0d9d91a58d375d"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/10A.jpg",
+        "bytes": 893987,
+        "sha256": "46363d6a261948ba47c90fb2d371d6c0ee45f89709e2aaa4c2684ad921905317",
+        "git_blob_sha": "490e1720b508d26e228dcb16dea20419750c96ff"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/10B.jpg",
+        "bytes": 888331,
+        "sha256": "c1f5db29c9fe6a82c5305b68dfa8f90f4cbcc8bfa55673d38b3825ac1669e725",
+        "git_blob_sha": "dae33af00d9d54b0c8f24bec2451d0dade2a5650"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/10C.jpg",
+        "bytes": 862206,
+        "sha256": "69b2ef90514f434001b09914a28bb270b47273425369087126c4c85e652ca432",
+        "git_blob_sha": "714326ff67ad0d6786017fe5af77a3386e298486"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/10D.jpg",
+        "bytes": 881237,
+        "sha256": "3b2b9a2f989172ab665153952e000ea86773f3df8b46ad6aebf91f931678e018",
+        "git_blob_sha": "701e0c752e992d1cf62f10d629488d11884f74f0"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/11A.jpg",
+        "bytes": 778329,
+        "sha256": "785cf53fbfa36ee8457dc6a4145ecd4555562ed942b9fd4dd58de41c49ad3e46",
+        "git_blob_sha": "b3fbe938ee81b71e28fd132b79e5c2ac160e2a55"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/11B.jpg",
+        "bytes": 830990,
+        "sha256": "42937bdc498becc6fef61e0c8daa126c1c05468301bcbeec5f53c15bb11bb2f8",
+        "git_blob_sha": "fa9e43f7dd9be020ba1f6fdae0e903ed741380f1"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/11C.jpg",
+        "bytes": 1051024,
+        "sha256": "f2004328fa7f8fa28c33bdb62594f13a9f46bcce6970e666f838f525f81657e8",
+        "git_blob_sha": "e9640e28edce1f3da9d4098c1bb739eeaf68b82e"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/11D.jpg",
+        "bytes": 944901,
+        "sha256": "35d4b54b4dfe2c0aa3bf8d49142c038894e36f0a7865cd81936783a68976018a",
+        "git_blob_sha": "93d4898c0548134a14d7117f4a36b795f8602ba5"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/12A.jpg",
+        "bytes": 991210,
+        "sha256": "ad1d96ff1d6d6ab57054282e00b9599993d6a1d949b4ce4e6a2667810dbee98d",
+        "git_blob_sha": "f3130bd1109308849e1bef50213552fa08d066a8"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/12B.jpg",
+        "bytes": 754435,
+        "sha256": "4caf30a4f5aa42f6de0a3e0551587037c420a0f453e45e0ac01d0436a85875cf",
+        "git_blob_sha": "5af46791783d661f8d0e2d8b1856ce678b751626"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/12C.jpg",
+        "bytes": 816440,
+        "sha256": "ec6f8ed3a4ce82e10112329f6f38285a5191608195c7c257eabb67c4f6336241",
+        "git_blob_sha": "1f8e3f28e687578f3010feaf5d0d95866cfcbe66"
+      },
+      {
+        "path": "三国演义/修订/026-挂印封金-v2/原画/12D.jpg",
+        "bytes": 972110,
+        "sha256": "82ef40909139c32f29c9378db3c1772a6ea5bbd845db2d9e8dcf993d3a89a1d3",
+        "git_blob_sha": "017e0275e669f34c42d3226e1768cc8eb6c711b7"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/026-挂印封金-v2/pages/01.jpg",
+        "bytes": 461813,
+        "sha256": "bcb06c47b71eee29903dd6721ed7bec2fbfed1a35b9c11c0da4d4133a4af740b",
+        "git_blob_sha": "eb05ea1392b54a07c316bda13ab34b232efc72ee"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/026-挂印封金-v2/pages/02.jpg",
+        "bytes": 546758,
+        "sha256": "01bf4895ce09fc929cede34c8478bb69d7caf23e7a17375f849c1bc3ff0cce55",
+        "git_blob_sha": "74e0b7c65c4486fa41d5990f7ca2f0470b10b378"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/026-挂印封金-v2/pages/03.jpg",
+        "bytes": 568668,
+        "sha256": "0a6e665bc5ee5ee3654400cf485eb9b9d1a64ad94b6635493a07fbcc2a1a4bdb",
+        "git_blob_sha": "b7de0846aac6a0a9c8cc47189247f9479e0531e9"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/026-挂印封金-v2/pages/04.jpg",
+        "bytes": 581191,
+        "sha256": "a74033fe5afa59b2460137e14c142a5ea05bcd7122dfd72c8b509a7396d950cd",
+        "git_blob_sha": "5ef3cd2450f751b54b807e4e3f3d7decb83a8915"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/026-挂印封金-v2/pages/05.jpg",
+        "bytes": 537132,
+        "sha256": "a0a54eccf8c0a5c3535eaee2d644ba72c2b862b71467dcc9fdfec6cee847c748",
+        "git_blob_sha": "fdda32ddd7072193e10b32d19c99807ae38a9754"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/026-挂印封金-v2/pages/06.jpg",
+        "bytes": 548196,
+        "sha256": "297dc954bb7c386b44755dc9d160fe10aca5fd6f23a3d9f54064891cc58089d2",
+        "git_blob_sha": "90d426723e219c9a695e92a457bc9b0b2d7b146c"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/026-挂印封金-v2/pages/07.jpg",
+        "bytes": 572679,
+        "sha256": "01c618f7fb8482af590f25848732b50f88505119eb86859d1415687f8522a934",
+        "git_blob_sha": "c9628a04c6d5527bc87ca784d55175a82b6b02a6"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/026-挂印封金-v2/pages/08.jpg",
+        "bytes": 508433,
+        "sha256": "d91e22fecfc6aa02f3122bd0f4ff16c4161ab9ab976ce1a24d32e524b618696a",
+        "git_blob_sha": "697a977646b905262c0edbbc9a70968ca58cb279"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/026-挂印封金-v2/pages/09.jpg",
+        "bytes": 516638,
+        "sha256": "c92ba6e6ec63855d5fb2d65522d30fb05112416bb478f7627f011614d6c6e48b",
+        "git_blob_sha": "344cc6638d579cc13f785ae94a19803bb2d9f6aa"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/026-挂印封金-v2/pages/10.jpg",
+        "bytes": 524984,
+        "sha256": "2a4a07583902f20e37792e06e5674c9e893d3bca04b43af744ee536fb9a23c81",
+        "git_blob_sha": "59d0c39344b6b8192daa655e17b087a44ca9d134"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/026-挂印封金-v2/pages/11.jpg",
+        "bytes": 512356,
+        "sha256": "916029cd4eafcfb758b1df8f37738a2b57a46ebf1b188b3804f9958fd105568b",
+        "git_blob_sha": "f3c1b906d5b008d7f26dd01c0fecf3f2c1d1656d"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/026-挂印封金-v2/pages/12.jpg",
+        "bytes": 552183,
+        "sha256": "01169d2f08792ac9fee3326b9f77893ce177ea6d207347d39b09257532af3b98",
+        "git_blob_sha": "f2ae809eba87e69ecd091232c2b29dbddedd5fbd"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/pdf/026-挂印封金-v2-a4-reading.pdf",
+        "bytes": 8346153,
+        "sha256": "a8ff333e0467ece35c93e7ae7a8c386a00d7de96173f6c53a4c1fe7ed39d25d0",
+        "git_blob_sha": "797182b6f365d716bcd9af767771b7795905800e"
+      }
+    ]
+  },
+  "reading_asset_name": "sanguo-v2-026-a4-reading.pdf",
+  "reading_file": {
+    "path": "三国演义/修订/output/03-官渡风云/pdf/026-挂印封金-v2-a4-reading.pdf",
+    "bytes": 8346153,
+    "sha256": "a8ff333e0467ece35c93e7ae7a8c386a00d7de96173f6c53a4c1fe7ed39d25d0",
+    "git_blob_sha": "797182b6f365d716bcd9af767771b7795905800e"
+  }
+}
