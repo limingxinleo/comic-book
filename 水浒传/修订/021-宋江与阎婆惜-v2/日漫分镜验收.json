@@ -1,0 +1,286 @@
+{
+  "schema_version": 2,
+  "episode": "021-宋江与阎婆惜-v2",
+  "approved_sample_commit": "a0884a96f133cc6a396589a05d8c874c5c7b4c88",
+  "storyboard_sha256": "e023046d5613770620bf96738b41aea991be98d7af9f7743bc55173f22a9cadd",
+  "independent_rebuild_matches": true,
+  "reviewer": "水浒制作逐页目视复核",
+  "pages": [
+    {
+      "page": 1,
+      "print_sha256": "ba2f3c6d90e4ebb2d4401ba1c7976b17aa88a22ac6d7beb21a346e75f852a69f",
+      "panel_count": 1,
+      "layout": "封面单图",
+      "action_reaction": "宋江105、成年阎婆惜117、阎婆116、唐牛儿118成年原貌连续。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 2,
+      "print_sha256": "a6f717292e6c85449819eeb50728eddac42593d5f1a3633f427dc5e2443c898a",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "月夜阎婆邀宋江来访，二人安全交谈。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 3,
+      "print_sha256": "6916c9e47a2e28066d92edad924bf567f6eb95d21f044b8281869c33b760c70b",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "普通客厅母女与宋江分坐，关系不合，成年人自主。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 4,
+      "print_sha256": "2ef381a796a54bbac879a4c1ddee15020b4778958f9e16de6c66cad62f386c36",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "唐牛儿寻宋江，与阎婆不合。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 5,
+      "print_sha256": "da82fce655006eb52407e4c9d0f2a48b613044905fc35c340090e58dfcdac024",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段不等宽反应格",
+      "action_reaction": "唐牛儿与阎婆非接触文学争执及结果。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 6,
+      "print_sha256": "ed2f448446b70c857bbbfce3a74d5d5eb29a459cd6c59627ee978bc290e74181",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "两个成年人夜间完整衣着分坐，次日宋江离开。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 7,
+      "print_sha256": "73baf03dbd452cc846396ac36ada9f9e2b142576bbaf77600f3a3cea6bacadde",
+      "panel_count": 3,
+      "layout": "三横格不等高",
+      "action_reaction": "卖汤药王公119善意招呼，宋江忆赠银并惊觉书信遗落。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 8,
+      "print_sha256": "aadee2b48081c49a2188b4b98a731fef268f463ccdb0d715f5742b762a39b85e",
+      "panel_count": 4,
+      "layout": "上不等宽双竖格＋下双宽格",
+      "action_reaction": "成年阎婆惜已看过书信，宋江归来请还。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 9,
+      "print_sha256": "a479089e88674cdd68d6f0d9872c158d47a2106d23ec7923ff6f7c9b5ba8368f",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "关系与财物意见不合，成年独立人格。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 10,
+      "print_sha256": "6148556a3eb03c84c8db9083a94b7b883b6fd4da55b1eaa4292897e1f0c7a8af",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部并列竖格",
+      "action_reaction": "真实不接触争执，原著客观结果宋江杀害阎婆惜，母亲悲愤，绝不美化。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 11,
+      "print_sha256": "ea36831fbac166c38d0920fb197b83ff6fbd24b1ec1fbbe8af48c61c170e7771",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "阎婆报案，官吏难以置信。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 12,
+      "print_sha256": "64fc07af9b9cacb22ac5170ec1d532950f5a840cc047d5b2f43cdfd817a30609",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "唐牛儿介入纠纷被牵连，原回边界。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    }
+  ],
+  "mechanical": {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 54,
+    "narrations": 6,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 348,
+    "narration_chars": 77,
+    "page_breakdown": [
+      {
+        "type": "页",
+        "title": "阎婆相请",
+        "line": 2,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 35,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "母女会客",
+        "line": 13,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 29,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "唐牛儿寻人",
+        "line": 23,
+        "dialogue": 5,
+        "narration": 1,
+        "dialogue_chars": 27,
+        "narration_chars": 15,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "不欢而散",
+        "line": 34,
+        "dialogue": 5,
+        "narration": 1,
+        "dialogue_chars": 22,
+        "narration_chars": 13,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "破晓离家",
+        "line": 45,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 21,
+        "narration_chars": 4,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "早市王公",
+        "line": 55,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 35,
+        "narration_chars": 0,
+        "art": 3
+      },
+      {
+        "type": "页",
+        "title": "书信风波",
+        "line": 64,
+        "dialogue": 5,
+        "narration": 1,
+        "dialogue_chars": 36,
+        "narration_chars": 10,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "双方不合",
+        "line": 75,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 41,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "不可挽回",
+        "line": 85,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 28,
+        "narration_chars": 20,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "县前报案",
+        "line": 95,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 37,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "牛儿受牵连",
+        "line": 105,
+        "dialogue": 5,
+        "narration": 1,
+        "dialogue_chars": 37,
+        "narration_chars": 15,
+        "art": 4
+      }
+    ],
+    "failures": [],
+    "mechanical_pass": true,
+    "manual_visual_review_required": true
+  },
+  "reading_jpeg_sha256": {
+    "01.jpg": "afc6e1d4f4713a85680a6adc14b1793ab42dac9c51d034bdf14321edbcd73178",
+    "02.jpg": "e9527f827182f5f0a2250de38a57e67b582cd766111afcab79c2c09023db8e1a",
+    "03.jpg": "ab15b3b32564607665cae0f248dfebfcfff957ecc5a364e24d95c344d3a427fe",
+    "04.jpg": "cdf3fbb402f858cf41c91c19085ae1fda100c0126110dd8ec023d21af0ea891a",
+    "05.jpg": "570f597f3cd401ec069a251a06f4445400a6c63913262eb63c56bbfe7df8c550",
+    "06.jpg": "413435843ab20cf8182df232085385bffb3b89a61b62f922c36edbbbf39cdeaf",
+    "07.jpg": "9dbff331b2ed0e3f4e02c0da43dc0e5c750b0bfbcae4ff3405e34a94e4dac632",
+    "08.jpg": "2e3bcdc6e616cb359e2a5f382dff4c0299599578b99485d029d0fd0f227acb4c",
+    "09.jpg": "06c2db341d5f7f7fc4b7bcb92a88d8da9d0b8b4698aac9fa7a29402e12277feb",
+    "10.jpg": "968be193e15495c18ecc926f5f8232f804a7f828812ad3682f5cf7c551da4316",
+    "11.jpg": "993b9c51046fe95e51cd29e0a200071194ee1dbfda9df64601b2b68e81a05be0",
+    "12.jpg": "f54b6c2a0598a1a7e7b8d730a07827bb38bd7cc81a7bdc3c7db32603bd92d0dd"
+  },
+  "master_sha256": "c6c63dfdf3209e390b3d7fc13335b889a8ad8a66720d00945d8e107f4783183f",
+  "reading_pdf_sha256": "b9b8f76a60e4def6c39405fb72439ed8fdd267b57ba78b33ad6251d0d77abc76",
+  "master_bytes": 48313592,
+  "reading_pdf_bytes": 7639579,
+  "root_reviewed": true,
+  "root_review_note": "主审实看四组12页；01固定人物、02–06一夜相邀与不欢而散至破晓夜色连续、07晨市与忘信反应、08–09阎婆惜决定及争执气泡独立表现、10A真实成年双方隔桌争执，10B晨景客观短叙悲剧结果，10C/D母亲悲愤宋江承认责任、11–12县前报案与唐牛儿牵连。对话气泡指向、文字、变化布局与实际双构建精确，认可。"
+}
