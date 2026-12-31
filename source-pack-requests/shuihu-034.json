@@ -1,0 +1,365 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "shuihu-v2-034-art-and-reading.zip",
+  "pack_sha256": "55ed6d6574fdbae516f140ae2b1a9422e07cdc29506784752ef8979beb753866",
+  "pack_bytes": 59702498,
+  "manifest": {
+    "schema": 1,
+    "series": "shuihu",
+    "episode": "034-秦明夜走瓦砾场-v2",
+    "volume": "04-江州聚义",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/01.jpg",
+        "bytes": 1043604,
+        "sha256": "526c4dc56813465a747b8fa7ca231de48664b1f5bdb982b95eac9a196acbaf90",
+        "git_blob_sha": "da6b1fd274388a2d173f81773c8bdaa5dca550d8"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/02A.jpg",
+        "bytes": 988736,
+        "sha256": "6963f16b845ce9fa6d99eaeeabfbdfc377c60d792dcf5548688e9d47a54394b4",
+        "git_blob_sha": "08807e4503ad12deeb3cdb9704e49567e1c1cda5"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/02B.jpg",
+        "bytes": 1076664,
+        "sha256": "de98a2d88da088c295fe79eed6af5ba467a0207212b9418520cb23d88517ea61",
+        "git_blob_sha": "8fdab660da2033289a6d051678b61db97d19877d"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/02C.jpg",
+        "bytes": 996484,
+        "sha256": "e15969b0d02895ea458a5027e770fdfb353ffb608be9c150ac125f7a3aa29119",
+        "git_blob_sha": "40dccbfc9a25be323ae9896d97106ca06a1c3255"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/02D.jpg",
+        "bytes": 1106452,
+        "sha256": "219030a10161b4fa4e73a296c716025c453c445fab80ba7b0883cfb1ee080666",
+        "git_blob_sha": "cef9f6d51af2c8c0c7998b904b7add0df4835f14"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/03A.jpg",
+        "bytes": 1007045,
+        "sha256": "039c95e721e7ef1274b760cfc9daba46f42e014bc30c802d549a6992eeb506b2",
+        "git_blob_sha": "8994111f19efadee7c01695434e41113656c64ff"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/03B.jpg",
+        "bytes": 950912,
+        "sha256": "9f9c4555402eda82a525dc4463e105c206817339339becbff7f18d69882a9f36",
+        "git_blob_sha": "052af2df69807e6014a243cbd6a71db2c594b94d"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/03C.jpg",
+        "bytes": 1108156,
+        "sha256": "f36952074b922805e7caa6ece96b353dd2cfa98cc4349b6c4054032d38d64022",
+        "git_blob_sha": "29c8cad4ee51ccb360c56e0d08fed9be4cafeb49"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/03D.jpg",
+        "bytes": 976473,
+        "sha256": "ee4742325eeb017f3813c36e5cb8994db0b067ccae6aad4f9006ed2056ef6ea5",
+        "git_blob_sha": "604b29b3e83da8d2d2fd0d80c13c62a7fe42b29a"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/04A.jpg",
+        "bytes": 915288,
+        "sha256": "b48acbb8b343161795897dc26900f8e0daba923f038084f88048f422c16cded1",
+        "git_blob_sha": "580f4180050c0a592908818900281248267de726"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/04B.jpg",
+        "bytes": 1043553,
+        "sha256": "92f792dc4ebc025cb58a03b6451ab2b4cc0948993945fd377f4ce29ef6b5c904",
+        "git_blob_sha": "ae6071607b426a55614793cede104fe35b14d28e"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/04C.jpg",
+        "bytes": 1021621,
+        "sha256": "86de1e1586100f6b98413a918f7ce80fbb02be2211fcb5deee6abaed5105dafc",
+        "git_blob_sha": "ec9daf86ed8b6f6c45b0fc604fd8adecb8ee226c"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/04D.jpg",
+        "bytes": 1073749,
+        "sha256": "7bda4d0d0385d774d6c7d1ae716b9162e741b441b54b4d8380795c33c73e0ffa",
+        "git_blob_sha": "76fc68d264945bfe78ef387d923585f4ea46c672"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/05A.jpg",
+        "bytes": 1062633,
+        "sha256": "12fec9a656000373aaa02d375cb2f1b7b2835e1c4a37951cf545c226ae7bcae5",
+        "git_blob_sha": "e4d875ce93ecfd1f2ab879abf5efa0741dda8782"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/05B.jpg",
+        "bytes": 1068260,
+        "sha256": "8b9ee6164e22dc200ee7061cff9737614b211f44c709738e24864be27893bb4b",
+        "git_blob_sha": "e5ea016619ca24bc54f56fdb82d8429af718b61a"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/05C.jpg",
+        "bytes": 1128017,
+        "sha256": "508d30f080102c050b5c442b13585a0fac2ce8440855f17c0f27d6443e7f649d",
+        "git_blob_sha": "ff791ecf81865774481af85c972f55e54143c1db"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/05D.jpg",
+        "bytes": 984811,
+        "sha256": "e990ad705b923f66a5fff5e539c0baed5ee8c26ad8e6ab8fd957340ed38449ab",
+        "git_blob_sha": "d8558f88d7f6b8f06ce46db375057a6bb40b71e7"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/06A.jpg",
+        "bytes": 1152117,
+        "sha256": "5640d4f2b320a5fccd394b6f026524f6b6a621c079d650c9cb641621821aa317",
+        "git_blob_sha": "dfd7e293d3e2ff0fe663c42259f7c3128055058a"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/06B.jpg",
+        "bytes": 958317,
+        "sha256": "4aa3f06e4666d77d399a349ebe7d5dcd899d2963b08dca3965a32bc46b2fe14e",
+        "git_blob_sha": "c7383fe0452023b6ecb41655a45a20beab3689cd"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/06C.jpg",
+        "bytes": 1050640,
+        "sha256": "5af5366a7f6aa27bb638c1f1bd6df0b244e1fc8b805b09f609fb93d43ec5567f",
+        "git_blob_sha": "f162bfff102bdab7c6833a52894c40188923d9ea"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/06D.jpg",
+        "bytes": 1041505,
+        "sha256": "b409c6a6d563ce77614a80a253e015c8fd70232282da15e9beb1ba447179df13",
+        "git_blob_sha": "1f3a1efc914540206fe1316b81f3a2b11ba01d8b"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/07A.jpg",
+        "bytes": 1053992,
+        "sha256": "49b6d41e7202a5c6fa233fb96c724522036da58988996ea70dfe49e993ea7133",
+        "git_blob_sha": "12d431224e23d25407f2938acf51f2cd656a28fe"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/07B.jpg",
+        "bytes": 1029241,
+        "sha256": "94ffe31e65c28751c268412c016afae51e7835b6816220c856008ace04ac41e0",
+        "git_blob_sha": "afc441c325f3b5d8897cac3cc23b5f23765c3ac5"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/07C.jpg",
+        "bytes": 1049269,
+        "sha256": "c199ca78e05803e4fa95bb0453a2483dce77ab34d4cd2d7d0d7d7a4568ab7154",
+        "git_blob_sha": "c27338c2d5ed3f5fe09cbe808523f415ecf67dab"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/07D.jpg",
+        "bytes": 1111435,
+        "sha256": "43ff652b2c99a96772cd8bc00c1b1e722bbd579b5ce39a8967ee1a74858b5b5c",
+        "git_blob_sha": "2e8d299b3e0079df19b80f3934fd1faae730bd9e"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/08A.jpg",
+        "bytes": 1016601,
+        "sha256": "dd575302de4d20067288643b065bd5e65967bdbcf61ee79b3f081a20b9cc440e",
+        "git_blob_sha": "fb54db5d03f55ff40f6fc84bc575132a4e1525eb"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/08B.jpg",
+        "bytes": 1019129,
+        "sha256": "cda8ceb05e76029cf0e46022b0059e3909932b020c15c403574f72ed6f48af3a",
+        "git_blob_sha": "1e4409cd28e3b837bb86e3aa38e2b9218dfc7feb"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/08C.jpg",
+        "bytes": 1000716,
+        "sha256": "d229c22ec39beec90ba32b6897130c995d3fa244dd85f4a558a8f803d8b26f56",
+        "git_blob_sha": "1be10e7514bfb69666de1e21f475a18c230c6efa"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/08D.jpg",
+        "bytes": 1092634,
+        "sha256": "e04838d9c7d3d5bb276257dc9397f49fe641a30e6688e51d050fe8c02c143d77",
+        "git_blob_sha": "e99bf15f3d9c3728ee2bd9813371cf7eca18e55d"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/09A.jpg",
+        "bytes": 1132853,
+        "sha256": "55110d501c31dc363bbf6e9490126776b98b9cc1afae6c363d4f12e4504e25d2",
+        "git_blob_sha": "82d7b6ab00661c7e62b0f011297ce47b096224a6"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/09B.jpg",
+        "bytes": 995225,
+        "sha256": "8646b8cceb784a026d99fde753ced3074e96384aaa5a815ef89796d222881e30",
+        "git_blob_sha": "e8291518888b50ad14c5e9ab30f0ede810dbf53f"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/09C.jpg",
+        "bytes": 964455,
+        "sha256": "2636bd3bba66145bb2d87be891374b5d39bde8fd0e9ab04432ed9555e5020319",
+        "git_blob_sha": "cd8aef69671be2a6055b1dc18ab4781e61454aa2"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/09D.jpg",
+        "bytes": 1042740,
+        "sha256": "f6bec1385c92ed1f7429b5d094d9741d64858de69dd7ac2cfcd10a8b9979162c",
+        "git_blob_sha": "df697d68e8daac53109eee6ecb33bf3232e30f3a"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/10A.jpg",
+        "bytes": 1010100,
+        "sha256": "dc5c259bbe86e21a94bf99ace11309a52280a9dbcfd831481a7d591017bfa37b",
+        "git_blob_sha": "b24ad245577fb4d7d92dc02720211b82a9f07eb7"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/10B.jpg",
+        "bytes": 932299,
+        "sha256": "6cabb5dae630c5af614a322d9d9fdba29539e92e8daf3b1ece04fb4545d83a44",
+        "git_blob_sha": "fd1d8cb13f43b7e1bc9efe2b169c9f95d0662258"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/10C.jpg",
+        "bytes": 975596,
+        "sha256": "36bacec9271f15247e569c70f83fe0e087023d4b929e3aac784fa83aa147d5d1",
+        "git_blob_sha": "445ac8cc77908c7bca271e4ba358cef2a304849f"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/10D.jpg",
+        "bytes": 1030526,
+        "sha256": "8594245b59d30e41692235c2b7f3de91dbc8f7519927af411fbbd4670362d4db",
+        "git_blob_sha": "80aa86959225d63c2ef9c657e024dacd4c7bd2f0"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/11A.jpg",
+        "bytes": 1008754,
+        "sha256": "8ddd2da7e6c5821e2e65378fe88aa03f7db0dcece4a5c10206c1df3ca4783c19",
+        "git_blob_sha": "009a050345e98767f87386b438c4ff0e54f837ce"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/11B.jpg",
+        "bytes": 995457,
+        "sha256": "51701963a07d82a0422a21da95ff6dbfbb26cfdde17da8facb22fcc05305facb",
+        "git_blob_sha": "90d7c8fcb388d92d8b04d6ba58c00045c80f1a5f"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/11C.jpg",
+        "bytes": 1070160,
+        "sha256": "ecb847dafd81747997506b931b2ee441600186c06fca5fb472138df78f02b446",
+        "git_blob_sha": "d2b6124d947729819ab47559634e47de96e5e469"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/11D.jpg",
+        "bytes": 861422,
+        "sha256": "5f670d806394ae0a605dc3c177aa973ad78c879a09a28498401e1ede185f8a6f",
+        "git_blob_sha": "2d65ec0b430e9ea61d9823419310158eac69b947"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/12A.jpg",
+        "bytes": 1018333,
+        "sha256": "fda158ce1b18719c5274690faa32f03376ed87f10e2cda32c34dd079f4ce1ef4",
+        "git_blob_sha": "25fbea896833befcd694e4737849c6c5a9e84e6a"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/12B.jpg",
+        "bytes": 1010524,
+        "sha256": "cfa6feca34f8e2eb672aff7fb2cca25580263795cc5b356df56301544973ec6c",
+        "git_blob_sha": "23192426326bb6fd0ba20513e8f8befa1e677430"
+      },
+      {
+        "path": "水浒传/修订/034-秦明夜走瓦砾场-v2/原画/12C.jpg",
+        "bytes": 1017970,
+        "sha256": "291293b4358f2d65961938b94c1746b1a126a82fb54f0a45ce83b3335e598aa1",
+        "git_blob_sha": "105e27a18258336de5a0d36c0fd0a521c03732bf"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/034-秦明夜走瓦砾场-v2/pages/01.jpg",
+        "bytes": 418104,
+        "sha256": "71c94ffada630e57e236a35eb1d33dbbdf92f61f9ae8fb5f7f426a2995321d7b",
+        "git_blob_sha": "17ed947aaf24b86b1789d859702539a8a8237642"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/034-秦明夜走瓦砾场-v2/pages/02.jpg",
+        "bytes": 521372,
+        "sha256": "b1dc0c1f01b8128d2befd10b74ba3785c2753cb4c5e8af2bc5189b1facdefb06",
+        "git_blob_sha": "07148e6a48e48ad1439542dffdacd4ea4886089c"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/034-秦明夜走瓦砾场-v2/pages/03.jpg",
+        "bytes": 528387,
+        "sha256": "61f63ec752acc6591dd670aa5ed515536fb5e8641973bca2e25584dc70ae059d",
+        "git_blob_sha": "52fab97759da541a94aa21c709dbbacc1b8076d4"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/034-秦明夜走瓦砾场-v2/pages/04.jpg",
+        "bytes": 518121,
+        "sha256": "1587ffce5dc281c35bd09cf9e582ae8b19c529f17a223fe02c62a4a675a9f724",
+        "git_blob_sha": "98e2083f6f707b78e90e95ec698541296af2a7d1"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/034-秦明夜走瓦砾场-v2/pages/05.jpg",
+        "bytes": 535927,
+        "sha256": "fc7960affb01ce3f864edf76aad905fcd86096499f7f345dac2f161d8a2a1fc4",
+        "git_blob_sha": "280c2299d0be3c54d8ae5aa54a81c67a1dd36b20"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/034-秦明夜走瓦砾场-v2/pages/06.jpg",
+        "bytes": 560698,
+        "sha256": "2f29d6d8dfbcd41f3b8c52b8f4037b784ebff82a75cf05066a64b8d1dff531d4",
+        "git_blob_sha": "9d8a52893f5408fcabeddd8143dff9a914928b8f"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/034-秦明夜走瓦砾场-v2/pages/07.jpg",
+        "bytes": 517009,
+        "sha256": "a3a2701e21b4395bc1aa6a6e96de79f4b1a1b5164f09c06dc1a209566bac1300",
+        "git_blob_sha": "b5e3c9b3be84c38df6eed8b77080c535d16bd99d"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/034-秦明夜走瓦砾场-v2/pages/08.jpg",
+        "bytes": 530241,
+        "sha256": "e3c53300cf110c96d2a0dd3e38600340d93db809be9db21ca957e2b4c6d0874b",
+        "git_blob_sha": "c098d26b712517d13fef94724905ce7774a69666"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/034-秦明夜走瓦砾场-v2/pages/09.jpg",
+        "bytes": 528451,
+        "sha256": "79f060b8b72036512d30964172b4b823e588fb0e7f6ed8e9c234ae6e5669b847",
+        "git_blob_sha": "0102a96fc8b9a722a401736eb9f29830e41986bc"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/034-秦明夜走瓦砾场-v2/pages/10.jpg",
+        "bytes": 493495,
+        "sha256": "56b4b6aa28896044393b5f543b2a35434b5706a18e0dffe059bd805b8c8c5dcc",
+        "git_blob_sha": "02a4eb9a6ac61cb5942e79aad3658aa197e68d94"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/034-秦明夜走瓦砾场-v2/pages/11.jpg",
+        "bytes": 502874,
+        "sha256": "19526fc9a63553de3cc4b6a259579f90c4f6e440350a43a4c73fafabcdc1d875",
+        "git_blob_sha": "83de9e664acbadc483e1d90deae4a42e4f7392b9"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/034-秦明夜走瓦砾场-v2/pages/12.jpg",
+        "bytes": 514076,
+        "sha256": "8fd0432e4533adb7fd63c87eee0f0170fd43df4e43b1d3bb80b9801bbdf4c430",
+        "git_blob_sha": "128bb1964432aeec5b3ddfacd6301c6bc9d83a47"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/pdf/034-秦明夜走瓦砾场-v2-a4-reading.pdf",
+        "bytes": 8314359,
+        "sha256": "89da9aedad58f12127ba480c6187b06d4a917d13aff0b0d206d9bad2ada227d2",
+        "git_blob_sha": "3ea448fac2a680c9b289088a0d3950c13a988461"
+      }
+    ]
+  },
+  "reading_asset_name": "shuihu-v2-034-a4-reading.pdf",
+  "reading_file": {
+    "path": "水浒传/修订/output/04-江州聚义/pdf/034-秦明夜走瓦砾场-v2-a4-reading.pdf",
+    "bytes": 8314359,
+    "sha256": "89da9aedad58f12127ba480c6187b06d4a917d13aff0b0d206d9bad2ada227d2",
+    "git_blob_sha": "3ea448fac2a680c9b289088a0d3950c13a988461"
+  }
+}
