@@ -1,6 +1,6 @@
 # 水浒传 · 全集阅读目录
 
-> **第一、二卷已升级为V2，可直接打印。** 其他未完成重制的旧卷不建议打印；[质量复查报告](../../质量审查/2026-12-31/README.md)。
+> **第一至三卷已升级为V2，可直接打印。** 其他未完成重制的旧卷不建议打印；[质量复查报告](../../质量审查/2026-12-31/README.md)。
 
 [全集规划](../全集目录.md)
 
@@ -35,20 +35,21 @@
 - [019 晁盖上梁山 · V2](../修订/output/02-智取生辰纲/019-晁盖上梁山-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-019-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-02/shuihu-019-chaogai-shang-liangshan-a4-300dpi.pdf)
 - [020 义士尊晁盖 · V2](../修订/output/02-智取生辰纲/020-义士尊晁盖-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-020-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-02/shuihu-020-yishi-zun-chaogai-a4-300dpi.pdf)
 
-## 第03卷 武松行侠
+## 第03卷 武松行侠（V2已发布）
 
 [高清打印（300 DPI）：合订本及十个分集](../第三卷打印下载.md)
 
-- [021 宋江与阎婆惜](03-武松行侠/021-宋江与阎婆惜.md) · [阅读版 PDF（180 DPI）](03-武松行侠/pdf/021-宋江与阎婆惜.pdf)
-- [022 朱仝义释宋江](03-武松行侠/022-朱仝义释宋江.md) · [阅读版 PDF（180 DPI）](03-武松行侠/pdf/022-朱仝义释宋江.pdf)
-- [023 景阳冈打虎](03-武松行侠/023-景阳冈打虎.md) · [阅读版 PDF（180 DPI）](03-武松行侠/pdf/023-景阳冈打虎.pdf)
-- [024 郓哥闹茶肆](03-武松行侠/024-郓哥闹茶肆.md) · [阅读版 PDF（180 DPI）](03-武松行侠/pdf/024-郓哥闹茶肆.pdf)
-- [025 武大郎遇害](03-武松行侠/025-武大郎遇害.md) · [阅读版 PDF（180 DPI）](03-武松行侠/pdf/025-武大郎遇害.pdf)
-- [026 武松设祭](03-武松行侠/026-武松设祭.md) · [阅读版 PDF（180 DPI）](03-武松行侠/pdf/026-武松设祭.pdf)
-- [027 十字坡遇张青](03-武松行侠/027-十字坡遇张青.md) · [阅读版 PDF（180 DPI）](03-武松行侠/pdf/027-十字坡遇张青.pdf)
-- [028 施恩说快活林](03-武松行侠/028-施恩说快活林.md) · [阅读版 PDF（180 DPI）](03-武松行侠/pdf/028-施恩说快活林.pdf)
-- [029 武松醉打蒋门神](03-武松行侠/029-武松醉打蒋门神.md) · [阅读版 PDF（180 DPI）](03-武松行侠/pdf/029-武松醉打蒋门神.pdf)
-- [030 武松大闹飞云浦](03-武松行侠/030-武松大闹飞云浦.md) · [阅读版 PDF（180 DPI）](03-武松行侠/pdf/030-武松大闹飞云浦.pdf)
+- [021 宋江与阎婆惜 · V2](../修订/output/03-武松行侠/021-宋江与阎婆惜-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-021-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-03/shuihu-021-songjiang-yu-yanpoxi-a4-300dpi.pdf)
+- [022 朱仝义释宋江 · V2](../修订/output/03-武松行侠/022-朱仝义释宋江-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-022-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-03/shuihu-022-zhutong-yishi-songjiang-a4-300dpi.pdf)
+- [023 景阳冈打虎 · V2](../修订/output/03-武松行侠/023-景阳冈打虎-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-023-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-03/shuihu-023-jingyanggang-dahu-a4-300dpi.pdf)
+- [024 郓哥闹茶肆 · V2](../修订/output/03-武松行侠/024-郓哥闹茶肆-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-024-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-03/shuihu-024-yunge-nao-chasi-a4-300dpi.pdf)
+- [025 武大郎遇害 · V2](../修订/output/03-武松行侠/025-武大郎遇害-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-025-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-03/shuihu-025-wudalang-yuhai-a4-300dpi.pdf)
+- [026 武松设祭 · V2](../修订/output/03-武松行侠/026-武松设祭-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-026-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-03/shuihu-026-wusong-sheji-a4-300dpi.pdf)
+- [027 十字坡遇张青 · V2](../修订/output/03-武松行侠/027-十字坡遇张青-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-027-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-03/shuihu-027-shizipo-yu-zhangqing-a4-300dpi.pdf)
+- [028 施恩说快活林 · V2](../修订/output/03-武松行侠/028-施恩说快活林-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-028-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-03/shuihu-028-shien-shuo-kuaihuolin-a4-300dpi.pdf)
+- [029 武松醉打蒋门神 · V2](../修订/output/03-武松行侠/029-武松醉打蒋门神-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-029-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-03/shuihu-029-wusong-zuida-jiangmenshen-a4-300dpi.pdf)
+- [030 武松大闹飞云浦 · V2](../修订/output/03-武松行侠/030-武松大闹飞云浦-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-030-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-03/shuihu-030-wusong-danao-feiyunpu-a4-300dpi.pdf)
+
 
 ## 第04卷 江州聚义
 
