@@ -1,0 +1,365 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "shuihu-v2-031-art-and-reading.zip",
+  "pack_sha256": "3cd1b97a2c65ece0e33bf3f4c93c0b9aded8678f679b1f33631ffeac47eed129",
+  "pack_bytes": 62335826,
+  "manifest": {
+    "schema": 1,
+    "series": "shuihu",
+    "episode": "031-武行者夜走蜈蚣岭-v2",
+    "volume": "04-江州聚义",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/01.jpg",
+        "bytes": 1159028,
+        "sha256": "b7bd606a37debd567e9dd34dc0d9c719f343fa6a6fef96f103d66f8586f705a2",
+        "git_blob_sha": "d276d7dbfc0030c69322953e19ca8a91870ab553"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/02A.jpg",
+        "bytes": 1081071,
+        "sha256": "86f4e055eef12d316c026d463bbbbd6dd84343d879a2930a175378300c6146ed",
+        "git_blob_sha": "0171b9b8c153dbfe2f7ac97b80d992e7e90d5c62"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/02B.jpg",
+        "bytes": 1060726,
+        "sha256": "5f3ac4d849bd1df0ee812bb5a2f7921754fba09f0fab1031752508800b6d07f5",
+        "git_blob_sha": "e2bd76877878300a6cbe9a415d7572a63c296616"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/02C.jpg",
+        "bytes": 1175800,
+        "sha256": "6e726805f7be6211c9d44ba2838894e05a24c857424eb2d8c23b20cf0b68bfbc",
+        "git_blob_sha": "260d6d072166719ccf8dd491c4387181c8293594"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/02D.jpg",
+        "bytes": 1191033,
+        "sha256": "a9f35ba36ce87c90829386223100732e185e237b65def1f8d44ce2dd395858c0",
+        "git_blob_sha": "028d1ae8b4570db58300a68299a409edac35a2f4"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/03A.jpg",
+        "bytes": 1095153,
+        "sha256": "a231c1ee093a2449593296b881b5c88b6aa4a47adfd64ceb044e69459609a942",
+        "git_blob_sha": "4d4d110f52e3f4d52cc0fb53bec8787072dfbf07"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/03B.jpg",
+        "bytes": 1231035,
+        "sha256": "820911ce44b1bca92d6289e19de5137248af91396a6c57b4fd18bffd30fb7668",
+        "git_blob_sha": "a85fcea9a699bb8cffc55c403984a8590e51babd"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/03C.jpg",
+        "bytes": 983704,
+        "sha256": "6952735974da17f6a10477ff4177f77a608d96cf64de2d3687ffe55b2c7ac642",
+        "git_blob_sha": "0c2b1efa433478ee25fcd15da710a00e46939ca4"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/03D.jpg",
+        "bytes": 1159779,
+        "sha256": "58a450e58b441e3231e9e99540a5ad03c63966d1c80c34d930fa06889af19562",
+        "git_blob_sha": "32f9619fb819353f233798f3e0d6d8a5b36ab359"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/04A.jpg",
+        "bytes": 1050535,
+        "sha256": "f1f5e1002ef0a67df0f8460c965e631e6caff6dddaa751f1ae380d478f76dffd",
+        "git_blob_sha": "f3d7eac4e389f75658aa257b89894b3a5fc08007"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/04B.jpg",
+        "bytes": 1116893,
+        "sha256": "afdc7bcd180d1e19cfe5d2f27db7f49a7c9122462ae02536a9fb9c15ebf9abee",
+        "git_blob_sha": "f6121a823501e1ddbc965e22ce1fab6862c919f1"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/04C.jpg",
+        "bytes": 885021,
+        "sha256": "f9a5a0c47b5c32dd31aa71bd53d9330bafab5d69571df30812b10fa0ea2a4cba",
+        "git_blob_sha": "efe6b0486cba5c97976d384131b19d5b6e15f32b"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/04D.jpg",
+        "bytes": 1093863,
+        "sha256": "d8e367490db23eaf393f92683f49a2d4feda79c23044a4c8d831d6464ae741cd",
+        "git_blob_sha": "59932db212045a08797117df74e4a32066f46e7b"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/05A.jpg",
+        "bytes": 978303,
+        "sha256": "e79db4a550c54f922afbd902b761360c5393f05f5ee3e365c0008f9cf1b736ee",
+        "git_blob_sha": "8728445b676b5d85cd49c51fe0ebe59564e5c7d3"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/05B.jpg",
+        "bytes": 1084903,
+        "sha256": "3930281347c232525bd3cfb7e081dd1a3d323b8014e794a0b16c6b2171971439",
+        "git_blob_sha": "3bad46f129ab22c52292be0dbcd43be5f104f649"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/05C.jpg",
+        "bytes": 1010914,
+        "sha256": "749143721921b826bdf8b006614cfdbc37dbec500d816a3b059bc7c49162ab8d",
+        "git_blob_sha": "5552207effdc6d1ca8c61c83af34ed47dfec9a49"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/05D.jpg",
+        "bytes": 1255029,
+        "sha256": "fd3dc206383f5ead22a8babef99c9d4b67dbc939a86751da7a6b0ba0d06b8349",
+        "git_blob_sha": "dba643b370b630d2cdb4fa1e7819f12a32eed173"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/06A.jpg",
+        "bytes": 1202914,
+        "sha256": "af8452d4098f60ff400485433a26ab933f319b408eeff04d94812ecb07359ade",
+        "git_blob_sha": "dd872d43e519d4225a8dfa2d1341f94354b947f0"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/06B.jpg",
+        "bytes": 1178097,
+        "sha256": "346ddde59e4efbeda3e0303dbdbccf0357d16f51c4a17d6174c4fe96b5431579",
+        "git_blob_sha": "b7ec3d419be7763cfc7c5a72d6a07790761304b4"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/06C.jpg",
+        "bytes": 1142198,
+        "sha256": "ae8dee33093be25b68fe5538807cc92b1670858f9db5bc328fa0440e0f3867f6",
+        "git_blob_sha": "7fcea1d19e7bfafe6c3293911ab2bf61daf9dd7d"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/06D.jpg",
+        "bytes": 1116429,
+        "sha256": "92c92d9ccc1cbe3405044f766c105981b813d0336b673884458e6fc7284c51ae",
+        "git_blob_sha": "ad658504536900a69439f59b78a453be3b4a4031"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/07A.jpg",
+        "bytes": 1142542,
+        "sha256": "26892b34bfeea2a2763c2d5c02968cc26ffb55cb6e391c5a947cdba208d02c5f",
+        "git_blob_sha": "95d6deb2e5b09e50a9bc18667ca7d9d8b7e5144e"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/07B.jpg",
+        "bytes": 953048,
+        "sha256": "197247b41f1f4788a5922081ebeb4881e5e8c95e724e5d964a32c9687d75616b",
+        "git_blob_sha": "bbf6b452ecaf8dbb83033775fb3ba2bd1bda301f"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/07C.jpg",
+        "bytes": 1247712,
+        "sha256": "2eef2cf1a5faff0c800d481d4266549ea2fbd01d2cd35336dec87254f0efd5b9",
+        "git_blob_sha": "8d9104a9e31d8094074e5fa62cc7f674c8fdac1d"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/07D.jpg",
+        "bytes": 1222549,
+        "sha256": "0cbbb80d623d5f0dd9f1555f06310e118106fa0a7d4dc3a361e728b93690d67f",
+        "git_blob_sha": "5896ee389d45f1515ea37f4d8f39e3ac09f258f6"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/08A.jpg",
+        "bytes": 1195649,
+        "sha256": "b2cc2c1a7f565e853b3bf3583dc9f5102bc7bf6605525ae6f3f2099512876f60",
+        "git_blob_sha": "d66c33adae09233eb3566afbf5f33ab1169bf4cf"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/08B.jpg",
+        "bytes": 1297273,
+        "sha256": "f4e5280077000a15e495909828a9b3b2f54cc16807efeb1dedd60bb3ade4514f",
+        "git_blob_sha": "79dc014f11e05378162852678a1125018aac16d6"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/08C.jpg",
+        "bytes": 1206421,
+        "sha256": "e8f2525f3e9b26db3d6e0e2c783a40974e7be07bb58fd7432e19f6e632afcd8d",
+        "git_blob_sha": "77a90696e038f6f71801ec4914cf6abbc53e52e6"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/08D.jpg",
+        "bytes": 987431,
+        "sha256": "d89f0f4e08f0471d773e8e2e8ff164453958707868bcd7337e7162ac9d0b4d7b",
+        "git_blob_sha": "9172bae6e205612bcd9c4cc8bbf727ba88bcf8cc"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/09A.jpg",
+        "bytes": 1019673,
+        "sha256": "b63e6740174ea5d784414fae22e45bd297a9c3255e803cfc234284f32fd72e55",
+        "git_blob_sha": "193d0d6c44e72a29cd5ee728ab94f0248f09c3b5"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/09B.jpg",
+        "bytes": 1176682,
+        "sha256": "1e05f7bbae5994f25a6bb2e7797876e5245ac0c96ec9d44ea64d7d31b8422fe7",
+        "git_blob_sha": "65d2ebf5a2a86ac97b9fbe966a4f8e5cc47a4e0a"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/09C.jpg",
+        "bytes": 1050518,
+        "sha256": "45322e497e81351cbe2a717fb12ef602a25b9d4da97d97fb6f2db2a8b0221a20",
+        "git_blob_sha": "15ed011be4e3aae87b57acedf4a04d6a4b37f461"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/09D.jpg",
+        "bytes": 1320141,
+        "sha256": "3c3bd872a50cb667472c9882297400368864601aab9518246a0de3fb46936249",
+        "git_blob_sha": "7c1c59cea586e0cf9c03226d34a84fa475f8918a"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/10A.jpg",
+        "bytes": 926110,
+        "sha256": "1b8b92ff64eb3eea1995ea949e6ab59b034f6f16791b83eb5cbf46c9f855d894",
+        "git_blob_sha": "554b8cc6d10db782460f433aedd62213751828a3"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/10B.jpg",
+        "bytes": 1036825,
+        "sha256": "fe4e889d236fab732d778909b5348a813df2f0b3e326fa25d2f0348cf2640db0",
+        "git_blob_sha": "c02266477825e503995d26c4a003f0a05fb34766"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/10C.jpg",
+        "bytes": 1175009,
+        "sha256": "ee31e8a3b1720f9878a9c0491510374e57fdf1dffa74737742738918f48c1019",
+        "git_blob_sha": "f228868c9699a1e9fa298dabf1f605bb6154d2a8"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/10D.jpg",
+        "bytes": 1335007,
+        "sha256": "8a0e487a49102fc29698d1989e4f17ec2194be8690f59106bbfc0dd13d621d4e",
+        "git_blob_sha": "ea038d6896fd30d485641800b910823cae43085e"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/11A.jpg",
+        "bytes": 1166907,
+        "sha256": "34b10d84ae0fbb1e7a95ed92e45d7cf5090d078650196bd2ff456441354a095a",
+        "git_blob_sha": "0d6475221061a75733587b8c1273036e98c92f73"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/11B.jpg",
+        "bytes": 1096849,
+        "sha256": "477a854ccf82c0692f9e3bec9e92e89a8a990800a389c59fe9720054b6601500",
+        "git_blob_sha": "42cf1fdbeb6ffd518e0a82b6712ce8fcfeeac3b7"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/11C.jpg",
+        "bytes": 1066338,
+        "sha256": "2b90f495d123f24e6de7642d634ea264b2b7e6ed63c26995662fa0adf22211fb",
+        "git_blob_sha": "921a6b18d5a13e12f24f57d67a6e08bd4044d311"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/11D.jpg",
+        "bytes": 1220837,
+        "sha256": "d782fb7f19b72ef8f4a3f761374db55e5c1a362f3bbb2d6b7f4b857ee402fac9",
+        "git_blob_sha": "942783521d74002a42b83d87b4fd7aeb10e69d13"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/12A.jpg",
+        "bytes": 1144578,
+        "sha256": "9aef61ad04e3dd400910e888cdd914b82ef6d5437a81f02466940cb1275b39ad",
+        "git_blob_sha": "568f9618432ef0bd5f5e3db8b7e35bf3274c972d"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/12B.jpg",
+        "bytes": 1058370,
+        "sha256": "6263e4adb7122ee1d77d45e68cadb19165525a03176b11be6eae9698f5a31610",
+        "git_blob_sha": "68e5b10f224c473b6954aac758b7e13417b2071a"
+      },
+      {
+        "path": "水浒传/修订/031-武行者夜走蜈蚣岭-v2/原画/12C.jpg",
+        "bytes": 1230657,
+        "sha256": "f4714d9c76567503b356c5d7ac59fe92d4c6eabc5907012996d60f3d2d460ce0",
+        "git_blob_sha": "66b2dcbe97468dbe127fc3e897de707aef2cf7e8"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/031-武行者夜走蜈蚣岭-v2/pages/01.jpg",
+        "bytes": 372479,
+        "sha256": "46b5d2c7d45afde3d7c67d9772911f5195ab90b795842e70b546f70320f74a83",
+        "git_blob_sha": "0efd12932e09c641cc8f5b20a224953d82226c0c"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/031-武行者夜走蜈蚣岭-v2/pages/02.jpg",
+        "bytes": 431169,
+        "sha256": "27f3340c7a84232ccd70e8e699f1e849e423462edf9dfee9f48389eb68afcd07",
+        "git_blob_sha": "fd0cb689a5cea105fb93dc011d9d8cfeb6e8ddb1"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/031-武行者夜走蜈蚣岭-v2/pages/03.jpg",
+        "bytes": 471499,
+        "sha256": "5ca44d68780247355d491d23ef10dbd426e940f79ab73259856771efe297b5c5",
+        "git_blob_sha": "9d899ace76e37f177b89b62ee1ae39e8233c4106"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/031-武行者夜走蜈蚣岭-v2/pages/04.jpg",
+        "bytes": 442748,
+        "sha256": "bef71ba9bb94aeff473c2c7caa89859fd91f7ad087914bc8a546ae9bcfad1d28",
+        "git_blob_sha": "e02ccd2fd680c2e28c551f3495dc79eb7e753a89"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/031-武行者夜走蜈蚣岭-v2/pages/05.jpg",
+        "bytes": 454123,
+        "sha256": "0187965b0b30f235ccdf063c20ab396bcca4c5f25a8edbee42456fc87b6ac865",
+        "git_blob_sha": "2ceb1588ff04901753a2fcff361c427e4fa56681"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/031-武行者夜走蜈蚣岭-v2/pages/06.jpg",
+        "bytes": 480112,
+        "sha256": "7abcca87a6508367a2af894fa065cedd3b62236ab0427d3a0568f864b5ab4398",
+        "git_blob_sha": "39c7536f2d41f124d78a54389bde99ef8d2ea629"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/031-武行者夜走蜈蚣岭-v2/pages/07.jpg",
+        "bytes": 449803,
+        "sha256": "9d4eab4e7179c31c63fd4c5ec895087580133b67856f4995c1a03c59a172b85a",
+        "git_blob_sha": "d5e39fd7dbb66abebe2bf9f9374982760561a4a1"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/031-武行者夜走蜈蚣岭-v2/pages/08.jpg",
+        "bytes": 471773,
+        "sha256": "520e313c494a1944e01f18682ae8341f105c2239616432205c3abb422b5ca3f2",
+        "git_blob_sha": "b481229ea5f1868352de9f537ca59d7a0612ad77"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/031-武行者夜走蜈蚣岭-v2/pages/09.jpg",
+        "bytes": 481968,
+        "sha256": "84885cc293794eb47764063db1da9ff04d417b6ab84e0929a57980d975ff971a",
+        "git_blob_sha": "f28488a845353060e6aa9b9b8919f5e4f9bca507"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/031-武行者夜走蜈蚣岭-v2/pages/10.jpg",
+        "bytes": 446835,
+        "sha256": "7a15548064260261c6c0c5bbca3526f995ed0b82099468dcf97d8b9716ab8e65",
+        "git_blob_sha": "7868901e0333692ff3c7cfc8d0534871ed62b59d"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/031-武行者夜走蜈蚣岭-v2/pages/11.jpg",
+        "bytes": 452410,
+        "sha256": "04b64c06e1a5753d24bef72b07c194177f94f2673bcd2feea58568f47f01c49c",
+        "git_blob_sha": "8eb0b4af80b229cec65d2d2c50224092275283a8"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/031-武行者夜走蜈蚣岭-v2/pages/12.jpg",
+        "bytes": 458518,
+        "sha256": "202d2af1b70daef0d5e0006d85728abdc4fa812a1ffe68ea1c5bacfe6002a013",
+        "git_blob_sha": "1ca7315f824477a3e0ba4c51d781af9a754ca590"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/pdf/031-武行者夜走蜈蚣岭-v2-a4-reading.pdf",
+        "bytes": 7367396,
+        "sha256": "668eb2e770a91159b68d660c6660b6d445ff4751130fba8c835094d4f77d5bae",
+        "git_blob_sha": "785de76f56e9648eecc54406d0a011977c5c0df0"
+      }
+    ]
+  },
+  "reading_asset_name": "shuihu-v2-031-a4-reading.pdf",
+  "reading_file": {
+    "path": "水浒传/修订/output/04-江州聚义/pdf/031-武行者夜走蜈蚣岭-v2-a4-reading.pdf",
+    "bytes": 7367396,
+    "sha256": "668eb2e770a91159b68d660c6660b6d445ff4751130fba8c835094d4f77d5bae",
+    "git_blob_sha": "785de76f56e9648eecc54406d0a011977c5c0df0"
+  }
+}
