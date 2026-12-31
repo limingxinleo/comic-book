@@ -1,0 +1,371 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "sanguo-v2-034-art-and-reading.zip",
+  "pack_sha256": "2345b4a2db98eb2ff15d146dad36bf18bd1f32787e87438b423827c6a23b95c7",
+  "pack_bytes": 60103460,
+  "manifest": {
+    "schema": 1,
+    "series": "sanguo",
+    "episode": "034-跃马檀溪-v2",
+    "volume": "04-卧龙出山",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/01.jpg",
+        "bytes": 1006452,
+        "sha256": "c3cb76ce8c418bb0a91b43d1e33575d502b12436918d7a899961097d87f5d5aa",
+        "git_blob_sha": "87dc728308b9a8346bc1924da1c2ce5dab2161f7"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/02A.jpg",
+        "bytes": 991510,
+        "sha256": "a053c22fcc70346272ead04c6b3fae042bcbad39129861eb41e0460b9711cea2",
+        "git_blob_sha": "01157293cd3ada6ac2aca12a14710242f0666145"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/02B.jpg",
+        "bytes": 1093284,
+        "sha256": "8529e9fb8f99eab829867acd075ebb5088fbd0ee35217ac67695fd417762c9ad",
+        "git_blob_sha": "d5c96623e8cf2d2824280f98f13a8e1a841ed352"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/02C.jpg",
+        "bytes": 981744,
+        "sha256": "740bc071b5b17021585dc47a9e6ce62dd354bc67d98dc3f4cc044596c2f12b14",
+        "git_blob_sha": "384d3641f33b6eb7ce9487491489386f45a61023"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/02D.jpg",
+        "bytes": 960062,
+        "sha256": "b13c9d5271e168d96c97d2cea427468ac91b7a4f02e0cb67a54417eda9b96871",
+        "git_blob_sha": "1f0e2a38f34c64cd29105dd2d30fcbd1fb1f27f6"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/03A.jpg",
+        "bytes": 969444,
+        "sha256": "e3543059d960866caf412a6f0248158b9826f50784d99308709c864fefdd2c98",
+        "git_blob_sha": "051c9d0f36139dc75913d8249ff66848bf845019"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/03B.jpg",
+        "bytes": 1169956,
+        "sha256": "5e1ffaa0e7dd265331585af8c9c4a27a131602faa9e4c09e08be4694a79691ca",
+        "git_blob_sha": "0150610973100d57fe3d9ddb59663c12e074c7f4"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/03C.jpg",
+        "bytes": 1110890,
+        "sha256": "eca1769f535c12cce4f80ea83f1995764b398632bd514300853c5d4886bc6284",
+        "git_blob_sha": "2efa65153ede1c42f241613357f13d49fbf34226"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/03D.jpg",
+        "bytes": 970344,
+        "sha256": "371ff2ee822fb3c34eda8874423a0962e1f520280370b9c7212e642078cdf84a",
+        "git_blob_sha": "c9a7f6f2063d9dc9abdf8769b061ddc2dd3fbb74"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/04A.jpg",
+        "bytes": 1033671,
+        "sha256": "ca4b849c41e372926cf59a3b14984d23db7a5ffdea7fff1a4e6ce24e23fc8ac7",
+        "git_blob_sha": "a5db57987d7a1f76df5db57598f60520e36eb38b"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/04B.jpg",
+        "bytes": 1048237,
+        "sha256": "a375c18dab79c870f9769b4cc0d84278f1cd0aa810736d269c789597b0d81c19",
+        "git_blob_sha": "c5b0d363da6412d37c4754b9cc56d7d2a2474ddc"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/04C.jpg",
+        "bytes": 1068794,
+        "sha256": "73ebcb66c8d314dcd46e1ad53f73ba19fcec24897086ecf95e2997fb84a38be3",
+        "git_blob_sha": "df68ed49d020638d4f80584c5477381c6e7fc2a0"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/04D.jpg",
+        "bytes": 1087447,
+        "sha256": "2f2f57b253c7f01557147556791aab19b3a02871d2c086a79744b2bddf8f2096",
+        "git_blob_sha": "1c304bf0adb7347d7d4d382a14ee654ef5544054"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/05A.jpg",
+        "bytes": 1004588,
+        "sha256": "6f742980b528b52c3bdbf798d3cd4199d67131168256031a6b6c35f3f40a0302",
+        "git_blob_sha": "a294bed2f1d1ee39babfb44485ca3720e0aff78f"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/05B.jpg",
+        "bytes": 1157680,
+        "sha256": "75078467f6dd729756789a3394d72d2a68b0a7b0c598afaea36692f7a53f15ee",
+        "git_blob_sha": "fa3c53877473dd43bd2fe339849ba740c36b72bd"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/05C.jpg",
+        "bytes": 926096,
+        "sha256": "a659de80a9d45733f4e4aac064b18ec00032932e288027cacd31775224b64498",
+        "git_blob_sha": "e9448834c98c72bd7cb2b8a1f73010d0fbfab040"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/05D.jpg",
+        "bytes": 1004386,
+        "sha256": "1d6f43d3385d5319054379992d5e569975e9d20b7092a1de61d23afed76ac2bc",
+        "git_blob_sha": "6d289c1b64901d479ff432a2a42dfaf4d446c098"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/06A.jpg",
+        "bytes": 1052416,
+        "sha256": "def6336ff7ef962955fcd67f0791ffb8609cf6d7e373073c9460810e498dbaae",
+        "git_blob_sha": "b4e81f44dbdb4162fc7be052d14d1135899e6e54"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/06B.jpg",
+        "bytes": 1003185,
+        "sha256": "8be934933f29fc171c2a2626605857cfcfa643076b82c5f03619f5e93e09c4a2",
+        "git_blob_sha": "15249c6bf52a852667a1a2223bdfa0db7a9fedb0"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/06C.jpg",
+        "bytes": 915530,
+        "sha256": "319a31b43499c656b3f882a439199a6d7e4b729381688a8535ebccaf87afaeb4",
+        "git_blob_sha": "3494c65141bcdd52e60c811a20bd5978b0ec9489"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/06D.jpg",
+        "bytes": 1045973,
+        "sha256": "1b7b308f3d05a935943a8f99a15850d2cae41f8fc8882d9d7c3031b281e53e18",
+        "git_blob_sha": "abd0fc3eaaa44412b4776f486716cbbe48d73c33"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/07A.jpg",
+        "bytes": 980852,
+        "sha256": "fb232a909b2881fac13be172c675e04da0e8699618be95bdf8b923f8ef7a7aaa",
+        "git_blob_sha": "188dbaae6f181969f1467fa64ee8aa5dc40df96f"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/07B.jpg",
+        "bytes": 825367,
+        "sha256": "6d0b29970a4ace743865b5ec39b8baf8a3e3f0d0f45b65d9c6f9fa60736c8274",
+        "git_blob_sha": "1c2012e9cac07fbf819964092ddcbdc4262a851e"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/07C.jpg",
+        "bytes": 1048524,
+        "sha256": "bc58cac4ecf4060917a3c33563e746d7f6778048444f4facba395c7be16923b3",
+        "git_blob_sha": "7ec20c67f5b4dcbe66224557560d73a0d4ee680b"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/07D.jpg",
+        "bytes": 969414,
+        "sha256": "f6eb111ef8bd491dcb5facd66f9382434f6c240b395b77dab3b9a1561650bd64",
+        "git_blob_sha": "6e188fbac41071f18a1e9b5ac24773282bda54f6"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/08A.jpg",
+        "bytes": 971639,
+        "sha256": "5a13dd1b41fb576e990559ab51d1908dffa0ef061b3ed7e24b73aa1727bc108b",
+        "git_blob_sha": "698f35d98d0d0f5da9ed8da30bb0001db3accf07"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/08B.jpg",
+        "bytes": 901745,
+        "sha256": "079e67eb5d09d9bdb153b765ecb3a9f7dbf339c718e3c7f7b9045e3adb135172",
+        "git_blob_sha": "9d633e25b4a6a6d640a15e1b7860022e0281095e"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/08C.jpg",
+        "bytes": 876601,
+        "sha256": "17540aab7fc0cda6bcd34db6e4e8579b1a4d519c68948daf8bf649e6dbac81da",
+        "git_blob_sha": "c7e00b25dff8b437c279ec8852ab24240dc2a00e"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/08D.jpg",
+        "bytes": 1019896,
+        "sha256": "909a12247f837e5174e23c3cb0e8233726b2fa60a746a2e68594d706b0a41aa2",
+        "git_blob_sha": "d932bc0de84d78b7810fff0e59ce89f2614c8346"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/09A.jpg",
+        "bytes": 1058753,
+        "sha256": "052578f2841a6981723ef1560295612ab0438d5dcaa13110e5dd4354618512bf",
+        "git_blob_sha": "5ccb6ae013c12711d680a2543d95299196e01ba5"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/09B.jpg",
+        "bytes": 884071,
+        "sha256": "77af868d2a9170446e8ab184e4dfaf2da2315474e14fe9b5637b43cb2bba85aa",
+        "git_blob_sha": "cf7180f2fff77d3135148bdea73c62010b947450"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/09C.jpg",
+        "bytes": 1102016,
+        "sha256": "cbcac3e6acb1db45b7ffa5d56d4a6f119c082335d06c42312c1a39908bd9bd98",
+        "git_blob_sha": "a049041b0790f4a4e8a0bc2bf1154b306e93f66e"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/09D.jpg",
+        "bytes": 1121592,
+        "sha256": "75d9e68f4882c05581c6abb1ca94aa78e257a3c09675aa3ebbad102869a6914b",
+        "git_blob_sha": "f6ae67870331e6ccb87c426b655c4bd4bab28c1d"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/10A.jpg",
+        "bytes": 1069354,
+        "sha256": "18d3e1aab36e7c618b5e07a8da8e4b3bd7cc184156299f106d1cc382e353567b",
+        "git_blob_sha": "885e5f60736222a69dc92dc6c18ff89f967a2f8b"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/10B.jpg",
+        "bytes": 1025058,
+        "sha256": "12de7c43b10da6c0aa7aa84a478a6d02a769efa74ec87db468ef7912c6ef10ff",
+        "git_blob_sha": "34c7bcd90235b898f9610934b8e68b2602d0e96f"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/10C.jpg",
+        "bytes": 946776,
+        "sha256": "3e2dd67e6e4ec54fd587bb13a956d575c5fee8a2dec6302f8ab6c6658148407d",
+        "git_blob_sha": "9ce0396c0601aba209ccf0c4960cdb57ac059309"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/10D.jpg",
+        "bytes": 898653,
+        "sha256": "41f9e8c2401d28df928142e03f79403357e65db3ce987dbf55f11ca0bc6182f2",
+        "git_blob_sha": "83aaaf7551b6d7de089961ef1bb840c3fe78bab3"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/11A.jpg",
+        "bytes": 988297,
+        "sha256": "fe2ff7e1a270c9eb4b06c3a4cc4def849d3370b523ab7da7b6539a26cf2edfe3",
+        "git_blob_sha": "b58d5754196d6d4cbb02ee4dc72db78416f6e2cf"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/11B.jpg",
+        "bytes": 962867,
+        "sha256": "0d2297b253917c616bc788785e696ebdb9781c16a12979a5f5358bd12d73af53",
+        "git_blob_sha": "06c741c313500fa8f350f4807114e521fa5a1898"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/11C.jpg",
+        "bytes": 918350,
+        "sha256": "a25d36f4ff762743ff000c954a113f430ee9cfd7b92cac399985ad70d5cb5e1a",
+        "git_blob_sha": "f1e291c76bcb564c4b3658a5b6d0438acd50ba4c"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/11D.jpg",
+        "bytes": 1084434,
+        "sha256": "f74f0ff6bc1ae08d49882c1cd7bae94ef658fff61202e30aaa21d810425b5f26",
+        "git_blob_sha": "c3d99b315cdccd6e055a7459369415f3b91006ce"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/12A.jpg",
+        "bytes": 1137036,
+        "sha256": "24551e25216230b612187d825c5801bd8b7e4b4ef597f3946dd2559154e6c1f6",
+        "git_blob_sha": "589c7a3bd97cc3a8dae47540abbd7fd2a53afd8c"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/12B.jpg",
+        "bytes": 1018437,
+        "sha256": "3328febf660431ba16a9f10125c9f4d03ad3afcbae73f8cf9e391821fc287e95",
+        "git_blob_sha": "a7a3cba6f3fa061bd3edf199351754055b38486d"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/12C.jpg",
+        "bytes": 1039947,
+        "sha256": "d80a51153b36b369766f82976fa807c693ac79d20cfffe46a284ae80ed5f212d",
+        "git_blob_sha": "3b7e1a6cd50bde3e2248cfac66ab4afe1535c28a"
+      },
+      {
+        "path": "三国演义/修订/034-跃马檀溪-v2/原画/12D.jpg",
+        "bytes": 1104335,
+        "sha256": "6c16aae8b9366deb51afaf99eab60ea065a72487d1509c6957dc581aedbeb885",
+        "git_blob_sha": "fb5a6ac0ed45602e9cf0d26d3c8a70213138f78b"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/034-跃马檀溪-v2/pages/01.jpg",
+        "bytes": 421675,
+        "sha256": "c969ba4c70b62f718b965b5d5f8cc55ec16586bb28b82c83dd43e5511d9d41c6",
+        "git_blob_sha": "d3b597ed3223ee3b4187327b78c1d4741b5373eb"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/034-跃马檀溪-v2/pages/02.jpg",
+        "bytes": 521016,
+        "sha256": "8ff7cc662369e8339edfdc718517c32c5e8b8445762ef5c67a46831fe84c5f21",
+        "git_blob_sha": "83598e780a23d383b35a6aa70fb825d523fe8968"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/034-跃马檀溪-v2/pages/03.jpg",
+        "bytes": 527214,
+        "sha256": "e77dde5b9f241a734b27fb02bd36adbfb23556de485508602e7b477dda973f56",
+        "git_blob_sha": "1ef561dadb0bafef15e47a5c3b305d4220a5415f"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/034-跃马檀溪-v2/pages/04.jpg",
+        "bytes": 548713,
+        "sha256": "48026bd2a6e05451758bc6b89c54a22da2496f1f65798b6944d5b49ceae7d310",
+        "git_blob_sha": "8b40a80dea7cf3110f122767594039389ad6e8b5"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/034-跃马檀溪-v2/pages/05.jpg",
+        "bytes": 521835,
+        "sha256": "4e9990586d57d7b5139883c0f8ded0a6f7e2cd679deafafcf7e22b5da6741126",
+        "git_blob_sha": "4106248bd291d05a798ca0cb02385d66836a9847"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/034-跃马檀溪-v2/pages/06.jpg",
+        "bytes": 532636,
+        "sha256": "6314145427a9649d8665b5acc3d05317b6ba04a2b119ecfb0a0e9d12df034607",
+        "git_blob_sha": "2863ed551633a26a4bfe01e975e47d558101e1d5"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/034-跃马檀溪-v2/pages/07.jpg",
+        "bytes": 510395,
+        "sha256": "b5d5063f7122fb16d740f8c5b9c30749b6250fffbf3d3f5ef181ca47f8408f1d",
+        "git_blob_sha": "4a6c8cc881bd0070f534877057e4b27296e866de"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/034-跃马檀溪-v2/pages/08.jpg",
+        "bytes": 507946,
+        "sha256": "82ae920c4e36de6d11d91334d6cc17826eb240fba74ead47c2d25c5aa6bfa996",
+        "git_blob_sha": "1beb8c3c2f4a428029d99b82844b2d5f4b3e1eec"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/034-跃马檀溪-v2/pages/09.jpg",
+        "bytes": 555498,
+        "sha256": "a59dea4dc57c64de8759b55447e7e5f91e843f699f78f64f85ad7f036679e276",
+        "git_blob_sha": "fcc205987faefd0d680523a074352883cc301250"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/034-跃马檀溪-v2/pages/10.jpg",
+        "bytes": 531018,
+        "sha256": "cf9dfa41e38db857da295a8c57ac0ca9b159d7e128a99797bdc158efd4641912",
+        "git_blob_sha": "b47a0beb2b78f38b562397d814bab8105c35e72d"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/034-跃马檀溪-v2/pages/11.jpg",
+        "bytes": 518995,
+        "sha256": "491dcaa1dac3ced412dbed8fcbb27b8221a1d519af395f9d6d1b9246f0bad63c",
+        "git_blob_sha": "992ce121ce85cd6fe920ca21a9f8082f4eb8559a"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/034-跃马檀溪-v2/pages/12.jpg",
+        "bytes": 549111,
+        "sha256": "e579ea110c8c4c93d29e739fce16b222e64a6cf93865f813931a3207e21f65ba",
+        "git_blob_sha": "6c3ff92a53bb8688019a3aec11813cbe927f531a"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/pdf/034-跃马檀溪-v2-a4-reading.pdf",
+        "bytes": 8277430,
+        "sha256": "93d2dca431e45a29908f5067baa8a3525bb901291a0faa8d27fbb5fc5a61846d",
+        "git_blob_sha": "956043fd688f72fbb63f501a8947335a21327b13"
+      }
+    ]
+  },
+  "reading_asset_name": "sanguo-v2-034-a4-reading.pdf",
+  "reading_file": {
+    "path": "三国演义/修订/output/04-卧龙出山/pdf/034-跃马檀溪-v2-a4-reading.pdf",
+    "bytes": 8277430,
+    "sha256": "93d2dca431e45a29908f5067baa8a3525bb901291a0faa8d27fbb5fc5a61846d",
+    "git_blob_sha": "956043fd688f72fbb63f501a8947335a21327b13"
+  }
+}
