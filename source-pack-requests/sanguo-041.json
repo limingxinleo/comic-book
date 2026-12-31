@@ -1,0 +1,371 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "sanguo-v2-041-art-and-reading.zip",
+  "pack_sha256": "edd3b1ffdc301adc5320e04248cbbc7b66f59f5e8e77dbcee938d3fe359aed70",
+  "pack_bytes": 75375198,
+  "manifest": {
+    "schema": 1,
+    "series": "sanguo",
+    "episode": "041-长坂救主-v2",
+    "volume": "05-赤壁争锋",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/01.jpg",
+        "bytes": 1490397,
+        "sha256": "f3d9df01e49b167cb2b31984ad8154f9ce277ae22100237969e16042d2211754",
+        "git_blob_sha": "7fe1c6619fbd72b84220939bfca8a39619c703b3"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/02A.jpg",
+        "bytes": 1456646,
+        "sha256": "0a6133b4915ac3e4d2a7d4a0ada7c5e5d911501c5899d4d873df41d660d879b9",
+        "git_blob_sha": "6f969ca8fcffa611fa99fcd05779670f208de385"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/02B.jpg",
+        "bytes": 1360758,
+        "sha256": "03bf7282bc502e61cf141e31baabf6e9b79a4d91d5e2f2240495dd8ff54b32cc",
+        "git_blob_sha": "605067f6e68bf8de0eed0f97952ea49dba937a5a"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/02C.jpg",
+        "bytes": 1304702,
+        "sha256": "39a49b6bbac971afea96b007c3f452983c993fe156f53137de630877f4e38e0a",
+        "git_blob_sha": "fdc5e57d062a45c5af65f77db74410a3b3b36840"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/02D.jpg",
+        "bytes": 1289718,
+        "sha256": "2e660e11976fe850dc03e9e2616304c62abec8cf0de3c5cd24f811febc792a05",
+        "git_blob_sha": "93b857bc3a919da3d9d18dafcb69f248e3a5f344"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/03A.jpg",
+        "bytes": 1295298,
+        "sha256": "5992a5f5d041c349d02e6ca60426b5b195d78dc187e3800671493871fdec5984",
+        "git_blob_sha": "c07ccc3e90465acf5b2dfda7c437d7b61c223429"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/03B.jpg",
+        "bytes": 1169794,
+        "sha256": "4c7b1c0170466350699ef0d241924f5f539738e1a2fc82c113e019a99e3ffb69",
+        "git_blob_sha": "e1fd50286269c7f476be15f01653fb74ffc65c98"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/03C.jpg",
+        "bytes": 1290066,
+        "sha256": "9d534cc74749d34b347ca872067feedf0459cb29781f9feea4cf8c471b6b06ac",
+        "git_blob_sha": "241701d9ad3bcc4f6765714012a0cb28febbb929"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/03D.jpg",
+        "bytes": 1404964,
+        "sha256": "ecce7c0b1b705afb5de3c6cdca0d0f5034124671e16a86d753a489284c8eca21",
+        "git_blob_sha": "6ee6d113dcdf08c7dc3119a731f43f19f9c9d8bf"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/04A.jpg",
+        "bytes": 1445281,
+        "sha256": "f18e03834561f5920c9eb65cb5321be2cada04b3578ca498f7e2f444188f803d",
+        "git_blob_sha": "14e9fbc917157aef8960c78d7ad5efc3c6365973"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/04B.jpg",
+        "bytes": 1517913,
+        "sha256": "58cb7b5a461dac4f37bdb908ca7261b1d2fcec87721c58490906fd29b0b4c14d",
+        "git_blob_sha": "5478f3cab323feff855959290ab5f3acf66d2430"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/04C.jpg",
+        "bytes": 1464319,
+        "sha256": "3c4eef96ddd4d3e46f012120564bd2b4f70d753c8c3795ca32fddf39679c667c",
+        "git_blob_sha": "8cc88e82552c50a1001d14306cfb761afc438f51"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/04D.jpg",
+        "bytes": 1257160,
+        "sha256": "d3dfec82def603ebd427a1003d3b22005214ce9ac0ed08e54981a9f363222f2d",
+        "git_blob_sha": "1c24aa356bba00dc5589caf23f2f68a668b91f8a"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/05A.jpg",
+        "bytes": 1558143,
+        "sha256": "1b70e5fc0e16f7f8722ac80178119f0e6d7fb82dc37eca939a1be5bce60563b3",
+        "git_blob_sha": "144b6cc1f6ea04dedec132f997effe6254360aaf"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/05B.jpg",
+        "bytes": 1519564,
+        "sha256": "af88ce0b84a08a8cf9dcfc164adbb1748acdd1237cf1bedf54b876f84cd67784",
+        "git_blob_sha": "10a004c964ba139e735ddcca9f87e6af2e640dd5"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/05C.jpg",
+        "bytes": 1174121,
+        "sha256": "e80e04952f5a866059b2fe47545545d456c4fc6f0cd8fe7f8d3e2773c95acf80",
+        "git_blob_sha": "1b9c45775010036338012c458fc94881311a237c"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/05D.jpg",
+        "bytes": 1311717,
+        "sha256": "8afd2b8b2f5cccb73a2cfb9e13e9765150825572eae8ba3fa7c7188cb7e770ac",
+        "git_blob_sha": "0447e231013c852a5170c3aad0f146ca4d675929"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/06A.jpg",
+        "bytes": 1454830,
+        "sha256": "0d6cae5bcbe909a7ee61d8383bc46cbf6b715151ad759a83fb35d7df691f0d17",
+        "git_blob_sha": "bb76fcd264c973d42bcb58609eecc13d43f0bacc"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/06B.jpg",
+        "bytes": 1299863,
+        "sha256": "9576fb33aac255d4e45dd548df77676dae0f22f922a9f7b81f09bd1476bb437c",
+        "git_blob_sha": "75147958a91b47d3d347ca8dfac27dfc242e856f"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/06C.jpg",
+        "bytes": 1421926,
+        "sha256": "dce73aa8e6be17e6bf6a0532f19c61e46a042053730b300067f39a97b2f3efd8",
+        "git_blob_sha": "d4a1279237fd154fbe6c53f4b250f3a681a953e0"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/06D.jpg",
+        "bytes": 1550455,
+        "sha256": "173bd105a6e4c6db9e3e3717d8a1fed1c5a7ab3c0b94729241e848dea547798d",
+        "git_blob_sha": "440f2406680001c57ef42d37d5f3767fdb08c5cc"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/07A.jpg",
+        "bytes": 1210405,
+        "sha256": "d7318a966334239dd856f4b21d55723790951cea0d9f97fce62b2cd05da505a6",
+        "git_blob_sha": "eadf8cbcd03c991d56ad50aa342c555dd49a1382"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/07B.jpg",
+        "bytes": 968808,
+        "sha256": "3a2a0adeb3f1c60c19500248aa5ab7f9334d09ba8f309aa43f0338b3b9f7f681",
+        "git_blob_sha": "0d1a79c37c8717ac2ae04a9d07d9cc88cc590861"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/07C.jpg",
+        "bytes": 1355160,
+        "sha256": "3c59959e51f6044b54feaedba93e78a7f414cc3b34a9a9bd2677b662aadea073",
+        "git_blob_sha": "17b723faa5ff0f9c9583a91515ed3178c32fffc8"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/07D.jpg",
+        "bytes": 1286540,
+        "sha256": "451c1539638c8aea2884e258a2b47ad13bb276223835b8ab42d4af15d9f0cfa6",
+        "git_blob_sha": "8e23daccbe9cbc604105b9a575bb47ee338b73c2"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/08A.jpg",
+        "bytes": 1345470,
+        "sha256": "cc93136e5ca2304130375598a80254f8eedf742494819781f89b18dad0a7f459",
+        "git_blob_sha": "3f9c38b04e797cab8c204c8d824c645a912d4619"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/08B.jpg",
+        "bytes": 1021650,
+        "sha256": "929eea621c28d39aae7b55dbd780afd0ccfc545cefe6b4d3d072e9f2583c1bb2",
+        "git_blob_sha": "964790cd40cd1c776f343cf64e0dcc651032a206"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/08C.jpg",
+        "bytes": 1285071,
+        "sha256": "28d926132be26cd90c3137fc18bfb443f1d71dfbbb3ca482a322365f6696635a",
+        "git_blob_sha": "1f360e65a4190a7741bc84cfe60eb33cccfa1417"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/08D.jpg",
+        "bytes": 1300003,
+        "sha256": "a8226349949484620e71e04e565f3d3ae1e1c91c68308ac09c649bb9bf4264ac",
+        "git_blob_sha": "0149f21878aa77610947ec7ddc063af38eb7ca41"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/09A.jpg",
+        "bytes": 1083061,
+        "sha256": "42615f432e6812f65100c28328569e70d978404ffabf51e45cd41d7000890584",
+        "git_blob_sha": "6293ee55a4fdfe07694d2e1c47478ac2e55c240a"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/09B.jpg",
+        "bytes": 1514498,
+        "sha256": "4bf36487a498cfe20bf89b86f3f20883c39d48f245daadd148a0429dfa53ce44",
+        "git_blob_sha": "9861d983cb8b2b908bb3f917b4dc4fa27dd7590b"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/09C.jpg",
+        "bytes": 1456762,
+        "sha256": "7b9889a51fc7fe8b85fdb55c1ebe98152c3523b2d3117286ffc849d76d82299f",
+        "git_blob_sha": "425c6979f06939b05fa12e1d1afa3a873baed395"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/09D.jpg",
+        "bytes": 1466044,
+        "sha256": "84c493a45e1d16bf1766b296e79fa4e5f2a17ff762443dd94e75c91c4276c3cf",
+        "git_blob_sha": "8d948cef3e3998405edc9db06a3806cf867f2269"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/10A.jpg",
+        "bytes": 1051061,
+        "sha256": "716a55d220f2436a42f1bc9db6fbadadd8e939d80407716277630ae8c461148d",
+        "git_blob_sha": "4607f6f34f3b6d65665e6000c14f8979d72c4d0f"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/10B.jpg",
+        "bytes": 1338445,
+        "sha256": "df2d94cbf28eed6025cbb0fcf62084e94cffa64798f6894c85a6e835471b2ae8",
+        "git_blob_sha": "eba0a4822780089edddb07b355b4a94b44ef1754"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/10C.jpg",
+        "bytes": 1350927,
+        "sha256": "92ef0b8611387ab99298c9fc3a0c12428e6ae3efc9b25e148861d498ca7f2698",
+        "git_blob_sha": "451fe3daafd9a35adb66d93cdb4489d997c61938"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/10D.jpg",
+        "bytes": 1466171,
+        "sha256": "41cb501c89dcc52a5100539a7c807b4adb5d16e5f80b9e90053e4f262931d68f",
+        "git_blob_sha": "f847e083dc7b8e6f4f79fb6f0f7d8821d8d24a18"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/11A.jpg",
+        "bytes": 1421943,
+        "sha256": "4d197b5a56e2f0e68ecefe0abd06b5927f7a8bbf3ab4abf1b25b936686edce0b",
+        "git_blob_sha": "c9edde77230d29d738cfa4a25bcd6734403c111f"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/11B.jpg",
+        "bytes": 1309324,
+        "sha256": "7764dd0b407bcfdc6555f4ec732debaae57f19116efef34fada057c7a6dcabd9",
+        "git_blob_sha": "d05c336b3bd1a6501754639d0b8d4fd30f9c836a"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/11C.jpg",
+        "bytes": 1071298,
+        "sha256": "e6211fed856e2a483e9b49e2f94a4fa2ad210f3d7e907244a8875aaca5cb4764",
+        "git_blob_sha": "9361dd3c7453fd716653ee5ab60839697d81922b"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/11D.jpg",
+        "bytes": 1341828,
+        "sha256": "8ebb8f2839a8fc8446d2b436705bda4d7540c700192c8fb2c2af7f5b48c34095",
+        "git_blob_sha": "5e7f322d197a0e314ed2eece13b60e29e81452f8"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/12A.jpg",
+        "bytes": 1352534,
+        "sha256": "e50ad1bd4c5cbb272f1e3d89e20d7d738680d7512e8ebabbcc639535bab8d409",
+        "git_blob_sha": "d64e4396d06b0e758ec333fe828336855cfb7685"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/12B.jpg",
+        "bytes": 1383734,
+        "sha256": "39e0f2f43d73e678ae7bc4408bac9ac9b70681168247ec71ab1b76c2ecef69e2",
+        "git_blob_sha": "e50279d623a252110d4565303c7326453cf01365"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/12C.jpg",
+        "bytes": 1382084,
+        "sha256": "1578cd475c47c9ba1f10af4094f3ebaba7cd8f0f5a12cd29e884b1ae4b65b332",
+        "git_blob_sha": "145d80ff29017f9ecd20f03a6922186301746c6c"
+      },
+      {
+        "path": "三国演义/修订/041-长坂救主-v2/原画/12D.jpg",
+        "bytes": 1309438,
+        "sha256": "b901eee1b5e5c40ac8af26575b3aa56f0a1b6415fe8edabac8fb3dd29898dff5",
+        "git_blob_sha": "110edd6057f628bc88a99d210a866d6fef642e91"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/041-长坂救主-v2/pages/01.jpg",
+        "bytes": 492194,
+        "sha256": "73d0f99accb5f786570b8123d1652f57287c71b2905465b51f70baf5dd178ff4",
+        "git_blob_sha": "9d4f87cca746c4f9a7a09a8829b50ba0d3de0a89"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/041-长坂救主-v2/pages/02.jpg",
+        "bytes": 533701,
+        "sha256": "a97074de8e69f0623c51c7b9f3c0c6c72fed6ca108dd3c86b3c04d48cb4985cb",
+        "git_blob_sha": "d1e2662a2abbe9d84da9068f4392c4b95db11b15"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/041-长坂救主-v2/pages/03.jpg",
+        "bytes": 543765,
+        "sha256": "ac4cb62625f31db9a492e5d6cd5ab17629e29878df25d4cd035016c285c496e0",
+        "git_blob_sha": "dbbb398bbb3de692739f76e32540fdd5272c7ba7"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/041-长坂救主-v2/pages/04.jpg",
+        "bytes": 556263,
+        "sha256": "b82f337c71aa85eddbd9b83d7432150b4c2568fc2c66195146d22f3779fe7123",
+        "git_blob_sha": "2cba55e4c246397d2493e0897065e07f5ab934bf"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/041-长坂救主-v2/pages/05.jpg",
+        "bytes": 569213,
+        "sha256": "b7f90fdbda3c9129d183330023b3e122a56bee1852a764d04f143ff3b19e5591",
+        "git_blob_sha": "e6ceb6dae7e992994d4ebbf636545763df6b179f"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/041-长坂救主-v2/pages/06.jpg",
+        "bytes": 563697,
+        "sha256": "ab14648b973c33395c1af5a00c332fe0987a20ad7aa0afe344d4f7718bd4871a",
+        "git_blob_sha": "831ee0ef5d774beefa14017414e2c033e4da05df"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/041-长坂救主-v2/pages/07.jpg",
+        "bytes": 513173,
+        "sha256": "22e486b37cefaea7c238ef58f8803543b89ab4fae3fcff0a029c91bce9ae809c",
+        "git_blob_sha": "f3aed9b67b62302434c46a170b08501237f58aef"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/041-长坂救主-v2/pages/08.jpg",
+        "bytes": 513356,
+        "sha256": "db47c4cadabbed1e0fdabbb253856e64b67d1365a79f2c5e0324ceb67771a977",
+        "git_blob_sha": "ad8f992b15bfb760c24dd22abe0c527e3f4c8dbd"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/041-长坂救主-v2/pages/09.jpg",
+        "bytes": 570601,
+        "sha256": "46af46adc0bf7514b0d1a85a924a9f0e84d284d77a0ffe5d47cf0a85596fa6ca",
+        "git_blob_sha": "d4ce62ba5a6a4f7b02bf8f2ce3f147aad8c6e1d0"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/041-长坂救主-v2/pages/10.jpg",
+        "bytes": 571133,
+        "sha256": "d8b8037f895d896cccc05b03db734c436fd42d59a73c3fa2ff25e656a6fbec41",
+        "git_blob_sha": "2b768b791f5068301f128aa08f01be7639f33cdd"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/041-长坂救主-v2/pages/11.jpg",
+        "bytes": 522577,
+        "sha256": "271b0b5026709845e49cdf5bc2c408e36aa6d9460e39c9d5da5a8a45a6fd19bd",
+        "git_blob_sha": "a586ec522e19d33ef0e2ee7024d61a5a42749299"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/041-长坂救主-v2/pages/12.jpg",
+        "bytes": 523439,
+        "sha256": "3a9a335f1be3f1b20e0ead6d9755065238673943220363178142772827c71e49",
+        "git_blob_sha": "56e8a0b2fbb911e5ed0a556074a129f325fbbfa5"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/pdf/041-长坂救主-v2-a4-reading.pdf",
+        "bytes": 8767899,
+        "sha256": "54f7e3cd09ff0611314b8f7eb02b11e588b63f806310565f73a351f7a935fa2e",
+        "git_blob_sha": "b291b451033667772a3f1f8a88daf16d7d7bc216"
+      }
+    ]
+  },
+  "reading_asset_name": "sanguo-v2-041-a4-reading.pdf",
+  "reading_file": {
+    "path": "三国演义/修订/output/05-赤壁争锋/pdf/041-长坂救主-v2-a4-reading.pdf",
+    "bytes": 8767899,
+    "sha256": "54f7e3cd09ff0611314b8f7eb02b11e588b63f806310565f73a351f7a935fa2e",
+    "git_blob_sha": "b291b451033667772a3f1f8a88daf16d7d7bc216"
+  }
+}
