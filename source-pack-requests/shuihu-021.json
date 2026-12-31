@@ -1,0 +1,365 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "shuihu-v2-021-art-and-reading.zip",
+  "pack_sha256": "89c805c2cffae108ea37112395204f703c7f4e1c02cdf288a6b30428c3aed4cd",
+  "pack_bytes": 57008669,
+  "manifest": {
+    "schema": 1,
+    "series": "shuihu",
+    "episode": "021-宋江与阎婆惜-v2",
+    "volume": "03-武松行侠",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/01.jpg",
+        "bytes": 1140504,
+        "sha256": "decbdaeca264ec1755345eeb4a66eaf5505d515f3c832d344070e3dd95f234c2",
+        "git_blob_sha": "1ddf0698a9a52ebcf9f827a1f6c22a05a128c89c"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/02A.jpg",
+        "bytes": 1037025,
+        "sha256": "df084f785ff5ce704820b874d3a5640cddee2022da439a146fd3b1c9b4ae2e40",
+        "git_blob_sha": "b23ac93f47daa0f74b7e79ccc641676880da2a2b"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/02B.jpg",
+        "bytes": 981755,
+        "sha256": "35121f09fe453c4eb2190c102d1040724024cb27464c8853195f9ce2f71deddd",
+        "git_blob_sha": "a04c95b3c7374bc8dc84a1c992d42df6fa7d9fce"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/02C.jpg",
+        "bytes": 941728,
+        "sha256": "f2a249d556fa294d21cdef5a1c1d3e7d94c87a37a94d821d5540b065766a8ef5",
+        "git_blob_sha": "cee26e80ed4b17c195069efecdd5f3e35c6d01ed"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/02D.jpg",
+        "bytes": 973079,
+        "sha256": "89dc6c503ab1824b1f517ac05da99a23e4b3008f6191f0dda91a5ac477e1cffa",
+        "git_blob_sha": "963cf691a7958c8841df5f769cf99e171f5cd880"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/03A.jpg",
+        "bytes": 1001714,
+        "sha256": "c822a969e2d43c6813041a6b45801e28d499947b1ce564f1f15dfa28193c99e9",
+        "git_blob_sha": "f1bbd849263ee24e0faf5d7aebf187fec5c5e4a7"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/03B.jpg",
+        "bytes": 1186104,
+        "sha256": "8bae7d9660e9732e5eb9453c9abc59802d807f551899a3b969b97a37944f3006",
+        "git_blob_sha": "d6167a040c2d9629f0b670e408e9e095cc2b95d7"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/03C.jpg",
+        "bytes": 824636,
+        "sha256": "ddc73b87c6e019a5f6c1e32ef379147f7517ab5944c79cde352c982eeae8b2ca",
+        "git_blob_sha": "89f78efecc35e13167e9edbe1bc2b5f54b14e97c"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/03D.jpg",
+        "bytes": 985882,
+        "sha256": "73bd809282e0a71314605437113c805abe74ed1bd86fc4d2869e4658e2447b5b",
+        "git_blob_sha": "ae758d663e8d849ea7fd4cebeb3ddb7b887ef579"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/04A.jpg",
+        "bytes": 989374,
+        "sha256": "137efecea760315f3ead909379cb72316ca2e8482b3ac78ff8eff9939ba291cf",
+        "git_blob_sha": "4a3c349ab1a7c6c2085d841e362b10ac6f6afb2d"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/04B.jpg",
+        "bytes": 1100312,
+        "sha256": "3532c02505b1269aa72092c883a2d488c285a1d5538cca99c11ae00a9d44b148",
+        "git_blob_sha": "0c39e9a0a32184473f9ea3cbe746cdef153d570f"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/04C.jpg",
+        "bytes": 956429,
+        "sha256": "3c4a7a0b8ef60a610cb820661933bb695f252f93d11551f8fe9003d1d317738e",
+        "git_blob_sha": "32ba83573ed7a7cc32b7be2dff80c80289b46ecf"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/04D.jpg",
+        "bytes": 1122118,
+        "sha256": "40c77d2884d5bb637379bca177c5d7ac132883f8e269e757bab42f0d199245ab",
+        "git_blob_sha": "4a6108949e45eed28f3bd45909aa317e487d3f17"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/05A.jpg",
+        "bytes": 1016059,
+        "sha256": "4c1fa6f6ba3c0ea218198229309523327c9aa6da5c60a7964024d1dced5b9d0d",
+        "git_blob_sha": "5c52e4affa842af63720fd5fd70e56c2e26739cb"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/05B.jpg",
+        "bytes": 1019195,
+        "sha256": "12048100c99d5ac6c426e6145e20284e91e5be7f7ce83557c19051776980ef50",
+        "git_blob_sha": "9e1fe00ef2953a1fed441d765105bf996b6257cf"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/05C.jpg",
+        "bytes": 1145948,
+        "sha256": "ae70497d477f92e06871ef94c40035f4b84bfd39827dc8a0401859410dc454c7",
+        "git_blob_sha": "9c760dce58e0a6c9355447a1336ee3925fcaff33"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/05D.jpg",
+        "bytes": 1014184,
+        "sha256": "0654958f0087d6a4b61497a14151df925559f5ac21e56ed34affe2938ad2e3b0",
+        "git_blob_sha": "f7eba9d1f0ff67dd4d0c5be749efbb1d61506b7a"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/06A.jpg",
+        "bytes": 990781,
+        "sha256": "20cf2cb3124564168e5c54512b4396166a2ae4b541e17cd56dc6df6c9bacf6ee",
+        "git_blob_sha": "9caf720d43fbdcc6c2603f5e93024e366ceacd3d"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/06B.jpg",
+        "bytes": 893710,
+        "sha256": "3ad6dabc9602ac687d5fb2252e8c7d4e6d1265104a3c72b3210cc92694e61eb4",
+        "git_blob_sha": "80ecd49dab040b471f543aa2ad18757cd9c68f29"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/06C.jpg",
+        "bytes": 1077953,
+        "sha256": "01a0a9157fa0b927c8a88a083eda5edfa3d8411e37b37411430ebeafe62ca7f7",
+        "git_blob_sha": "0820b01650cc9798c5ac8b921b343c41d09d7cf7"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/06D.jpg",
+        "bytes": 919302,
+        "sha256": "acb2f8e5f60dd7a80d3363400e53925c570e6607550bf473240b77a95985c052",
+        "git_blob_sha": "a85b6ce86f5dead78a26d09be7b6edffe66f5111"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/07A.jpg",
+        "bytes": 937158,
+        "sha256": "b8483ddc58008b5f69629d0ae668b9bca41057af8abdbb1807da1cac724b5173",
+        "git_blob_sha": "4ba26cbbb288c2721039e3512478498da6f6e3d4"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/07B.jpg",
+        "bytes": 957104,
+        "sha256": "0b575624f205e37ab68996f2e2c65145fc58f7b2b5258aaec9c65156f652608c",
+        "git_blob_sha": "0803b91276ceb6b13e2cfbd52f81575f17517145"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/07C.jpg",
+        "bytes": 908790,
+        "sha256": "3a004169baf5e4b95015fb5866f96ec4d8291498a62aaf194c3aa0ce5451c2e4",
+        "git_blob_sha": "78c755b5ee5f44cb8a60f24b740d84851eec3d6e"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/08A.jpg",
+        "bytes": 1034485,
+        "sha256": "dada3d1e36c4094c35da15517fb6ca0a4ca9e36e427a777c9f6fd29ba0056f92",
+        "git_blob_sha": "f9fecb23e95339cd24a1838a0a1259c7a5d3d215"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/08B.jpg",
+        "bytes": 943473,
+        "sha256": "1c07529dc055e6efe40f6fb24a6189d56ba9dd7f4a807c2fcaf74872a0759dbf",
+        "git_blob_sha": "890108c4543695167f2b608546338050b7272447"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/08C.jpg",
+        "bytes": 1039913,
+        "sha256": "13a6a1756b343eda0d29ca2b1fc6bbc91c9c73d400f21b39fc790ab01d1cd84b",
+        "git_blob_sha": "21ac4e950b6761fd205ddfa695c4989b43eb379b"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/08D.jpg",
+        "bytes": 892355,
+        "sha256": "6800d69b7dfb5d09eabc2ca0f1ec94ebad9627d9a5bb75e6bb94b30be87c1079",
+        "git_blob_sha": "a9d47b93b3d731e653d987adb799a330b1c6a42d"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/09A.jpg",
+        "bytes": 768136,
+        "sha256": "f52f89043dc10dd207b61349e3c01cd24a7ddd073b47098df30ad144f09cbee8",
+        "git_blob_sha": "d0274ab0f149b1adf224060e01ace9d45d7807a0"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/09B.jpg",
+        "bytes": 927052,
+        "sha256": "39f58b14bccff80262929208cb574dac46314395e21de3bbcdfc63be14e44455",
+        "git_blob_sha": "e8d58fa1a7fed6787b2e8eb7af68f36521404ff0"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/09C.jpg",
+        "bytes": 1146992,
+        "sha256": "6dcb32a96ee7297efb99fbb645ebbbc8f05fa54c5981acbcddce95bed7b54207",
+        "git_blob_sha": "fec81dc7c6b8af02310555923da7f2acdf6de05e"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/09D.jpg",
+        "bytes": 912927,
+        "sha256": "d547e46b6286b06ead39dd276e5fa29a8dda9c6ba0eab2769c8ee756a65fb19f",
+        "git_blob_sha": "688c892aa9501e7f470d163a1c43ee8c52988278"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/10A.jpg",
+        "bytes": 1008041,
+        "sha256": "4a6f1921636d98b1466c82ac66bff78e3f16ace4f4e50e7fc905f86039eff5d0",
+        "git_blob_sha": "8fb816c94203a80bd31d7d7f32192ab3346a8582"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/10B.jpg",
+        "bytes": 872993,
+        "sha256": "882c2e8e15b772a6647f5fd4d37f1ed8aa1f5b3d4b4781ecdf6d13edb584d58e",
+        "git_blob_sha": "fbed391802d3a228f36e7775f5034a785c01d73a"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/10C.jpg",
+        "bytes": 903058,
+        "sha256": "363db3d6d64faeb1830e75899f78f0528f56118fc6884c4e4b9532600fc30ca1",
+        "git_blob_sha": "8265a23b24ee622a8e119a698134e09153ed042f"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/10D.jpg",
+        "bytes": 888787,
+        "sha256": "9e2a2202536603f564638fd5918bbb360cd15d53c8fb033e0cb687ef444cddb5",
+        "git_blob_sha": "732a8b7597afa1013e3f462d163349044183504d"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/11A.jpg",
+        "bytes": 1000889,
+        "sha256": "24753d9fb63b4c36c31f3f3f065ef70f3dd3fdf70106bad0060cf65b71a557f6",
+        "git_blob_sha": "f7b0d1d50d2a4d74566e83bbb5bb064943f6c26e"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/11B.jpg",
+        "bytes": 982124,
+        "sha256": "04a4c5c7943a53f7c01b888fbba31900ca38baf80661b1a32041723cbf20d36f",
+        "git_blob_sha": "9febae418b2fcdb00da3f3257248c07a04d230b8"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/11C.jpg",
+        "bytes": 1037488,
+        "sha256": "9e3202d24e7bddb86c6c64b085719c91644c60771c02548dad7d39932ecab135",
+        "git_blob_sha": "7c2f5e3ecb4d3c24b00bb63b5662765c3a898521"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/11D.jpg",
+        "bytes": 944688,
+        "sha256": "96a7b68572977416d7b803522b3291b778c85a29f02b0dba75ca93247c686ccb",
+        "git_blob_sha": "c70446b0b23f8796dec1ce23d20a1489f84347cc"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/12A.jpg",
+        "bytes": 1132748,
+        "sha256": "f6efb0b4b91121c06f13475502141cbf8295db4c17be0f5966619bda093e47f8",
+        "git_blob_sha": "b4002d204d3a2fef85fb58be581fbcfa5f33bd1a"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/12B.jpg",
+        "bytes": 1046261,
+        "sha256": "f0af6c28de4bc023160bc80345163e9eafd10f980dc418be3b4eafd2df4d4753",
+        "git_blob_sha": "9576c4671c8bfc3ca8ddb63ebba16c2b155deaeb"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/12C.jpg",
+        "bytes": 1048493,
+        "sha256": "0d5e28bfd961ae64392e5798266f7371d5a5de22d3ed6360f49ddc0af11ade05",
+        "git_blob_sha": "29a3b324d7abd874579d0b896b9486ec4809299e"
+      },
+      {
+        "path": "水浒传/修订/021-宋江与阎婆惜-v2/原画/12D.jpg",
+        "bytes": 946904,
+        "sha256": "877caf3d233359426fce262e9354ee1245a569ab15252baeedb7198f62044749",
+        "git_blob_sha": "805dbc3ee3662a9398c641b764e130ee0693c2e0"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/021-宋江与阎婆惜-v2/pages/01.jpg",
+        "bytes": 453262,
+        "sha256": "afc6e1d4f4713a85680a6adc14b1793ab42dac9c51d034bdf14321edbcd73178",
+        "git_blob_sha": "4c1ace020507eae9669bd59ba8a0b2b6d92a7ccf"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/021-宋江与阎婆惜-v2/pages/02.jpg",
+        "bytes": 494116,
+        "sha256": "e9527f827182f5f0a2250de38a57e67b582cd766111afcab79c2c09023db8e1a",
+        "git_blob_sha": "2719d65dbf89d001fc25345cf3f1f53e2e4c9a52"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/021-宋江与阎婆惜-v2/pages/03.jpg",
+        "bytes": 465297,
+        "sha256": "ab15b3b32564607665cae0f248dfebfcfff957ecc5a364e24d95c344d3a427fe",
+        "git_blob_sha": "b553c18a343927b126cf0f2970fc0eadcf41a301"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/021-宋江与阎婆惜-v2/pages/04.jpg",
+        "bytes": 526515,
+        "sha256": "cdf3fbb402f858cf41c91c19085ae1fda100c0126110dd8ec023d21af0ea891a",
+        "git_blob_sha": "beed294e05fce286da5aeff9137cf625a2ef50a7"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/021-宋江与阎婆惜-v2/pages/05.jpg",
+        "bytes": 501003,
+        "sha256": "570f597f3cd401ec069a251a06f4445400a6c63913262eb63c56bbfe7df8c550",
+        "git_blob_sha": "9b216177884e15bcefd6e32b8ed9ca7c9c637108"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/021-宋江与阎婆惜-v2/pages/06.jpg",
+        "bytes": 475478,
+        "sha256": "413435843ab20cf8182df232085385bffb3b89a61b62f922c36edbbbf39cdeaf",
+        "git_blob_sha": "86967fdf59de2c6ff16f4402b494a370f826719a"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/021-宋江与阎婆惜-v2/pages/07.jpg",
+        "bytes": 469843,
+        "sha256": "9dbff331b2ed0e3f4e02c0da43dc0e5c750b0bfbcae4ff3405e34a94e4dac632",
+        "git_blob_sha": "7f4ae1c897e87c2cbbb7b049f03b66896ab1d296"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/021-宋江与阎婆惜-v2/pages/08.jpg",
+        "bytes": 470985,
+        "sha256": "2e3bcdc6e616cb359e2a5f382dff4c0299599578b99485d029d0fd0f227acb4c",
+        "git_blob_sha": "9bbb98c89560983f45101e26aafda727b716fa65"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/021-宋江与阎婆惜-v2/pages/09.jpg",
+        "bytes": 435354,
+        "sha256": "06c2db341d5f7f7fc4b7bcb92a88d8da9d0b8b4698aac9fa7a29402e12277feb",
+        "git_blob_sha": "1e6713cb9a4fbdca78c33de2dd55be7fafe6076b"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/021-宋江与阎婆惜-v2/pages/10.jpg",
+        "bytes": 442490,
+        "sha256": "968be193e15495c18ecc926f5f8232f804a7f828812ad3682f5cf7c551da4316",
+        "git_blob_sha": "406577a3f4a589736529c6a0b1ac61cba3fb04c4"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/021-宋江与阎婆惜-v2/pages/11.jpg",
+        "bytes": 495448,
+        "sha256": "993b9c51046fe95e51cd29e0a200071194ee1dbfda9df64601b2b68e81a05be0",
+        "git_blob_sha": "2a19f2e5aec48b24dad6ebf95b3e6c5af75e65a0"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/021-宋江与阎婆惜-v2/pages/12.jpg",
+        "bytes": 516259,
+        "sha256": "f54b6c2a0598a1a7e7b8d730a07827bb38bd7cc81a7bdc3c7db32603bd92d0dd",
+        "git_blob_sha": "27596db871935b3e3e6a6dc87bd3468b18edf609"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/pdf/021-宋江与阎婆惜-v2-a4-reading.pdf",
+        "bytes": 7639579,
+        "sha256": "b9b8f76a60e4def6c39405fb72439ed8fdd267b57ba78b33ad6251d0d77abc76",
+        "git_blob_sha": "f692d00df9d200d7ebd5907215e53ca166c7f4d9"
+      }
+    ]
+  },
+  "reading_asset_name": "shuihu-v2-021-a4-reading.pdf",
+  "reading_file": {
+    "path": "水浒传/修订/output/03-武松行侠/pdf/021-宋江与阎婆惜-v2-a4-reading.pdf",
+    "bytes": 7639579,
+    "sha256": "b9b8f76a60e4def6c39405fb72439ed8fdd267b57ba78b33ad6251d0d77abc76",
+    "git_blob_sha": "f692d00df9d200d7ebd5907215e53ca166c7f4d9"
+  }
+}
