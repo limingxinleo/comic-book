@@ -1,0 +1,372 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "sanguo-v2-040-art-and-reading.zip",
+  "pack_sha256": "06dd0d50095c0fce40a4c40713e3a51d7d7fcc0f2a627caa4b9cd27a6dd9ea3b",
+  "pack_bytes": 75017868,
+  "manifest": {
+    "schema": 1,
+    "series": "sanguo",
+    "episode": "040-火烧新野-v2",
+    "volume": "04-卧龙出山",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/01.jpg",
+        "bytes": 1415554,
+        "sha256": "ff10cfa714d27c1d9575cb292411c752060d2585f4403d4cc46ebe0fbb182f47",
+        "git_blob_sha": "00e0123c70397d2a7d0b41349c1ee5eec4f2a3d9"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/02A.jpg",
+        "bytes": 1276470,
+        "sha256": "506ca1cd31d475c2d32e47264e1275ef29643f321a3fb9e080907fab4694573d",
+        "git_blob_sha": "a4f7ce2b335cfc9fcae220f7e7e65a0d33aa2d03"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/02B.jpg",
+        "bytes": 1475268,
+        "sha256": "226d597b4506fdfc67dc169247ac1f82fa29b6ade14ef52de55cff685f231ee4",
+        "git_blob_sha": "0c4fb27d3b935f77b9a627d0e0c7bc285ea11c7c"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/02C.jpg",
+        "bytes": 1348577,
+        "sha256": "74720c5012b186ad551787195572aebf13d2e9abb7193da0089712b965cd2270",
+        "git_blob_sha": "82875af5f75be8057e894ef40d3a10aa51d406c8"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/02D.jpg",
+        "bytes": 1233136,
+        "sha256": "d2ce7983e1dba22f461c1e76cdaf6abf7742ccd7d2ef5cab890f201371e030b4",
+        "git_blob_sha": "be8ad2b66dc274899babd038f5cc5e91ac210944"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/03A.jpg",
+        "bytes": 1247174,
+        "sha256": "d20c069a243593b24bd4a77263167b18419b8d91cb0989370b4afd35d452d003",
+        "git_blob_sha": "0394a99e785329447de0ae65b6d91877cec70252"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/03B.jpg",
+        "bytes": 1192693,
+        "sha256": "c18aa5a37cac32f3831483c82a43bcfa5042338b0d74ef0728b9b16070a06911",
+        "git_blob_sha": "6315f6a94929100694bb66fb400c8325189e72d6"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/03C.jpg",
+        "bytes": 1247028,
+        "sha256": "bdc63a92ba5b86d5ee153552147ed63a4d5543e4f302c8b4278f22b57f5770a6",
+        "git_blob_sha": "1d92f04fdba0d6888317069579b35731d043411c"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/03D.jpg",
+        "bytes": 1082809,
+        "sha256": "06db80715d01b461878a28fa6f76dde159486bb31da925708ea35f22fd4f0181",
+        "git_blob_sha": "fec89900e81533b9fb46bd34aff130c2707cc358"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/04A.jpg",
+        "bytes": 1292158,
+        "sha256": "c3b518395ec718d1ee4ad8e7a03f1db1b340dad15705d7c3075772404c8691b1",
+        "git_blob_sha": "132b56aa32036b2237738afff67c33d5ed4203dc"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/04B.jpg",
+        "bytes": 1253593,
+        "sha256": "5938e3b48d2978ba69cb9eebb289d9c88f23fa4d48f814ee7c82fb0c3d03dee7",
+        "git_blob_sha": "3ddf28795b1ebb656b7e96c1ac52e3a20dddddd7"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/04C.jpg",
+        "bytes": 1282713,
+        "sha256": "5780ff04d4f3c6f3af554a90dd18d3155a16df8dbbef6807bb7cd43c90b4fbe3",
+        "git_blob_sha": "a6af150806f959bec14425bf25d5963962820b94"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/04D.jpg",
+        "bytes": 1287893,
+        "sha256": "af8034e0c1228c4daf5438ad55ec5779b15b7fa560918d8c42a00553032bf488",
+        "git_blob_sha": "f67777da9382abcadc197e3db365ae5c892c7e1a"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/05A.jpg",
+        "bytes": 1472330,
+        "sha256": "802de4f781342a696b963ffa814caa1ba88cd054266155b74a8a3a5689157fd2",
+        "git_blob_sha": "261bdd46a02dd29eee03feb3b2fb202618b24c23"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/05B.jpg",
+        "bytes": 1501666,
+        "sha256": "8334c947869c9bf2df33a6e870cf8f9f085ba4200c81c93ac2aeba295e8e6075",
+        "git_blob_sha": "9a2648046fb4cf5becee7f962e9447d357a6fbd3"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/05C.jpg",
+        "bytes": 1465955,
+        "sha256": "cf2eed9ddc1fcda10f4d263f43a80ac608029bb1260177f8959c508b752dbb13",
+        "git_blob_sha": "1fcc12a620757bc906e2977f723a6e75ccae1140"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/05D.jpg",
+        "bytes": 873826,
+        "sha256": "6f5b312744ae141818f2e09362e6305f054d7ed028a9089b23c9c4cbbd50dde3",
+        "git_blob_sha": "b9397910c0c277f6af400a2334b387810daf201c"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/06A.jpg",
+        "bytes": 1478811,
+        "sha256": "ef3046bfc568a1d735714bcf27a4bf0228fa6944232e13af7c9ece2925819d63",
+        "git_blob_sha": "ab64c8ec56703bbf2f33e47137b451bb8caabc40"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/06B.jpg",
+        "bytes": 1460704,
+        "sha256": "cdca8ba275823c4ea9aaae7f2db196d16df18ceb36ca434ae69209b853a46f6c",
+        "git_blob_sha": "690324f447bafce1cc8bf6e1d195ed482e5450ae"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/06C.jpg",
+        "bytes": 1384586,
+        "sha256": "61ceee5a5dc6e3737660ac59daa33e1a3c173d8e92bc3729835cb230757512ce",
+        "git_blob_sha": "f96cce66d25792757087b88aec01a8bb4c8b5eb2"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/06D.jpg",
+        "bytes": 1097236,
+        "sha256": "1be1c955df13686a492066c832f0038d6b6231ca564999999c2fa11ee822087a",
+        "git_blob_sha": "165395b168481abee3fc16a879361b6c72be6b2d"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/07A.jpg",
+        "bytes": 1352792,
+        "sha256": "35821029ecb46c5a2135c7d9dab39dc872f34a8018e7f4058a5a8e69ff304c21",
+        "git_blob_sha": "8ca869944b8992c29b6cec4bbf8d9ad06e717b0c"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/07B.jpg",
+        "bytes": 1302786,
+        "sha256": "d7f2c61a7971633edeec91bd2afdab7276d210f36d79afaf8ef9716b3d569f94",
+        "git_blob_sha": "ed39cb8bb783b1754590a8da5e2dd9937eb1a113"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/07C.jpg",
+        "bytes": 1442894,
+        "sha256": "1e5816c923eeb58f78bbe8dc9ff8e10fb5b5e14650bccb450e7986333cdd31bd",
+        "git_blob_sha": "6f86338ee5e0fd47691c293d79dd381267f6de60"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/07D.jpg",
+        "bytes": 1441599,
+        "sha256": "9f26c1521a46bfa29ab8cf89c7a8db22b1f8e1f8d243643518f3fb6b7c6804c8",
+        "git_blob_sha": "97810b7c2f47d5527e076df6bc8b4be13052f5b5"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/08A.jpg",
+        "bytes": 1341352,
+        "sha256": "dede5be2bf92aaef0765d53968c7f0b5f327248224797d6a5072a645a4c27887",
+        "git_blob_sha": "c8770a5290b55ac7d7f69e7c933165777e342500"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/08B.jpg",
+        "bytes": 1454073,
+        "sha256": "094b4004672a61a79f977d08043c0d257f020f59e7cdaa1fc29ada36fcedf951",
+        "git_blob_sha": "13ba58d9d8e290bf7fa689091a3f326f909ddcea"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/08C.jpg",
+        "bytes": 1359302,
+        "sha256": "6f1b4d0909fc93c0089befc033ab1cb46d30b9e22553763bd334e8f4a367d100",
+        "git_blob_sha": "bcaa25c8a7cdabef6684fa2adea6aacd90626654"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/08D.jpg",
+        "bytes": 1482104,
+        "sha256": "e7c0c681988aa182bbed08e820fca2b3f56b00be90bf62fdd46314692873200d",
+        "git_blob_sha": "5a865111dbe0bd6b956290e6addc8a7e070805e9"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/09A.jpg",
+        "bytes": 1287652,
+        "sha256": "714c7953fe5211e887c434a700591b494000f72c67bf6dcc2dd98b3b2b5a9f6e",
+        "git_blob_sha": "d03f3f3dc79bc7c2b44ca5a8406a5538d9a7b32a"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/09B.jpg",
+        "bytes": 1465028,
+        "sha256": "1c47b5d9aeeb681f96573dd251bb3207e333bd87b991e1c146a22d1622a99acc",
+        "git_blob_sha": "7329fb1b8431aacda7e716b372b5686dc0aaa645"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/09C.jpg",
+        "bytes": 1254577,
+        "sha256": "ace1f10b1595fa650d994bbd530b5990871f3cb937c45c84f320c1b94181d58e",
+        "git_blob_sha": "22c3fc89a313cbea366346a4b1d3b9d7873c8285"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/09D.jpg",
+        "bytes": 1334927,
+        "sha256": "f2ff107b40e7eebf73eb6c442fdc63e1f38441720297975acd237b48aa911eed",
+        "git_blob_sha": "17ede6fcaaa1d966e83a39945a85ae36f79653cc"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/10A.jpg",
+        "bytes": 1286802,
+        "sha256": "464b6448f3a82b62af174e5b557e920ebc70fc75bf4b4ee01c0fd9b36d7945a9",
+        "git_blob_sha": "307330caa3c36fa7df1b720ff27c5ffebb2e8508"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/10B.jpg",
+        "bytes": 1200650,
+        "sha256": "682a8ee2c937efb523e944f979257bf97c5363d6d81dce7d7c8aa1f0b45a94eb",
+        "git_blob_sha": "0709f3a834af82bdb0749575866b2bb14c56791e"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/10C.jpg",
+        "bytes": 1480304,
+        "sha256": "bf7dea9ddc73a7f67acada4c76315610517c39a3393cc7964a0b273d5c9f99b9",
+        "git_blob_sha": "b0f78837c04fb18c6d2428b8d1ef23ff2596e79f"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/10D.jpg",
+        "bytes": 1529621,
+        "sha256": "28814cba2e0e01cad29cb6ecc39b1149a93f63ee8fe0034416d2fae4ebdcc866",
+        "git_blob_sha": "3548f5da4619d7cc18b42c450afa486f0ee173c3"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/11A.jpg",
+        "bytes": 1290422,
+        "sha256": "b5ffeecf0585322fc4c9e70f0515a669b33010de96ae4767ec080b29213d9298",
+        "git_blob_sha": "157ebe871524a7d4d8c3e4fa818b0cd650ac1e82"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/11B.jpg",
+        "bytes": 1350109,
+        "sha256": "1af3549be475671cab37ac74dbd24679b631fa51112530e35566a22eae038242",
+        "git_blob_sha": "4daf103ff6fcd1a6267b782ddee98b6ed34926a9"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/11C.jpg",
+        "bytes": 1469970,
+        "sha256": "6e8f88e17614d3662f33f344cbd6246fe41b8193981658a0e93a18b803c35ec6",
+        "git_blob_sha": "2facbd89c990235554748e0f2b98adca5b0c4477"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/11D.jpg",
+        "bytes": 1381736,
+        "sha256": "cf1843b7213f5869ab4eaf4de451453e70e2531e949fcd4d8d4fcb50e3056692",
+        "git_blob_sha": "5c02237edcf28d7da75113c3a8e6f07d38f2d859"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/12A.jpg",
+        "bytes": 1395806,
+        "sha256": "0de653d2db39acc61b59d87ef1d21b54414c44610016a5899ed74132e4866c5b",
+        "git_blob_sha": "29bfddcdfab79d470e3d6b1d894253c303257361"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/12B.jpg",
+        "bytes": 1219071,
+        "sha256": "ac4c69f0da50bace66d5e43be88c9bae350b18550f9912c73354cabc0fd55c78",
+        "git_blob_sha": "48a9d9ffbb76c1a7eaa35717cbdf76a6b748e378"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/12C.jpg",
+        "bytes": 1180548,
+        "sha256": "7d7b00a538be33dfc9a137cf83768a24e0b91466096345418cb3585d9fce2c7c",
+        "git_blob_sha": "8050d0617dca96cab41e8480febc6a481a3faf89"
+      },
+      {
+        "path": "三国演义/修订/040-火烧新野-v2/原画/12D.jpg",
+        "bytes": 1306632,
+        "sha256": "0080dbcb3db3e16abdc8e544b4b8b02584dc50eeb112f16f7e85d465e037e630",
+        "git_blob_sha": "a21e70b4b60c1216d85fc78d6962258301e2c2f8"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/040-火烧新野-v2/pages/01.jpg",
+        "bytes": 469699,
+        "sha256": "9f4062b999b969f90c5facfbaeb33388e633cc7e12aad0465a7b13c6df86133d",
+        "git_blob_sha": "d9d0a61dbf188e6d455ffcc955e31753b342aac4"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/040-火烧新野-v2/pages/02.jpg",
+        "bytes": 540963,
+        "sha256": "5acef0a3ff4a6f706b0d33ebd1252eda53d36a9964f5ac5a512601918ad4e0d8",
+        "git_blob_sha": "4abe7415d7bfec2d1d45746731e338fda4f3cc76"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/040-火烧新野-v2/pages/03.jpg",
+        "bytes": 513248,
+        "sha256": "d15f0d897bd24990bc0b3e04888efb4e1d57f2968ebbe5d19b615a5d8123b678",
+        "git_blob_sha": "6fd90e5845da529473d045f8d7f199f7700a79b6"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/040-火烧新野-v2/pages/04.jpg",
+        "bytes": 552252,
+        "sha256": "4e6b08692f692cda408b560fe5852a453c6910be4543786c9bfd8f0eac59f55b",
+        "git_blob_sha": "8ea1a163a34999a41f6f67b0475e10ba16d7950d"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/040-火烧新野-v2/pages/05.jpg",
+        "bytes": 518749,
+        "sha256": "6bd2ed1835833e66d67906823efb9dd976db34acb1a2aa23794212debd8d7b19",
+        "git_blob_sha": "7f98c90aa5b946cb8e44169427c273b26220a03a"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/040-火烧新野-v2/pages/06.jpg",
+        "bytes": 532688,
+        "sha256": "e9bdddc1587dac86b64ff70fc76bf34e3f207b1485994c8960071831812e627f",
+        "git_blob_sha": "57fd8969ac58ffa8d4a694669f5f2cd20241e470"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/040-火烧新野-v2/pages/07.jpg",
+        "bytes": 554331,
+        "sha256": "58e5c06f26e2945179efe1bdb4f07466dcd65cb807acc5c7f8c8b9bcbbab6511",
+        "git_blob_sha": "95d39b8fc485bf0a5da58e98e19c9d91a47ca3bb"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/040-火烧新野-v2/pages/08.jpg",
+        "bytes": 578297,
+        "sha256": "a7f27b60e09686704a7d50c7afd45933edccf0cfdc3e318682b8f1c3c3c9cc81",
+        "git_blob_sha": "7f722dfc6efe22ff72563d3e636ae0fec762cd1c"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/040-火烧新野-v2/pages/09.jpg",
+        "bytes": 546831,
+        "sha256": "d6fed2d574b579930725ef0af29577e7e5aa53f599978785d573dbd90b563acd",
+        "git_blob_sha": "e38def2e90057e1a77cf91460e50cc4ad2b9bf65"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/040-火烧新野-v2/pages/10.jpg",
+        "bytes": 589301,
+        "sha256": "6826b582d7cdd55190791dfdfb65333cdfae26991b734625292274e76e300738",
+        "git_blob_sha": "f8c3a1ef35e2418bd5dbb6659758efd6c7662037"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/040-火烧新野-v2/pages/11.jpg",
+        "bytes": 550224,
+        "sha256": "591bdae733cb479f804aa5606790c6932dc14410df5111ccbefdbe766b187514",
+        "git_blob_sha": "5976d0bb5982430981606e5703a5d78f7d923107"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/040-火烧新野-v2/pages/12.jpg",
+        "bytes": 501075,
+        "sha256": "2d0820c7487cc28316bb7c25d0a87f3743274654be30faeffd0f11c3f11995b5",
+        "git_blob_sha": "38e01bc5f7e46914c62ad639392c7e4e83645224"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/pdf/040-火烧新野-v2-a4-reading.pdf",
+        "bytes": 8564980,
+        "sha256": "5d34eb58a3ffc242017beffb907c687bcad94a0cb75b9bf32fd7431f695d336c",
+        "git_blob_sha": "3e3c87b166e989a5f3bc8f6a20edb91ad1d9010c"
+      }
+    ]
+  },
+  "reading_asset_name": "sanguo-v2-040-a4-reading.pdf",
+  "reading_file": {
+    "path": "三国演义/修订/output/04-卧龙出山/pdf/040-火烧新野-v2-a4-reading.pdf",
+    "bytes": 8564980,
+    "sha256": "5d34eb58a3ffc242017beffb907c687bcad94a0cb75b9bf32fd7431f695d336c",
+    "git_blob_sha": "3e3c87b166e989a5f3bc8f6a20edb91ad1d9010c"
+  }
+}
+
