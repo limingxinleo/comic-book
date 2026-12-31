@@ -1,0 +1,65 @@
+{
+  "volume": 1,
+  "verified_source_commit": "db8af9d4b4bd079128b5790062719a44dceeae17",
+  "legacy": {
+    "tag_sha": "cb4a6b4e96839d399e09b6e625b5616958c9edd5",
+    "release_id": 501980559,
+    "assets": [
+      {
+        "name": "sanguo-001-taoyuan-jieyi-a4-300dpi.pdf",
+        "size": 36750873,
+        "digest": "sha256:bd55df84e22b5777d25d569a48f660af2b3630167c34164fc0a24d0651d2f197"
+      },
+      {
+        "name": "sanguo-002-bian-duyou-yu-gongting-a4-300dpi.pdf",
+        "size": 36462096,
+        "digest": "sha256:9ad4560351aebc6c51790a724af6049c73f92d953604b4bc80c8a1d58e026fe1"
+      },
+      {
+        "name": "sanguo-003-dongzhuo-rujing-a4-300dpi.pdf",
+        "size": 36040926,
+        "digest": "sha256:71d560f1af1a9716ec6f95b97c118b19e6fd7d8ed0380d3bfe0d0454481adf2d"
+      },
+      {
+        "name": "sanguo-004-mengde-xiandao-a4-300dpi.pdf",
+        "size": 34224075,
+        "digest": "sha256:cf27945ef9d3ff5f9d6015cbccd01aff94d1de411781037a99da3fddd46a892a"
+      },
+      {
+        "name": "sanguo-005-sanying-zhan-lvbu-a4-300dpi.pdf",
+        "size": 41644838,
+        "digest": "sha256:3ca0cfae072b0abc1117504728f5af54b1be7ea662863dd406ef421200333084"
+      },
+      {
+        "name": "sanguo-006-luoyang-fenghuo-a4-300dpi.pdf",
+        "size": 40013277,
+        "digest": "sha256:28f6e3dd7fb38e7504e6c5985a5c18e8f7c063d0a8b05c51a6061b7ee5a28156"
+      },
+      {
+        "name": "sanguo-007-sunjian-zheng-jingzhou-a4-300dpi.pdf",
+        "size": 40692336,
+        "digest": "sha256:e3aca8a8d8eeea789f77e0ee31c591c3ea84352f89a982906b6e3968841eb53f"
+      },
+      {
+        "name": "sanguo-008-lianhuan-ji-a4-300dpi.pdf",
+        "size": 40487365,
+        "digest": "sha256:7efdb759f6d8b6d51eace8f87104f988bd7511a50f590e748117f61fcdf08c2b"
+      },
+      {
+        "name": "sanguo-009-changan-zhi-bian-a4-300dpi.pdf",
+        "size": 38397253,
+        "digest": "sha256:fdb3cdfb19f36c9dfa034f56893f17328826df9864ec86564816672f2d650d99"
+      },
+      {
+        "name": "sanguo-010-caocao-xingbing-a4-300dpi.pdf",
+        "size": 39703504,
+        "digest": "sha256:f9f196a5a51319877ef3b2b8d9320a0db3a489972937e3077490f541b3c83228"
+      },
+      {
+        "name": "sanguo-vol-01-a4-300dpi.pdf",
+        "size": 384391628,
+        "digest": "sha256:84204ce3a09252262c7bd9cba5187baf340ab385f7504122935b5575a1bf259e"
+      }
+    ]
+  }
+}
