@@ -1,0 +1,371 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "sanguo-v2-043-art-and-reading.zip",
+  "pack_sha256": "c371e94788748f13c25cea4990678174a9ae27a30359771a79fd259c55603e32",
+  "pack_bytes": 66504649,
+  "manifest": {
+    "schema": 1,
+    "series": "sanguo",
+    "episode": "043-舌战群儒-v2",
+    "volume": "05-赤壁争锋",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/01.jpg",
+        "bytes": 1178115,
+        "sha256": "2b6720fb60b236d0e9a156b020723c5f11e166bdd6b0fa58ca9e684d3f488095",
+        "git_blob_sha": "9edc57c98e3c5eeaa49749fa1a5e07582e69bac5"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/02A.jpg",
+        "bytes": 1181651,
+        "sha256": "bc13a03124bed7280d1553e8522a05cf686995d84815c469e4c7765818cc711f",
+        "git_blob_sha": "35634860317668d71625c5fc786e5c12a48f379d"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/02B.jpg",
+        "bytes": 1259239,
+        "sha256": "bcf68c0fc60379cfa47f5be26b4825af0da98ef7cf66ce6e29808dfa71983e03",
+        "git_blob_sha": "bfa8cdfd0c9337bcbd4d9dd8b0da6149b14199a5"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/02C.jpg",
+        "bytes": 1141690,
+        "sha256": "d07a88cdb5a85b6a309045b5edb4fb26fe319fa46158ec469e9dc2476009ebd5",
+        "git_blob_sha": "62e86c6b502076cba26ae3f14f1c64bb84bd5b6e"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/02D.jpg",
+        "bytes": 1136766,
+        "sha256": "73be81e33f81173408e896c174a2257f76f219e8af22826bf46d181583cd4516",
+        "git_blob_sha": "d83075f57de43f3446f67cd6d2b51b2fd467f92c"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/03A.jpg",
+        "bytes": 1225751,
+        "sha256": "1c03f10523ac491a424fa069cbddbdc18e30f59b3fc52ea41c8c5582f47d6205",
+        "git_blob_sha": "ac1dd991bd79393d40a55804e721a3ff6366361a"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/03B.jpg",
+        "bytes": 1194483,
+        "sha256": "de964b2065079bc8290d303a23d7509f21d5e4b3bb860fc72e0d49a542599893",
+        "git_blob_sha": "817910f65d2974ac6fc7696ce37bc560aa8f8d3c"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/03C.jpg",
+        "bytes": 1071234,
+        "sha256": "e394ad6e04d85a9be8dfe3893e2e95adf7fd817b26642e28330a0df61cb5b2a7",
+        "git_blob_sha": "df0aec1ef145dc1bade7054e263aa5ee91a24b9b"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/03D.jpg",
+        "bytes": 1233878,
+        "sha256": "09b96e7587c759c560cfee744ffe9c9414eb97d73450ea1883ed53c4235945df",
+        "git_blob_sha": "a0c00c8b7917fac11c8ea7e3fd9781b406dbbe04"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/04A.jpg",
+        "bytes": 1147507,
+        "sha256": "e37b13f8c353bc5d66166dc2106fb4289d6afaf9157e5065ce88fd54ac649001",
+        "git_blob_sha": "4b1c83dd177e57dd39f4849a5bea6600b99550a9"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/04B.jpg",
+        "bytes": 988622,
+        "sha256": "ef8749ef7b8bd10971f5e19b22da03cbca57c781b5ffc429ed432ef012ece2ca",
+        "git_blob_sha": "d6605c688d71e7ec749606c000bd28c64627df19"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/04C.jpg",
+        "bytes": 1088359,
+        "sha256": "a0059b62e11202390c2b0834f349d72f7fd949b9a8309ed96be8529e100f466e",
+        "git_blob_sha": "f3d8aafa70bd58a53c045343f0bd29af54459945"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/04D.jpg",
+        "bytes": 1039349,
+        "sha256": "2f33fea5e95ad38ddde5da3bb6004ea36aa6031e6b54153a86957a701aeab9b4",
+        "git_blob_sha": "c89bb6624c1a21a70ad961542bdddbe4cf534f6a"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/05A.jpg",
+        "bytes": 1118315,
+        "sha256": "9ef0fce1aabe8835002ffd9bb71a6a507491292f168b5db2d2137256788bfd98",
+        "git_blob_sha": "f4cd28b8baee95943f7912e020f8238db153af5e"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/05B.jpg",
+        "bytes": 1165732,
+        "sha256": "a693b43419e23690df8bc9f6a8091701539ca7e90e3ed84e0d4766ed25dce336",
+        "git_blob_sha": "1a09338b956813ac8f7a12dfa30c17e12ea24a04"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/05C.jpg",
+        "bytes": 994184,
+        "sha256": "faeddd2bccf562d811f595b02caa50c26a3593b43b50c5439ddd824abcddde54",
+        "git_blob_sha": "d102977552df1499a0d3177b73f5f34ce8835cdd"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/05D.jpg",
+        "bytes": 1126157,
+        "sha256": "78fa400d6fce51b385ab4cd74d3eea21fe584ec745e4f5d7e847c53dda65aa35",
+        "git_blob_sha": "a9c6634898306a4e0328d3ddd94227788c779aae"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/06A.jpg",
+        "bytes": 1146999,
+        "sha256": "85dbe03afe7ca437315d11c354e7076132e6a2b25b31f9c2d26b9ad5623e31ff",
+        "git_blob_sha": "73a6af0349445f2834e1851e412fcfa1eb1ed524"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/06B.jpg",
+        "bytes": 1026154,
+        "sha256": "3f12f2ebff2d881377f1248f59f3ca0afb781b2a54bf4155e562fcaa26b61c94",
+        "git_blob_sha": "f09b1e2b09abb0f86f12c07bc85433503818eb8c"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/06C.jpg",
+        "bytes": 1127753,
+        "sha256": "04cf1aca91216b5a8515456b17e37aa46446b7c1a5cf8bb2677ca2e727bdbee5",
+        "git_blob_sha": "bb68df65cc91c67aec18bb30522050a3a683df98"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/06D.jpg",
+        "bytes": 1044893,
+        "sha256": "4cb79b232b1a1fdbbfaaca31c4cac1af85971b70ab92893043e880b47f129d99",
+        "git_blob_sha": "ca39d6a7d89f45ab5e32127c0542d75c7c30580b"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/07A.jpg",
+        "bytes": 830726,
+        "sha256": "bb1ee4cb1f0695a238f9dbedd347ccdb452e6710b38c8bb4d6201c585af6bc70",
+        "git_blob_sha": "4c379b016217d0ae23165f2098a3a0dfd5ce0155"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/07B.jpg",
+        "bytes": 1234686,
+        "sha256": "003190acbca975939ae1464913baf4e93d2146ca4dd5de60d359bd7332bb8dcb",
+        "git_blob_sha": "48ddf6476281c8086d8378373dcf242c62b9fc31"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/07C.jpg",
+        "bytes": 1071756,
+        "sha256": "8625318d1850e52ad6ea1adf5dea151cd13cb612c3cd178b1b774c6dd8dce32d",
+        "git_blob_sha": "13ad497f7d74c40cc66a15518434468282261705"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/07D.jpg",
+        "bytes": 1118718,
+        "sha256": "84fcd79666efcd632836b99f033a00c28e8d13c62b9736d0c0cae4b472aa28d6",
+        "git_blob_sha": "6b65084a18886d3685213b90deb35b17293c08b3"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/08A.jpg",
+        "bytes": 1077373,
+        "sha256": "6d68d58a5fc06c1660fe81fab4ca777e203ad4818e78a634208003d3aa2539e7",
+        "git_blob_sha": "21535f1357b564c08bc7e137b33de7cbf819fc63"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/08B.jpg",
+        "bytes": 1194579,
+        "sha256": "e5389763c462934bbd03d3f48541be99765c2878065285e8130516421a0d12a1",
+        "git_blob_sha": "5f72043d9f8021a0c05b95a29d41b1daae03883b"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/08C.jpg",
+        "bytes": 1282396,
+        "sha256": "b5689d0b260e7f19378f8c5fa35da32f4180372aef07998aace85b31a2c21e23",
+        "git_blob_sha": "33e53d2c72add0d0e1e0efd26adef8f7f115e31b"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/08D.jpg",
+        "bytes": 1174212,
+        "sha256": "08f1e8477e298e53d9c51b9857ca8f808d9fd8d037db998924e9ecc9739537cf",
+        "git_blob_sha": "36ddebc9ddee7d3b3123c4ad6a843f4f4cec3351"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/09A.jpg",
+        "bytes": 1231372,
+        "sha256": "2be766b8d76d5439c80bc8b0335de81667c36c1bbbfd9a991c9f3e4f4f9dd195",
+        "git_blob_sha": "62687ac9f4a9f5fd06e91e7802af42c930126158"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/09B.jpg",
+        "bytes": 1286784,
+        "sha256": "52aef5f7ef82805e04d39fa3068c918ea967eb32f7299c9e858c9d40ac651010",
+        "git_blob_sha": "8f6ef435289d114c3f16e66f4527e0440d19c411"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/09C.jpg",
+        "bytes": 1261379,
+        "sha256": "205597aea081778490dbb2a673c8da7358c65bd2c7dfe4636eabbc355fbd5015",
+        "git_blob_sha": "24bd06a299af256ff4bd62c217feec215d74daed"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/09D.jpg",
+        "bytes": 975583,
+        "sha256": "9bdbbe4a69f0b982b90a62d8efae7add1c64bbc2eceeee3e3a5f8a24a2b9f285",
+        "git_blob_sha": "70fab2ab6f195aef4bdf3ede463aaf1a36546c1c"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/10A.jpg",
+        "bytes": 1018939,
+        "sha256": "e4216f05308c282fda7fa1ef4a724e675ee21e8a6caa8b8537728371a1dba4c1",
+        "git_blob_sha": "d6b1a40dd0d34850886672f6cc9fb51ccf9b652f"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/10B.jpg",
+        "bytes": 1198580,
+        "sha256": "5f358a3c9addfcf68c751477cf3da26e89d72b6f795e05c8ac8a1f925b11ad83",
+        "git_blob_sha": "860137aa32956c75bcc5d9d078bce3cac6d4c2b8"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/10C.jpg",
+        "bytes": 975243,
+        "sha256": "28648be6acad42a06df4c4b5a991037dd26ef711660420aa7ce3d10b222fab09",
+        "git_blob_sha": "18af884f234104e8518f6dbfc89197c8e50ad425"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/10D.jpg",
+        "bytes": 1007062,
+        "sha256": "cbad2da2f51803609fc4ec63471fb514bd18dfe1e7c2707f5e717140efa54c10",
+        "git_blob_sha": "093ce41a51c7c2aa5173c8ac9e788b037c83bff2"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/11A.jpg",
+        "bytes": 1199759,
+        "sha256": "1f457b31c3d4b9b5f7c66e3c559f3a3394543ae811a983b4132911ca561c537d",
+        "git_blob_sha": "4c4066981928ae7fca0d0b044ee94ca2b9454100"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/11B.jpg",
+        "bytes": 1324150,
+        "sha256": "8b5e3098c20663ef3f67a35ff7292bf6e75ff99fec63fb8a7008c7a3ca2cf139",
+        "git_blob_sha": "8c89cf2203b8eb2e1af755be2e62b338613af5eb"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/11C.jpg",
+        "bytes": 1041002,
+        "sha256": "1b54b26c0e795137d8a8caf236bab6be07aea0e22808ef5357f9bd8e8804cff1",
+        "git_blob_sha": "cbded22193eff3b9329d9b51079dd030e497eb87"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/11D.jpg",
+        "bytes": 1182532,
+        "sha256": "51f6dba3926507a4600bb45a848f3b144feac4fa7ffcb9cccb7a3566a8c01365",
+        "git_blob_sha": "c01d4070d51a298ebf92e30c3cedfb7da2e3de2a"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/12A.jpg",
+        "bytes": 1116975,
+        "sha256": "fe7d6d58cb625bd51284d4d49e40be7af199a879ffe8cf8c18f51d2500c52f63",
+        "git_blob_sha": "c133cf4ac74b5b3e750792c9f2782a8b62cbc5f4"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/12B.jpg",
+        "bytes": 1210918,
+        "sha256": "80f99776d64cad9051a25edba5d5f828c2cac23fa9e230dee06e41c24bd248f4",
+        "git_blob_sha": "466f74069fc14b2c803a5e85a6748118c2213ac3"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/12C.jpg",
+        "bytes": 1135137,
+        "sha256": "fd2cee23af9769b4b708963d2630f707b1fa83ff35c5db3b78bb3e235eb57b87",
+        "git_blob_sha": "12d388a9001457117c9d37c69b59507e7ba8cb2b"
+      },
+      {
+        "path": "三国演义/修订/043-舌战群儒-v2/原画/12D.jpg",
+        "bytes": 1181780,
+        "sha256": "e3d1ee7593e24711c3abfd77e91c4a02286003180ef1b8e85bb409d765ef4313",
+        "git_blob_sha": "6b5c26ec3c2480f6764692578afba11789d3c23b"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/043-舌战群儒-v2/pages/01.jpg",
+        "bytes": 478670,
+        "sha256": "8a165ae70a1d54c7f7f9e21172771cb87660e92aca7b7e9e4287c17f86f2fc69",
+        "git_blob_sha": "d3baff3246228b9c3e060461b33fc8820f17f0ec"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/043-舌战群儒-v2/pages/02.jpg",
+        "bytes": 590435,
+        "sha256": "017bdb45ca89778319eeac836fa8c2d4a0fe0ec155d2a02afbb0cce3fa4faeef",
+        "git_blob_sha": "298801eaeb4d9b530592f4c87114fc688f3c488e"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/043-舌战群儒-v2/pages/03.jpg",
+        "bytes": 577496,
+        "sha256": "ec8f43284c823a0c9ddadd806dc202983b99b156ce794be1ef6e4db2cac2b182",
+        "git_blob_sha": "f7b72f2610eab979833f7e10e91153c413894989"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/043-舌战群儒-v2/pages/04.jpg",
+        "bytes": 552245,
+        "sha256": "dd53183d95a05e49cb8cbbb65c829572f288cdcb38884c8391555867f794d104",
+        "git_blob_sha": "003051329e637428b07bf31e219ab1a8406f13dd"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/043-舌战群儒-v2/pages/05.jpg",
+        "bytes": 572592,
+        "sha256": "ca63b886f77c62bcfb4b074315900e87f0ad6d796c54ecb62cc15b017def63cf",
+        "git_blob_sha": "829054a499a28a8dffa1dfe5a81bc18c14357508"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/043-舌战群儒-v2/pages/06.jpg",
+        "bytes": 553351,
+        "sha256": "6ceaec43cdcca2c1703a95b7c2744871e68db440029ea28139b7e59149654b7a",
+        "git_blob_sha": "e30baf42b6bc4b00df49d4e032d09e81252fc170"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/043-舌战群儒-v2/pages/07.jpg",
+        "bytes": 537800,
+        "sha256": "354746c7b8b22deb711d1337d50cb1cf4275cd311aa68f190eaf74e48b6bf9b8",
+        "git_blob_sha": "b536ccf12930a182db3cb6debb70fc90a20a2e4c"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/043-舌战群儒-v2/pages/08.jpg",
+        "bytes": 584887,
+        "sha256": "03f2cf07f74e3325401f4892fb8db16bc9cf4b77da094efa8590d37e2a41d63b",
+        "git_blob_sha": "8e4f60e99610e2aec460f8e6bd9355bd019bce29"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/043-舌战群儒-v2/pages/09.jpg",
+        "bytes": 593442,
+        "sha256": "c06d5e9a121695a51e8e0f20a79d9f132d2bee503b715506874fb6c81d3cc0cb",
+        "git_blob_sha": "75947ca4ebe30677e21573cc68f675e0b3cc62d1"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/043-舌战群儒-v2/pages/10.jpg",
+        "bytes": 534431,
+        "sha256": "ca6b30c25970328b300a6c5be5e531a369d56f66fbec295514162119b0700b46",
+        "git_blob_sha": "890d397421a84d5111a535e4e7cdcedd3ed6dcd0"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/043-舌战群儒-v2/pages/11.jpg",
+        "bytes": 560611,
+        "sha256": "3c0a2ffa7230d723b442207a5189341798abe10773efb72569caed6c1557dea6",
+        "git_blob_sha": "65352b949b502bfad4cf0cc36392e42bb563f966"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/043-舌战群儒-v2/pages/12.jpg",
+        "bytes": 577115,
+        "sha256": "0c6b6b15f1b8b104141f80dac62d55c4563a739ecb0edd0db5c3990ba06dea0c",
+        "git_blob_sha": "b231d44707b83a5d7d7c3bad48d260f9df657b71"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/pdf/043-舌战群儒-v2-a4-reading.pdf",
+        "bytes": 8798813,
+        "sha256": "198f1c9c8c23e341a8e897acc5970085a8ad4bc0fde094ebaf275d8ab594bc65",
+        "git_blob_sha": "83538507902dfe362c5f6bb002d78cad3826024c"
+      }
+    ]
+  },
+  "reading_asset_name": "sanguo-v2-043-a4-reading.pdf",
+  "reading_file": {
+    "path": "三国演义/修订/output/05-赤壁争锋/pdf/043-舌战群儒-v2-a4-reading.pdf",
+    "bytes": 8798813,
+    "sha256": "198f1c9c8c23e341a8e897acc5970085a8ad4bc0fde094ebaf275d8ab594bc65",
+    "git_blob_sha": "83538507902dfe362c5f6bb002d78cad3826024c"
+  }
+}
