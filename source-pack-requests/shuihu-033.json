@@ -1,0 +1,365 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "shuihu-v2-033-art-and-reading.zip",
+  "pack_sha256": "10f3994684c2ee54fe5425761b9b432d86189b4ad6c00804d0ad11c699cd1a7c",
+  "pack_bytes": 65299693,
+  "manifest": {
+    "schema": 1,
+    "series": "shuihu",
+    "episode": "033-花荣大闹清风寨-v2",
+    "volume": "04-江州聚义",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/01.jpg",
+        "bytes": 1324648,
+        "sha256": "b1de646b3a9643db12253c28879ba15fe3573bbb4b9dfc2195a00238b5033396",
+        "git_blob_sha": "5ddf912107369f4537d507a57e7d80b7913e467a"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/02A.jpg",
+        "bytes": 1125655,
+        "sha256": "a8f96a84f8db771bee71ec2979c9c9a3f0deb22b370c10de7b6db8497b6aae5a",
+        "git_blob_sha": "f22029c4525b7c2a9e1871abb2372785eb6c8adb"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/02B.jpg",
+        "bytes": 1226260,
+        "sha256": "0ad81024c0f53dbfe35a97d6181701321c88c838a16ef8e973139b95fd7e9147",
+        "git_blob_sha": "550432ebc79b74deccf0ccbb2175e9da252f8406"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/02C.jpg",
+        "bytes": 1113561,
+        "sha256": "93ae68098a00f0e4e68645e916d7b4599741db9d78c1e4e832b5e29a209699da",
+        "git_blob_sha": "e3b7cf5bb86bba2ed15e80c2e46a2720c93c3442"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/02D.jpg",
+        "bytes": 1112857,
+        "sha256": "35f788cc3697ab2dd671d8e9017bbddd402ac7ab0c211a3b42114e2c3de5d7c8",
+        "git_blob_sha": "acd816af3872d8fc1c7984134eff660540b76139"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/03A.jpg",
+        "bytes": 1182185,
+        "sha256": "7ead0ff8cde4caa451e8291eebf250cab32375ae493de96c71ada522084d9237",
+        "git_blob_sha": "ccc452bd9bb4de118947d1d98d6e54333947bc96"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/03B.jpg",
+        "bytes": 1112634,
+        "sha256": "8905aee6d98a6e3fa2a131722ffaa7a195fe5270e4386fef4d0be1b7adf58371",
+        "git_blob_sha": "cd5a10e2c075935df792c6cdfbeb8621e76e983c"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/03C.jpg",
+        "bytes": 1251251,
+        "sha256": "56cae6f609fa315764ae47639c24b1c19d4aecc13bc45ab3f33da549837e95cf",
+        "git_blob_sha": "22283f1768eea1849c9f4514fe38b2d89d2817f6"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/03D.jpg",
+        "bytes": 1015339,
+        "sha256": "117a96a1be64f0f311dc3ab114eebc114447599608768979c4dc1c951b30630f",
+        "git_blob_sha": "76a4f6cb4763ff0797c60d1a33a382d3dd04fca7"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/04A.jpg",
+        "bytes": 1113720,
+        "sha256": "eac8d188701ee3b9b8e343c95d7c366f65b551ff11bdcb7755b0286d8010f73b",
+        "git_blob_sha": "d65034547b1104893291887fc268a12959048db4"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/04B.jpg",
+        "bytes": 1226254,
+        "sha256": "b43c7198a3e8de1b556f0c1f4c2f024d0e9e6d223a1d453602def1050b144d01",
+        "git_blob_sha": "7be469c4bc84b4fa89d77e22ddb129b56204f2d2"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/04C.jpg",
+        "bytes": 1302141,
+        "sha256": "7fb3a6c0bb11a9a1598f10725c2bec9d6a82a0293b3b8f14713bf78670f19fb2",
+        "git_blob_sha": "67380f5546fcb26177b9f2f4d1b717eeea3bfd5c"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/04D.jpg",
+        "bytes": 1201557,
+        "sha256": "d717fa3688b430032797da25f59a7b9b488978c5610a7d3e29020c48bf406077",
+        "git_blob_sha": "345d1ebefa1b4f5bfe8aa16dcc26d52bbd77c477"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/05A.jpg",
+        "bytes": 1388817,
+        "sha256": "a14d699a4849ba4f34c1a5258f4cf1d7d53439206d638a2a105c9cbed741239d",
+        "git_blob_sha": "2edf605315387a06de48cd7021e20409372dd181"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/05B.jpg",
+        "bytes": 1198474,
+        "sha256": "ca7424ecbcb4c13d59fae09b16da3c0bfb3f97b567c8664572302e8792fe9b36",
+        "git_blob_sha": "ba2dce49d0b31b9d04571a8dc553d460487f92c1"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/05C.jpg",
+        "bytes": 1376824,
+        "sha256": "b9023a4afd1f08e11f3f648c72a006e81f6a956cf68d856749071c7da67235f5",
+        "git_blob_sha": "61b611f58e4372231e969e0b789d91ee1cac33b3"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/05D.jpg",
+        "bytes": 1284630,
+        "sha256": "a640ab7c1c09fd62346ec4e76baf6a881c2606a9fadade95c2ab5171f334a064",
+        "git_blob_sha": "6047c2b76e98339f335e23eaeb790e387320e0b9"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/06A.jpg",
+        "bytes": 1207747,
+        "sha256": "9f8334c023ff212e2fb352577644d4a01a1cb2d4fd17aeb3a65588ec5c7b5dd3",
+        "git_blob_sha": "022e2eb6f4618dca5c64ef4a2ca6f622abc82ceb"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/06B.jpg",
+        "bytes": 1156025,
+        "sha256": "40d302b721ae507b3586c3cd07291b5bb36fd17c08bcc1bdd5442d92400da503",
+        "git_blob_sha": "bea3534b6b8419c036d1a2f4a518395e3a7260cc"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/06C.jpg",
+        "bytes": 1351764,
+        "sha256": "242c64cad99dcfee163c868b58dd170ca84de9e45939ecab1709691acd707bc2",
+        "git_blob_sha": "ab9449f0751bb36564dc4a2f8dd9ade22427a4fd"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/06D.jpg",
+        "bytes": 1080002,
+        "sha256": "3f5a70368b33abbf501cef4af7aba543ffa43791ba45c343b3a4e69fe3bfd247",
+        "git_blob_sha": "3484a29cc1904ccbdde8a059ba4eca0d8a79d8cf"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/07A.jpg",
+        "bytes": 1258466,
+        "sha256": "8308662ce4ae4ba957616a4cead2aa1de703f982324b6df178741136898088b5",
+        "git_blob_sha": "7d9bde8168aafa07042a931da38eb091dd6aef1b"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/07B.jpg",
+        "bytes": 1163174,
+        "sha256": "6772713c8166c24cd0a6976c26aba2039fd39521d34050d19bfeb2a197b59d07",
+        "git_blob_sha": "9c7987809ae86147d69950bd5b03511f25af0f39"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/07C.jpg",
+        "bytes": 1169254,
+        "sha256": "ea2835d223beffbd39a5da350c051c86a7830aa8418bcf6abe63c0578f7d6874",
+        "git_blob_sha": "895176c03755fa7d6f42cb550ae8623b683a45f5"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/07D.jpg",
+        "bytes": 1181852,
+        "sha256": "a1c1a819bb800d5dedd06e7b78a5c7cec26db13c835758fa7444a17f137aa153",
+        "git_blob_sha": "b43b70ad91b0813dc72f20566c9f81b5bbb78cb8"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/08A.jpg",
+        "bytes": 1168331,
+        "sha256": "42424fe19edf559f697816f14a71e6fc0fe9e778441356b90ae1eacbb9f27352",
+        "git_blob_sha": "59ab8b57562ac3b73f0d4f32c77f1559eb395d31"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/08B.jpg",
+        "bytes": 1142970,
+        "sha256": "3e1c654503c2c2595065e6db7d699a733c50370c7bc288f2b3bf537227a803c5",
+        "git_blob_sha": "785961e7bb5804c9c61cc15514242e18bc04beb5"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/08C.jpg",
+        "bytes": 1118714,
+        "sha256": "f47ddb58bb1fbf0bfcfca30aa373bbab879bd99d9cf605e11e83663152f068fb",
+        "git_blob_sha": "8931174c8c8e13dcd5fad7516741388f6f8b95fd"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/08D.jpg",
+        "bytes": 1159325,
+        "sha256": "b4f997fab87154d26766309ef3ded88468a93486f17f297ca4450eb4695f69fd",
+        "git_blob_sha": "22e6b74f2f264e340d580dfc6c4612f3b7fac847"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/09A.jpg",
+        "bytes": 1073336,
+        "sha256": "ac0b999a7fe501ffe53abed6ebeb24ef24aa05de852c10c3b3f2b3244de25e78",
+        "git_blob_sha": "8ea3c855731358338f4919753a0989d38b3086bb"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/09B.jpg",
+        "bytes": 1267945,
+        "sha256": "67d4a7794236a6912ef3b0d72f400efd840f62664992a234ac76fa9ed37fbec3",
+        "git_blob_sha": "797aa4b5a53779ebea916ff6b29f9d71b7e8f1cc"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/09C.jpg",
+        "bytes": 1045275,
+        "sha256": "5dc293d385d9ab4bac67f0e31748fd20c92b6492908118cc09265b4e0d363a31",
+        "git_blob_sha": "f4b1fd926a6a851144e5086dfef7535d7f51a273"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/09D.jpg",
+        "bytes": 1065017,
+        "sha256": "4d181eaa4df35b67fcd8949202f594f3cba9487a860ac7d5aa72d7c4470f93f2",
+        "git_blob_sha": "cbcb9dc726685ef9c30fc2921d8e4961a61de9f5"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/10A.jpg",
+        "bytes": 1204472,
+        "sha256": "2ab787208d5d51619332e7a373f947b812a454e1949087af72e4ea99448fb0ee",
+        "git_blob_sha": "06cc919b8afa3a3f557d716ebd16e65fc6a1f064"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/10B.jpg",
+        "bytes": 1185349,
+        "sha256": "94de3a92c876cc8bddec6af55a152497cb1aecf4760be1b35941ec166bf7b9e7",
+        "git_blob_sha": "5c495e6a52e506d92b3163cfb118c95a0d40ab4a"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/10C.jpg",
+        "bytes": 1100315,
+        "sha256": "9e007152cf1f33cc4424de0bb0d76f583525406db0c3d16a3e4bfdf7a817dd87",
+        "git_blob_sha": "ccaebfd59781c0dc88b0c4c85bd25d740153c460"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/10D.jpg",
+        "bytes": 1219512,
+        "sha256": "44a778199a0e15ae37a5ad89d6ceb4a68845088b0ad81c0e58c6730be1c98274",
+        "git_blob_sha": "b412f164c10c9e52e5bb24de2efe6d91f966f144"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/11A.jpg",
+        "bytes": 1176572,
+        "sha256": "6a0e1e4eb5a091b81bb86f66c0fe2fadaffe0befbcad24294416d0047ddfdda6",
+        "git_blob_sha": "2b7a7ab20619d42c898f19ecebfe7a545a8e2137"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/11B.jpg",
+        "bytes": 971749,
+        "sha256": "2894d2d7625ad26feae17740a91d457a75739b8dc91108c66bef2632d532e072",
+        "git_blob_sha": "cc9889fc7c9179ab1a47d1e4c616188ec659304c"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/11C.jpg",
+        "bytes": 1157224,
+        "sha256": "adf183da9904f7868681a3d1376f898d54a063f148bf78b577a2f7d16c35494f",
+        "git_blob_sha": "4956130f82e860e58c370ed18722b302ae348c08"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/11D.jpg",
+        "bytes": 1066971,
+        "sha256": "7fe5b9b16c5f064c893d2f6511e753ba92a327b80b5e7495e7d425f049b35342",
+        "git_blob_sha": "55d0dfd200fa2dd97d0b9a980c9f91b6874fcb36"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/12A.jpg",
+        "bytes": 1180412,
+        "sha256": "f7698cf3ece7ddfa182047203bf6376cb1f7c00f4b6582ff3fb0bf8fdd04e290",
+        "git_blob_sha": "4d1c3fd056d86626ce3df79a2ab019dd5481c5a4"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/12B.jpg",
+        "bytes": 1084131,
+        "sha256": "b43049779a7777723b7b8a4a38bbe24a36314bef79c87d1ad9be0e73d6892d1f",
+        "git_blob_sha": "0508573c4d4bb26f6a9af75d6fd18fcd601777c7"
+      },
+      {
+        "path": "水浒传/修订/033-花荣大闹清风寨-v2/原画/12C.jpg",
+        "bytes": 1002828,
+        "sha256": "7e154dca2c966580dbf9bd3f175680140b3c3b5cec1b74629a1d7b940fce721c",
+        "git_blob_sha": "9a24d7d5c7f17dcac4f99da7f388c0e510b0c4bd"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/033-花荣大闹清风寨-v2/pages/01.jpg",
+        "bytes": 445143,
+        "sha256": "5fd9209c1e50c4e8830d1892398f9aafbb4a2e5f5f0f83874a8f86f8291dc585",
+        "git_blob_sha": "2bf2a7c25a35a5d3a5f55ba37f60eced9691a884"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/033-花荣大闹清风寨-v2/pages/02.jpg",
+        "bytes": 491130,
+        "sha256": "796f33624f31ba394cbf87f1535ea51e1a6caeefb18db2204e200326d4db0748",
+        "git_blob_sha": "915235d29adb14a4ee43c1a8af0959d8c9cfc36c"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/033-花荣大闹清风寨-v2/pages/03.jpg",
+        "bytes": 481287,
+        "sha256": "d7b8203de29259fb125f3fb94506c16eff870609f733257cbf11b0075e89ad20",
+        "git_blob_sha": "08fedf860f9a9856be09d4efcd40ff91b5e55a9d"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/033-花荣大闹清风寨-v2/pages/04.jpg",
+        "bytes": 489491,
+        "sha256": "27a955f09be0d51718c797abccb1a4ec81660d6ba34450dd11d04a63733a58aa",
+        "git_blob_sha": "6d6cfe47ca2f7725df782af683165710b6a47a97"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/033-花荣大闹清风寨-v2/pages/05.jpg",
+        "bytes": 555770,
+        "sha256": "389dcf8b93d73bba249f1c279e9667b88ceeb36661dfebc0ec53d381d6e4eaaf",
+        "git_blob_sha": "7fb043ed33c13e14648811b361e418a8b2cefb7f"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/033-花荣大闹清风寨-v2/pages/06.jpg",
+        "bytes": 495177,
+        "sha256": "a03ea29e208655e2d74519b664058acff10eb7eeacf4f4cc8f5da9c71ec7e839",
+        "git_blob_sha": "630d157728991d93587b064bebe9236fb1dd9a47"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/033-花荣大闹清风寨-v2/pages/07.jpg",
+        "bytes": 489284,
+        "sha256": "e75a0a932f658e40d315d917f26ee8993dfff734d4b44b44aae68646e1db39f6",
+        "git_blob_sha": "c0d08aaa25cfb5676abb87a4282673da790edad1"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/033-花荣大闹清风寨-v2/pages/08.jpg",
+        "bytes": 489238,
+        "sha256": "1059e96ee2b4156a05a71178d5b8e516db0b1f17c34cadc7504bbbb01fc4976b",
+        "git_blob_sha": "64bcd0eb14fa794514bdbc4aa67adc6f9fb8dc3c"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/033-花荣大闹清风寨-v2/pages/09.jpg",
+        "bytes": 444217,
+        "sha256": "6fe17b540cf2576309d3ccc476c0f1825070c71c5901191acc800677ff1a92f2",
+        "git_blob_sha": "11201ab6f564c3289f8365a4aab2b0f52c335291"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/033-花荣大闹清风寨-v2/pages/10.jpg",
+        "bytes": 479678,
+        "sha256": "2c352a4f8ef474e7368d69cb8ea0da33d38a3111f75b9f6c49627cb1ab6898f3",
+        "git_blob_sha": "d971488a569c06ed97baf884d7661ed0b3ea4b08"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/033-花荣大闹清风寨-v2/pages/11.jpg",
+        "bytes": 471307,
+        "sha256": "32a3be06a6f6b25af587618f7f06551c8c2303ba8b5f6de9d4867bbcf08115e6",
+        "git_blob_sha": "56b07d32bd858b37279fd753d2b5cfd9bbb5503c"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/033-花荣大闹清风寨-v2/pages/12.jpg",
+        "bytes": 441717,
+        "sha256": "b3e20a9f2b3442c384b16056074573b98a37b8c4c0f9284a065b77106779210e",
+        "git_blob_sha": "0e3818dc9150ffed2016ff119b9d8510e7929b41"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/pdf/033-花荣大闹清风寨-v2-a4-reading.pdf",
+        "bytes": 7985787,
+        "sha256": "4fc028a9fad512a33b8c6fde7d3cb791d67c524fac5fbf356e2f12c39bf3d269",
+        "git_blob_sha": "fce03e11882f542fa1102885b8af743f2f7f2be1"
+      }
+    ]
+  },
+  "reading_asset_name": "shuihu-v2-033-a4-reading.pdf",
+  "reading_file": {
+    "path": "水浒传/修订/output/04-江州聚义/pdf/033-花荣大闹清风寨-v2-a4-reading.pdf",
+    "bytes": 7985787,
+    "sha256": "4fc028a9fad512a33b8c6fde7d3cb791d67c524fac5fbf356e2f12c39bf3d269",
+    "git_blob_sha": "fce03e11882f542fa1102885b8af743f2f7f2be1"
+  }
+}
