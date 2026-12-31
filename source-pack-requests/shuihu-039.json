@@ -1,0 +1,365 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "shuihu-v2-039-art-and-reading.zip",
+  "pack_sha256": "18de780015eee054e84885fd38e53176ec2266b4a1598254baa649a4c86ee39a",
+  "pack_bytes": 57290259,
+  "manifest": {
+    "schema": 1,
+    "series": "shuihu",
+    "episode": "039-浔阳楼题诗-v2",
+    "volume": "04-江州聚义",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/01.jpg",
+        "bytes": 930966,
+        "sha256": "6714806371971fc8b018c13a9370ae2a4af552b10d1e47a6c0b07f0036961396",
+        "git_blob_sha": "f13e94738ba96ddbf14803025efe1842331fb6ec"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/02A.jpg",
+        "bytes": 882779,
+        "sha256": "bb00bccd3f64b66f7d5b80126534a0316c0bb3b54577d143f2b91db5fd307fe0",
+        "git_blob_sha": "3c57874904bd75f3e1e41873c524973aadd111e9"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/02B.jpg",
+        "bytes": 994786,
+        "sha256": "f628c8f05cecae5902177e55f7df8ba9b0ba8dacd09034418af168bd0639ec95",
+        "git_blob_sha": "3ac4385d776cb134d81fe9c9c9cb1cc50daa0aab"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/02C.jpg",
+        "bytes": 1085335,
+        "sha256": "4a2731e10be9b0a7c9627c5ffa7d4d02c5db14e6c267c48017e09fc3ba8daca9",
+        "git_blob_sha": "f33280f47c660d11aaf1c1ce0d098941dc858844"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/02D.jpg",
+        "bytes": 1080162,
+        "sha256": "183a1cbd7b2cb652e9e8e5caf385362969e6bba6d6c782a241c856a8889becc4",
+        "git_blob_sha": "0228da0898cae70b06456f7e15d89614ba81c6d3"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/03A.jpg",
+        "bytes": 1025116,
+        "sha256": "afe8e78d3af19b0b5a6884ba4fe3d17fbadd5ace201453ac2be17c4245fe8f1a",
+        "git_blob_sha": "0f0ce5666056726aee5a22bf5437ea084b1fa5f5"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/03B.jpg",
+        "bytes": 1014431,
+        "sha256": "16fdc8f1f133d7f72007f853ebbad66c39244afe87511982109157a836b8ea48",
+        "git_blob_sha": "9bf695f18d08d544dec4299bf10a123312db76e6"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/03C.jpg",
+        "bytes": 1080660,
+        "sha256": "3d69e84dd7076d040729d60adaa3861cbfcee484395fb9e7a2b3853fbbfcf0d1",
+        "git_blob_sha": "8f95f88acabc21a8218ea607a74f115fd1e15ee2"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/03D.jpg",
+        "bytes": 995661,
+        "sha256": "b7ec9f0b8dfe9a93c97ee77c0e1201975ba8b3c662f8fc387a13197ade55e2e6",
+        "git_blob_sha": "7bf6e5011c017b203227bfde12415ee30413ae82"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/04A.jpg",
+        "bytes": 1003661,
+        "sha256": "b999de084b0f4ff254e7f814eb66868e5f10c9e44012791b155bb2e7fa82a9ff",
+        "git_blob_sha": "6bdec3e65b382c368ade590344420b8ff2b03300"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/04B.jpg",
+        "bytes": 878636,
+        "sha256": "3000cfda10c96b30bf73d4943926d41abaccf5cd17b67fdc80413a7104d51dec",
+        "git_blob_sha": "fc1cbf27f9882c134008b2b54d0c66e4ce87309b"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/04C.jpg",
+        "bytes": 869267,
+        "sha256": "188e85c7ff79641f29913361efe4a22b6482da38dad74cd771168bf0b42483b4",
+        "git_blob_sha": "4ff9c321bed2c32cc6060d74a19c5d98796dbfc5"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/04D.jpg",
+        "bytes": 1014432,
+        "sha256": "fac90c715e8253407f988e3f41159c08c7114e83166a8d78fb79130f232dc159",
+        "git_blob_sha": "f6fc71c1266d231f57f9260d413b86eb8d26a2b3"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/05A.jpg",
+        "bytes": 874016,
+        "sha256": "a3f55afdb2ab86ad61da879c9e521a212b69d1e9d9184ca008917a0ffeef6f67",
+        "git_blob_sha": "86c2e5dd4343ae7ad24d2a73fc3acc7ef9cfb3fb"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/05B.jpg",
+        "bytes": 1003798,
+        "sha256": "ce867175eca418e99e84e401c2167ae28651be3a02b170e2143baf924a765cbc",
+        "git_blob_sha": "6dfb83a45ff9abf0cad50bb6fd0afde948fe7db3"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/05C.jpg",
+        "bytes": 1058414,
+        "sha256": "eac023a30ff99fce387b658998090cee6295c0a26fbab54cd81634d350d49159",
+        "git_blob_sha": "81fd5aec77ab8b040a7ac085b88c38052f80581a"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/05D.jpg",
+        "bytes": 955680,
+        "sha256": "6832cff6c43d3d89e1962206e964d3816d18df1d9bb6b8d1ec2a7f20c3f13ec0",
+        "git_blob_sha": "e700b5bf4fc326b5189923e32e02a9861a025c49"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/06A.jpg",
+        "bytes": 908260,
+        "sha256": "55d8ba5b2edf3857d5f8f91d18caf1237bcd904dc8b3dbb370ee721c5d84a9ce",
+        "git_blob_sha": "2d4b6d975f34f952b29a3a3297fb8d6e4c85d165"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/06B.jpg",
+        "bytes": 892359,
+        "sha256": "91f781fa604bfbe1e3d9bdfeffdebd04397fd70f8d9b450360432ad158ec2dde",
+        "git_blob_sha": "b97089f823a2fc32c408c6a91e41c6ce6391ea98"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/06C.jpg",
+        "bytes": 940105,
+        "sha256": "2f2aaac5ee692da2d946aa496a315cd4d59369573689f9795ccf3b8c0c59353d",
+        "git_blob_sha": "d65de0dfb211fd627267e17b2ff9817ae21594e1"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/06D.jpg",
+        "bytes": 796276,
+        "sha256": "c2816f2e913eabde8adcdc1d0a6097b3f38ef2ccae85ddccae2b74f2e125aaf4",
+        "git_blob_sha": "0545bb8f6e9d70702a83075a5e471b46b60c39f4"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/07A.jpg",
+        "bytes": 988474,
+        "sha256": "bd6e8e698cfa35d127e484c185da8db14316cfd4fa38d8b5e1d50a255b964f9b",
+        "git_blob_sha": "c9ac3f98de44e19b94c0f1c6ef07c72b8936b50f"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/07B.jpg",
+        "bytes": 935975,
+        "sha256": "b423c333efc746c8110a874fd20dd138f7c5531fe4ef24d897c99cc3e370ceab",
+        "git_blob_sha": "f300df2aed6bc94faa8fc42dc33a22b3403419b2"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/07C.jpg",
+        "bytes": 1003388,
+        "sha256": "d4b3796a0aa4cb1ef126aac520ea99778368956328815eaebf00176c8b505fc4",
+        "git_blob_sha": "4c5016e0f558f015af0c4b7eaf1c12da213c7b70"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/07D.jpg",
+        "bytes": 1137862,
+        "sha256": "0ea31dd786cd6c7c7325ca356b760ba1759f174a06e7730cc6ca089dac56e1a4",
+        "git_blob_sha": "93ab156454934f7ce29a51059e1bf850007d1c45"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/08A.jpg",
+        "bytes": 1028019,
+        "sha256": "a9cbda1abf70bdb86593aec3bbf0a9e8aaac766de6dcd0ad6bdf80366a0d1e44",
+        "git_blob_sha": "05fa4ee4779ca1f43e8a9dfbcf82027fa2d2d33c"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/08B.jpg",
+        "bytes": 869516,
+        "sha256": "662047c574245a30e9de767e52322a30caaf212a8aa2a4233469d5dd3b3e8ea1",
+        "git_blob_sha": "07a0b48ab1db6b8ad085af9cea0f6686072e645f"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/08C.jpg",
+        "bytes": 986163,
+        "sha256": "107a3449b7907f22eae4596eb1aba427fc5ad9bb796417212fe45d1fcf3ca7e7",
+        "git_blob_sha": "8f0e9cf2a64d96eaf0a352d09936f91c3bb300e1"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/08D.jpg",
+        "bytes": 1001875,
+        "sha256": "0ee25ba93679a142f7b21956869f6deca3795d20bd634180e8752f4ef12b3dc3",
+        "git_blob_sha": "3c0827ecd709228830c479f360d59483d1365d52"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/09A.jpg",
+        "bytes": 1129217,
+        "sha256": "c2c9b8e25d7db1cbd8afad4153e8ebc437da91019e2617be8559bc8525d995c4",
+        "git_blob_sha": "79c5c2ce6a4266ab4905ef014e10e0e34b30ab22"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/09B.jpg",
+        "bytes": 1136246,
+        "sha256": "89edb48798c1be6517d40285e0e8c05fd6a87eb89bc1dd84e09640d06094a217",
+        "git_blob_sha": "748c9cef9a62c3744c26980a14c9a09527f90d74"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/09C.jpg",
+        "bytes": 1176475,
+        "sha256": "ccc31d596ae801ab6747fd3bf2af717dd2f49473c0de0aba02c9a5577b79853f",
+        "git_blob_sha": "a7a93c862c89cdb34d2f16c9f3ad1ba18cd7d2d6"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/09D.jpg",
+        "bytes": 983916,
+        "sha256": "a895b6354663b41d7e1cf30ec464ec8fa39ed97c7d9b56da5a7629a50264ce94",
+        "git_blob_sha": "f6f8d6269cb289b95e89ca9f8e914a1860b94a42"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/10A.jpg",
+        "bytes": 857863,
+        "sha256": "238c9fe8934fbe0e28c01f17de58d2ff146a8ee8201857a50ae64797d3b08d54",
+        "git_blob_sha": "20b686065849a7762767cb07c9dc5ed9164199c7"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/10B.jpg",
+        "bytes": 1001459,
+        "sha256": "7a7c8b971446961f6ec9dc41703a9e5c7b1d6d4bdc1ab919782a9ad4471d31e4",
+        "git_blob_sha": "3b489e06767c987484cea013348cbd2a05a220a0"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/10C.jpg",
+        "bytes": 1097174,
+        "sha256": "25bd9b2998beacc7ecc57d2be3268f3c887517ea471cfe2d06790f38fd8a5613",
+        "git_blob_sha": "e04685c1810d079fe59f1232434c25a9e1d37d2d"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/10D.jpg",
+        "bytes": 964637,
+        "sha256": "206dfadd8e30e33c1d67797f8e39bc539a29fd71ab276f56c51ea4dccc15bffa",
+        "git_blob_sha": "ea2d0e25855e1522e742889a3b72281e9f93b770"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/11A.jpg",
+        "bytes": 960356,
+        "sha256": "a888d2ca15efccbd762360d00b9380ef33acfa961e5bf59f0402a3617b8519a1",
+        "git_blob_sha": "f1ecdad3e70e967654165ebb92341b8980e780d3"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/11B.jpg",
+        "bytes": 810996,
+        "sha256": "62df8be4542f97617bce8635c70fd55f7ca606c403e93a623840a8dba4669d2f",
+        "git_blob_sha": "6c0303661f68fc9db96dc92dcc3974ad80fec587"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/11C.jpg",
+        "bytes": 877378,
+        "sha256": "b4942a68af56b32c09486798727d6468707ef67df4f5ba0dd08ab241dd952e49",
+        "git_blob_sha": "fa169830d18affca03341c3a4893909468a74d44"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/11D.jpg",
+        "bytes": 1183811,
+        "sha256": "dc7e703fb708cd726dcaa5bde41d363f97a5ee66b2003a7333e87fe06248575b",
+        "git_blob_sha": "b5430c9c64d5d7646502d2635b99c5c1e8e35f57"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/12A.jpg",
+        "bytes": 1098165,
+        "sha256": "6b56f9e836d9d25e4fda48bd8ab1b5086d734abb117ff13812127c8978f2cc39",
+        "git_blob_sha": "489ad9cbdf0e23a81e0013b90dc117c03927f84f"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/12B.jpg",
+        "bytes": 1054804,
+        "sha256": "7c486dad9fced0cc0b1c30fd0c0e083cbcbe20e465fd98b69c20aae7871665eb",
+        "git_blob_sha": "df6eb61acbe24bf7f6e5481fe49b3d0a4bf7b16a"
+      },
+      {
+        "path": "水浒传/修订/039-浔阳楼题诗-v2/原画/12C.jpg",
+        "bytes": 999869,
+        "sha256": "f93ac681a75fcf217f7dbdea1994cdf90eab023ed32bfb51400b190d6d486b41",
+        "git_blob_sha": "0139435f89f7379df55a435802b471883a7924a4"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/039-浔阳楼题诗-v2/pages/01.jpg",
+        "bytes": 374736,
+        "sha256": "dd9cca2e68642fe91a7868ac50ab0df02428a83b34000503d4cb2df54e7f63ed",
+        "git_blob_sha": "4bfd8c1c2c3fc3a94292b6d4de8cc2b9b0227c26"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/039-浔阳楼题诗-v2/pages/02.jpg",
+        "bytes": 491757,
+        "sha256": "e55958c62ae762f67ac02d46396999b10b2176d55c8cb66522b69a228188dc08",
+        "git_blob_sha": "f126de49a75cfde5eda3ca1f07e902d1fb529681"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/039-浔阳楼题诗-v2/pages/03.jpg",
+        "bytes": 525569,
+        "sha256": "230794b0557a765f4297ecc7bea9eb0fbdd053daaeec1e52b9e5d1364b68b77b",
+        "git_blob_sha": "c2e7c11203312721530a001c3a72abec7fccffcc"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/039-浔阳楼题诗-v2/pages/04.jpg",
+        "bytes": 472891,
+        "sha256": "2c045729cbf0fa944582a6deb8942b663db30be2271c531cda0d491fac3ef91f",
+        "git_blob_sha": "2e29b7677a961ec7385a9816e0fae7e5567f05fb"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/039-浔阳楼题诗-v2/pages/05.jpg",
+        "bytes": 503512,
+        "sha256": "d83706f6d0fae9c4f2da043f6e12305bf3cf3cfed278c5f50c9f7f231d70acfa",
+        "git_blob_sha": "2033dbfcce75fd30fdd96fa1976b35254854260e"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/039-浔阳楼题诗-v2/pages/06.jpg",
+        "bytes": 471043,
+        "sha256": "bd41aa1af003b5eb9568e478efd6b84ac8e348fd53af0eeff42e0949e13f8065",
+        "git_blob_sha": "8e05ee909b7e00e113a00d6694959c9a78c2d23f"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/039-浔阳楼题诗-v2/pages/07.jpg",
+        "bytes": 518557,
+        "sha256": "fc28477a66bbced4be38bd11a8371428d13022440f779be1e46d48a899008ef1",
+        "git_blob_sha": "d70109b862c6e517e66d4431a536dea3d25e24cf"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/039-浔阳楼题诗-v2/pages/08.jpg",
+        "bytes": 517989,
+        "sha256": "e25b6c07726c7e73a3c9f590b5941f984685b7080e4803704533112a7e4d0660",
+        "git_blob_sha": "0033bf78d53c09893b3db9ba1196110ff91e555d"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/039-浔阳楼题诗-v2/pages/09.jpg",
+        "bytes": 555227,
+        "sha256": "f66d61b77363d4c17d1e63fb78a96d6a64d592a059bccc987ddc5bcea1e5cfc9",
+        "git_blob_sha": "b5beb67df4a6511c4f6f0f5f6a7007d014fe9d25"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/039-浔阳楼题诗-v2/pages/10.jpg",
+        "bytes": 532737,
+        "sha256": "e7734771810faeded5b63428c02fa82711cf87935973d79fc582996d3a936001",
+        "git_blob_sha": "4c58f63ab87ecea766829f7de8b345afb3061f17"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/039-浔阳楼题诗-v2/pages/11.jpg",
+        "bytes": 521348,
+        "sha256": "a2db362975b1a6c81c5e9df12d819599cfafa607b134b445a14b2761aa87b79e",
+        "git_blob_sha": "24a7dbdbf3764585ba699380f76d1dd586bd5768"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/039-浔阳楼题诗-v2/pages/12.jpg",
+        "bytes": 529996,
+        "sha256": "be55c6adc73096079dbd0a8f8886dd6ba0796e006cd742d3a8fa1a8b54730449",
+        "git_blob_sha": "6b80b298e00da957f0aabfc1a9c0e535a10accaa"
+      },
+      {
+        "path": "水浒传/修订/output/04-江州聚义/pdf/039-浔阳楼题诗-v2-a4-reading.pdf",
+        "bytes": 7682585,
+        "sha256": "22a1e7e0e6a6edc5023e33e6e5b4c95a677bf5585a63356019afb857aad1925a",
+        "git_blob_sha": "4d5cf7ffe7704b0fd1c230de502d6bc429e7e193"
+      }
+    ]
+  },
+  "reading_asset_name": "shuihu-v2-039-a4-reading.pdf",
+  "reading_file": {
+    "path": "水浒传/修订/output/04-江州聚义/pdf/039-浔阳楼题诗-v2-a4-reading.pdf",
+    "bytes": 7682585,
+    "sha256": "22a1e7e0e6a6edc5023e33e6e5b4c95a677bf5585a63356019afb857aad1925a",
+    "git_blob_sha": "4d5cf7ffe7704b0fd1c230de502d6bc429e7e193"
+  }
+}
