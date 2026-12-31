@@ -1,0 +1,365 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "shuihu-v2-030-art-and-reading.zip",
+  "pack_sha256": "ed927db821788b996d7d951e56000850fa56eeb19b029fb7d7af2419867e07b4",
+  "pack_bytes": 56785664,
+  "manifest": {
+    "schema": 1,
+    "series": "shuihu",
+    "episode": "030-武松大闹飞云浦-v2",
+    "volume": "03-武松行侠",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/01.jpg",
+        "bytes": 937752,
+        "sha256": "c5c2ddd0531c9bbbe49a8d6a783e3395c8c5ca1134b0743b6735b76caa7f744b",
+        "git_blob_sha": "6b0eefeee3509ad52942690afb1eb1b9d737d541"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/02A.jpg",
+        "bytes": 1050221,
+        "sha256": "72b6aa5fc9e7dbae6fcf89e2f5d0a62fdd9cff516d0baec7275190171c54d7f5",
+        "git_blob_sha": "f0f83876732be6c9a6877e5f123eaad249ce3eba"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/02B.jpg",
+        "bytes": 978732,
+        "sha256": "7b44ad0258bfd3c80a0fa512a859b46285155ff3953b1eb27308cbab864fcbac",
+        "git_blob_sha": "7160d3c7008274c65958500d148d4016d9b4d862"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/02C.jpg",
+        "bytes": 1075060,
+        "sha256": "94a77e84b9370ddfd91309b575c74258808b49c0c0a984a92819a9501a810a63",
+        "git_blob_sha": "4102738800b1775685ee6b4966c4fa66b47f23ff"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/02D.jpg",
+        "bytes": 1124689,
+        "sha256": "25b7473e13f639add38247e9daa37f62f83ed51cd2fa0639215a3f71a5deecb3",
+        "git_blob_sha": "653c084a84adcf43366a729c2c45163ab5a69111"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/03A.jpg",
+        "bytes": 925828,
+        "sha256": "385389fab75e2dedf627126a4c4b753357d4e04d58b8e000dbedca15674996f7",
+        "git_blob_sha": "fcb096cff251c0f1b88ad4ec42bf62ad73252cec"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/03B.jpg",
+        "bytes": 982487,
+        "sha256": "d070940d2c01732aa87fe6b8ad8d3046609ac1a826e30f7d48b48e405e95ed67",
+        "git_blob_sha": "a16bbc740a888c528fc0f827858b1b61dec8411d"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/03C.jpg",
+        "bytes": 955059,
+        "sha256": "14b6c7c6bd7d0bbff998fdfe7ad70ee43af73d830de449c861f61e583eafe3f5",
+        "git_blob_sha": "2bbbbc86b2e93ec5997aa4776bc8912aa6b5cb4a"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/03D.jpg",
+        "bytes": 1018015,
+        "sha256": "0062e172b182c5f299b2485ac1b3a0f7580b1bca96aafe5177668283c5768f30",
+        "git_blob_sha": "63702764d650b27ebb1f4908c76dbbf98e8291bb"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/04A.jpg",
+        "bytes": 1014595,
+        "sha256": "9758fafae64f2c181a20dd031a484fd4bf7b855060fb3c523fac16e9f6d169c5",
+        "git_blob_sha": "2dc068b27d766019e6a6d88589217ea39aca27cf"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/04B.jpg",
+        "bytes": 967286,
+        "sha256": "f38c5b564c6afc0adc2aca5346980084b4737eea8a9c9f11ad633d4829213334",
+        "git_blob_sha": "6b5fb4fb91f02e87e288e41474b8d5e6d227c0e1"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/04C.jpg",
+        "bytes": 911343,
+        "sha256": "9babbda19b12734e70ce9f78df8283755cc9e2c1d8ac27859143c54ae4d6bd86",
+        "git_blob_sha": "2a427a0b9d98b461f30cddc01e5203ba44a6112e"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/04D.jpg",
+        "bytes": 929308,
+        "sha256": "f556c424e0b58cf12e12c110d5b26cf587cd4f3d6c05a4b89cb57df516e4466c",
+        "git_blob_sha": "7708cff1a3409d53bc3ad2487ef4e046ee74aeb6"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/05A.jpg",
+        "bytes": 931651,
+        "sha256": "a7cd31bacd8eff7949259441e1894c9a7296d04fdafa8e1e8ad62765ac17bffc",
+        "git_blob_sha": "ab53972c9e77a81b0bb965d02d9cf01a92940909"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/05B.jpg",
+        "bytes": 934152,
+        "sha256": "3e0a76c9c6d89e9a592ce9ef5082638dffacb7d19a9e03745fdfb001d13037d4",
+        "git_blob_sha": "785371c50859b0634e8d31779bb11303264d2a00"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/05C.jpg",
+        "bytes": 909239,
+        "sha256": "ce0a4e306d849586c212998d11117d483abe0abd6e67aa55a7b8bf06536e0f9d",
+        "git_blob_sha": "875297930f61e32a646cea71802a8ce0595b478f"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/05D.jpg",
+        "bytes": 953003,
+        "sha256": "bd42d036bce97f7b4892661ffcbfe3878b47494cac97f882dd131660d81a151d",
+        "git_blob_sha": "33a148276a6b72592d576dab2416cd372f6a7877"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/06A.jpg",
+        "bytes": 1010924,
+        "sha256": "abbb40ea07eb988548b086e6f3ce5f7601a393b273ae9c38261107499d86c917",
+        "git_blob_sha": "fc36b0c7a1b62ff70c2169e55f346ff43619bd26"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/06B.jpg",
+        "bytes": 1041118,
+        "sha256": "b4715c6a3ebca05ca0d63ca1b15aa0de8a0275958ee48b20c0089a05281563ae",
+        "git_blob_sha": "fd8767a8d3a58feece8aa2ba956a190699d358c3"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/06C.jpg",
+        "bytes": 998654,
+        "sha256": "ea18ae547714b1a0576681b9fdb0b3dd9c6586156bcdcb5f1b4c75bd4ed8db21",
+        "git_blob_sha": "fd940a5994a9897bfe8ffcbb6d276ab3b89e51b5"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/06D.jpg",
+        "bytes": 954233,
+        "sha256": "7931f2ff8c929c5e354fcd9fea4406f29292cf530f288eb07d49bbcdb2656ce1",
+        "git_blob_sha": "0f633073701ff86a1ccbc2460bded48a7376da7d"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/07A.jpg",
+        "bytes": 1101527,
+        "sha256": "8e3e6be4b5f7a155bf9711e3981de071a67e7d13897fcbb8f23ca51580eefcdc",
+        "git_blob_sha": "1b9481eae765cd4c6b4b10dce8084482ecdc0c0a"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/07B.jpg",
+        "bytes": 946001,
+        "sha256": "72c80304d644c8aef7e4b19308bb6aa42bb29b45469748bede45ae2f75ee01d0",
+        "git_blob_sha": "3f6d0075108b58d37289a128bdc08fde442d3afa"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/07C.jpg",
+        "bytes": 969169,
+        "sha256": "23f4a863c16bf65d0dc30f65685af70e7e43399c297bd2595f6257c9ba1faedc",
+        "git_blob_sha": "d76ee76647d03c0889df98f2b7a6237de03f3c7b"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/07D.jpg",
+        "bytes": 859492,
+        "sha256": "1af1f8e3807daf64e620175e8de82b67959540147c779f6eedc0b78d370cb1f5",
+        "git_blob_sha": "3c228f9d1fcff3fb730ddeb019c0f8952722a12b"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/08A.jpg",
+        "bytes": 1016499,
+        "sha256": "abb73d7d7756cfc06582f69ed754bcc63a492cc18547b31c7b9a71e98f881b63",
+        "git_blob_sha": "3a5d9904f0c929533443eea1328f1c7a6070468a"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/08B.jpg",
+        "bytes": 956242,
+        "sha256": "a0d0c59f2d51291d0d589d01bcf9d38fd3295373bec3be9c6246277bb29b703f",
+        "git_blob_sha": "264a07fa7da077eef0e466126dd184f3d3fa72e2"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/08C.jpg",
+        "bytes": 911881,
+        "sha256": "208e9d28b30c6afc59f2d42d4c8bdea8c2087c92659a50e5c8596bd244241508",
+        "git_blob_sha": "bc0ba19b4cd8fc42088a59fc241b19f7ff39fc20"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/08D.jpg",
+        "bytes": 911185,
+        "sha256": "118ead8398e42b308961cf9164b13373c7d6b9570fb4a89c67779f60fd5a7c10",
+        "git_blob_sha": "704d630d70b88f33eb163135e8fc24441b2e3aeb"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/09A.jpg",
+        "bytes": 836516,
+        "sha256": "82af39de8a9eef5df97b5f9d4d6b0f6fe207cc46d6ee076976f8069df9d57e3c",
+        "git_blob_sha": "269c32db97ddc54b246447b3eb64b1a477f15ed8"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/09B.jpg",
+        "bytes": 964180,
+        "sha256": "3d4b5e03a286b7bd05385a169f23cd46aa042499f954f836e1ebce0e32e9e993",
+        "git_blob_sha": "81311f42e0031834820f990d9e84caa16e5dd143"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/09C.jpg",
+        "bytes": 1089582,
+        "sha256": "c44f8d4670d314c745843b2bb93821c34514c5641b03ce659cc9d9f6e198d00f",
+        "git_blob_sha": "ada3ecea6931ddbe4d96a980275412f0b83429cc"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/09D.jpg",
+        "bytes": 974387,
+        "sha256": "d210632519897bcec75e13d13fa0978915a345df70133a4d6c2822e8d72b107e",
+        "git_blob_sha": "99f97a3cbb45ce751441c599e0da35a058ecc9ac"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/10A.jpg",
+        "bytes": 914314,
+        "sha256": "5d8abad3942b74ec1f89c288628e5c6546e4ff8d073d40b87b3a65687d0ce881",
+        "git_blob_sha": "9e96e959c53777e0bfad74c82cba2180569d3b73"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/10B.jpg",
+        "bytes": 968276,
+        "sha256": "e2316ff9267491ace9de7aa56ed46d810a0f0042ea0df4279a34cf4226aca310",
+        "git_blob_sha": "2657d838025aebf67efc9e77e25dcf5857d2f28e"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/10C.jpg",
+        "bytes": 1046385,
+        "sha256": "57906e432ad1de16434b2fdab091ef6f1977235136a74c50802e1b819a7fe3ff",
+        "git_blob_sha": "7eb1e716aacaef1b699765eb27b52afb2e2f4a41"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/10D.jpg",
+        "bytes": 977783,
+        "sha256": "1745a1eca5e790d88cf9fd01b8f7238232bdd7550276c63cc6616db3482932df",
+        "git_blob_sha": "09cccdba5a5ffeb623d9ebc10271d46028817c64"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/11A.jpg",
+        "bytes": 922168,
+        "sha256": "3712b768901e1b6d39154f31333c5ba409a76c44e9297cf8aae4fad64f9d6dd5",
+        "git_blob_sha": "f10ac01ad03611d51dd905c337e756295779b84a"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/11B.jpg",
+        "bytes": 964794,
+        "sha256": "a316f2e1338dc776cdcc7d34a9e1b92bb3a35884fedd4d49d70bb1352af46d0e",
+        "git_blob_sha": "6b6a1bf75d9af7ba575336fde5f6fcd89f13ae6d"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/11C.jpg",
+        "bytes": 899247,
+        "sha256": "c8f0fb871019615138e85787873c59e4644a9559c034330d4c71de0e6f44cf45",
+        "git_blob_sha": "6ee74e6be07d7c1dd3397e2f92c83261a73583f2"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/11D.jpg",
+        "bytes": 1007098,
+        "sha256": "1ef0208b7d51acf4d42972a4d9bc00b8911c205718fc34f439c4c2fb7f3a6253",
+        "git_blob_sha": "3cde06254b385dc281ecd08fb4305bc3f7cc500b"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/12A.jpg",
+        "bytes": 1028973,
+        "sha256": "77b378a058efffa885ab14f2f7abdc0a8a30e19d53273d7534643b9729695bc5",
+        "git_blob_sha": "572b9887b1b65b4bff0152c311c4faceacbf1615"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/12B.jpg",
+        "bytes": 1065195,
+        "sha256": "26da528cb1896d442a93adf7a0d87bcfb39c2e0fd3221d2a5017f9651083e58e",
+        "git_blob_sha": "b7489bb6993e7c516340203126cfe75af95e3361"
+      },
+      {
+        "path": "水浒传/修订/030-武松大闹飞云浦-v2/原画/12C.jpg",
+        "bytes": 1086056,
+        "sha256": "d80f38d2a43317564844f87e0c30260b02903c0ad990cbcd857b3f94c5a27408",
+        "git_blob_sha": "903b2dc4dd8447d3029c3b0e7f5ba69625b9b1e7"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/030-武松大闹飞云浦-v2/pages/01.jpg",
+        "bytes": 398401,
+        "sha256": "9e822d2cba61602831d31466369b3d039649b874f0d285ba291359c844248284",
+        "git_blob_sha": "5b405280adb16d2b08b68b853985d838248450e5"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/030-武松大闹飞云浦-v2/pages/02.jpg",
+        "bytes": 534796,
+        "sha256": "d499111ffefb1aef0a2ac74c84732d1ee179848204e347a1f95146044e0c3902",
+        "git_blob_sha": "94e781b554b2235013200280d2f7c017f178becc"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/030-武松大闹飞云浦-v2/pages/03.jpg",
+        "bytes": 523273,
+        "sha256": "1210e83a59de27efde787776d612172c4459ceb4a3e98725dcd6166792d558f8",
+        "git_blob_sha": "17df0bfc7b1453f03ca24152986df6da7f5991f0"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/030-武松大闹飞云浦-v2/pages/04.jpg",
+        "bytes": 497322,
+        "sha256": "d0e60d2606dff0435827dcbb96e4e57c16be1838d45f0fa7f9f8cf3c02772d6d",
+        "git_blob_sha": "f11ba5d9c5452258ea017881dd8d89f3152fff89"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/030-武松大闹飞云浦-v2/pages/05.jpg",
+        "bytes": 491220,
+        "sha256": "979ecd00c3b5955eb762762fc1e1f0efbbed267807feda1bd38f90bcc8b04dc0",
+        "git_blob_sha": "da64350e999588bbe11ac2bbbfb0b4e7ba82f449"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/030-武松大闹飞云浦-v2/pages/06.jpg",
+        "bytes": 497400,
+        "sha256": "06a6e964d36465b56759b38e3ff20fb7aea71fc17766a2d98379a92a6d5fb697",
+        "git_blob_sha": "a488037b2bfc114dcc1b4811aee411fb45f081ba"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/030-武松大闹飞云浦-v2/pages/07.jpg",
+        "bytes": 503087,
+        "sha256": "a83142aeefe0dec5cd943ae34faf38332495d8520bd0dc94bae00f38665b4bda",
+        "git_blob_sha": "b3db55dbd51e747bca57bbec3936806a7516a21b"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/030-武松大闹飞云浦-v2/pages/08.jpg",
+        "bytes": 468277,
+        "sha256": "3dc50e91a8786f8e18c3aa51f1f01cd8e8d6f325065e3a4d40ef764bd0054d58",
+        "git_blob_sha": "5b5e2887f2ed17a327a2688ff924a4d44b0ebed0"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/030-武松大闹飞云浦-v2/pages/09.jpg",
+        "bytes": 500996,
+        "sha256": "8d1c6653459b86bba28231b640a2992f1a08b78e0fe903e4401286265d623f33",
+        "git_blob_sha": "98e41e4c6bea033db2451b91473b783918ff826f"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/030-武松大闹飞云浦-v2/pages/10.jpg",
+        "bytes": 517823,
+        "sha256": "662658c70da3ee731ce238885d8710fa968f0e9d0b8c4b2292e4fa36a56b0c54",
+        "git_blob_sha": "cd42142337b4f24d973de8ea56ed1ef410b1af14"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/030-武松大闹飞云浦-v2/pages/11.jpg",
+        "bytes": 490315,
+        "sha256": "9c7688edbaf25bad2965479f581036cdaca4fd2b99e75cfc6c76c4fecb6b0b36",
+        "git_blob_sha": "c9a478ac0d0ed37be9288f5c73c5fe1d8c920a49"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/030-武松大闹飞云浦-v2/pages/12.jpg",
+        "bytes": 520570,
+        "sha256": "413cb9a173d458cf65310af90115c26671d9996b0b93860ae89a5d921718b819",
+        "git_blob_sha": "061bbaaa74406030512f3b170b1e633f36465e49"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/pdf/030-武松大闹飞云浦-v2-a4-reading.pdf",
+        "bytes": 7796985,
+        "sha256": "5db2c21f4614d5d83b28ee1fa67b62d666373341c371c839d1d247079aab7d00",
+        "git_blob_sha": "97ece8937c12bf60c7fe5ae2eaff4c6ec3ca9d21"
+      }
+    ]
+  },
+  "reading_asset_name": "shuihu-v2-030-a4-reading.pdf",
+  "reading_file": {
+    "path": "水浒传/修订/output/03-武松行侠/pdf/030-武松大闹飞云浦-v2-a4-reading.pdf",
+    "bytes": 7796985,
+    "sha256": "5db2c21f4614d5d83b28ee1fa67b62d666373341c371c839d1d247079aab7d00",
+    "git_blob_sha": "97ece8937c12bf60c7fe5ae2eaff4c6ec3ca9d21"
+  }
+}
