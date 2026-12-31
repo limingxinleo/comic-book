@@ -1,0 +1,286 @@
+{
+  "schema_version": 2,
+  "episode": "004-鲁智深大闹五台山-v2",
+  "approved_sample_commit": "a0884a96f133cc6a396589a05d8c874c5c7b4c88",
+  "storyboard_sha256": "3b00d390c4259df7fa056a750dfedae30cd03b3f5073457b4170cd882b12a185",
+  "independent_rebuild_matches": true,
+  "reviewer": "水浒制作逐页目视复核",
+  "pages": [
+    {
+      "page": 1,
+      "print_sha256": "c28fbe09854ee130ac0234f9f99033dfefe846f677d3d3844ff1c5303e406cc1",
+      "panel_count": 1,
+      "layout": "封面单图",
+      "action_reaction": "成年鲁智深数月后的18C光头茬、短须与皂蓝袍，五台寺院全景。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 2,
+      "print_sha256": "75b1042d6f15ac7c35ee4a4aa904ec07589fc357ed9f3727ed624fad39a73aa3",
+      "panel_count": 3,
+      "layout": "上宽主格＋下双竖格",
+      "action_reaction": "雁门市场鲁达回身与金老认出对方，金老担忧及鲁达诉说各占一长竖格。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 3,
+      "print_sha256": "1137b8fb939997c27b7d0755292847ab78cc9f8dd6aaf030aa6eea1891fe4d74",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "金老解释赵氏照应、成年翠莲改红绣衣绿裙金钗端庄重逢、二人叙旧、鲁达听楼下动静动态惊讶。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 4,
+      "print_sha256": "fb5d6df7752cecd338c42c7f26b65f54df9cc431b8b3c1a6b2262525fe5d2839",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段并排反应格",
+      "action_reaction": "赵员外与金老庭中释误、两人相敬特写、七宝村相邀。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 5,
+      "print_sha256": "a34bd963251ca2047d341b081058a364043006988f14c61d8273f9fc1397538e",
+      "panel_count": 4,
+      "layout": "上下双横格＋底部不等宽反应格",
+      "action_reaction": "三成人对谈官府查问、赵氏提及文殊院施愿和鲁达点头答应、山寺纯空景。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 6,
+      "print_sha256": "0c31d90e4cdffe2fb92dc2e7614a5ff5540720d86cb5fe8be30307f9ff235186",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段并排反应格",
+      "action_reaction": "赵员外和绿袍蓄须鲁达向智真问讯、监寺担忧、智真宽容、师徒相谈。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 7,
+      "print_sha256": "0949680b8847fac41c65dd03d2195bd56c82fa79551d8f9fe3b1acf64286f55f",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段并排反应格",
+      "action_reaction": "剃度后18B光头无须厚实原脸、仪式僧衣，赐名、五戒与赵员外告别。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 8,
+      "print_sha256": "25702128153730e82d816883b18fcfbd16eba8f696c6ebde371bdfe30ccdb893",
+      "panel_count": 3,
+      "layout": "三横格不等高",
+      "action_reaction": "两成年僧坐禅与不习规矩的幽默反应、长老劝耐心、四五个月后雪岭铺展及鲁智深18C衣脸。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 9,
+      "print_sha256": "36b032e56d78cbdb199674785f8e5a84eeb8c31676a1d9fd0890d9672aa72cc9",
+      "panel_count": 4,
+      "layout": "上宽主格＋中段并列短反应格＋下宽格",
+      "action_reaction": "鲁智深同酒贩对话、带盖桶可见、人物不悦及门前僧人制止，次日长老教诫。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 10,
+      "print_sha256": "4facbd8bbf37c6f5b6dd36e6dca5abc6067224beecf85cfdd74303c38f0ad3c0",
+      "panel_count": 3,
+      "layout": "上不等宽双竖格＋下宽主格",
+      "action_reaction": "二月春景山镇、当事人店前拒售及无涉饮酒行为细节的文学结果，鲁智深独坐。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 11,
+      "print_sha256": "01da7a02c039f102f49231fd0ec269e37cbcb806330b96f7dddc22d5ce37f3e8",
+      "panel_count": 4,
+      "layout": "上下双横格＋底部并列竖格",
+      "action_reaction": "半山小亭及金刚损坏的事后动态反应，寺内鲁智深与成年僧人惊急分开退步的动作格和夸张速度线，长老手势止争、鲁智深惭愧反应；无接触或伤害画面。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 12,
+      "print_sha256": "ef20c2265ff66c9245edc160df8b62547d8b14f18e215bfcd8309de5816de4c4",
+      "panel_count": 3,
+      "layout": "上宽主格＋下双竖格",
+      "action_reaction": "赵氏回书经智真与监寺商议、鲁智深独立反应、长老交给书信，偈语及去处留下一集。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    }
+  ],
+  "mechanical": {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 54,
+    "narrations": 5,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 530,
+    "narration_chars": 56,
+    "page_breakdown": [
+      {
+        "type": "页",
+        "title": "恩人重逢",
+        "line": 2,
+        "dialogue": 4,
+        "narration": 0,
+        "dialogue_chars": 45,
+        "narration_chars": 0,
+        "art": 3
+      },
+      {
+        "type": "页",
+        "title": "金家再相见",
+        "line": 10,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 53,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "赵员外解误会",
+        "line": 21,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 63,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "愿往五台",
+        "line": 32,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 47,
+        "narration_chars": 11,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "智真长老",
+        "line": 42,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 57,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "法名智深",
+        "line": 53,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 47,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "初入僧堂",
+        "line": 64,
+        "dialogue": 5,
+        "narration": 1,
+        "dialogue_chars": 50,
+        "narration_chars": 10,
+        "art": 3
+      },
+      {
+        "type": "页",
+        "title": "初犯酒戒",
+        "line": 74,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 58,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "山镇再破戒",
+        "line": 85,
+        "dialogue": 3,
+        "narration": 2,
+        "dialogue_chars": 26,
+        "narration_chars": 18,
+        "art": 3
+      },
+      {
+        "type": "页",
+        "title": "再闹寺院",
+        "line": 94,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 33,
+        "narration_chars": 17,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "长老另作安排",
+        "line": 104,
+        "dialogue": 4,
+        "narration": 0,
+        "dialogue_chars": 51,
+        "narration_chars": 0,
+        "art": 3
+      }
+    ],
+    "failures": [],
+    "mechanical_pass": true,
+    "manual_visual_review_required": true
+  },
+  "reading_jpeg_sha256": {
+    "01.jpg": "e6e658cf609552b27b99a86530a9b64c531ace82572125ed0eb1d0b8a63ab398",
+    "02.jpg": "fb30d8c580836432a290412713a3797f32562169e78fcd1bdf03cee91cac373d",
+    "03.jpg": "b4790c8454cae93d220bfa97a0c91f5c6478dec309aaed7743420ec2fe8e85a9",
+    "04.jpg": "6e8aa99a1b4a611b99f477a32c2e7f1412e821838c52bb01a7b95c0abe774422",
+    "05.jpg": "cac98739097d5da52e8f935bba6138ab87e80a63947e1131377e39200e1e85d2",
+    "06.jpg": "7d70c1b99d3ac9f4931c68166928478d775cc8909014d58cf27806e41c6d47e1",
+    "07.jpg": "8e9c0c45cb630f4f003d8e8633e1d7da489b411b58e2ced4f8b7863a1ea1a5e6",
+    "08.jpg": "7823ac734e0611f9f7f0d6b6dd9a45584c755a94473596ffde989038390f7c10",
+    "09.jpg": "4dc57734a9d2c31e2b65269a45c6e2e2f435abfc44cb3e83d732544636a1a562",
+    "10.jpg": "61f4fc11821fc802a246700a15fd9023ef77b8c2312aabc2521e3503d8581d55",
+    "11.jpg": "602dccfaf9db79331aba55c3030480b6b2f0e08e514fdce2a66a7c066f62f4e6",
+    "12.jpg": "e73fafac1fb5cc53d383537674f3ea4a9ca82b7bb4435e6973b647aae0ef0ed6"
+  },
+  "master_sha256": "a8c8217d239cd475b071e9c103ce717fe3904a62e26ef9336830af862e8bef6b",
+  "reading_pdf_sha256": "e6dd01e734e794614865df35f7570495cf9e0229c6f445eb3f3fca07efcc816a",
+  "master_bytes": 40989790,
+  "reading_pdf_bytes": 6605231,
+  "root_reviewed": true,
+  "root_review_note": "全12页实际300DPI根亲验；剃度前、中期及数月后固定角色形态和第11页名场面动作反应格完整，双独立构建嵌图和阅读JPEG逐页精确相同。"
+}
