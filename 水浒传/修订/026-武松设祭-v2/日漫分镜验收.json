@@ -1,0 +1,286 @@
+{
+  "schema_version": 2,
+  "episode": "026-武松设祭-v2",
+  "approved_sample_commit": "a0884a96f133cc6a396589a05d8c874c5c7b4c88",
+  "storyboard_sha256": "0a12150661517d7d958de5adc910f7519bfadff88e8088d668641674ea149883",
+  "independent_rebuild_matches": true,
+  "reviewer": "水浒制作逐页目视复核（实际最终300 DPI）",
+  "root_reviewed": true,
+  "root_review_note": "根实际最终PDF四组12页全验；06B、07B、07C、11B精准修复，02A/C/D新增图，p8少年独立日常与成人案情分场；全部气泡尾向、文字、衣脸及情节实际验收。",
+  "pages": [
+    {
+      "page": 1,
+      "print_sha256": "f81fa8d1d895c97587961b5d1d173be1e1e89eea1803f3ca18cce4e75e98b352",
+      "panel_count": 1,
+      "layout": "封面单图",
+      "action_reaction": "成年武松122E素服在春日普通院落沉思，固定脸。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 2,
+      "print_sha256": "d07d32daac19926ba707c7dddd53cf75dec5d702f863b715d1a794e66a19ed05",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "残冬何九叔134平安归家，妻135灰衣同脸衣色，实际夫妇问候、两独立反应及安全桌前商谈。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 3,
+      "print_sha256": "855bdba3c6ec2f99909610d2e6516b737196c45110cdc29e15e4fe31c3e794cc",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "成人邻里送别武大，无尸身，何九叔留证据只文字未画方法，成年邻人夜谈。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 4,
+      "print_sha256": "347cecbe4c1e838a2f6aa00ac75e0e2c750935f9b26d7a39b6769fe57e392f4a",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "春日武松122C同脸官衣归阳谷，知县127同脸，正式禀事及成年街坊担忧。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 5,
+      "print_sha256": "5b27842ac1fa2f57349cb2fd9d0db18abb17e9b36e4365c9df2dc12991d18745",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段不等宽反应格",
+      "action_reaction": "武松门前见无字悼念石牌，实际惊愕表情、素服成年潘及王婆对谈、武松悲痛。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 6,
+      "print_sha256": "1b32ac9a6ef374a935cc212003c18a5603e2ec422d80e6ebc88e0066735cdf9b",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "武松换122E素服追念，06B定向修正真正无人春夜院景，梦中健康武大129炊饼摊文学回忆、春晓墓旁武松沉痛决心。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 7,
+      "print_sha256": "ae8da7edb589b05b7633f3efbb44924d55ef6eabcc3b1dec7a3d344f9623f46a",
+      "panel_count": 3,
+      "layout": "三横格不等高",
+      "action_reaction": "公开茶厅成年武松与何九叔实际对话，07B修回独立九叔近格无地图/他人，07C修回恰两个成人且无证物。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 8,
+      "print_sha256": "18088df0db7b2d087b93e11a288b02a5e28ca9a5e3ebe6faf3a8b38c99600b1d",
+      "panel_count": 4,
+      "layout": "上不等宽双竖格＋下双宽格",
+      "action_reaction": "少年133郓哥公开日常卖梨、买米带回给父136、父子礼貌问候、公开街边偶遇成年武松并善意提醒，未成年人完全与成人案情分场。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 9,
+      "print_sha256": "3215b225dacb6d3ffb83c6c0479a5761e371ac73d829c5cc865a8a2bb3b5fd1c",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "成年武松、何九叔、知县公开申告，真实人物应答、财势影响司法仅事实，无具体财物操作。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 10,
+      "print_sha256": "4f3ac5b040098a324595df5d1a17a048c189748472c62f6d71e91f9b9ac3f15a",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部并列竖格",
+      "action_reaction": "武松122E与137姚、138赵、139胡、140张四成年邻居固定脸、衣色，成人潘与王婆表明责任，无胁迫。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 11,
+      "print_sha256": "93bbb935aeff7709b79cf138f189b78b2211bf1997348decda6036878d5e4890",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "武松悲愤、11B定向修回无人普通木厅，潘死亡仅结果；狮子桥酒楼成年武松与西门庆131实际激烈相遇/惊惧后退无接触伤害，街坊惊讶事实与否定私刑。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 12,
+      "print_sha256": "34e5123d82477243c7e13d6097c2c7123ee16a891e1309a2bfa95ec92b059c83",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "武松素服普通家厅追念、近脸墓前悲伤，四邻固定身份和郑重话语，悬念留待027。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    }
+  ],
+  "mechanical": {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 48,
+    "narrations": 11,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 356,
+    "narration_chars": 146,
+    "page_breakdown": [
+      {
+        "type": "页",
+        "title": "何家疑案",
+        "line": 2,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 42,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "送别武大",
+        "line": 13,
+        "dialogue": 3,
+        "narration": 3,
+        "dialogue_chars": 21,
+        "narration_chars": 40,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "春日归县",
+        "line": 24,
+        "dialogue": 5,
+        "narration": 1,
+        "dialogue_chars": 36,
+        "narration_chars": 14,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "惊闻噩耗",
+        "line": 35,
+        "dialogue": 5,
+        "narration": 1,
+        "dialogue_chars": 37,
+        "narration_chars": 15,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "素服追念",
+        "line": 46,
+        "dialogue": 3,
+        "narration": 1,
+        "dialogue_chars": 23,
+        "narration_chars": 11,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "九叔证言",
+        "line": 55,
+        "dialogue": 4,
+        "narration": 0,
+        "dialogue_chars": 37,
+        "narration_chars": 0,
+        "art": 3
+      },
+      {
+        "type": "页",
+        "title": "街市卖梨",
+        "line": 63,
+        "dialogue": 5,
+        "narration": 1,
+        "dialogue_chars": 28,
+        "narration_chars": 8,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "官府申告",
+        "line": 74,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 41,
+        "narration_chars": 16,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "街坊见证",
+        "line": 84,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 39,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "私刑悲剧",
+        "line": 94,
+        "dialogue": 4,
+        "narration": 3,
+        "dialogue_chars": 25,
+        "narration_chars": 42,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "尚有一事",
+        "line": 106,
+        "dialogue": 4,
+        "narration": 0,
+        "dialogue_chars": 27,
+        "narration_chars": 0,
+        "art": 4
+      }
+    ],
+    "failures": [],
+    "mechanical_pass": true,
+    "manual_visual_review_required": true
+  },
+  "reading_jpeg_sha256": {
+    "01.jpg": "c250deceeaac7e9be9d5f2689df1d8a8c5b18ea2ec228384358e37ec02ad5d9f",
+    "02.jpg": "fbdaad1f015d790b25618c901d4aa02a845703b1e102522a40b1d00877a613a9",
+    "03.jpg": "7ef43caacfde1078f98a3b68ff56f4d2d5bf228709fe77489fba9010ae450734",
+    "04.jpg": "e0f71c214388e07dad1ebd8d0b3659129070a962f679de83c1d75a05bc847b3e",
+    "05.jpg": "59c7c5cd5a69e1b6f3897ef116685b050757a115ba6b43767a25644a009ad12e",
+    "06.jpg": "04725b6b74738306132597762c463d8ef759d2f90189a026ddc474d13982d011",
+    "07.jpg": "544a904499f94cb103d77176de15030216549c5d164a805f0f48abdae7e4a6fb",
+    "08.jpg": "e4f4a002f8501f156f5d9beb45e18549f5ba7f2b152b0f8e0b2d636559325093",
+    "09.jpg": "277695c31144627694155ea11fc74c400fb507b1f3f260af302db9eac7045820",
+    "10.jpg": "d9266248425b2b2b25fb4dc31783bfe5a66c1e4f00e6a9e1480ec895c25c1317",
+    "11.jpg": "799e2264895e26e9998fd54ad87a688d30bfe6588ec154ed1009d9dd5a4e00af",
+    "12.jpg": "90e31bd59b2c62ed5c3118b757972c06d8c1ea85b30f3d0c9eaa440eed7bda45"
+  },
+  "master_sha256": "b2e959c47949317453e9d9ebf1373451e8d8f48964e5e54ce3fdcd11f5581201",
+  "reading_pdf_sha256": "ce3f314da71465e782e1777d1a37a55f71d92294f38118c326913cb6043548ad",
+  "master_bytes": 48049141,
+  "reading_pdf_bytes": 8067985
+}
