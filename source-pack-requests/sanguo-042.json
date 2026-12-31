@@ -1,0 +1,371 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "sanguo-v2-042-art-and-reading.zip",
+  "pack_sha256": "69a99a8d0a2b43d995d79a532f8684e236c94a89da7630d648aa1f25a506f25d",
+  "pack_bytes": 68902441,
+  "manifest": {
+    "schema": 1,
+    "series": "sanguo",
+    "episode": "042-长坂桥-v2",
+    "volume": "05-赤壁争锋",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/01.jpg",
+        "bytes": 1308744,
+        "sha256": "391a9ef74c35ded0d50fafd11d2550db3e5c887d7967e0e8e4b7bb1385686a33",
+        "git_blob_sha": "2231954d3943c4e829be9345d3365de78d2566eb"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/02A.jpg",
+        "bytes": 1239413,
+        "sha256": "bcb19ed5e9a89f06f78f54d9ae17bf8df0dd40b98b6c95919ccb0c5000f5a29d",
+        "git_blob_sha": "cbc6f87a5f6c30fe75b36e4cb00cf2c13d9286b9"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/02B.jpg",
+        "bytes": 1230339,
+        "sha256": "c284c7573d79e7fe8a5dd2d60d37ac705cff08b65396124cc796dc688dcf465b",
+        "git_blob_sha": "823f630c1a8b3a67f23b932578bf78b8c4ae4d33"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/02C.jpg",
+        "bytes": 1179213,
+        "sha256": "1ed7109d27e8e271859652410d84929f23509ad646c927b23d8a6ca6a6e6b09c",
+        "git_blob_sha": "e9f0c75eb37e2732177745a1e0f9de963b308541"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/02D.jpg",
+        "bytes": 1060028,
+        "sha256": "c0c79349d3127956677c02b59f4142c3b995dc08e6db7616a68b6ec51324f646",
+        "git_blob_sha": "06da4736cab30fc9b6c7b40c58767e3badf93bda"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/03A.jpg",
+        "bytes": 1268941,
+        "sha256": "0e08b747ab130232d9427640b6f98b7c985850db44f9bfd11471e333be50f014",
+        "git_blob_sha": "18ae7a80672f119ff33a4eccee75bcea4e77f610"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/03B.jpg",
+        "bytes": 1337406,
+        "sha256": "16dbc16cfe6c428ff0aee8e1975e0256609d9c7fa354e43053b1571c7571fcb1",
+        "git_blob_sha": "cc1fee65b67a7304d459f6ca64b6daa9a4cd2b37"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/03C.jpg",
+        "bytes": 1157326,
+        "sha256": "383ef39e5f3889fc2db2140986c5bf9edd229e7053f5b84777b6a01e52749006",
+        "git_blob_sha": "1b14c9aa2ee66ab65bbe2a02433159357774a3c6"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/03D.jpg",
+        "bytes": 1103568,
+        "sha256": "76f31deeb6a2606c0090267dc6642896f73cdcb35f0fbf9c933e15fbc2f7d591",
+        "git_blob_sha": "61a12658e08ba4f822921ff8b33430ee306f32d2"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/04A.jpg",
+        "bytes": 1250267,
+        "sha256": "2149b7348ebb62a400134e44ec99486651dd47ab7acca55618c7d16d5973521d",
+        "git_blob_sha": "0ced594b8477a04c6767fd084ff6480d25cb3fc4"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/04B.jpg",
+        "bytes": 1129127,
+        "sha256": "8869b486b82f4beb93e4cff33be96ea030f4a30287b7def8b145cf76d858dbf7",
+        "git_blob_sha": "bfbee4bcb5d817318405639824a4cc95d6f3a138"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/04C.jpg",
+        "bytes": 1074928,
+        "sha256": "0bed7ae8ed63946c706b852223ae61744409c5b53530a2aba527954725c897ee",
+        "git_blob_sha": "8a1f7cf47e9830434b17efbd1db4245c9f66174f"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/04D.jpg",
+        "bytes": 1220040,
+        "sha256": "a4bd1280f4b764628cd511137ba293af2b6a2f545a5e644c93f224f4f99d9494",
+        "git_blob_sha": "55e24f9c531ae3bfc077647079d51640fe9f89e7"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/05A.jpg",
+        "bytes": 1084575,
+        "sha256": "db19b324932fb31a873000c191168d5b11e7b369a8e5611da47856bcf73728d9",
+        "git_blob_sha": "5076096534c86e16ef2457453ea36040b74cbbde"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/05B.jpg",
+        "bytes": 1273991,
+        "sha256": "18d49cd736bb082b141af930da3f31c5f8079c621f28623e79dc612835d011f6",
+        "git_blob_sha": "f70b053bb482385ff68ce19c20a0752d31e40f2c"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/05C.jpg",
+        "bytes": 1210338,
+        "sha256": "0c8f74d40e00a23f590259654750c2be0a3e7a5a2a754c61fefcc96104fbcb6e",
+        "git_blob_sha": "cd6eef8016d7e78f816a3b515088018ea9eea49f"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/05D.jpg",
+        "bytes": 1319457,
+        "sha256": "b0a535631e117aa7ed8ab89019f1e02842f28d8e73066df0a23d512732fd600e",
+        "git_blob_sha": "ebd67c3ecf4c927d7fcff3dc4b830a9d26f8f222"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/06A.jpg",
+        "bytes": 1101598,
+        "sha256": "c3d6eb065ed4fa71ccfcc55a79af0e10708c2fced70b9dd8f9923d338eb354ce",
+        "git_blob_sha": "1b8373c476bab9392aaaabc099596a1b3b8132be"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/06B.jpg",
+        "bytes": 1259361,
+        "sha256": "3521f38a0b254963b0cb19ac04ef7b950cc2c113e456cd66d313a261a888e63e",
+        "git_blob_sha": "d66c95804928c61e5f76328500e1ff15a4f037ad"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/06C.jpg",
+        "bytes": 1105845,
+        "sha256": "515a2a091560a18fb6a745e1c187c552a0c833b08e8db4aa47454c593563a22b",
+        "git_blob_sha": "a7108ffded3df928e1b6d84405a2e065e699571e"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/06D.jpg",
+        "bytes": 1076412,
+        "sha256": "e7731858262154128e0d33bac0a15cd20e5f28ac28480c2915ba185c594d3ead",
+        "git_blob_sha": "6ec4baea70f3cbadbe71beb53d78eeeca5cc6c0e"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/07A.jpg",
+        "bytes": 1267770,
+        "sha256": "dc0a4166cb95049c0a9a08d06a72b769f3a5be7b31e3169f23f4ee5aa38e51ce",
+        "git_blob_sha": "fbfd8606e09459aa1834ad2124ed68d736eb8d59"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/07B.jpg",
+        "bytes": 1286321,
+        "sha256": "6563d65f139cc80fb3d264aa700bb4d050298eaef2f2b6635e7f1368ebd0f323",
+        "git_blob_sha": "a5ece01915e6881a26930088440fa03de4256f13"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/07C.jpg",
+        "bytes": 1218708,
+        "sha256": "2f6f6e36147e98fc30b7da254ecb6f14a6808741906943b9856aa094077aade8",
+        "git_blob_sha": "3159e2168ebf033736390b013a02fb7707349761"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/07D.jpg",
+        "bytes": 1017619,
+        "sha256": "c2d22a00f6fc848c9b44cfe96cf4bd3ff639add8dc841ac888e6650ae3475438",
+        "git_blob_sha": "d11793103ac170988021021f918c981a9fc8540c"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/08A.jpg",
+        "bytes": 1139702,
+        "sha256": "a468f37383952a2d53a088a2bd72447927187445892a043ea64dfc60ea5964ea",
+        "git_blob_sha": "dbc86966fe5a16c685312d914dbf274d9f74722c"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/08B.jpg",
+        "bytes": 1214150,
+        "sha256": "e8eefbc3a28f2f534694743c2ee2da2375c516f0f217a75307155b43416cf26d",
+        "git_blob_sha": "11bc4431004e9e15e7bd242a2f4be0f814b0f64c"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/08C.jpg",
+        "bytes": 1055858,
+        "sha256": "c69f4978dbcb38e017559abdc5ad79be51bdac59e506135aa3764f59feea6188",
+        "git_blob_sha": "5ce2f9fd4ea734ac79cb180952bcf9618afd203e"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/08D.jpg",
+        "bytes": 1235347,
+        "sha256": "594ccfacfbcb798737965b386572e57a20c90250ff3e4853dff83de1cd8808fa",
+        "git_blob_sha": "39e4bb341d66f15b91d758cdd50caea0113648ba"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/09A.jpg",
+        "bytes": 1127930,
+        "sha256": "72b1f6c751f468f6c9649ed077f43aa1231c4da2e6f2f7290eb751cb4441b92d",
+        "git_blob_sha": "d36bd0d67dc59ea2ad04435658b85c57a549e96b"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/09B.jpg",
+        "bytes": 1028957,
+        "sha256": "b179283d77c0d7047b9e69154ea45de5988d4aae2e297f19383b468db0269a5c",
+        "git_blob_sha": "0a50a7ca06a0d23000a11f36b7270d7ee8058211"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/09C.jpg",
+        "bytes": 1210352,
+        "sha256": "30d466855eb4b89b67774ad81c1b93a3ec4e02e08908bac2d73b8af577c745f7",
+        "git_blob_sha": "68af84f8e265949d6e13778b7548c2ae43b4cbab"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/09D.jpg",
+        "bytes": 1272733,
+        "sha256": "c70d735aff12c41c2359165b3831edadc3a7e2753836c17a87d2e4cc75e44d56",
+        "git_blob_sha": "cac4f01efe61e5c826ec4843d57a65df7ba91851"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/10A.jpg",
+        "bytes": 1202195,
+        "sha256": "eb97f36413d1a2b20974abea9c84d9218be62f2397c25684ab7c70d7df93e653",
+        "git_blob_sha": "6b98e6626b944c4a8fc11ad5693d324b4878ed31"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/10B.jpg",
+        "bytes": 1016869,
+        "sha256": "f03340496a05711caaeaae0be79d509d92d4dc0d61dd9616bd24fa302625aec3",
+        "git_blob_sha": "f377c1f37d15f7d051c3f02f8e2563aca05cdbd9"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/10C.jpg",
+        "bytes": 1241051,
+        "sha256": "8f62fb8d85cec46b027684f192ac0abf228f67f9dfd39bab48641042f4929df9",
+        "git_blob_sha": "9b9cbf6fb2d6eba345238d44a58d37548155a9fb"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/10D.jpg",
+        "bytes": 1076374,
+        "sha256": "622a5d4e958a121924093e9d5bab1af18d1bede26c63e3af1680202b2ad62c96",
+        "git_blob_sha": "f3513d6acbdb71cee2f67392ff0f3f6c7b5f1d4f"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/11A.jpg",
+        "bytes": 1196600,
+        "sha256": "2ab78865a88a95109f7591e0a74aa0675d87d2bd9883b63440eb9d163a9d96f1",
+        "git_blob_sha": "63b7b3d048f315f8fba46b3ce8ead4bae1f6c744"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/11B.jpg",
+        "bytes": 1132216,
+        "sha256": "f574e02f5e595102deaaf7206b11dacc4f850f204d49a203050d86e77a9d39e0",
+        "git_blob_sha": "63ed18f79b745918184967a8b0ff35665d1b1b34"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/11C.jpg",
+        "bytes": 1089605,
+        "sha256": "e995eea8172a70b79bc77c5652394514cba4a803b24381d7090a7d3a7924024c",
+        "git_blob_sha": "a722f2240bc99cace88be895205b728f2eccab6d"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/11D.jpg",
+        "bytes": 1086690,
+        "sha256": "cdbffbb811d03a6e7d540820367c6cee73a7d7b1e4d607312c932537c19a31de",
+        "git_blob_sha": "3d56fe790ac417307ebbdf9920782f12a2711113"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/12A.jpg",
+        "bytes": 1213438,
+        "sha256": "c7ecdc6f858172254efaea4b4051e8183f14873b46d7eb26b18cda9c7f0872d1",
+        "git_blob_sha": "385eee690ec9fa576d836033a6511ddf694c36fc"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/12B.jpg",
+        "bytes": 1186919,
+        "sha256": "f145ab17ef9b2a4f98edebd62e9af26c7b5cbba6e802aa6ba497f2c5df7df432",
+        "git_blob_sha": "bb5d1cbf1254a69e4f59a98281e2ccdcdc67a820"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/12C.jpg",
+        "bytes": 1281898,
+        "sha256": "f3df18f13f9601fd59f10aa44d9e6b3a9a3f39a884ec1328a7b752934ec4a6a3",
+        "git_blob_sha": "b0c8107705f60050c2838df08c34b16a47b0f10a"
+      },
+      {
+        "path": "三国演义/修订/042-长坂桥-v2/原画/12D.jpg",
+        "bytes": 1073816,
+        "sha256": "8d05d118670f57afeddd54dd044b3d898e8e756e8bf6bddfe18357f8170c9ff2",
+        "git_blob_sha": "0ba8054de0a133b4b6776eb1e965c2cef11bb2a0"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/042-长坂桥-v2/pages/01.jpg",
+        "bytes": 513964,
+        "sha256": "c1e4db7824e03d11d0a9871772a81fe09636828dd4780c091a0c00f9b821c12e",
+        "git_blob_sha": "127b1dfafce176034dec1c42df0b1b0204a9169c"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/042-长坂桥-v2/pages/02.jpg",
+        "bytes": 589243,
+        "sha256": "bdf5d15ff9c5b219429e2a026a5f811b5cff823063e5b68b8fb1e72661231422",
+        "git_blob_sha": "dec22106a9b25dbda3ca069ad5b9f0b3de78783a"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/042-长坂桥-v2/pages/03.jpg",
+        "bytes": 596065,
+        "sha256": "05d7fd1fe15428d9f5e722f8f3735a4d2f4a618780d57defd6fedbe94258294e",
+        "git_blob_sha": "bf0dded82171f66ef234ad5b89c49f696dd24a35"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/042-长坂桥-v2/pages/04.jpg",
+        "bytes": 598008,
+        "sha256": "2750d1a08bc5bd492f9923ba1794fe1fdb726496957295d4f10d08ebaa4e06ad",
+        "git_blob_sha": "dce3ad16ec4cda02daa41ce293bf87d4464eeb77"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/042-长坂桥-v2/pages/05.jpg",
+        "bytes": 586521,
+        "sha256": "6e6837762d03792e0239e5601d9e5e141b843f3b939164554c081fbd15374241",
+        "git_blob_sha": "45f6aa5810803f53a53c8ed71239466facf45684"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/042-长坂桥-v2/pages/06.jpg",
+        "bytes": 581059,
+        "sha256": "0a11061620d8d75b2edb0d1e11eea37882f89549e4895ec57f94c96106626a67",
+        "git_blob_sha": "250739fcc1e406379c3f8e24716be2eda72cb2c6"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/042-长坂桥-v2/pages/07.jpg",
+        "bytes": 570105,
+        "sha256": "182a4c215935b4a30fd4a2a5a0408a127521c4f86844991ab6a20640cd59b6a0",
+        "git_blob_sha": "3844f6ccd750a49a52f6789b63c8f3519ad0ace4"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/042-长坂桥-v2/pages/08.jpg",
+        "bytes": 598625,
+        "sha256": "0fe88337524b2d3fe3ec5698b9c537d34e67b24a1115e70d523e064ef76365a2",
+        "git_blob_sha": "08e327c246f323b0cf053a69018c479dbe3f38e6"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/042-长坂桥-v2/pages/09.jpg",
+        "bytes": 600975,
+        "sha256": "e86432af088e38d919bd0976b13b17df1d9d9b4d86670212d769eebd62d1af65",
+        "git_blob_sha": "ded74b928f23f4d1ee701ee7d938d44725c04447"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/042-长坂桥-v2/pages/10.jpg",
+        "bytes": 582270,
+        "sha256": "7623527b530f73e6b72d93a8d179c96c5f0d03b3c7e1c18347ad3ddf075e7db9",
+        "git_blob_sha": "a5d385d4caa5d049b4193db032b57a45eff9bd5b"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/042-长坂桥-v2/pages/11.jpg",
+        "bytes": 568975,
+        "sha256": "14cd5d33d1686592a8c49bbbf8c7f4141017c1015df5ead16c0750c396ab3083",
+        "git_blob_sha": "1da1e26ae4f31d4f0755b1bbeef7beb675b92f23"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/042-长坂桥-v2/pages/12.jpg",
+        "bytes": 585238,
+        "sha256": "ad18562b8f8ce47a393ef7f0e82e3231855a1a7e35c5458bd6b5788f8e416bae",
+        "git_blob_sha": "c2a5d30546a07417cf5d0107e558b1cf33403c67"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/pdf/042-长坂桥-v2-a4-reading.pdf",
+        "bytes": 9043589,
+        "sha256": "1d08554a262e4d5fc401908ba6d51a0d4c4499779468f62a5a2b4f2682778a81",
+        "git_blob_sha": "476309d03459f70b83900064e75680923e787128"
+      }
+    ]
+  },
+  "reading_asset_name": "sanguo-v2-042-a4-reading.pdf",
+  "reading_file": {
+    "path": "三国演义/修订/output/05-赤壁争锋/pdf/042-长坂桥-v2-a4-reading.pdf",
+    "bytes": 9043589,
+    "sha256": "1d08554a262e4d5fc401908ba6d51a0d4c4499779468f62a5a2b4f2682778a81",
+    "git_blob_sha": "476309d03459f70b83900064e75680923e787128"
+  }
+}
