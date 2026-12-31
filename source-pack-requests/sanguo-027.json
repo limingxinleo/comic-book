@@ -1,0 +1,371 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "sanguo-v2-027-art-and-reading.zip",
+  "pack_sha256": "55ce2129cab9f1c12613a1cfe4f08c9bdd04a7032dd7fb26884a12f8d38f8843",
+  "pack_bytes": 70292096,
+  "manifest": {
+    "schema": 1,
+    "series": "sanguo",
+    "episode": "027-千里单骑-v2",
+    "volume": "03-官渡风云",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/01.jpg",
+        "bytes": 1274505,
+        "sha256": "b4570237dd75ffc48a8d559dbd04e274876e08c0327f66daa685aee44fbe92c6",
+        "git_blob_sha": "4388f2ca9f24b1c46f168c52dcf58307043649d8"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/02A.jpg",
+        "bytes": 1117898,
+        "sha256": "e6c7c172c12656a6319e56a149a8dd0d2752263960938b690ffe0e748202c5ee",
+        "git_blob_sha": "60b26e5c435dae160bb3f44a58ca9f1a92fbef12"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/02B.jpg",
+        "bytes": 1150083,
+        "sha256": "5507fec7ba37df7de561e0a3b339867daa52676a40daa4637db99b226124635c",
+        "git_blob_sha": "d53e133bf52ae61bcaf3fb777a94df66d90b1546"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/02C.jpg",
+        "bytes": 1196631,
+        "sha256": "463e62c7c8022f6e2e9523ddb766c87e3f5a946494955ead73d99c565985bdcc",
+        "git_blob_sha": "de3b8ed656b9091761571fb8c660f0f85e35ebb7"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/02D.jpg",
+        "bytes": 1082053,
+        "sha256": "6d1601c23e9ea317f1d614be08c1750f047531f26aeed5b5071095233bec6e45",
+        "git_blob_sha": "ec27132e430f9e393a5a8c3afdaff21e54f5e1f7"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/03A.jpg",
+        "bytes": 1240061,
+        "sha256": "5f053f5dec8d2144ce233ed2dc697fdd85dc9c22c72555b95edb631202d880b4",
+        "git_blob_sha": "c2fdb43b58abc83bc8eb9d20c5cf07b8806c7cb8"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/03B.jpg",
+        "bytes": 1247232,
+        "sha256": "a9f70b6cca146325ee62b7568f82f47633598e73b25db9be829ffb92a6ff255e",
+        "git_blob_sha": "cae4686e5e0f914233a0a90a7c10f1c599a23045"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/03C.jpg",
+        "bytes": 1316189,
+        "sha256": "4530d7151f4b5c56a989c58330061b63f1db5d21289a08bb610b4c22911bd06e",
+        "git_blob_sha": "b06d44422812027cb57d4aebac4cffa116960c9a"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/03D.jpg",
+        "bytes": 1173101,
+        "sha256": "7b84c0a610f1e5c7e2f04ccab45720a47f84c910eeec8a4278eff69e4ad28fd9",
+        "git_blob_sha": "37f706f47c748260121ea30a2a608695111e3c79"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/04A.jpg",
+        "bytes": 1244966,
+        "sha256": "be15d6df15ec047fbfe5912fdcf6e2bcf33aec7d6cf7724af525a4786b2eb948",
+        "git_blob_sha": "8ee125ee6ef15f5980badb10bbbbfe932e0839de"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/04B.jpg",
+        "bytes": 1189913,
+        "sha256": "beafce8f40b31bec5fe1a2814a28c9cba5ecb572ba9d70b180f68405ce9f1535",
+        "git_blob_sha": "2cc167917e6e5fdcfe5b3a669b0acca877459285"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/04C.jpg",
+        "bytes": 1154685,
+        "sha256": "a97173cb9db7c36f7f4ddf2b4a70fd2812619c2cc47a8b2b9671ffbdf257999f",
+        "git_blob_sha": "32af7941a9f8b61007ede485df76b1b3302b7e35"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/04D.jpg",
+        "bytes": 1223088,
+        "sha256": "a23d1cf05f3591dc22f0e67ca8f9516ff6bc5b19993315c74f519f30849a0500",
+        "git_blob_sha": "721e9d13e3845e04cf7a25d4d37d80c9d0768a1c"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/05A.jpg",
+        "bytes": 1213909,
+        "sha256": "b46f2d34f26eedd642d89723eb272adb456789745af3148ad69589246c296b9b",
+        "git_blob_sha": "b00d80c8046ce449e7f386bfdd6f2e2d9e672050"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/05B.jpg",
+        "bytes": 1224576,
+        "sha256": "a4de7f6831ff24f2c179e6b6bd512b4506923efc4dab05cdb9c3a57153a2ad80",
+        "git_blob_sha": "03ad86a339d0e92bb7591ab49c317621b4c576e4"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/05C.jpg",
+        "bytes": 1210998,
+        "sha256": "dbeb0c3c209ece0240ce530accfdee3074f136daa18a89c4d44c73657179a4c4",
+        "git_blob_sha": "49080515e43b9047d0b30a1669d5a6a0201376a2"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/05D.jpg",
+        "bytes": 1249037,
+        "sha256": "6525e8f569b589d46a077c0748110c2993bc7cc01acbdcc2d0f314ed4004aeee",
+        "git_blob_sha": "343d5f1a94f64256be03b32e0f58184b4c5b150a"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/06A.jpg",
+        "bytes": 1090723,
+        "sha256": "2bd76666842ec7e78c30e6036bca016743026bf678e599c02cdfe7ad16d49c7f",
+        "git_blob_sha": "0d881ae9b1f31a0358645ce59682dd88df0d5943"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/06B.jpg",
+        "bytes": 1223412,
+        "sha256": "b6603245c029cfb33792d6cea3f8e0be7dd9b5465161e1640f964d2782a5d312",
+        "git_blob_sha": "b6c3de7d4c69b98c904da086f843db119d4583cf"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/06C.jpg",
+        "bytes": 1252695,
+        "sha256": "d37500f7b6cd34025dfc0d1c888d4a8747cb44f428554ee7e6df56220ee59afd",
+        "git_blob_sha": "ee7ccf09074221b1297a0e6282630b2d7e26f4fe"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/06D.jpg",
+        "bytes": 1138113,
+        "sha256": "8f33c57826882520d4878f5ab6c949213f590ed75741a19aa64aeb846e681066",
+        "git_blob_sha": "9041079f012a67ed748955b4444f7f8940ddbb84"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/07A.jpg",
+        "bytes": 1165796,
+        "sha256": "c048fbcf44b94c6eb1f0b15bc9fd53633150de6d301a6581a438b2676757f32a",
+        "git_blob_sha": "f7c05e35d477800fb574106c7bd30ac936730d6a"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/07B.jpg",
+        "bytes": 1088455,
+        "sha256": "587ebd21ed0b6e073bfb7e163a33e40bd94107edc99ef419acdaf61ada25cdaf",
+        "git_blob_sha": "1aac82dc5200eba49893d427c832e6749c747403"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/07C.jpg",
+        "bytes": 1139424,
+        "sha256": "21a4b583a00506fbeab4e6e09d835d97189c08ea1abbbd6bed9fd55f7df823c8",
+        "git_blob_sha": "e17bf9b20f4ecd0d808175bbd63c8efcb636b832"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/07D.jpg",
+        "bytes": 1196126,
+        "sha256": "63085934ba927dd83769647b5595953bece23b77d34767316e6e9629d06bece9",
+        "git_blob_sha": "6868ef9e56184d316721b43803b4bd37e60a08c9"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/08A.jpg",
+        "bytes": 1131511,
+        "sha256": "6b6d99c33730016452e1fd42dab24b53a221fb392d492d68170d7539faecc522",
+        "git_blob_sha": "7a166ea50866a355ed0697c88511a110552a9dad"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/08B.jpg",
+        "bytes": 1254128,
+        "sha256": "69db97f34a81189a1d737fe68ded1277031c31198f6b55bbd7a0c304593bd4e8",
+        "git_blob_sha": "229b6da8cfa50982d45da258d2c0d08673465714"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/08C.jpg",
+        "bytes": 1216971,
+        "sha256": "c9d7fbadf534fac92a1afc9d19996801c78cc9d5baa73043fc717ee1bdaab96f",
+        "git_blob_sha": "49fd6e7c84ebde4c100c558fc941c00d973482fc"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/08D.jpg",
+        "bytes": 1141253,
+        "sha256": "0caba033c32f2438c87e954d44776f244ea053c1da40e41ae2fed49c69d62e44",
+        "git_blob_sha": "863101268640a46dab0eb1bf5bb86441b4ccc552"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/09A.jpg",
+        "bytes": 1093954,
+        "sha256": "b5682396a4c781edeb4e9101908679cb7c9a92c713e86ca6c4308b2a72d586b4",
+        "git_blob_sha": "c7b39048d5093084c1909d771c05c5a713a317ca"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/09B.jpg",
+        "bytes": 1210525,
+        "sha256": "85dcde8cfc8281f8d9cb286473745b80297ea25de2f40dc391392c914a54c4f0",
+        "git_blob_sha": "5b4bf4588ca930e015fd018da3c0c417e519c734"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/09C.jpg",
+        "bytes": 1083469,
+        "sha256": "9be35f5316bb2a6c06b4b061087fe7c6b73b6488e03b5791eb0430793d24b69c",
+        "git_blob_sha": "0f4f6cc5e027aee8ad47df915a0d8f79f0ea2abb"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/09D.jpg",
+        "bytes": 1122741,
+        "sha256": "1c58a051ae66b380bcaabc766219784b54a798408035eccd85d244522bc95859",
+        "git_blob_sha": "4046dc78ccc4a4765b99bc56769394b79bfbde72"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/10A.jpg",
+        "bytes": 1116253,
+        "sha256": "d98ebc6e9cf91ba5549b2de4c595b13c3a85f2b79486eba5f7a1a37d3a5d8b5a",
+        "git_blob_sha": "069ea17b453d5ad7d54d33fd33e27f131e100d81"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/10B.jpg",
+        "bytes": 1290412,
+        "sha256": "037b94ceaa13519cbff6b5a84a934c201c5d6c55d261f0f92239d61e76ba4c45",
+        "git_blob_sha": "d0776bfc20f75770e6262df458d22df7155bb05b"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/10C.jpg",
+        "bytes": 1091499,
+        "sha256": "57c770127787853cd7903918487c4feffc2b375e6e0c519625384b1d0058a40b",
+        "git_blob_sha": "e26cad07b5cbee31e72da9d5cde6a739901dce7c"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/10D.jpg",
+        "bytes": 1138862,
+        "sha256": "9150524fca694e9c0ed6656aae584d5b09df848991bdbd30f8194e249d9fa5e6",
+        "git_blob_sha": "f2119042e469a4156cf7a873e193cf56ecec1f1a"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/11A.jpg",
+        "bytes": 1193137,
+        "sha256": "cb767043a8e75d1d95b0b9225235e123fe5dc5e849d0aa3817f6f55ef14f1e2d",
+        "git_blob_sha": "adee2dd95878a463c8c1ac25ace603b2d1587983"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/11B.jpg",
+        "bytes": 1230784,
+        "sha256": "435cb48bd6cfcea28841d7847958a19e9d6a6f2c9f42729a4e661e1ede522b71",
+        "git_blob_sha": "e70dc77c13376ac7c57ce5378a7c5b45058d54f1"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/11C.jpg",
+        "bytes": 1252920,
+        "sha256": "82899146f537295683fe8bb3079a93345da930f00b7e38ead2a0eaba3493acf8",
+        "git_blob_sha": "a438613d9e17c8da422b986f74ab59adc98a227c"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/11D.jpg",
+        "bytes": 1222011,
+        "sha256": "54e98c0155427b8b399415faa5402ad5f2b35d5950a5718332d40314f7f56d68",
+        "git_blob_sha": "c289dbf69cd1f2547dafa74695864a4d13593342"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/12A.jpg",
+        "bytes": 1155458,
+        "sha256": "5423298dcd7059f611a0b3e214bacfb6552918e1f375f55e8c79723c59edf844",
+        "git_blob_sha": "ee9316f4f856cdcc4fde5e0823b8b1dec94e7f0b"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/12B.jpg",
+        "bytes": 1188455,
+        "sha256": "747e85c99aa29363671db8b4b372d646e12aa67da56ed72c7892c5c2b72f3358",
+        "git_blob_sha": "2d415dea7422e4615f399aca88e6ad4058e999b4"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/12C.jpg",
+        "bytes": 1156549,
+        "sha256": "51ef954f86cffc7d8ba23359c5b70687d4f5aa85ffaf195afe443253ee924bfb",
+        "git_blob_sha": "2767e16099889f137cc583c8f15feb73dd4c7770"
+      },
+      {
+        "path": "三国演义/修订/027-千里单骑-v2/原画/12D.jpg",
+        "bytes": 1303255,
+        "sha256": "b7ccbe27f9a0d923554c2144794f852ca50e8301dc7a2625247f4dfd0feb6c91",
+        "git_blob_sha": "bd592bcfc383d5877006e81ab74eeebd93955b89"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/027-千里单骑-v2/pages/01.jpg",
+        "bytes": 553993,
+        "sha256": "aaf8c19e2547ebadbbd0f9d74850a5e1026c89b83b4a62becd27bdca69ad7de6",
+        "git_blob_sha": "a9ef4afebfc31187d1f6bb7edb8905b542242ea0"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/027-千里单骑-v2/pages/02.jpg",
+        "bytes": 573119,
+        "sha256": "2be7dfccab17f0752963f41a4df829bce5641b35447eb683ceeaaaecb9970826",
+        "git_blob_sha": "d7ad50e24e1371e24c30e5b46d10403ef7fc9d22"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/027-千里单骑-v2/pages/03.jpg",
+        "bytes": 611361,
+        "sha256": "ce32a9d44e8822c9a105cacf35397573d210b530ef0d7c4d8c9dde401caded2a",
+        "git_blob_sha": "aa0d3675945693f83545dc1ffd3627a11793642e"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/027-千里单骑-v2/pages/04.jpg",
+        "bytes": 617539,
+        "sha256": "79c9b0ee39f9724699e8e246805e4ef5f1afc63ebfda86ece9e491ff3176a25a",
+        "git_blob_sha": "f215b0acf9aa05e12add51aa14e6b26c3be32fcc"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/027-千里单骑-v2/pages/05.jpg",
+        "bytes": 606778,
+        "sha256": "d877919d0c1a6466d00e904da13862baed631f705eb0d421f1ca60b1e232dc7f",
+        "git_blob_sha": "287ab6875ed1b604f2324e252a5849629d003f26"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/027-千里单骑-v2/pages/06.jpg",
+        "bytes": 591326,
+        "sha256": "a1795d27219103535ed2124267a179e8fbf33cc20a099d5425f498173801bcd2",
+        "git_blob_sha": "6b6a9c089b5e5269ab9184d32f38212b8a340b92"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/027-千里单骑-v2/pages/07.jpg",
+        "bytes": 597515,
+        "sha256": "02724191fd906d78e250293d5dc18caa7d3a7b54b961af6a4a612a2e43ec1838",
+        "git_blob_sha": "c05aad1c3daa703b4e7e0ae98a419a0d758c4247"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/027-千里单骑-v2/pages/08.jpg",
+        "bytes": 583887,
+        "sha256": "2aab60e4ac9b7339bfef11b70486fd98a59da67d7d08a12984aced3682431a2b",
+        "git_blob_sha": "287b525406c9bbf6d2c9fb4b09f817f80f1af3f2"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/027-千里单骑-v2/pages/09.jpg",
+        "bytes": 572094,
+        "sha256": "93afa7ffb46c9ffd22cc5e45ef985fbe572c629a32098e2ac3eb147b017b94ab",
+        "git_blob_sha": "3bbd52b16263b7c92fa14e93e0ade14c4e9ca5dc"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/027-千里单骑-v2/pages/10.jpg",
+        "bytes": 604162,
+        "sha256": "ab41ff079e6cc774bba54e9bb3be8c28790c53e81ddb6e3497a4851a0c7bc2ad",
+        "git_blob_sha": "2a3e0abb22d9cb4e4aaadde0c8d17b29bb319760"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/027-千里单骑-v2/pages/11.jpg",
+        "bytes": 618904,
+        "sha256": "616b8ea0d0e2489f7248d1354b4c215a262bfee46e8ffc061ab0790b93b58fdf",
+        "git_blob_sha": "b2e07c87e848b6a0b60d868ef9166d980bb23946"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/027-千里单骑-v2/pages/12.jpg",
+        "bytes": 627801,
+        "sha256": "138676ceb7657875d18d5b88eff2c3569e5667e0bfeb3b57e6e54fddf518c9bc",
+        "git_blob_sha": "41b1df1e7f9f81bed76765c70c3b532d44526dec"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/pdf/027-千里单骑-v2-a4-reading.pdf",
+        "bytes": 9711507,
+        "sha256": "a586ce388d00275823ae1c35c50150d292db48dfbbeab899b2ecbf9a60a50b4d",
+        "git_blob_sha": "e1dca9a2b9319a4e60a97fafc5f33da9a35b1b83"
+      }
+    ]
+  },
+  "reading_asset_name": "sanguo-v2-027-a4-reading.pdf",
+  "reading_file": {
+    "path": "三国演义/修订/output/03-官渡风云/pdf/027-千里单骑-v2-a4-reading.pdf",
+    "bytes": 9711507,
+    "sha256": "a586ce388d00275823ae1c35c50150d292db48dfbbeab899b2ecbf9a60a50b4d",
+    "git_blob_sha": "e1dca9a2b9319a4e60a97fafc5f33da9a35b1b83"
+  }
+}
