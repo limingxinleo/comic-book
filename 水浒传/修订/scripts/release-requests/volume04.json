@@ -1,0 +1,65 @@
+{
+  "volume": 4,
+  "verified_source_commit": "3613b4861a7e851849d3fc07a0e8ccb05e0dc4a3",
+  "legacy": {
+    "tag_sha": "a5d86f75a350583e0aa9f8be31b994a3930103d6",
+    "release_id": 503084544,
+    "assets": [
+      {
+        "name": "shuihu-031-wuxingzhe-ye-zou-wugongling-a4-300dpi.pdf",
+        "size": 37957926,
+        "digest": "sha256:5efbc703a3df4da76916425bc37b28db21d1808bad56a9a6992e95f970bfbde7"
+      },
+      {
+        "name": "shuihu-032-jinmaohu-yishi-songjiang-a4-300dpi.pdf",
+        "size": 36500786,
+        "digest": "sha256:f2bdc0ef8a2cf34348c84aeca05377aed01a9a1e018b817afcfb1f878d5cb9ae"
+      },
+      {
+        "name": "shuihu-033-huarong-danao-qingfengzhai-a4-300dpi.pdf",
+        "size": 35449468,
+        "digest": "sha256:be56f5d64248f697a09816c68222b619064a737f14d12f923d891d569e585082"
+      },
+      {
+        "name": "shuihu-034-qinming-ye-zou-walichang-a4-300dpi.pdf",
+        "size": 35166523,
+        "digest": "sha256:c3a0ee3bfaa28122e96d54aea51633628226e2b881da57c36ae746ddc36e6a5f"
+      },
+      {
+        "name": "shuihu-035-xiaoliguang-liangshan-sheyan-a4-300dpi.pdf",
+        "size": 35827468,
+        "digest": "sha256:8e064da84c1dd34812f65ee6bd1861f13c6d2692595040a51c5c86a13e431193"
+      },
+      {
+        "name": "shuihu-036-jieyangling-feng-lijun-a4-300dpi.pdf",
+        "size": 35147097,
+        "digest": "sha256:4aea68999eeeacca7567fc6212c09c21bad571dc8ca43045cbde6be6f1410a56"
+      },
+      {
+        "name": "shuihu-037-xunyangjiang-fengbo-a4-300dpi.pdf",
+        "size": 35385076,
+        "digest": "sha256:24127b34843ef64de94517ffc4f5b47f3acd8cb7b30af3e8560fec241f4431cb"
+      },
+      {
+        "name": "shuihu-038-shenxingtaibao-yu-heixuanfeng-a4-300dpi.pdf",
+        "size": 37176119,
+        "digest": "sha256:c6a43805c76aeac5b665c44743d60af4cb13988922c57448ba2f6c24c283e006"
+      },
+      {
+        "name": "shuihu-039-xunyanglou-tishi-a4-300dpi.pdf",
+        "size": 35667578,
+        "digest": "sha256:d163a7c85695a7311b554629acef8976091c8342be6c028be3f2b7a38df8c83b"
+      },
+      {
+        "name": "shuihu-040-bailongmiao-xiao-juyi-a4-300dpi.pdf",
+        "size": 37592505,
+        "digest": "sha256:b5a65c28b7dcd0eae0476bca092b795bc3f32f6ce189e7373b7ea858b2b9774b"
+      },
+      {
+        "name": "shuihu-vol-04-a4-300dpi.pdf",
+        "size": 361845624,
+        "digest": "sha256:3197f8a7fc2004a5a2de08687cb7c95df0ec2a6d16bf70af7c6fd2803fb0c50f"
+      }
+    ]
+  }
+}
