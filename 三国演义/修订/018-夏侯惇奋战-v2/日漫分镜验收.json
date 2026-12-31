@@ -1,0 +1,637 @@
+{
+  "schema_version": 2,
+  "episode": "018-夏侯惇奋战-v2",
+  "approved_sample_commit": "a0884a96f133cc6a396589a05d8c874c5c7b4c88",
+  "storyboard_sha256": "d1c67a004c5ab55a461afc384cba8c64ac4b63784d208c5d134e6cef2a45900b",
+  "independent_rebuild_matches": true,
+  "reviewer": "三国制作逐页目视复核",
+  "pages": [
+    {
+      "page": 1,
+      "print_sha256": "efaefc896c3a1c29a3333c5b848e051fbdb07da8e1156cdb4c1fe78c5d58da56",
+      "panel_count": 1,
+      "layout": "封面单幅",
+      "action_reaction": "封面夏侯惇固定脸本人左眼（观者右侧）洁净眼布遮护，右眼完好；夏侯渊同场骑马，夕阳披风和马匹动作，标题后置。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 2,
+      "print_sha256": "5fafada2f0aa687e6ee728be45de9b1d53962159249496c5a26b848c322873ed",
+      "panel_count": 4,
+      "layout": "顶宽格＋中等幅双格＋底宽主格",
+      "action_reaction": "贾诩张绣面对面对话；曹操失利惊怒和张绣近景命众军收止；吕虔于禁两名成人将领在安全背景相顾退回营地，负伤只短叙。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 3,
+      "print_sha256": "06a31dbdabba865d7e4d2b226a42d340337b958f78cd6e2d78d840a7aebe05f1",
+      "panel_count": 4,
+      "layout": "顶宽格＋中双格＋底加宽祭祀主格",
+      "action_reaction": "张绣贾诩共议，蒯良陈述刘表回应；底部宽主格曹操跪拜流泪，实际三无字木牌、香炉、旧马鞍及旁立将士，悼祭行动清楚。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 4,
+      "print_sha256": "a01b92a6ff438a72e1b6a07189aba63c0e348117f27d06242ef182820a3c6aa7",
+      "panel_count": 4,
+      "layout": "顶加宽主格＋中双窄格＋底宽景",
+      "action_reaction": "刘表、张绣在山道相对而行，荀彧持卷报事、曹操持卷回应，底部大格贾诩、张绣、刘表同场争议，成人手势与表情。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 5,
+      "print_sha256": "b3a1a2cbb1940ed9f674ea192f7b75c7b2d73d7eb49b33002abb0b014d15effa",
+      "panel_count": 4,
+      "layout": "顶宽格＋中斜切双格＋底主格",
+      "action_reaction": "张绣、贾诩对话，刘表惊叹与张绣敬服分别斜切反应格，底部李通曹操相迎问答，诸军胜负以简短文字表示。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 6,
+      "print_sha256": "fb81862452ce4bec7399fa04816c871dee822fe0c15039177121e5302cc0b6e6",
+      "panel_count": 4,
+      "layout": "顶大主格＋中窄双格＋底宽主格",
+      "action_reaction": "郭嘉向曹操持卷报告，郭嘉与荀彧各独立近景阐明十胜十败；底格郭嘉、荀彧、曹操聚议，角色和卷轴连续。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 7,
+      "print_sha256": "b208662c4a51bf753395158b0c3b6e2fd85bdb26856ddecefacf5b25dcca7d3e",
+      "panel_count": 4,
+      "layout": "顶宽格＋中等幅双格＋底宽主格",
+      "action_reaction": "陈珪与吕布同场应对；陈宫近景劝、吕布近景怒；底部陈宫持密书与吕布实际反应，书使命运只短叙。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 8,
+      "print_sha256": "14b052fb83a07c9fc89a80281224d7889406c922b9311aa4e542d46287c2b9a7",
+      "panel_count": 4,
+      "layout": "顶大主格＋中窄双格＋底宽主格",
+      "action_reaction": "简雍与刘备交接实际书卷，糜竺糜芳分别表态；底格刘备与高顺对峙，真实城墙、两将方向及人物反应。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 9,
+      "print_sha256": "5bf6d8e900f1d405e6a6b6ad0060603c9d962f7fdc7b92aa909287dd88b5b00d",
+      "panel_count": 4,
+      "layout": "顶大主格＋中窄双格＋底宽主格",
+      "action_reaction": "关羽城头面对张辽申明义气，张飞近景询问、关羽回答；底格简雍向曹操递卷求援，曹操郑重应答。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 10,
+      "print_sha256": "04b7941562801b3b56094d61e6efb457e134e8874e2dc959d50c931292fe057e",
+      "panel_count": 4,
+      "layout": "顶宽格＋中等幅双格＋底宽主格",
+      "action_reaction": "荀攸与郭嘉对议；夏侯惇双目健全、李典分别近景请命，底格刘备关羽张飞三成人同场相议，战事非血腥旁白。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 11,
+      "print_sha256": "f21b138cf77788e74638c221e3b527df2a2ec941b73b71314a5478b8e169c6db",
+      "panel_count": 4,
+      "layout": "顶大主格＋中窄双格＋底宽主格",
+      "action_reaction": "顶格夏侯惇与高顺双骑独立同场，披风、马匹步姿和空掌相峙，伤前双目健全；曹性单独近景反应，随后安静坐姿夏侯惇自身左眼洁净包扎，右眼完好；底格兄弟双骑同场归营、夏侯渊举空掌关怀。受伤及死亡只短叙，无动作方法。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 12,
+      "print_sha256": "5e0ec972406e93028fc5656ee71ebec8c10367e38ba6ce61c5bbe9b5115d5303",
+      "panel_count": 4,
+      "layout": "顶加宽主格＋中双窄格＋底宽景",
+      "action_reaction": "夏侯渊递水给养息的夏侯惇，实际水碗与双手、本人左眼遮护右眼完好；吕虔李典各近景安抚；底格刘备关羽张飞三人合掌同心，城门真实可见，危局由短叙连接下回。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    }
+  ],
+  "mechanical_summary": {
+    "body_pages": 11,
+    "bubbles": 63,
+    "narrations": 11,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 398,
+    "narration_chars": 127,
+    "mechanical_pass": true
+  },
+  "render_verification": [
+    {
+      "page": 1,
+      "print_sha256": "efaefc896c3a1c29a3333c5b848e051fbdb07da8e1156cdb4c1fe78c5d58da56",
+      "image_size": [
+        2480,
+        3508
+      ],
+      "reading_source_sha256": "7cb26e9d786e236bf1aa90bbf850cf190c3af7c8772374d00d7d65045f92a133",
+      "reading_archive_sha256": "c3db13fb2f7a74ab89c0f312ab0c5a9cd88c71d07cbf896ac04c64474f2ed569"
+    },
+    {
+      "page": 2,
+      "print_sha256": "5fafada2f0aa687e6ee728be45de9b1d53962159249496c5a26b848c322873ed",
+      "image_size": [
+        2480,
+        3508
+      ],
+      "reading_source_sha256": "d77f0adb4df7dc9fc36b373f06d18dcfb275c5d7a5352a982294a0efb92f3bfa",
+      "reading_archive_sha256": "38806c337c7279b41f3d3c8048dfce7b5ec1df6a3f8e6adc210c6f344704fef0"
+    },
+    {
+      "page": 3,
+      "print_sha256": "06a31dbdabba865d7e4d2b226a42d340337b958f78cd6e2d78d840a7aebe05f1",
+      "image_size": [
+        2480,
+        3508
+      ],
+      "reading_source_sha256": "09cba37376100c863b7b7a33ae867e886c98a6f867b84e443796a5c49e8d5e63",
+      "reading_archive_sha256": "f9600f4ef17f9dc3584c37668c8ce33a16c53f5b2d14d3e8bd44f836504da484"
+    },
+    {
+      "page": 4,
+      "print_sha256": "a01b92a6ff438a72e1b6a07189aba63c0e348117f27d06242ef182820a3c6aa7",
+      "image_size": [
+        2480,
+        3508
+      ],
+      "reading_source_sha256": "12f16d38a8154a614e590dd93d20d2d0441d85977dc4ca794282d614e270ffad",
+      "reading_archive_sha256": "fba3c499059b01062196950bad4d5bcd9c53a99bd01b02c5b482c8d0826f2225"
+    },
+    {
+      "page": 5,
+      "print_sha256": "b3a1a2cbb1940ed9f674ea192f7b75c7b2d73d7eb49b33002abb0b014d15effa",
+      "image_size": [
+        2480,
+        3508
+      ],
+      "reading_source_sha256": "f9a5338a1da8b4530fcb22be723a39e875a88f34843f792ace18e7b09380c153",
+      "reading_archive_sha256": "461a5621bcf92c460f9c27d3d2cae82e47312a5f4ec5b3acb1bb0d96ebb440cf"
+    },
+    {
+      "page": 6,
+      "print_sha256": "fb81862452ce4bec7399fa04816c871dee822fe0c15039177121e5302cc0b6e6",
+      "image_size": [
+        2480,
+        3508
+      ],
+      "reading_source_sha256": "ce8d983ac10f5c47c9ffe0c4141112a60da8bdfda9ed1756cac1e4dfe4e9dd4e",
+      "reading_archive_sha256": "23f2a4a84c13b05c0a0d4890bc55dbc801fe387c2a8cc7a1caf4abf112d4f79f"
+    },
+    {
+      "page": 7,
+      "print_sha256": "b208662c4a51bf753395158b0c3b6e2fd85bdb26856ddecefacf5b25dcca7d3e",
+      "image_size": [
+        2480,
+        3508
+      ],
+      "reading_source_sha256": "3929ca33657fd239da732259e20a2a4e7968fc809e70f85721420fc060aba99e",
+      "reading_archive_sha256": "e345a2d9a82de75597d06ef74989c3aa9a70e3f0a00047c03f3edb2488e4d9a1"
+    },
+    {
+      "page": 8,
+      "print_sha256": "14b052fb83a07c9fc89a80281224d7889406c922b9311aa4e542d46287c2b9a7",
+      "image_size": [
+        2480,
+        3508
+      ],
+      "reading_source_sha256": "0c97958e6cb6bff801b49adc8e1bc06531de235da019cead21c50266f0f1f9fe",
+      "reading_archive_sha256": "55ee4b7658f6e8a8496286301a08e8fe1e731eb699f9ace8e641bfd4b4e66714"
+    },
+    {
+      "page": 9,
+      "print_sha256": "5bf6d8e900f1d405e6a6b6ad0060603c9d962f7fdc7b92aa909287dd88b5b00d",
+      "image_size": [
+        2480,
+        3508
+      ],
+      "reading_source_sha256": "382df224eb93630ed3678f956067ee78de67c265c573242124292b9fe1bb3a1a",
+      "reading_archive_sha256": "6bf709ffa61537fdc2a696726b4a1ba703e0edf18b07f637d70a38fe017752a8"
+    },
+    {
+      "page": 10,
+      "print_sha256": "04b7941562801b3b56094d61e6efb457e134e8874e2dc959d50c931292fe057e",
+      "image_size": [
+        2480,
+        3508
+      ],
+      "reading_source_sha256": "6a2b8027cc3662f46b11a02513c6f5f0055c6ba41608c2d546cc7b2e50b5dbaa",
+      "reading_archive_sha256": "edde1560fe33a10da7a36443cadd3c793c2e5f787266e78966aea41b4a7abf3f"
+    },
+    {
+      "page": 11,
+      "print_sha256": "f21b138cf77788e74638c221e3b527df2a2ec941b73b71314a5478b8e169c6db",
+      "image_size": [
+        2480,
+        3508
+      ],
+      "reading_source_sha256": "b36a83a88b4b3e75ff93034ebc7b165cd2b8b7e5a2b9212e14c3674bcab6f0f2",
+      "reading_archive_sha256": "c1017e8ce9d738efcb8edd7f2581d7949e37afb3c7a744c5ed3afda6e25b4751"
+    },
+    {
+      "page": 12,
+      "print_sha256": "5e0ec972406e93028fc5656ee71ebec8c10367e38ba6ce61c5bbe9b5115d5303",
+      "image_size": [
+        2480,
+        3508
+      ],
+      "reading_source_sha256": "f02e59e8f44f356b4ca3d62ecfd65dd9ad10fdfda89d25d5de491cb1ea28870b",
+      "reading_archive_sha256": "1d0a2a443f67428c26df8bfb2f5f03f932f8ff7a4903483f614d79add508226f"
+    }
+  ],
+  "original_art": [
+    {
+      "name": "01.jpg",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "c3c14255720340f1d08747ce41ce20376856d79e3430c5efb6ca6fce350f1a77"
+    },
+    {
+      "name": "02A.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "f24abdddcbd0d774b0b69d94ca0230e19ad2c201f5d1615db7fdc4221bcf632e"
+    },
+    {
+      "name": "02B.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "ad6c0b05affae89e5357d78e09ee5c50881064b0a107c65453137006a52fb5e2"
+    },
+    {
+      "name": "02C.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "d3d4984c3aada972a07268750104562f8ef57a9dbeda8696a9637bc4a9e7ea87"
+    },
+    {
+      "name": "02D.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "aee62cdfa9a62f72949116894c77ecda19d6a8d6515b26175a327222fb19b4f1"
+    },
+    {
+      "name": "03A.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "0e6a32b744271e77e70e17bae94531e7bf45e431ccbcc6bdc1bba05694fb0264"
+    },
+    {
+      "name": "03B.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "9265336377bd8c6131bbc5c2663ad518aaed0613d2384414046ef12b9ef7e789"
+    },
+    {
+      "name": "03C.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "b4de1d1362c747e56fd0e0e845044e9d21af9691f5adc66a88e5bed6ffc4c2c5"
+    },
+    {
+      "name": "03D.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "ec312bdd63f077dde5c0f947d1689003f01da45fa68dfe946d71d480e1d83c26"
+    },
+    {
+      "name": "04A.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "29b3d367761fe3fa998da9b78715c8cdad9dcd6b4406b846575a52e9e4a77c94"
+    },
+    {
+      "name": "04B.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "968d17264e911d87ce39b6a8b68377b74892c8b8ded2efeb403a805895af84d5"
+    },
+    {
+      "name": "04C.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "fce786456d4b615b158f83e178a33d8d54d3fa5cd8ba2761e7b179aa78bf3186"
+    },
+    {
+      "name": "04D.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "acb2a44e1e32ba784ac00a9666c4c207e600bdcf87c0f85299e5d2b0b2fb54bd"
+    },
+    {
+      "name": "05A.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "fe958222892fac806b47c833c421e188a90e0d1db6f78b52bb09cdb25227ceb6"
+    },
+    {
+      "name": "05B.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "16375192b2639834d3160418221d0b77f4eef1009822c0a19ac9af2efca87bfd"
+    },
+    {
+      "name": "05C.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "c0ac2e7ab28163d84abb686228c5b24b6a89755477fe73d5642b22d2dbbc2e9c"
+    },
+    {
+      "name": "05D.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "ce5dc9ffae624566015ba7be20c4fb1a994a7af64e72f5fd621350eb46afbd14"
+    },
+    {
+      "name": "06A.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "b302df4942ce40b68587464abe6ae8a37b6d66d995cd6e2aabb9ba33f5d65e7b"
+    },
+    {
+      "name": "06B.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "8f537f4dcb8037bdaf1ed317023983447458aefc5c63c07eadae604633e07a81"
+    },
+    {
+      "name": "06C.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "a7ee39837e69518d6109dc702dc65d036539329be34c37994175038af9c4ce17"
+    },
+    {
+      "name": "06D.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "1f5eb3ac4342c790f9d2704d3fe3f7affde01c79245b9c5cf3f3ad4f178e7823"
+    },
+    {
+      "name": "07A.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "ec1a6c846d3d4bf9f89a87f0bc3f02010234f6ce7f4951be6de79dac3db2f0f9"
+    },
+    {
+      "name": "07B.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "7523341d766a9b748c151842ddb51562bbdb8a70efafaa28c814cbda08ab20cc"
+    },
+    {
+      "name": "07C.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "144532c749380a421ff76979c6e69042fb5545b0b947ebe327dc30aa04db6041"
+    },
+    {
+      "name": "07D.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "60147f197fbb5add848a93fdacd5a986ab94f58269b2b11ffdf75aceca0b3879"
+    },
+    {
+      "name": "08A.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "b5a50abc6b10d3da0ffaee85b7a760993b17d9a5f2096d05524640bcffab49a2"
+    },
+    {
+      "name": "08B.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "100659375b798e804b2ebb16d3115e93ad1154f05da003643ffe77cf35ffa5a1"
+    },
+    {
+      "name": "08C.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "98ab6639187a70a8ffd8473e3b7cb46b8e4fc9f0be8524425d77f92c8d41ebe7"
+    },
+    {
+      "name": "08D.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "ab83a3ae274c40c58737ecd2c535098301a5dcc906ab24f158d5c40967547581"
+    },
+    {
+      "name": "09A.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "944d986437e24ad569fd70f9222263832ef9c253944783a03a314424b9ca3c07"
+    },
+    {
+      "name": "09B.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "feed165f927691d1c1598d440fbef5a05c39444ad16dff8d987fcf826bdc87ed"
+    },
+    {
+      "name": "09C.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "6dcb03ce7f3db76fde817e1500fea634df65e150eccf650e776db3691037afc5"
+    },
+    {
+      "name": "09D.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "41933cacb84375dbea859b67b7969283e28c5ff72c539c59ea0f185e771f8c03"
+    },
+    {
+      "name": "10A.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "4563a32ec4dec40481c0764a65dc75dbeddbba986c6212a8db48991eadefaf45"
+    },
+    {
+      "name": "10B.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "1845afb7b939219b6bde7a99822e57187d54764d210c0ede5cf24ef60189ef83"
+    },
+    {
+      "name": "10C.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "2f24abd59afcf0b543c33177aeb0c0656c1dab5536dd0800d664ca695e645057"
+    },
+    {
+      "name": "10D.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "9ec0ba6417fd396bf3142d713ac2ed8c2c49f818ec3d99b7336a918fb1f1357e"
+    },
+    {
+      "name": "11A.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "5a085f19d1d42ff774496497459cd410819b6e76b2304e7819387f40f8fa08be"
+    },
+    {
+      "name": "11B.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "1c1dfe659d06dfc4d8b1c10eb07715525fc02b9816a404a3b79056c43bb69c75"
+    },
+    {
+      "name": "11C.jpg",
+      "size": [
+        1086,
+        1448
+      ],
+      "sha256": "96a04cd0c00f4933db5a1e07bdd32dffbcf00c88b7c22b6e56e42ed32a37185b"
+    },
+    {
+      "name": "11D.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "7a3a3baf59eda295dc87aecc9ea5a3c4133579969b5b38bd592f5afbd0a8f8c2"
+    },
+    {
+      "name": "12A.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "31c3e61324821dc5093b9ca37c7f9baac1bef7e5377a94b426492ccd030b4894"
+    },
+    {
+      "name": "12B.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "83c8c10e8ad21e29649ff9038fc370cda04a99e6b062f8b83039560153ee60c3"
+    },
+    {
+      "name": "12C.jpg",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "6bb508f3d400038419148d162030d5cd38c41d41e17d06ff9c68c92f0b7ed166"
+    },
+    {
+      "name": "12D.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "2e131000ba9ac36d4b98f9ca25956eaa4928de796acbf7d0118ff64f4f09a00b"
+    }
+  ],
+  "root_reviewed": true,
+  "root_review_note": "根实际逐页打开正式300DPI PDF全12页，淯水祭典韦、曹操追念及旧鞍、贾诩与郭嘉十胜十败、密书被截、张辽与关羽义言、夏侯惇11A伤前双目完整同场双骑动态与11C/11D/12A本人左眼洁净遮护、兄弟递水、三兄弟相援皆清楚。真实独立原画与对白尾指向正确，双独立构建一致。"
+}

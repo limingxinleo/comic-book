@@ -1,0 +1,286 @@
+{
+  "schema_version": 2,
+  "episode": "014-晁盖认义东溪村-v2",
+  "approved_sample_commit": "a0884a96f133cc6a396589a05d8c874c5c7b4c88",
+  "storyboard_sha256": "60cc3422cb3b60d423884ec2c8a44848e424f6bbbf6be58a7b6a3c227200c132",
+  "independent_rebuild_matches": true,
+  "reviewer": "水浒制作逐页目视复核",
+  "pages": [
+    {
+      "page": 1,
+      "print_sha256": "d88bfbace98cf8fbec4112bb1c5ce7cdaba75422d07213aa1727f27af713fcf0",
+      "panel_count": 1,
+      "layout": "封面单图",
+      "action_reaction": "晁盖、吴用与刘唐三位成年头领原模型、东溪村静石塔。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 2,
+      "print_sha256": "d3790d10c8a8c6eb7836fa3c0f98c806bb61272c593ca57fb0d7667dd9f8c5ed",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "黎明雷横到庄，晁盖慷慨待客、托塔天王称号由石塔意象交代。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 3,
+      "print_sha256": "b6e0566cb159e4bb6c7af6fbbfe0f3b24ceb26bda16476ec33be030ae0ed59ed",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "晁盖与雷横成人对话，大汉误疑引出晁盖询问，主管接待。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 4,
+      "print_sha256": "871f43031e23ab793ee7bbd12b6cbc62eae9e37000e343c40f0a3d2773e85d0b",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "完整穿衣成年旅人与晁盖相认，表达来访意愿与帮助。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 5,
+      "print_sha256": "45a0b96610ebcaa25b76810fcd6c5f7af49af2d25ad08be085a194b251aca6fa",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段不等宽反应格",
+      "action_reaction": "晁盖说明来客情形，雷横主动致歉，安全文学结果。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 6,
+      "print_sha256": "fc4895729fbe9cd43d7606f63fe1c43a9860890f6bc82aa7c866f869e5e83db6",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "晁盖送别雷横，刘唐换赭袍并揭本人天然赤鬓、自报姓名。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 7,
+      "print_sha256": "503b13467eda341b16d4d7d624485f610bc23cd5ad8839446fca1e413fd3eef1",
+      "panel_count": 3,
+      "layout": "三横格不等高",
+      "action_reaction": "刘唐谈梁中书十万贯寿礼与个人见解，晁盖从长商议。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 8,
+      "print_sha256": "ea1c3a0c79df46d9f72ef5b016c395074ae13281d236fc78be578fb7b6bf83db",
+      "panel_count": 4,
+      "layout": "上不等宽双竖格＋下双宽格",
+      "action_reaction": "刘唐愤懑出门，与雷横动态文学争执，二人较量未分高下、无伤害。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 9,
+      "print_sha256": "a096d60f7964282cf8c03dfc3c6b331d45ecc904d556b83843f15057e8e7edeb",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "吴用成年儒生出面劝止，两人对话和反应，吴用察觉疑点。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 10,
+      "print_sha256": "57423c3786a31f89b9f82476ef45c0403071b76c2e13b5e85b9b28d4dbdeb267",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部并列竖格",
+      "action_reaction": "晁盖赶至劝和，雷横退去，刘唐随晁盖回庄。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 11,
+      "print_sha256": "09161f3bf11be43244319921496c23f6412dff740cf87615206d36b798dc7e16",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "吴用书斋安静，三人回庄，真名与来意交代。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 12,
+      "print_sha256": "0d8e3662ea36425873b919da7f191a82cc22a3b2f0e26b1c4a53ce5711d10c14",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "北斗七星梦境及白光意象，吴用想起旧识，下一章身份未揭晓。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    }
+  ],
+  "mechanical": {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 52,
+    "narrations": 7,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 399,
+    "narration_chars": 80,
+    "page_breakdown": [
+      {
+        "type": "页",
+        "title": "东溪庄主",
+        "line": 2,
+        "dialogue": 4,
+        "narration": 2,
+        "dialogue_chars": 21,
+        "narration_chars": 15,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "庄上待客",
+        "line": 13,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 44,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "原为寻友",
+        "line": 24,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 33,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "认义解围",
+        "line": 34,
+        "dialogue": 5,
+        "narration": 1,
+        "dialogue_chars": 31,
+        "narration_chars": 13,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "赤发鬼刘唐",
+        "line": 45,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 38,
+        "narration_chars": 12,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "十万贯寿礼",
+        "line": 55,
+        "dialogue": 4,
+        "narration": 0,
+        "dialogue_chars": 52,
+        "narration_chars": 0,
+        "art": 3
+      },
+      {
+        "type": "页",
+        "title": "心中不平",
+        "line": 63,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 33,
+        "narration_chars": 10,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "吴用劝和",
+        "line": 73,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 48,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "晁盖赶来",
+        "line": 83,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 40,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "三人回庄",
+        "line": 94,
+        "dialogue": 5,
+        "narration": 1,
+        "dialogue_chars": 30,
+        "narration_chars": 12,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "梦见七星",
+        "line": 105,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 29,
+        "narration_chars": 18,
+        "art": 4
+      }
+    ],
+    "failures": [],
+    "mechanical_pass": true,
+    "manual_visual_review_required": true
+  },
+  "reading_jpeg_sha256": {
+    "01.jpg": "6542c4276cffa28020c28e3a8e5cdbcd7d4b10ce6ece1df779c616fbafc42bab",
+    "02.jpg": "821b68f54758cc4af1734328317599f8b1b84521cccc78d609b050f987f3d98c",
+    "03.jpg": "6cfe2da7559969872fdee736517cf0371d61b9eaad25b87e0492de93b23c6363",
+    "04.jpg": "c50d35af7e1481f9d67ff5eeef7334769a398de75102d968746c1ff347350f44",
+    "05.jpg": "aad0689b4646076a7cdd48bc4adfbed3b7ef5193cfa63e39b18767b10c798ab5",
+    "06.jpg": "10091cad3c1041a3bc486912c98271e054aae26e7001c6f929bcd5f8a4bc5706",
+    "07.jpg": "15f103954d1e9643ac5c3a1bc173734b1b14cee29dfdf4482182a2f3f04c87c1",
+    "08.jpg": "266335e868a437316c1552b723c87976373297aa9ce5706eafcb08defcb4a8e8",
+    "09.jpg": "043363b5ff3d9cda0ffc03a1b656afe31aa5bde1287391b567eed0ab929e1e0c",
+    "10.jpg": "97e31ece72229e0d94ada5e273b9fcd726c97677e2fe6749ccc7afa9bb93b657",
+    "11.jpg": "7d31ac6834a1af48c7e56909867a788cd20e0fceca0c7a5ee162a8d29e458a24",
+    "12.jpg": "42214e6166a3d8e637c556c23ce65eb286f4de46d79cbb703191524798a65d85"
+  },
+  "master_sha256": "30f4ec52ac57e7a9c9f4eae4a7a9dab96f81c8e094ac37b0f50d39f16ea9f926",
+  "reading_pdf_sha256": "40b7511fd5a702f64559085a2fec5990049159e55b57456c69a0278b2406ee3d",
+  "master_bytes": 47999208,
+  "reading_pdf_bytes": 7562913,
+  "root_reviewed": true,
+  "root_review_note": "根实际逐页打开定稿300DPI PDF全12页：晁盖认义、刘唐原发色与红衣、吴用白袍书生面容稳定，08C刘唐雷横在野外成人相峙有清楚动势与历史长兵道具，09吴用入场劝和、10晁盖奔来、11回庄、12七星与小星梦景均有真实画格及明确对白，分格疏密和短泡尾清楚。双独立构建一致。"
+}
