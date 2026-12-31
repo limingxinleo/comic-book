@@ -1,0 +1,286 @@
+{
+  "schema_version": 2,
+  "episode": "023-景阳冈打虎-v2",
+  "approved_sample_commit": "a0884a96f133cc6a396589a05d8c874c5c7b4c88",
+  "storyboard_sha256": "1e8c26b777bcfe010fcba6d82992b0fdecd28436c5f1546df963ce1f93330c57",
+  "independent_rebuild_matches": true,
+  "reviewer": "水浒制作逐页目视复核",
+  "pages": [
+    {
+      "page": 1,
+      "print_sha256": "95f5504ec9befc42a60d73dcb61ab4395914fc4a0c6b9cd2b837bdd158e1915d",
+      "panel_count": 1,
+      "layout": "封面单图",
+      "action_reaction": "武松122B红袄白毡笠与自然虎128同一秋林独立主题画。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 2,
+      "print_sha256": "fb813b7c21dbff159e52f5f5ea4ef4d977fc0e192ee5b9bd328acb0081533150",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "柴进介绍武松，宋江惊喜，武松晚灯廊下拜歉及四成人夜厅武松亲自叙述。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 3,
+      "print_sha256": "b13ba261906b9807d4126dee38dd300f3f9d549bb5a00d8dd84966e58f6576f7",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "柴进交红袄白毡笠给旧衣武松、武松念兄、换装与柴宋兄弟惜别，服饰连续。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 4,
+      "print_sha256": "a7b92af4a7721ef511ec5ea825451a18f3350d42d461ae7569a56b7c0611169e",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "三成人秋路送别、店内饮茶、武松真诚拜宋江为义兄、惜别赠盘费。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 5,
+      "print_sha256": "f5d2ba0bf1943f2515d770fd2ee3286e1cbf75826167743154293bca1de481e3",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段不等宽反应格",
+      "action_reaction": "阳谷县店、武松要吃食、店主独立介绍三碗不过冈，普通室内劝酒与武松执意登程。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 6,
+      "print_sha256": "99dee8794ed754cc3575c184b8dd947dad8a64c600c0dac82499b83f5b541f04",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "同一店门暮前劝阻、店主独立反应、武松实际读官告并犹豫。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 7,
+      "print_sha256": "1781fc042feb2a7681dbea957e6d42adf99c86eb1c20ddf0513b644f5c90892c",
+      "panel_count": 3,
+      "layout": "三横格不等高",
+      "action_reaction": "暮色荒冈青石、单独自然虎现身、武松在同一荒林真实惊起。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 8,
+      "print_sha256": "946ac96a26f704b085beb2c27b29a89a3001162da40a51403bebd24d4eabad43",
+      "panel_count": 4,
+      "layout": "上不等宽双竖格＋下双宽格",
+      "action_reaction": "同一暮色秋林武松与虎对峙、近景惊愕坚定、武松躲避扑虎的独立动态动作格、真实拟声、事后疲惫而下冈，非血腥。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 9,
+      "print_sha256": "1d94d82ea88bdf08d70e52b279ec5a53dcdd0a54fd6375eed1658e3f7de7ad39",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "夜遇猎户，武松述说，两个固定猎户惊讶及夜灯同村百姓核实欢喜。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 10,
+      "print_sha256": "190933c56fb8898983f4e0e369ee8502fc92a635985de56f0ce02ef90412e80a",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部并列竖格",
+      "action_reaction": "次日秋末村厅上户与猎户迎武松、武松谦逊、猎户议县里闻知及阳谷成人街迎。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 11,
+      "print_sha256": "bf20a73f66dc72d72e2c574abd1d8439f58db7e0d185d5a42d474821cd16cde7",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "县厅知县赏赐、武松愿给猎户、两人厅内感激、任武松为都头。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 12,
+      "print_sha256": "1f76e2d3d7ccaa4dc7f7b37fbf72c39e37214891916558abc9a8150403f53881",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "武松122C藏青都头服同一成年脸，街市敬礼、思兄、听声回首及惊讶悬念。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    }
+  ],
+  "mechanical": {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 39,
+    "narrations": 9,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 320,
+    "narration_chars": 93,
+    "page_breakdown": [
+      {
+        "type": "页",
+        "title": "武二郎",
+        "line": 2,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 49,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "辞别柴庄",
+        "line": 12,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 42,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "结拜兄弟",
+        "line": 22,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 27,
+        "narration_chars": 12,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "三碗不过冈",
+        "line": 32,
+        "dialogue": 4,
+        "narration": 2,
+        "dialogue_chars": 32,
+        "narration_chars": 13,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "苦劝莫行",
+        "line": 43,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 32,
+        "narration_chars": 14,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "冈上遇虎",
+        "line": 53,
+        "dialogue": 2,
+        "narration": 0,
+        "dialogue_chars": 13,
+        "narration_chars": 0,
+        "art": 3
+      },
+      {
+        "type": "页",
+        "title": "景阳冈",
+        "line": 59,
+        "dialogue": 2,
+        "narration": 2,
+        "dialogue_chars": 12,
+        "narration_chars": 23,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "夜遇猎户",
+        "line": 69,
+        "dialogue": 3,
+        "narration": 1,
+        "dialogue_chars": 29,
+        "narration_chars": 10,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "乡里相迎",
+        "line": 78,
+        "dialogue": 3,
+        "narration": 1,
+        "dialogue_chars": 21,
+        "narration_chars": 9,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "阳谷受赏",
+        "line": 87,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 41,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "初任都头",
+        "line": 97,
+        "dialogue": 2,
+        "narration": 1,
+        "dialogue_chars": 22,
+        "narration_chars": 12,
+        "art": 4
+      }
+    ],
+    "failures": [],
+    "mechanical_pass": true,
+    "manual_visual_review_required": true
+  },
+  "reading_jpeg_sha256": {
+    "01.jpg": "b66fcda293e342bb8c88aa6f40c6b21bbccb5774ec0353b6f161d0bd0be91251",
+    "02.jpg": "5b1a69864dfa991d729dee866442b46aae90a4d90eb40758e9504c8c458d478c",
+    "03.jpg": "f4b475e058ac8f024658484b12b2111ea8e0b70afaca2f7ecea89c33fd2baae0",
+    "04.jpg": "30f75ceb326e8265a8662d70f9dde5cdfd8d567b84e3074296e0afb188c0e5a8",
+    "05.jpg": "346d30f8580d2135142072d189517f302394fb794e3dcb96f2b74efcab67d840",
+    "06.jpg": "2292a7822c87eb76039d6fd5a067e5d63c07e5fe1288f242a95863602bf00946",
+    "07.jpg": "1c85dca19b503972b97a82336e78686c63f1cc93967409710c74b714b92d647c",
+    "08.jpg": "31199842bca4dede7b4752ab098e0d2165f0d6c89bdf8bab0ed551bf6c44f89e",
+    "09.jpg": "91d28343ce0b4f6581ae8b61dcd28cb6a254333e3f48f9ef44cc1cdcc0478832",
+    "10.jpg": "a3d3e54fbe531012d7b29634ec0fa1580bb27696ea69af03f05203ab6cfa99e2",
+    "11.jpg": "634a022c54fe69c583fcd76139057b2e6cb13dddfbac8ff58f005b62d367eb37",
+    "12.jpg": "63aa5d14928b8e2a3d7f2835e0033fc087597168a4ca610d00180c2999b56a89"
+  },
+  "master_sha256": "520f1c7a16850ddc5e6ae976ac2c7017b31b8cedd6596897b51fd7d99e5996f3",
+  "reading_pdf_sha256": "721724faf0a631476b174c024de88b48b65eefd74a7c64fb6d788c14e4fe8b28",
+  "master_bytes": 52570896,
+  "reading_pdf_bytes": 8368640,
+  "root_reviewed": true,
+  "root_review_note": "根实际打开300 DPI成品全部12页四组，逐格独立构图、39对白和9旁白、动态虎斗格与拟声、服装人物脸、昼夜和季节连续、真实泡尾均目视复核通过。双独立300 DPI建核及阅读12/12完全一致。"
+}

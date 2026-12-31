@@ -1,0 +1,13 @@
+# 023 景阳冈打虎 · 重制V2
+
+公版袁无涯120回本第二十三回，延续初版固定人物造型。12页竖版A4，44张真实独立原画，共7类正文可变分镜布局，正文使用独立角色对白气泡，少量旁白，不以AI画中文字替代排字。
+
+- [剧情与分镜](剧情与分镜.md)
+- [正式分镜](分镜.txt)
+- [逐格绘画提示词](提示词.md)
+- [阅读版](../output/03-武松行侠/023-景阳冈打虎-v2.md)
+- [逐页验收](日漫分镜验收.json)
+
+建议在完整第3卷修订版发布后采用300 DPI正式打印PDF。当前阅读版180 DPI。
+
+[直接阅读PDF](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-023-a4-reading.pdf) · [无损源图及阅读资源包](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-023-art-and-reading.zip) · [资源归档描述与哈希](source-pack.json)。源包恢复后可按原脚本精确再生。
