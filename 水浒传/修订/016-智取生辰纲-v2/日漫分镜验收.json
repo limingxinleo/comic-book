@@ -1,0 +1,286 @@
+{
+  "schema_version": 2,
+  "episode": "016-智取生辰纲-v2",
+  "approved_sample_commit": "a0884a96f133cc6a396589a05d8c874c5c7b4c88",
+  "storyboard_sha256": "fab65b896fb3eec9feaec2ccae4138ab8c3422ded965c44bdffa4ccdd4b422e7",
+  "independent_rebuild_matches": true,
+  "reviewer": "水浒制作逐页目视复核",
+  "pages": [
+    {
+      "page": 1,
+      "print_sha256": "dc2ed0f22583288f483304d31e0f103943cafe54f6405109fe35c6e81af21a3e",
+      "panel_count": 1,
+      "layout": "封面单图",
+      "action_reaction": "杨志天然本人左颊青记、夏季旅服与远景晁吴，戏剧封面。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 2,
+      "print_sha256": "e34d0b683c6d9f45eacc13738ce7c462d696cb05e572a526f263489ad94109e4",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "吴用揭晓015末匿名来者，晁盖、公孙胜相认叙礼。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 3,
+      "print_sha256": "8ea037c2dc6117c98d19c64f188222b9843e185993c02261ec56edb8ef44bc85",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "七位成年好汉聚首，七星梦应验，三阮分别。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 4,
+      "print_sha256": "608927a39eca16754e9189337ff640d5ac60c59c672d4bb2c37a5e7c813b7b16",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "梁中书蔡夫人商议寿礼人选，杨志受命，成熟角色同脸。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 5,
+      "print_sha256": "5ea988646b34e6a46e51fe9055120746b17aafd411bf0cc0211b90725819b5fa",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段不等宽反应格",
+      "action_reaction": "谢都管及二虞候出场，杨志接受责任，远景起行。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 6,
+      "print_sha256": "6e4b0bed651c0124505fd6e6c0d5afa7c4ebbce3ba6c7e38cfa0017fefdd3bb0",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "炎天暑路和杨志关切，虞候疲惫对话，老谢劝勉。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 7,
+      "print_sha256": "94c932601fa9cf17638b4beb14f4ce77070a8d08fed34c95495ec7f2edefb829",
+      "panel_count": 3,
+      "layout": "三横格不等高",
+      "action_reaction": "众人旅店叙述劳累，杨志忧虑，旅路炎日。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 8,
+      "print_sha256": "43e874b37e294623a8cd5e1ebdeadbab45d6c36b5de7e58d826fdf59c6ffe337",
+      "panel_count": 4,
+      "layout": "上不等宽双竖格＋下双宽格",
+      "action_reaction": "黄泥冈众人歇息，杨志和谢都管争论，有成人实际动作与反应，无伤害。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 9,
+      "print_sha256": "bd136ed5f9cce27a18ec80acf4f3109117911825a7fce13d2c903954dfaa21ac",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "杨志与林中七人相遇，成年原模型各自区分。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 10,
+      "print_sha256": "c9bf6926da16584b153c12b382409197999d9f584d8af5f06f69c273006873a4",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部并列竖格",
+      "action_reaction": "白胜携封口传统酒桶实际叫卖登场，同行者成人对话与午后林景，气氛过渡。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 11,
+      "print_sha256": "3ac48c00b25d2213405f549ba38470b2377ebcc760ebe6a04cd0905218f4dbda",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "杨志、谢都管及两虞候真实同场惊讶发现寿礼失落，空地及遗落普通旅行包袱，文学身份揭晓，不画危险方法。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 12,
+      "print_sha256": "e5861f03825e02a1d95a2b4b57b72ad4e45199f25f2423a82d687f9c53658299",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "杨志忧愁于失礼，走向平缓安全乡路，去向未知。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    }
+  ],
+  "mechanical": {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 45,
+    "narrations": 10,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 319,
+    "narration_chars": 86,
+    "page_breakdown": [
+      {
+        "type": "页",
+        "title": "阁中相识",
+        "line": 2,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 47,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "七人相聚",
+        "line": 13,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 39,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "寿礼差遣",
+        "line": 23,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 52,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "奉命起程",
+        "line": 34,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 28,
+        "narration_chars": 6,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "炎天路难",
+        "line": 44,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 26,
+        "narration_chars": 8,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "人心渐怨",
+        "line": 54,
+        "dialogue": 3,
+        "narration": 1,
+        "dialogue_chars": 20,
+        "narration_chars": 11,
+        "art": 3
+      },
+      {
+        "type": "页",
+        "title": "黄泥冈歇息",
+        "line": 62,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 36,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "松林相遇",
+        "line": 72,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 20,
+        "narration_chars": 9,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "午后山冈",
+        "line": 82,
+        "dialogue": 4,
+        "narration": 2,
+        "dialogue_chars": 25,
+        "narration_chars": 14,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "生辰纲失落",
+        "line": 93,
+        "dialogue": 2,
+        "narration": 2,
+        "dialogue_chars": 8,
+        "narration_chars": 23,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "前路茫茫",
+        "line": 102,
+        "dialogue": 2,
+        "narration": 2,
+        "dialogue_chars": 18,
+        "narration_chars": 15,
+        "art": 4
+      }
+    ],
+    "failures": [],
+    "mechanical_pass": true,
+    "manual_visual_review_required": true
+  },
+  "reading_jpeg_sha256": {
+    "01.jpg": "6b6d2317ee138ed703e2bb7721e9d1fcaacfcbf89e2311d088f3cd3a74edb714",
+    "02.jpg": "2e1c01c0a788f72b585c18bb434a495e1bed95fed76f86f6592b39b7447f906c",
+    "03.jpg": "8aacc78aa70b0c9d288218bff41ac1f664c227bb94fc8b2aa888a50820dff953",
+    "04.jpg": "b386e33ca5bf58ca0aa4b44a16a85fc4c94d2224ff78be187fc5c9382e68f9a8",
+    "05.jpg": "db9e545c88a7f5b33108243b20e69249bdf52d2127ba15e913ab5b7a27c436e8",
+    "06.jpg": "167eb0e60a9123e8f40752df08c455765d5564d369497516cacf639fbb90e8e7",
+    "07.jpg": "e02ca29238b8f66dbb36ccdcd5886817f28e0dbb96906a48dea22661db04103a",
+    "08.jpg": "cb6bb2feefc24da1d558af881f834646de90debc382fd2e417245d727dbbf858",
+    "09.jpg": "c21c4c5b3d086c4c188fee7d2519b006f2c726e82c671cf9d4f1b7381e05d146",
+    "10.jpg": "9104eb0e65b1df9ff6ffe1919e6d08c4f915848fb47e17515f7f408e59e43409",
+    "11.jpg": "2a51d144edad5ba3dce22d95127953c4738fd206d45bf943aebf8b663326e7ea",
+    "12.jpg": "403c03ffe2ea1ba90a91fa1eb157f2de946c9aaccc86916b97c1b4e757533a8d"
+  },
+  "master_sha256": "909e0766cd0c81880e83264ee0e5db18765359d1eb48cc0df18f02acf123ac2e",
+  "reading_pdf_sha256": "6d9effa01f4ed241cc201d742402da69510616bb7ec3472e408168bbda605f64",
+  "master_bytes": 49894249,
+  "reading_pdf_bytes": 8137930,
+  "root_reviewed": true,
+  "root_review_note": "根实际逐页审阅正式300DPI PDF全12页，定向要求10A白胜持封口木桶叫卖、11A杨志与同行发现寿礼失落的实际惊愕同场及遗落包袱画格，经重绘亲验；非空景旁白代替事件。其它10页实际嵌图SHA不变，七人梦聚、公孙胜身份、梁府任命、炎热旅途、众人反应、左颊青记及章末转折均清楚；不提供不法操作或伤害方式。双独立构建同源逐页精确。"
+}
