@@ -1,0 +1,371 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "sanguo-v2-025-art-and-reading.zip",
+  "pack_sha256": "044de831b9f44a8e603c498bc761720657ddabdd51f20cdab5b156a35645e9a4",
+  "pack_bytes": 57455371,
+  "manifest": {
+    "schema": 1,
+    "series": "sanguo",
+    "episode": "025-土山三约-v2",
+    "volume": "03-官渡风云",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/01.jpg",
+        "bytes": 946633,
+        "sha256": "b70153c416d22bfed07f9a72ee99a3fde39aec02db73667e08a0e6a9cc59ea59",
+        "git_blob_sha": "53aaa48646725aec99dd42acb8a7b8132b12fb40"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/02A.jpg",
+        "bytes": 952182,
+        "sha256": "6654bbb33601b757e70b837236d7d52f5714a9799829e85982da691138f8a027",
+        "git_blob_sha": "eb0b97e52c8d1bf7d8fa8ed0e9ac785190702c45"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/02B.jpg",
+        "bytes": 1106912,
+        "sha256": "1b39fed0b85cb098478388fb8e0ce7a3b54e6756498d4836d584b0682d326e0b",
+        "git_blob_sha": "9053ae0ffbd9e0d2c302de456b46af4b9dfa3fae"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/02C.jpg",
+        "bytes": 1028647,
+        "sha256": "cf41b736f7986cb01e4f6f6d0553f6e82fe2674fd4983eed27be96682e24991e",
+        "git_blob_sha": "ebc16d508506b0f8ae1555450b2bb24a5cf32ca3"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/02D.jpg",
+        "bytes": 1072434,
+        "sha256": "8502b2c3410fcc83230f9b6e4c3658805bcd422e7cca42abd881c5107405c3bb",
+        "git_blob_sha": "5ffe43d79d7a5a7b0deba7e16e622bd35690eaf0"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/03A.jpg",
+        "bytes": 1045413,
+        "sha256": "d2335e7f47231909b663a2b19c24273d88229877bd66050f5695d78b7f1d9972",
+        "git_blob_sha": "14a4e98fd22113c7b27a5fb02e66e5dcfc1453c5"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/03B.jpg",
+        "bytes": 828697,
+        "sha256": "8bbf907c1fdf36c382bb75b9e93cd8abea849064c2415b9b0d49932e72bcd3f4",
+        "git_blob_sha": "ba018853d488103375050521fc5b6963e029af45"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/03C.jpg",
+        "bytes": 769702,
+        "sha256": "75675d6865a41afc0bd71d20d3ab2c29d37c0f57467cddd4db0494c9c212fd55",
+        "git_blob_sha": "a25ff0dbece7707a042fdaca76223ea03b8afed2"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/03D.jpg",
+        "bytes": 1087088,
+        "sha256": "beb99a9ed51e0ab9efe650035b1a5a5fc559964dfb2527837ef1ec75f90de08e",
+        "git_blob_sha": "465e31ff8966979d444729a8b6077d98fa04a3a3"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/04A.jpg",
+        "bytes": 939037,
+        "sha256": "08f3895c8fa564c6abb58c79ec83f75fb4d2d3aebaa702cac9bbeb927da45f5b",
+        "git_blob_sha": "182806d5d55551a063af086c11da60d98bfc5fcd"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/04B.jpg",
+        "bytes": 836734,
+        "sha256": "95ddc0646093129f7144550aedabd08702d7d66011c83a9e3c7bec76fc6cac58",
+        "git_blob_sha": "462b688b48d209a588ec8fa7dda8da2374f3728f"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/04C.jpg",
+        "bytes": 885854,
+        "sha256": "55f4d3546e6e9ba8f5d2fef4ab0d11715f91719eada103c6076842a822020c96",
+        "git_blob_sha": "e3541e97e141dce82a925cefdb3b6f861c8beacd"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/04D.jpg",
+        "bytes": 1009650,
+        "sha256": "1bf7964096c87267102fe8b81de4382e04b3ca15d01395c37b683b6ab184e02e",
+        "git_blob_sha": "282adbff1475dea1026acc87803d54e4c76eca87"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/05A.jpg",
+        "bytes": 1102881,
+        "sha256": "d03e0d80221e18761fbcdba243952f027834de04809b65e3beab96e05871833a",
+        "git_blob_sha": "124420b0eb5da11e9eb4480666406fce58819a07"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/05B.jpg",
+        "bytes": 830851,
+        "sha256": "9b0bcaaa7dfde4857535352d0335077bdb6dd1b93a2d73b76301b8208aeb75a6",
+        "git_blob_sha": "a8447e3e3b53afee2733172941bd4ef927453d26"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/05C.jpg",
+        "bytes": 968749,
+        "sha256": "546ffe0be93bc6330ba02aca04fd0a383aa3d2ae0d70478af60119ffedbb69c6",
+        "git_blob_sha": "9fa533aa9221c162023d21906db4ffeb96f5de85"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/05D.jpg",
+        "bytes": 1046134,
+        "sha256": "5e560646fd4098cca9ca8d634f77fd26aa0a5940d3fc8a2bff0a4d613f97e14e",
+        "git_blob_sha": "12295da06496c45ffcaf155f520a9fe5f081faed"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/06A.jpg",
+        "bytes": 1144075,
+        "sha256": "50b3fb30f0f0c24eb62d016c02cc0e256e5cfeb7afaa642ed8ae1eec1db90d09",
+        "git_blob_sha": "b0431d629219d57e04fdae23023c0fdefa3407b3"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/06B.jpg",
+        "bytes": 1025911,
+        "sha256": "22c164022c6336782c731c0cf23d16ea2fc4c34340f4d1acfed24ddf749249ae",
+        "git_blob_sha": "b842ac09f83deb58682a3cc232f46481b84e7fb6"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/06C.jpg",
+        "bytes": 897477,
+        "sha256": "b193c7a147f8d43c8eb8b91be9591e04503310700477d22f322daca8ae87379f",
+        "git_blob_sha": "1ff5ab813b4519f522402d56306554f8c98ddef9"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/06D.jpg",
+        "bytes": 1139552,
+        "sha256": "16f3ea905ae8bc3f37479dd8ef708bbfff055738d1856ce46c33c76baa45cbb2",
+        "git_blob_sha": "ba5d0dc807af958ab27c3bee65a7ba1058070e25"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/07A.jpg",
+        "bytes": 728352,
+        "sha256": "f2fa4f80d7809f5cedaf8d2dacd7008640c4d51d5433895668e88f964721da62",
+        "git_blob_sha": "258636884bc6dbf0e7886275dfdb180ae765f5b8"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/07B.jpg",
+        "bytes": 838461,
+        "sha256": "43ac58ba802d1fd2690c0544f64dbac1ed262152c7af2db545935f8235a4ec33",
+        "git_blob_sha": "433c14a005d926dd017f3188c232df01e816098b"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/07C.jpg",
+        "bytes": 705044,
+        "sha256": "0db91802a90584a3756866d3ab235211871547c70964480f93a6350809f4ee25",
+        "git_blob_sha": "cb8b04bfa0760277e5fb4adec84e57fbde17b125"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/07D.jpg",
+        "bytes": 1160050,
+        "sha256": "c1531f1c957634efab8427c928452b807cdf20face6f70ba0f123c892f4746c2",
+        "git_blob_sha": "08329f36d34fc01ae2f9b25b28ab32445d529ea7"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/08A.jpg",
+        "bytes": 1067604,
+        "sha256": "46c1cbda07ce5e18fce33316abc3de7ab09a40cc7c56e63dc1a6e5e2d7c30e2c",
+        "git_blob_sha": "16f47feaffe5cd6f761ff1c714e89cfd0e74c827"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/08B.jpg",
+        "bytes": 1031547,
+        "sha256": "f4cac176f4a869f08f3a93ac37b7d61ce88bdd7e6361575557ae00d4e6556425",
+        "git_blob_sha": "e064b4870e7909c4a2725e5755fc094ed15f005c"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/08C.jpg",
+        "bytes": 1131587,
+        "sha256": "481e3bad2c660f555a3dc9b210240e468b68e3db295ec91bd1df8db799fd97eb",
+        "git_blob_sha": "917020424d7827515a136355f8a23fcfb569927e"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/08D.jpg",
+        "bytes": 1131989,
+        "sha256": "e63cc1b45f0f7853f9dfd3203384be563be72d1812632fc9c57cddf0bf03fac7",
+        "git_blob_sha": "a205a67bd18c4ebf9c8c7ab85c5030efd3b7b538"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/09A.jpg",
+        "bytes": 1039189,
+        "sha256": "fec70bb0ba7e8f99127b04d47d25c3d1d282b4e8bfd809ddc2cfcbbba070df56",
+        "git_blob_sha": "9e0f6754128b05891937f83faeeeb80a10024268"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/09B.jpg",
+        "bytes": 753858,
+        "sha256": "1396f00bebbcfb5500a8f55c397c2fca4e78abac5ee9081794827c2fb138dccb",
+        "git_blob_sha": "0f4830567b3446c19d8a6b201242082c6b037b28"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/09C.jpg",
+        "bytes": 831889,
+        "sha256": "3c5888b35820abe7133dd98ffa970b8857f93acd90592e54f1f2e12e63293a96",
+        "git_blob_sha": "ed0f922b313ece5acf3147b6e7f065fcc6cfca97"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/09D.jpg",
+        "bytes": 1037001,
+        "sha256": "6da48978aa592b1e89d73178937ac1f290d1a9ff447cb4db62578d99ac11829f",
+        "git_blob_sha": "f7ba1e427a082e391eec79d98ec4218d14f3f512"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/10A.jpg",
+        "bytes": 1092331,
+        "sha256": "30f91c61d1c15950f68e7a767507b0b1ac8a4fa3a303a8a876ea8bb7f086b7e3",
+        "git_blob_sha": "a2e1466d565492ef4fd29cad384eabc56db5b6c4"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/10B.jpg",
+        "bytes": 712923,
+        "sha256": "770f66bdd63c705741c6685d9b3b5c7a01992d8f4fffc07f86a2b9df3e9599d6",
+        "git_blob_sha": "abc3a413ccca2ba49b8583bd676a1993fef65f48"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/10C.jpg",
+        "bytes": 704490,
+        "sha256": "4ad7843900d2122d15debaf085cc630c2e32f211e1659861ffdd83dacbe7e597",
+        "git_blob_sha": "6d07dda84ad198cd936a7c6d3ca5529c60500d23"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/10D.jpg",
+        "bytes": 1026878,
+        "sha256": "b0428e1df87fea060d600862f40cdf46fd4eb4a1a92176d63478e18666cd1739",
+        "git_blob_sha": "1a70dc4a871dd8cc838b4818a2719c21cabe66e0"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/11A.jpg",
+        "bytes": 939591,
+        "sha256": "2fe594cfd0038008b8d490fc0b731acc00b253714a9b5db7efb1557c6de967fe",
+        "git_blob_sha": "8af5b71ac9c8eaffa84d808c837178430733f224"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/11B.jpg",
+        "bytes": 1059987,
+        "sha256": "e9c12c7115f8b6399b8d204627f3da1d15f67cde25131a8d2575a7453a77d35a",
+        "git_blob_sha": "55f5c0e93a2aa03578f8f0f104d2da01f46c22e2"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/11C.jpg",
+        "bytes": 702787,
+        "sha256": "8caac60d06613c389261b6767a55beb7238db35131ee2d931b17655d8f1b4250",
+        "git_blob_sha": "654afaa34bdf9ed6b0d372eff159e1b8c1a179cb"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/11D.jpg",
+        "bytes": 1084462,
+        "sha256": "070a854fa9fff57c35365ca99a02377133622f668ffd82114c3249a90aac2c2c",
+        "git_blob_sha": "8cd95caf1f03ee9c5e07202a456df32d0baf49b8"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/12A.jpg",
+        "bytes": 835690,
+        "sha256": "8ccb66b8e848c5a6874d95c8a2db1e646c4933172c698108b9819eb89eee2f12",
+        "git_blob_sha": "3feb41ac7a813a2714aeb1877557e64942851ff7"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/12B.jpg",
+        "bytes": 1115313,
+        "sha256": "0f197be0bde9475f03bed41c301df033525f0bf1d02259ff64b959e06bda7d52",
+        "git_blob_sha": "5609e6d8d581423c0521417cf64b04af569c0b29"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/12C.jpg",
+        "bytes": 1020794,
+        "sha256": "879dc02f667521eb9fde12ea28643a1d919c8f938fd42d96dfa42c681524d355",
+        "git_blob_sha": "e054111e0bd50f7eb1975d5acdf127d4bb3e3618"
+      },
+      {
+        "path": "三国演义/修订/025-土山三约-v2/原画/12D.jpg",
+        "bytes": 1049734,
+        "sha256": "30aa90792b01e0c0caa00363e1c960e621e2b04cd7a0970fccc1a9b6faeb8122",
+        "git_blob_sha": "e648d714112409506ef8a8daa27b235892556524"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/025-土山三约-v2/pages/01.jpg",
+        "bytes": 451332,
+        "sha256": "bdf5aaeeff6f25fc2efc5be317b899f3077fa8094442e8490ba1e8fad8de6ed8",
+        "git_blob_sha": "7e546b761726cf0ac1f5f7ba83a9f775db5e053b"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/025-土山三约-v2/pages/02.jpg",
+        "bytes": 505564,
+        "sha256": "1533b741798b4d5c39681167a6d62e5fca2b53bd80667a90a7511606291571fc",
+        "git_blob_sha": "4c261ab074b0e176d6aebfa18d2c9885b5cd6aff"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/025-土山三约-v2/pages/03.jpg",
+        "bytes": 508379,
+        "sha256": "015281d739d9027c85e6a946b52b2ae4d030091fbf57c205b7b08e9714fc946f",
+        "git_blob_sha": "fc86c42c607234d016d92980d71af62ae17ed862"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/025-土山三约-v2/pages/04.jpg",
+        "bytes": 440176,
+        "sha256": "7e36eeb02844c9ea392d68d59ecd77bbded433e3f51ff8984254f1d51ec1c092",
+        "git_blob_sha": "28b623dd3b9eed748a4caaf631b32a923b7a1fa9"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/025-土山三约-v2/pages/05.jpg",
+        "bytes": 520357,
+        "sha256": "d0c49e09723127871c3ebd90304ca594a839ac60b299a5340ff030f4c1cac26f",
+        "git_blob_sha": "e7e26d129897da5a6e972080ca45ef74183bcb41"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/025-土山三约-v2/pages/06.jpg",
+        "bytes": 570618,
+        "sha256": "caea6779144adc0cb2dbec7b368fef991478d54aa75df60be02f0112557bb197",
+        "git_blob_sha": "a075215e6ef96b1e50d4fd08f7379219caded172"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/025-土山三约-v2/pages/07.jpg",
+        "bytes": 462135,
+        "sha256": "acc28decc8840b37a6c950283076831a68b07775bd1f22a55e3e425851e70e90",
+        "git_blob_sha": "da9b7cc4ec7e397cfcda6aed9e29ac58a8024a13"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/025-土山三约-v2/pages/08.jpg",
+        "bytes": 558644,
+        "sha256": "f1396cb7a6e97174af80b1de0b91ce5f41ce73cb106ab6169162af2b056abf1a",
+        "git_blob_sha": "53a1c4d05471a48fec436dbf23ce878040422328"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/025-土山三约-v2/pages/09.jpg",
+        "bytes": 497462,
+        "sha256": "8c30826ce7f21c7ea52cdd4e2a37f7d4f78b4ad66c24477767c72117553d9fc5",
+        "git_blob_sha": "a1b8b73b2898da66a7f5e21d91323d5e1c6bf16b"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/025-土山三约-v2/pages/10.jpg",
+        "bytes": 474394,
+        "sha256": "5ed28b62b21f5f4307e02712fdded0ed9b0d2e8e92bc68754c2a484625dd4d36",
+        "git_blob_sha": "a9e69b00ae96646eb29070e77991245efad0f5ce"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/025-土山三约-v2/pages/11.jpg",
+        "bytes": 489733,
+        "sha256": "1b39d6218a895e585495fbe4a42f7e2da575ea0bc1333b4ff9729abde9ac6611",
+        "git_blob_sha": "e7063585421a5ad57619ef5e16cc42f36d93662e"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/025-土山三约-v2/pages/12.jpg",
+        "bytes": 466211,
+        "sha256": "158ec688485f16a88de7caafa98e57753364885d941da2e660f226d000553f1c",
+        "git_blob_sha": "d6980084289b4c9585880aca0b3ed668343de597"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/pdf/025-土山三约-v2-a4-reading.pdf",
+        "bytes": 8019928,
+        "sha256": "8c7f8083c91aa2fa3f35121fb614640614ba86a7a594fa07725912c757c2f0fd",
+        "git_blob_sha": "931c70bbea5899162742bd8ca512b17a71b46ea4"
+      }
+    ]
+  },
+  "reading_asset_name": "sanguo-v2-025-a4-reading.pdf",
+  "reading_file": {
+    "path": "三国演义/修订/output/03-官渡风云/pdf/025-土山三约-v2-a4-reading.pdf",
+    "bytes": 8019928,
+    "sha256": "8c7f8083c91aa2fa3f35121fb614640614ba86a7a594fa07725912c757c2f0fd",
+    "git_blob_sha": "931c70bbea5899162742bd8ca512b17a71b46ea4"
+  }
+}
