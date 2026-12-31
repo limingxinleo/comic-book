@@ -1,0 +1,286 @@
+{
+  "schema_version": 2,
+  "episode": "013-杨志北京斗武-v2",
+  "approved_sample_commit": "a0884a96f133cc6a396589a05d8c874c5c7b4c88",
+  "storyboard_sha256": "3bc10419f89b51ffe01bc40887700b9fec4b53037e977a656353487cf92946c4",
+  "independent_rebuild_matches": true,
+  "reviewer": "水浒制作逐页目视复核",
+  "pages": [
+    {
+      "page": 1,
+      "print_sha256": "ffa4bc4a54b7b84f94ca986ac344ba1bb84db77217b479af778049e5c290ff35",
+      "panel_count": 1,
+      "layout": "封面单图",
+      "action_reaction": "67C青缨银甲杨志与75红袍红缨索超，赤白双骏、东郭教场。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 2,
+      "print_sha256": "35ff72498859f31fcab7ccf2058612d924b69d87238ee87f4e6ffd91ad72488a",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "闻达为同袍安全进言，梁中书应允；杨周同场错向动态竞赛、文学道具和安全距离，赛后杨志胜、周谨失意。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 3,
+      "print_sha256": "7fc86e7889190549f01f6c279f3d8166f5b0c6b92e976f066e7c61b2f5eb5d4f",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "李成建议再试，成人赛前顾虑及观众反应、赛果客观叙述。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 4,
+      "print_sha256": "f4bfe0ccb86c2158a300e2a2bd6450dcbd8efde8f3a45fc895e944702de01887",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "索超为弟子争取机会，李成赞成，杨志应允。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 5,
+      "print_sha256": "68c9f60caafeefe779387735e82f228f6c67332e0acf7b1b281dc8b0c0f7a41e",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段不等宽反应格",
+      "action_reaction": "索超盛装红袍骑白马，杨志换银甲白花袍青缨骑赤马，两人赛前礼节。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 6,
+      "print_sha256": "e3d3b0ee0769657b05651ed8b4f22013eb6b26131dbabe5288389243df413805",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "杨志与索超在同场传统文学比武中错向马匹动态、可识别的古典道具与安全距离、无伤害，观众惊叹、闻达劝止。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 7,
+      "print_sha256": "fb8e281858c53d815eba0a46e64d37759b17d2b0606f349310ebcfd86550df32",
+      "panel_count": 3,
+      "layout": "三横格不等高",
+      "action_reaction": "两都监举荐，梁中书赏赐二人并同升提辖，成人友好致意。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 8,
+      "print_sha256": "9c8f6e76f20b2b82952a2b4001259bcd57756551524eb3ae56a1d9b48499c69e",
+      "panel_count": 4,
+      "layout": "上不等宽双竖格＋下双宽格",
+      "action_reaction": "东郭百姓欢迎、老者称赞，梁府杨志认真任职，索超敬服。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 9,
+      "print_sha256": "6b32ed16ba16dcde8f57b3f87de05d05e039aaff7e9a714b48e50ff850dcfbb4",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "端午家宴蔡夫人与梁中书谈蔡太师寿辰及备礼，尚未指定护送。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 10,
+      "print_sha256": "d554ba8023fd2e1106517ed015677eaaadd3e2cfbd455a43ecec4449a49bc089",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部并列竖格",
+      "action_reaction": "时文彬新任郓城，朱仝雷横领命不扰民，同脸衣服明确。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 11,
+      "print_sha256": "4cd84dfe729e6c3d499f14b771ff0ab89f6c34fb29a9d484a31277e348966d09",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "东溪红叶、雷横夜过灵官庙与同伴交谈，成年人安全场景。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 12,
+      "print_sha256": "e8b8396add5af063005c55879873585b15495fb720b77f9eaef6f021bd4251ff",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "庙中陌生大汉身份未明，保持完整衣服与小剪影，去往某庄不揭下回。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    }
+  ],
+  "mechanical": {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 51,
+    "narrations": 11,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 338,
+    "narration_chars": 100,
+    "page_breakdown": [
+      {
+        "type": "页",
+        "title": "闻达劝止",
+        "line": 2,
+        "dialogue": 5,
+        "narration": 1,
+        "dialogue_chars": 32,
+        "narration_chars": 8,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "再试胜负",
+        "line": 13,
+        "dialogue": 6,
+        "narration": 1,
+        "dialogue_chars": 38,
+        "narration_chars": 10,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "索超请试",
+        "line": 25,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 45,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "双骏盛装",
+        "line": 35,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 18,
+        "narration_chars": 10,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "难分高下",
+        "line": 45,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 24,
+        "narration_chars": 8,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "同升提辖",
+        "line": 55,
+        "dialogue": 7,
+        "narration": 0,
+        "dialogue_chars": 34,
+        "narration_chars": 0,
+        "art": 3
+      },
+      {
+        "type": "页",
+        "title": "东郭庆贺",
+        "line": 66,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 38,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "端午寿礼",
+        "line": 77,
+        "dialogue": 5,
+        "narration": 1,
+        "dialogue_chars": 43,
+        "narration_chars": 8,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "郓城新令",
+        "line": 88,
+        "dialogue": 4,
+        "narration": 2,
+        "dialogue_chars": 32,
+        "narration_chars": 10,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "东溪红叶",
+        "line": 99,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 30,
+        "narration_chars": 8,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "夜过灵官庙",
+        "line": 109,
+        "dialogue": 1,
+        "narration": 3,
+        "dialogue_chars": 4,
+        "narration_chars": 38,
+        "art": 4
+      }
+    ],
+    "failures": [],
+    "mechanical_pass": true,
+    "manual_visual_review_required": true
+  },
+  "reading_jpeg_sha256": {
+    "01.jpg": "8aadd82067202947d74d65fc6269bd6b0fdfc7f3a0ffb2a42e92045fddd1d5c8",
+    "02.jpg": "489811d85987ca06a90ad76613b7dc06a0a214562c0511b415d16e5ac51bbd0f",
+    "03.jpg": "43579a563c683a59c3808d188b255a5c6e65e006cd7ed93a33c841a7740d6a9f",
+    "04.jpg": "5a38d012b848b727aee5ab9fbd38ca57c3d111e8a9b18655eeef50d0023b1885",
+    "05.jpg": "6cb46e10fb93186e0c135dcea5966f4f77c02b90ed8fc381deeeb2c92e2c447e",
+    "06.jpg": "69c0bda580ec23302709ec40f943b02753f273d73a3c97068c2edd71a59c3b29",
+    "07.jpg": "a8bf7c140285efb1260a05bc8371a4b89ad89f7b85351746a3d6a05d18c317ef",
+    "08.jpg": "6d65aae5e34b99af8f4fbe4c05ec056896d3a81f73a1ce0bbffb5135192b4f70",
+    "09.jpg": "d2a3e760dcd80aa11bc701fcceb1b148a853429be1bd0ea5d86770fd253dc5d7",
+    "10.jpg": "37309eddd9b77cc2661469971cd3c0823174900c64399ebea765c37f904ec314",
+    "11.jpg": "c4ee6e39a60670b4e2c35a93392cda886f03e51b26d95e8e036b2da6e609f3af",
+    "12.jpg": "eaab2f5cabc7faa95d11905b70e7a8c59a557cb7ad89c7efb520daa53d540f88"
+  },
+  "master_sha256": "7bf83865d13253f6a8d2c6d3672353a302b04ec682a481fcd08365d0d4b2ff76",
+  "reading_pdf_sha256": "8f392200521eda2668ff71e747565ed4fe2305537aef90029d6bc7f7e12d9325",
+  "master_bytes": 45995238,
+  "reading_pdf_bytes": 7369967,
+  "root_reviewed": true,
+  "root_review_note": "根实际逐页打开最终300DPI PDF全12页；两处比赛格经要求重绘，02C同场杨周错位动势和06A杨索交错动态、赤白马、青缨银甲、金斧枪形历史道具清楚；左颊青记、07颁赏、08红花庆贺、11–12夏夜及悬念连续。气泡与旁白均清晰，双独立构建一致。"
+}
