@@ -8,6 +8,6 @@
 - [逐页验收](日漫分镜验收.json)
 - [阅读目录](../output/04-卧龙出山/040-火烧新野-v2.md)
 
-完整本卷10集合格后按原Tag统一发布300 DPI高清打印PDF。
+[300 DPI高清打印PDF（V2正式版）](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-04/sanguo-040-huoshao-xinye-a4-300dpi.pdf)已随整卷同名替换发布。
 
 [直接阅读PDF](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/sanguo-v2-040-a4-reading.pdf) · [无损源图及阅读资源包](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/sanguo-v2-040-art-and-reading.zip) · [资源归档描述与哈希](source-pack.json)。源包恢复后可按原脚本精确再生。

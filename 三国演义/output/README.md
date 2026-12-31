@@ -1,6 +1,6 @@
 # 三国演义 · 全集阅读目录
 
-> **第一至三卷已升级为V2，可直接打印；第095集亦有独立新版。** 其他尚未完成重制的旧卷不建议打印；[质量复查报告](../../质量审查/2026-12-31/README.md)。
+> **第一至四卷已升级为V2，可直接打印；第095集亦有独立新版。** 其他尚未完成重制的旧卷不建议打印；[质量复查报告](../../质量审查/2026-12-31/README.md)。
 
 [全集规划](../全集目录.md)
 
@@ -50,20 +50,21 @@
 - [029 江东易主 · V2](../修订/output/03-官渡风云/029-江东易主-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/sanguo-v2-029-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-03/sanguo-029-jiangdong-yizhu-a4-300dpi.pdf)
 - [030 官渡决胜 · V2](../修订/output/03-官渡风云/030-官渡决胜-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/sanguo-v2-030-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-03/sanguo-030-guandu-juesheng-a4-300dpi.pdf)
 
-## 第04卷 卧龙出山
+## 第04卷 卧龙出山（V2已发布）
 
 [高清打印（300 DPI）：合订本及十个分集](../第四卷打印下载.md)
 
-- [031 仓亭败袁](04-卧龙出山/031-仓亭败袁.md) · [阅读版 PDF（180 DPI）](04-卧龙出山/pdf/031-仓亭败袁.pdf)
-- [032 冀州易主](04-卧龙出山/032-冀州易主.md) · [阅读版 PDF（180 DPI）](04-卧龙出山/pdf/032-冀州易主.pdf)
-- [033 平辽东](04-卧龙出山/033-平辽东.md) · [阅读版 PDF（180 DPI）](04-卧龙出山/pdf/033-平辽东.pdf)
-- [034 跃马檀溪](04-卧龙出山/034-跃马檀溪.md) · [阅读版 PDF（180 DPI）](04-卧龙出山/pdf/034-跃马檀溪.pdf)
-- [035 新野逢贤](04-卧龙出山/035-新野逢贤.md) · [阅读版 PDF（180 DPI）](04-卧龙出山/pdf/035-新野逢贤.pdf)
-- [036 徐庶荐孔明](04-卧龙出山/036-徐庶荐孔明.md) · [阅读版 PDF（180 DPI）](04-卧龙出山/pdf/036-徐庶荐孔明.pdf)
-- [037 三顾茅庐](04-卧龙出山/037-三顾茅庐.md) · [阅读版 PDF（180 DPI）](04-卧龙出山/pdf/037-三顾茅庐.pdf)
-- [038 隆中对](04-卧龙出山/038-隆中对.md) · [阅读版 PDF（180 DPI）](04-卧龙出山/pdf/038-隆中对.pdf)
-- [039 博望坡](04-卧龙出山/039-博望坡.md)（火烧博望坡） · [阅读版 PDF（180 DPI）](04-卧龙出山/pdf/039-博望坡.pdf)
-- [040 火烧新野](04-卧龙出山/040-火烧新野.md) · [阅读版 PDF（180 DPI）](04-卧龙出山/pdf/040-火烧新野.pdf)
+- [031 仓亭败袁 · V2](../修订/output/04-卧龙出山/031-仓亭败袁-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/sanguo-v2-031-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-04/sanguo-031-cangting-bai-yuan-a4-300dpi.pdf)
+- [032 冀州易主 · V2](../修订/output/04-卧龙出山/032-冀州易主-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/sanguo-v2-032-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-04/sanguo-032-jizhou-yizhu-a4-300dpi.pdf)
+- [033 平辽东 · V2](../修订/output/04-卧龙出山/033-平辽东-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/sanguo-v2-033-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-04/sanguo-033-ping-liaodong-a4-300dpi.pdf)
+- [034 跃马檀溪 · V2](../修订/output/04-卧龙出山/034-跃马檀溪-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/sanguo-v2-034-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-04/sanguo-034-yuema-tanxi-a4-300dpi.pdf)
+- [035 新野逢贤 · V2](../修订/output/04-卧龙出山/035-新野逢贤-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/sanguo-v2-035-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-04/sanguo-035-xinye-fengxian-a4-300dpi.pdf)
+- [036 徐庶荐孔明 · V2](../修订/output/04-卧龙出山/036-徐庶荐孔明-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/sanguo-v2-036-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-04/sanguo-036-xushu-jian-kongming-a4-300dpi.pdf)
+- [037 三顾茅庐 · V2](../修订/output/04-卧龙出山/037-三顾茅庐-v2.md)（前两访未见孔明） · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/sanguo-v2-037-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-04/sanguo-037-sangu-maolu-a4-300dpi.pdf)
+- [038 隆中对 · V2](../修订/output/04-卧龙出山/038-隆中对-v2.md)（第三访，刘备见孔明、隆中问策） · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/sanguo-v2-038-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-04/sanguo-038-longzhong-dui-a4-300dpi.pdf)
+- [039 博望坡 · V2](../修订/output/04-卧龙出山/039-博望坡-v2.md)（火烧博望坡） · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/sanguo-v2-039-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-04/sanguo-039-bowang-po-a4-300dpi.pdf)
+- [040 火烧新野 · V2](../修订/output/04-卧龙出山/040-火烧新野-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/sanguo-v2-040-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-04/sanguo-040-huoshao-xinye-a4-300dpi.pdf)
+
 
 ## 第05卷 赤壁争锋
 
