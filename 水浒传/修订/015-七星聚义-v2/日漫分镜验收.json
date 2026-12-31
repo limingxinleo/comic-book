@@ -1,0 +1,286 @@
+{
+  "schema_version": 2,
+  "episode": "015-七星聚义-v2",
+  "approved_sample_commit": "a0884a96f133cc6a396589a05d8c874c5c7b4c88",
+  "storyboard_sha256": "0cd7c5c9337331bfdb726b605b746f6ad7bfc9a3004da2451bacf47af8425bc9",
+  "independent_rebuild_matches": true,
+  "reviewer": "水浒制作逐页目视复核",
+  "pages": [
+    {
+      "page": 1,
+      "print_sha256": "d7e7815bb75336e61ee709d7723150340b158f8ae6a28f6f3c8c54e21e3e2def",
+      "panel_count": 1,
+      "layout": "封面单图",
+      "action_reaction": "晁盖、吴用和三阮五位成年原模型、石碣村湖岸封面。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 2,
+      "print_sha256": "997af59900b3ad0f4a0b897287c8ca22ea17b4cc9dbca5889c559338608f9977",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "吴用向晁盖介绍石碣村三阮，三兄弟同场造型自然。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 3,
+      "print_sha256": "2c7f8cce1b556827f81d04a4eb9739a1d1569e63fab2fb30e55edd89079d0674",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "吴用至石碣村，阮小二重逢，询问生计。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 4,
+      "print_sha256": "d3bb0e8c32a368fd235eec76e0a2f8d696f5d9d749b187ca9c4eb74314227368",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "阮小七泛舟归来，吴用和弟兄旧友重逢、阮母成人角色。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 5,
+      "print_sha256": "ba7ae30246074ada8e22d630e12308f40d6974e928336237cc71488d94024700",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段不等宽反应格",
+      "action_reaction": "阮小五重逢，酒保招待，兄弟水阁叙旧。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 6,
+      "print_sha256": "e9e01180f65dfde11176c99f98e7ae4f4400c26a6df8d8290703b1ce64c5ffad",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "梁山泊远景和渔人生计，阮氏兄弟与吴用交流。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 7,
+      "print_sha256": "38b7278c57baeb4bc58ca963b770cb020a4b44ce77fcef1c79259ac26b0fdefd",
+      "panel_count": 3,
+      "layout": "三横格不等高",
+      "action_reaction": "夜谈江湖，介绍晁盖及刘唐寿礼消息，人物面貌衣帽一致。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 8,
+      "print_sha256": "5a66dbd78fc5b265821e7f85e0cff499c9fb8ccc11366faf37fa301e2b0f60e8",
+      "panel_count": 4,
+      "layout": "上不等宽双竖格＋下双宽格",
+      "action_reaction": "吴用引三阮会晁盖刘唐，六成人相聚。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 9,
+      "print_sha256": "d0d6945ef436a0416e749b6d1945eadc0f7dfd31651c95e517dc1195ab36e4a9",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "六位成年好汉信义相交，庄内相谈。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 10,
+      "print_sha256": "814f6b892ea19872806a33af3658cc191d60beedd9fc4664beb7ab9d109b42e2",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部并列竖格",
+      "action_reaction": "主管报告道长来访，道长与主管戏剧动作与反应，晁盖相迎。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 11,
+      "print_sha256": "95ce2aec66c9a244d44d61b2b7d0839d2684593e09227d1b31f33a306bd03e9f",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "公孙胜自报名号，晁盖与其谈寿礼消息。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 12,
+      "print_sha256": "67963b3fe59bb13a09ee124edbb03ecdaed873554dfde0f343759c2f6d2bf62b",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "匿名成年人物忽然闯入，公孙胜与晁盖惊讶，身份下回才明。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    }
+  ],
+  "mechanical": {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 55,
+    "narrations": 4,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 354,
+    "narration_chars": 32,
+    "page_breakdown": [
+      {
+        "type": "页",
+        "title": "三位故人",
+        "line": 2,
+        "dialogue": 5,
+        "narration": 1,
+        "dialogue_chars": 36,
+        "narration_chars": 9,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "石碣村重逢",
+        "line": 13,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 24,
+        "narration_chars": 7,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "阮家兄弟",
+        "line": 23,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 30,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "水阁相聚",
+        "line": 34,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 38,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "渔人生计",
+        "line": 45,
+        "dialogue": 5,
+        "narration": 1,
+        "dialogue_chars": 34,
+        "narration_chars": 10,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "夜话江湖",
+        "line": 56,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 42,
+        "narration_chars": 0,
+        "art": 3
+      },
+      {
+        "type": "页",
+        "title": "六人相见",
+        "line": 65,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 33,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "信义相聚",
+        "line": 75,
+        "dialogue": 4,
+        "narration": 0,
+        "dialogue_chars": 27,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "道长来访",
+        "line": 84,
+        "dialogue": 7,
+        "narration": 0,
+        "dialogue_chars": 37,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "入云龙",
+        "line": 96,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 37,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "阁外惊声",
+        "line": 106,
+        "dialogue": 3,
+        "narration": 1,
+        "dialogue_chars": 16,
+        "narration_chars": 6,
+        "art": 4
+      }
+    ],
+    "failures": [],
+    "mechanical_pass": true,
+    "manual_visual_review_required": true
+  },
+  "reading_jpeg_sha256": {
+    "01.jpg": "95f5794e8b6d93de08b57f7d2eabd9b9564f3397f4ca1cd6df781c6df28adf8c",
+    "02.jpg": "02421098e77bd0c755ab4d3b833f70c7222576a30a2d342c5eb67b85ff46d1d3",
+    "03.jpg": "0b34247523e40c3a21eb359b500adb049376aa01186d3f4d3237835666b07e35",
+    "04.jpg": "6627f09d5b4f0cb1c0a950bc1e129b481aa80f49c2cf7cade037d5c74fa865fd",
+    "05.jpg": "2e2efe8fbbde8e9b0bc5cec4b7579380fa25caaf3d7d774e9ec7759a6f301764",
+    "06.jpg": "1618f7a9e7dfd260b3240341a2266ed766bf698a9b930013a7f4d26da7b34218",
+    "07.jpg": "614696a4a4c99fc0e38bde1b4cde7d6206bf5beccd07205b573f07f1529e2091",
+    "08.jpg": "3d1922690765f3cde595e7e7e0736993c5779ade1b75aaa4740eb7c379b40496",
+    "09.jpg": "4dc9f32e018fdd6d7c508c3ed7328150063cdc2c8ba3139dcdbc91a5515dadff",
+    "10.jpg": "9b50671eb9bffe6ad7e0fca942ba656b49664db05c4ebfe88516dfddd141485e",
+    "11.jpg": "f917281b5b8ec53ba46c15cdf6eae904da8719cde3c05addc07522e14616bfef",
+    "12.jpg": "7a7933cc072c31bcc07878dd2dec07ff5bf1378a4f8d4b9ae50381e34239ce6e"
+  },
+  "master_sha256": "4515c98ffba5944131c8114729fd50db3b62d769ae12c25fa69c71461ed72bab",
+  "reading_pdf_sha256": "e4f82901c0d3d2e22e181b981bc43e9caeb77b3537e8916293d9ce51fbcbab50",
+  "master_bytes": 50330827,
+  "reading_pdf_bytes": 8006553,
+  "root_reviewed": true,
+  "root_review_note": "根实际逐页打开定稿300DPI PDF全12页，三阮水泊生活与会合过程，石碣村渔民生计，晁盖、吴用、刘唐与三阮六人认义同场，公孙胜到门及晁盖急迎，末页匿名来者从光中入室悬念均清晰。已修图的人物衣冠、人数、气泡归属正确，短泡尾视觉通过，双独立构建精准。"
+}
