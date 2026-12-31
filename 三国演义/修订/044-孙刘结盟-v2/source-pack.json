@@ -1,0 +1,371 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "sanguo-v2-044-art-and-reading.zip",
+  "pack_sha256": "995cadb4665916cb7e54d4eb7d9c43c31b5e90a4f863ca9425dac161a5c9c87d",
+  "pack_bytes": 66146997,
+  "manifest": {
+    "schema": 1,
+    "series": "sanguo",
+    "episode": "044-孙刘结盟-v2",
+    "volume": "05-赤壁争锋",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/01.jpg",
+        "bytes": 1129162,
+        "sha256": "60ab6496c481e2d5d71b87a3529be78699957de0d0014e84e7113652cdd4b207",
+        "git_blob_sha": "faebfeb2276503e4872a8832dcb41df39fa95cc6"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/02A.jpg",
+        "bytes": 1111700,
+        "sha256": "286eeeda935c2806b9978b08cdfc89048f56567ab183086592b43e661676b8db",
+        "git_blob_sha": "788f434bfc5e38d8d2fe36cfa138f63551c6d5b4"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/02B.jpg",
+        "bytes": 1193484,
+        "sha256": "0813b18ac4772077f5586d6920632d397b87d8149decc5cebf35ca7ef87066e9",
+        "git_blob_sha": "da6ddb0f64a6600e9a22805b6132df7d25871499"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/02C.jpg",
+        "bytes": 1231341,
+        "sha256": "86f700844ff77831e87ad30fa9cc4f1597708b36ac2264db05595bdfdb3862b0",
+        "git_blob_sha": "90e7cc8b2dfed5faf390d88a41103a68cf6d9e14"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/02D.jpg",
+        "bytes": 1183702,
+        "sha256": "7b53d94ddee69f42cf8db1e0deeadf5b093ccb351aefe428231be666280df84c",
+        "git_blob_sha": "913fbcf460a7ff470cead9c4cb1430ff9f53000d"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/03A.jpg",
+        "bytes": 1207171,
+        "sha256": "36b47eb8e9e48d6a1006566030b98221a70b8088a2318f92574eb841ea12d983",
+        "git_blob_sha": "65cdbb8e84f148f890283bf9ff116bd27a3b4169"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/03B.jpg",
+        "bytes": 1321001,
+        "sha256": "2e9f2ddcc355af70853248615c0246e3992be28ea363b9b1934599d7415ce7ec",
+        "git_blob_sha": "54f6a03d1978029c080202e0702787b077a60e97"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/03C.jpg",
+        "bytes": 1166877,
+        "sha256": "b7a9092fc8d6ab51d8236dafaae069fbe108b8a73c6ab3f531e77a503434d7da",
+        "git_blob_sha": "16de0d22ced2bc934a42af7142346f2e7305039f"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/03D.jpg",
+        "bytes": 1116832,
+        "sha256": "97f834b1a613ae2187a364c2b5fde0b36e22d85ec94bd647b36e742f14cb337b",
+        "git_blob_sha": "efffc20cdb97dfa29f77425bc57a54ab6a4a90d9"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/04A.jpg",
+        "bytes": 1175888,
+        "sha256": "a28d5d77661593aa90f0abb9b92f95e02ce76968a85c52c5bef9a8d9c7c64996",
+        "git_blob_sha": "68d1d87c161a576c91bfcdbfb0739ef6da482443"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/04B.jpg",
+        "bytes": 1191574,
+        "sha256": "2d3952a158a9f8f7183538feb14b6a17a1cc1e4672507a4aa4ff3319689ecff0",
+        "git_blob_sha": "ada4db93f65f286841e116d26b1a60450e9f33ac"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/04C.jpg",
+        "bytes": 1121841,
+        "sha256": "4669802aef1d9dfa5dc0e359f7ecd73c3bcd06cf8d2c87ee97fd134a6fa82d5e",
+        "git_blob_sha": "ea6c01b9d152c3f64db0a9f9dc6b16b4dfb4a5ae"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/04D.jpg",
+        "bytes": 1059459,
+        "sha256": "3057b9141945d034aebe193d7e9b9ecb991ac95d55fbb917c62a113829affd4e",
+        "git_blob_sha": "221f3945346d489a2797eaec3416368bf6339b13"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/05A.jpg",
+        "bytes": 991564,
+        "sha256": "62194688a76280f59e0c98501ba95e039b0189fab0bce6f6f4f543ff0262467a",
+        "git_blob_sha": "10d70d06a8d0b64bdc7b051865025a9f266988aa"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/05B.jpg",
+        "bytes": 1016447,
+        "sha256": "b0a9a7ebc7e44cc46d3445ca8f2b6c33874dec0d956613e379de34793bb2698a",
+        "git_blob_sha": "f4f87b519ce37ff959ce1829255a6da1d34b6e6c"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/05C.jpg",
+        "bytes": 1057599,
+        "sha256": "6cc65222d60508778796d9558d651dc4f6d1f7a04e133b8f77ad3c370f880c10",
+        "git_blob_sha": "98a3bf17f1f16690a8881cdb09584c74a4b0a7a9"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/05D.jpg",
+        "bytes": 1091134,
+        "sha256": "5d1a0f5978939e7e8ce6ae4c8e17387f3247287d1e18fe02a7668ac77ad5223f",
+        "git_blob_sha": "177600790eed2694fe065ec5275bce4d3db32f21"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/06A.jpg",
+        "bytes": 898181,
+        "sha256": "335de7fb5a87534378d06fee5721edb5eee56955406cc975a92e81f5f6700b29",
+        "git_blob_sha": "fadfc0fbd987096d77fd53995b3fcdb4abc9d6a4"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/06B.jpg",
+        "bytes": 1088138,
+        "sha256": "76d2255092db6d61f2c0cbf02ab6161deaff918c4d27aadedec5c332e3e157c3",
+        "git_blob_sha": "5fb7a3912cdc1d1422d630765b26873d21b61a44"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/06C.jpg",
+        "bytes": 1000007,
+        "sha256": "ac12b180891fe5bba0a5b98da718993d88d9eba4d5e21d9a80fc4b380418c3e9",
+        "git_blob_sha": "8b840e09a9a02e8d515de40b7136727f20cf5e59"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/06D.jpg",
+        "bytes": 1190277,
+        "sha256": "358802eeb51c0e3a44a31416b58da2b94af46249d42bf81df05f6caa83332bbe",
+        "git_blob_sha": "99c4ebf462f1014222f5088aa0aa5b1e53c0bb93"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/07A.jpg",
+        "bytes": 1123903,
+        "sha256": "25366ded55dd117b5c1d4befe816f35aa0ddc409f7d3591c9ed43a3daff29580",
+        "git_blob_sha": "4029bfbdd918fe9ed3ae62dca343488dd36bca62"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/07B.jpg",
+        "bytes": 1079783,
+        "sha256": "6448171c726208a2670c641590a2cb8bbe51546a35aa1f18a497b23ffb717780",
+        "git_blob_sha": "d9c06d9d8a1bef1ab9dba2ba28e20fb2caedcb4a"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/07C.jpg",
+        "bytes": 1158569,
+        "sha256": "3eacd62f595c533499a1a064cd1e0f5d681595751acc1ddf78e70d30f043892d",
+        "git_blob_sha": "a1bb7639390144e4026f1730c7cc66051687e560"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/07D.jpg",
+        "bytes": 1121153,
+        "sha256": "7364abe61cc5ae782f09981015ce100766238ce7a2d4d662ca4ecd356e4e5704",
+        "git_blob_sha": "84c04a8a9b7752059e7fce24e3178659e3144270"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/08A.jpg",
+        "bytes": 1147387,
+        "sha256": "b5b0b08cb0e8ecbb6c6c601c248a063e4ad383ee3c28c83dd91364039d4bd945",
+        "git_blob_sha": "fd04fcaf9b02d3d3667014cacfefc027a803fd78"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/08B.jpg",
+        "bytes": 1276165,
+        "sha256": "e86e6b887b8b758c0f6b84364926bbf6b6a71036dbaa925e56fcd6a4e78b848a",
+        "git_blob_sha": "a375765be94941af867349c399947bc603e20bef"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/08C.jpg",
+        "bytes": 1368023,
+        "sha256": "2a01bb37bd571b03aad10b8392ef68f37f485ae7a7937533324544fa10cd8ef6",
+        "git_blob_sha": "0d301be952f29711afe9395bfa396efca657b522"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/08D.jpg",
+        "bytes": 1185546,
+        "sha256": "446a3f2f787d4fca5f6a8f47e9bab42ecf4d70a793e44608fe78759757554af1",
+        "git_blob_sha": "615f395c89f57e68457ea0807c740f78bd8087de"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/09A.jpg",
+        "bytes": 1054731,
+        "sha256": "1de923bac32efea164d2f4d6f702d12cf1d4515570a2c049a7bae01226f66f89",
+        "git_blob_sha": "6752e2c06de00a1c1d79edc887ae0a72c19ff9c9"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/09B.jpg",
+        "bytes": 1136778,
+        "sha256": "4162272c3a7f96e786f629b5bba20c6aa58fa5d8e5520647facefe176387126e",
+        "git_blob_sha": "d5fc3d77dd74aca6c571777e7c0a548c9b98f070"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/09C.jpg",
+        "bytes": 1087997,
+        "sha256": "893c79174a7e69c44a0486876682ad44e69c3fd7cefd88038c7786555b516374",
+        "git_blob_sha": "988deff753827365770725b496ddeacb739c5608"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/09D.jpg",
+        "bytes": 1052641,
+        "sha256": "4168187c27d24d88094999d05b0d3d393fde5a15b31e4f3e458b34e893f5525c",
+        "git_blob_sha": "d11535ec3bb7206d165861f1eba1670a9aaaeb91"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/10A.jpg",
+        "bytes": 1025951,
+        "sha256": "7bfedb85542c53d3285db20eb26979457c4fcc64ec27dd3b601d541fb0167b49",
+        "git_blob_sha": "f046d68308ba7abc3d4d0417ecd02ac55b91d9ec"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/10B.jpg",
+        "bytes": 1122381,
+        "sha256": "20f18cdb2a5cc2171ac366521a6eef15fb6f78098ed1bb37a4ee89fbc38983c3",
+        "git_blob_sha": "0b07dc82db4993f7818be7c8b3bfcd455b844b56"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/10C.jpg",
+        "bytes": 1132419,
+        "sha256": "2c89a3ef5c847b0b2f0ca93303739a1e51cb50df7ab0040dbba4952a1ee8f485",
+        "git_blob_sha": "14ea2cfdfc2e34ed9a3a0fb65008aaef51ed6d3b"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/10D.jpg",
+        "bytes": 1067836,
+        "sha256": "df993e6c8ab1681620aaf934eb30b2b8e5f1ce890fae67b825b3783f361bf6a3",
+        "git_blob_sha": "027ea80df5ac80a2d28f518764a424762da3a938"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/11A.jpg",
+        "bytes": 1188232,
+        "sha256": "57851fabd5c202f23aaed73aead5b298183f77e43ae83b515360a754360dc18d",
+        "git_blob_sha": "9332cf2ec2affb8ddcb1af58db2d8ce6495ddf8f"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/11B.jpg",
+        "bytes": 1146153,
+        "sha256": "c8526be7b5d33b2dd2bfe541cca7dd90067d8b10dbe01cf02a2ec1dd4d7f6e50",
+        "git_blob_sha": "cc943550bec078634ca72513f2e3c4a17584d474"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/11C.jpg",
+        "bytes": 1039376,
+        "sha256": "180b6a100967fd6aa137322b3160b1e395c382607fcc6b54b8e61f95ca86254e",
+        "git_blob_sha": "2ac76e610bd429e888a735ba0e2f91e303038826"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/11D.jpg",
+        "bytes": 1169606,
+        "sha256": "7b76c666b90e04052d3010222318bfd2be02595e1d5640b05da4e0f3bf1c242a",
+        "git_blob_sha": "869f091576171c3d75b59e7dfc0df829d753cc3f"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/12A.jpg",
+        "bytes": 1124940,
+        "sha256": "77491a886127ae9e3fa10d6f0417b695e73c43ed5d1197a0bdea86a77c0eaa96",
+        "git_blob_sha": "9cd290d79167e1571c53053a5e6e4c606e1b6a32"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/12B.jpg",
+        "bytes": 1131245,
+        "sha256": "c69189a7118ce08edf457670d0d1a0dcf4fbfc7dac68de3fb4ba61bfb205970b",
+        "git_blob_sha": "96f4b82679c31e3733e234aa57bc0f3a53677dd6"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/12C.jpg",
+        "bytes": 1154087,
+        "sha256": "fcc4074b70643f566e9aebcdd4bb1e65c5410eb8d7e83e66b62a1d5002b6d0b1",
+        "git_blob_sha": "0b194dd24124238ce8b41c06af54d7157ba6f449"
+      },
+      {
+        "path": "三国演义/修订/044-孙刘结盟-v2/原画/12D.jpg",
+        "bytes": 1144386,
+        "sha256": "5e6438531830a94294b30ad50fd5b2a3b66240199fa6341858cd945974ed9e47",
+        "git_blob_sha": "9cf20a77cb6a3ffd2ed3de9a671e3a8b0ca79388"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/044-孙刘结盟-v2/pages/01.jpg",
+        "bytes": 447198,
+        "sha256": "c094edf9cb27bcdc4111971c28f6983fa25796b1e2cce18358d877893214ea70",
+        "git_blob_sha": "b9da363bf88ad8f39bc27d304f8913c5a641f2dd"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/044-孙刘结盟-v2/pages/02.jpg",
+        "bytes": 579528,
+        "sha256": "db01d5a9ad16ddf9751cb1cd1049ca60f14fe4f3b671f493bc97be96b3c84d0f",
+        "git_blob_sha": "2f3b8f046831cd5e985aced69712530edc76cc9b"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/044-孙刘结盟-v2/pages/03.jpg",
+        "bytes": 585348,
+        "sha256": "f0ca24423b57ecb3520314e730fa66b3e3b001b590c350f8cde44b1047a5c0f5",
+        "git_blob_sha": "15b068e70377c32ddbf6f8431ee31c09846e83e8"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/044-孙刘结盟-v2/pages/04.jpg",
+        "bytes": 551824,
+        "sha256": "a3404dc4653fb408e56a067fc2151d9e72a9447a69b87ef7951563e0c1b816e8",
+        "git_blob_sha": "669d57655b3c6ed89b3958ed1e9eb7cd198f53f0"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/044-孙刘结盟-v2/pages/05.jpg",
+        "bytes": 522145,
+        "sha256": "7f2ac35c2cc745da8627554f88d1e1bf4377dc01a9626a57f729e54cbc51a7eb",
+        "git_blob_sha": "6b5198cd0bda48b6d68259fab7e1719221b88855"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/044-孙刘结盟-v2/pages/06.jpg",
+        "bytes": 511452,
+        "sha256": "544a91ddb3f5741d23cdfb2e01ab9e15d5268628b1c9695a9907b765adddafec",
+        "git_blob_sha": "721b0d8df6c86ff68b06d2741547e090357d1140"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/044-孙刘结盟-v2/pages/07.jpg",
+        "bytes": 573364,
+        "sha256": "d94265ab5394469a99b8e624407e1fa73bb6ec35fd4fcab32903bc17c0989330",
+        "git_blob_sha": "57c4e3854864688e506b06afcb604930db653140"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/044-孙刘结盟-v2/pages/08.jpg",
+        "bytes": 609682,
+        "sha256": "4ebf2236fd6d14e4ce289f3496f6efbcc1a91b3dde0158c36a27255eb2c9b400",
+        "git_blob_sha": "56b440a9626465856907521ae33cc75ea447893c"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/044-孙刘结盟-v2/pages/09.jpg",
+        "bytes": 535629,
+        "sha256": "f7cceb95a4a0aaf44d8bfd3b1aa9617bf5a569b5ef41332d19ce5b78296a04e6",
+        "git_blob_sha": "eb8acae12390841faff475b3b6435958c5e11d4b"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/044-孙刘结盟-v2/pages/10.jpg",
+        "bytes": 546431,
+        "sha256": "099af8b4a07f00cb45c4906f45162b3f495e6c59785e4cd6502eaae757f891e2",
+        "git_blob_sha": "142cc39633f0e75510cf65da8900f56eb8868204"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/044-孙刘结盟-v2/pages/11.jpg",
+        "bytes": 560115,
+        "sha256": "c7c01db1590c11143c25aead209bb26871201841ce44c54124cc17c10dda0d8b",
+        "git_blob_sha": "c8f60b03739251321dffcb74a8f9ea24342a2f59"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/044-孙刘结盟-v2/pages/12.jpg",
+        "bytes": 566555,
+        "sha256": "acba7ebeea401e1380dfc686a948bc0b46fdffea16d7b7184f45ab9afacc3b6a",
+        "git_blob_sha": "eba412b43d1b5ca9c8f5a3628178c8cb2e194424"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/pdf/044-孙刘结盟-v2-a4-reading.pdf",
+        "bytes": 8750767,
+        "sha256": "78ad83ce9eeaee4e6ac7ccfdaa84323d7c25a8bd57c222b5d2fa867925e48de9",
+        "git_blob_sha": "6140b175576e2aee4e61f33a11c21d96ee4140cd"
+      }
+    ]
+  },
+  "reading_asset_name": "sanguo-v2-044-a4-reading.pdf",
+  "reading_file": {
+    "path": "三国演义/修订/output/05-赤壁争锋/pdf/044-孙刘结盟-v2-a4-reading.pdf",
+    "bytes": 8750767,
+    "sha256": "78ad83ce9eeaee4e6ac7ccfdaa84323d7c25a8bd57c222b5d2fa867925e48de9",
+    "git_blob_sha": "6140b175576e2aee4e61f33a11c21d96ee4140cd"
+  }
+}
