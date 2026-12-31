@@ -1,0 +1,365 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "shuihu-v2-023-art-and-reading.zip",
+  "pack_sha256": "c9f7b936e1df14344a1a6449eda08a91e182a679a0e6e37c95489a3207fc4839",
+  "pack_bytes": 58993174,
+  "manifest": {
+    "schema": 1,
+    "series": "shuihu",
+    "episode": "023-景阳冈打虎-v2",
+    "volume": "03-武松行侠",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/01.jpg",
+        "bytes": 1285771,
+        "sha256": "ca78e867f4f54ac9a6aa9fc22048289f6135c3511cfe94dbcc244ccddc12113e",
+        "git_blob_sha": "f94412286792cdf29de556728c5d58dcacf48a14"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/02A.jpg",
+        "bytes": 986084,
+        "sha256": "4b023c6b72f0b3ba127e2bdea95833715874a7fd888604ab89bbcc2c8f3b5664",
+        "git_blob_sha": "a79cb47fee6f9d1f8e9953412a4c3708995c8de3"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/02B.jpg",
+        "bytes": 716546,
+        "sha256": "4f5a3ad1162ef6abab847b663ea1f47df9e3f77aff2c7401d0a0d871ca17d312",
+        "git_blob_sha": "70b89c26d9e19a28abf57ede9d62dea105026230"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/02C.jpg",
+        "bytes": 849316,
+        "sha256": "fdb09b4ee35a350942b30769128f0084c270c7184ac53c8eda32a2f388e2057c",
+        "git_blob_sha": "c340039283064f10eacee03e572180c80c346374"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/02D.jpg",
+        "bytes": 987625,
+        "sha256": "79cc3be69f463d9b7fa0d718922392360eec29b78ee7e0509ebb51a46879228e",
+        "git_blob_sha": "7cae72056d79c39184edb9e75bdb3f77036d6ca6"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/03A.jpg",
+        "bytes": 1100308,
+        "sha256": "01c5324b66740079fa833c0378cc4eee325b13cb943187b56134386a12e42f72",
+        "git_blob_sha": "f6ee24a6126efa1737a7f14c2c991371b58398e0"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/03B.jpg",
+        "bytes": 864470,
+        "sha256": "71bd82f366d7c4cde7e6b6a480f358850dc7cd60324549725650ebeea58066ad",
+        "git_blob_sha": "3bffc3aa77ad058602cd4b9eeae2b9f26445d16d"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/03C.jpg",
+        "bytes": 1106830,
+        "sha256": "2641336190208d030cccb4c3d44ea457d60572e3740d165fcf9ab2ecbe417da2",
+        "git_blob_sha": "3fd95aa428579cc288ad5c2abfb2065c9511738e"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/03D.jpg",
+        "bytes": 1176726,
+        "sha256": "e53086d5265890d993672cb7501e8d22fbc7aba6ddc92871ac9b2ec7f030ce7d",
+        "git_blob_sha": "60a65cd9551fb6f64eebf0a460ca4189a089bb3d"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/04A.jpg",
+        "bytes": 1091005,
+        "sha256": "3fad4827473b0af33420c357b3efa7ac243d232d2216d46b180c92a48533c094",
+        "git_blob_sha": "ea29299643e9b55c046582cefd5b7896c53cc930"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/04B.jpg",
+        "bytes": 928806,
+        "sha256": "bdfd0d89df001573c098d8c30bcb1101c9120625fed4be602be6d0b31d5f1f6a",
+        "git_blob_sha": "a4735d7a6266bae6284257d6bc71abb12e11338b"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/04C.jpg",
+        "bytes": 872626,
+        "sha256": "21ab1088c0176ac2085387d5bf066e0202da23882a848419bd74a43f585a270a",
+        "git_blob_sha": "5da975fa7a8d901b6dc9560a3232cee945d92315"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/04D.jpg",
+        "bytes": 1088597,
+        "sha256": "ae41b1edeef5d4dfe254dd4cd5567855b8531d572cbe3748873fe6b6717eab04",
+        "git_blob_sha": "66c19ff2e0573d3e672e03fcd81e2b6bfa34bb4a"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/05A.jpg",
+        "bytes": 1053962,
+        "sha256": "aa1a8377217135ccc000d7ccb32e56e8764e138a3c077e2117dc48a89e168199",
+        "git_blob_sha": "cfbeff82f6ecc1c7251b141cd5cb6db9bca59e43"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/05B.jpg",
+        "bytes": 1003154,
+        "sha256": "473a4ea05bce401aad5da484fd77800d273f9dfb24d18755ae90c83b5451ee98",
+        "git_blob_sha": "0ffa517b611b8287c7b47475273d99e55b05ef5c"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/05C.jpg",
+        "bytes": 970587,
+        "sha256": "ced556f63a302ee7a816a4e9264f2d1d48c42222d51ca8a05d38df61dc281e7c",
+        "git_blob_sha": "b7075a8ddc117c3dda8415438e3b45ae53c667c9"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/05D.jpg",
+        "bytes": 988378,
+        "sha256": "ccf83e3ccbdcf9daeb1d22d9dd08e5089aebd99bac6ed63c29534feb8d14be7d",
+        "git_blob_sha": "238cbb6cd234ac9ac3a95af57b2671de11e4e1cc"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/06A.jpg",
+        "bytes": 1063169,
+        "sha256": "693090a27b024f3383e443e43c52cd75b69714227140c646b437e4138cdb3bd6",
+        "git_blob_sha": "6ae44c22400a3b7c64a60af23b63b525e1a9b9c4"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/06B.jpg",
+        "bytes": 925193,
+        "sha256": "0d44fdcff0477439fb54f3c732d1fa4a825281aeb7edc41037231787a7820f2e",
+        "git_blob_sha": "ccac42c21e00f6c76886221983306100cf847721"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/06C.jpg",
+        "bytes": 955752,
+        "sha256": "38630355dc156cd4bebf456e4c2560ae04f753f7621f8a89a728e4e398b4a817",
+        "git_blob_sha": "6a196ec91b729df1339a11414c90cac23a6c9794"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/06D.jpg",
+        "bytes": 970634,
+        "sha256": "04055606e0a78048c731287bf3424bedda90e31b42341897099732f8ed2e086b",
+        "git_blob_sha": "43c9444376c3723fe7e65bc6be0b535a278e05b1"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/07A.jpg",
+        "bytes": 1103249,
+        "sha256": "4c5543afc30da0a937559c6a064ee0bce4af9ee46e348d99c2881ae532277bfe",
+        "git_blob_sha": "91fa8f8485e6ab65d3f8559ad966bf26865cdc03"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/07B.jpg",
+        "bytes": 1412060,
+        "sha256": "3d5e793966848953b0063428161694faf85edf4049eec870dda95e7b733db19e",
+        "git_blob_sha": "47c6e3c5937d2ecb2fb922d96772f4076873d9d8"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/07C.jpg",
+        "bytes": 1223790,
+        "sha256": "bfc4fdae35bd16035a26dcad4c67f761e84ac28747dd59dc50b9a6ce521b5688",
+        "git_blob_sha": "9242ba569704e38c7ae8c7141896f4c4a4b5dcc0"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/08A.jpg",
+        "bytes": 979609,
+        "sha256": "0a202fba73c15d3e035e565218cc0a1a0198d0bdd158263b8e8c4d9839651e78",
+        "git_blob_sha": "df8920f87b778029c61388c7d438fdd7db5f988d"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/08B.jpg",
+        "bytes": 1349541,
+        "sha256": "d5e224b6e12c60ccca15e75bb5e3799751df61cdfb197ead713b122cab32ed10",
+        "git_blob_sha": "2096285769c252d3b62000d962ff744dfa35312a"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/08C.jpg",
+        "bytes": 996951,
+        "sha256": "1933349cab8a1aa265dfc0e527180284aefa402f55b89c5200fae727b55ba861",
+        "git_blob_sha": "07083c913823ce41e1f7e5ca738fbe2368e26c8a"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/08D.jpg",
+        "bytes": 792675,
+        "sha256": "b94972f1315cdecc1f26c8b7b3fea40863389960427618bd5fe9c51a0b656c06",
+        "git_blob_sha": "6c2aed4154f71931918551bca0d65b09c8e19c56"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/09A.jpg",
+        "bytes": 987716,
+        "sha256": "635e7378005b077b6822da69f696f95ad3a71e4b909fd8644da7559b62f94c9c",
+        "git_blob_sha": "f5db67a9af50e8aefc9df9d772a566619e249105"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/09B.jpg",
+        "bytes": 703605,
+        "sha256": "f513c36636b45f473e6897de4dfcfdc954256c57f64a0d6f2ed6638164ebe0cb",
+        "git_blob_sha": "b1f828dba58e9da6cd8445644c725d332a2de912"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/09C.jpg",
+        "bytes": 933509,
+        "sha256": "bfb54ac280b2e4229c788d5e175b9f0f3fb84e41f932f6e73e92834186e69530",
+        "git_blob_sha": "d99d1dab80a4c7f6d25dab71c6bc2c92a9acdef7"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/09D.jpg",
+        "bytes": 958892,
+        "sha256": "a0e23c5b894b6132da62526d4015c3beb0c7f30c3a0fdd5ac64ca068d3b71817",
+        "git_blob_sha": "006f30afd613edb9b4c77d640def6749eb61df98"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/10A.jpg",
+        "bytes": 1049358,
+        "sha256": "9687edf8005889498d15808a030cff2f56522838c4896b51e8c7bfa7db27fa97",
+        "git_blob_sha": "b4529dfa5d1970cce17e081d607530840542e396"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/10B.jpg",
+        "bytes": 1046535,
+        "sha256": "d56b932b82451fa3789dd3e1aded1036745e10e310e3048f3d7e125d0f9bea2f",
+        "git_blob_sha": "f50b548dc49d67b4f29fd5a90d23b229ea3007c4"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/10C.jpg",
+        "bytes": 1001316,
+        "sha256": "bf576966fdd2e03bb5a33ce378e649783c60d3edf9685676cfa985fe5bf25acf",
+        "git_blob_sha": "8b0c67c9e2a344764b25b747d271dc49f8bcd736"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/10D.jpg",
+        "bytes": 977560,
+        "sha256": "11a9d9f43954d43b8afb7324aefce6e8a3c303f70806e46d47341e3a98bcb1e5",
+        "git_blob_sha": "b0c8abcab56de1e46e15558cd0c49fc704e9149e"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/11A.jpg",
+        "bytes": 1030101,
+        "sha256": "a8db60359d9517e281228dc670cc41dab0530f1a34b6afbfb3985744bf51ac85",
+        "git_blob_sha": "be52fd6ca483551c1fa088549f138db86e87f0bb"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/11B.jpg",
+        "bytes": 809028,
+        "sha256": "6f64455a35217452be420b675de277e968201c67511737715e256f04e1eed7ae",
+        "git_blob_sha": "be0a8d445e38829510eaee8dab9d6d74bb8867c7"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/11C.jpg",
+        "bytes": 1106431,
+        "sha256": "0ade2cc50e6043c45d6f12d8f528fc84964b864cfc03bbfd74e49afa2de81379",
+        "git_blob_sha": "a0f35298600a1337545962cb3966366f855410f8"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/11D.jpg",
+        "bytes": 1020545,
+        "sha256": "80a05d020df4d15c673591ff054ff7e1843d757e892eeedcd197c25e626c6a63",
+        "git_blob_sha": "c607aeffed57c5134f895f620e4c3fd2b9595577"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/12A.jpg",
+        "bytes": 936616,
+        "sha256": "fb8f2efec246df76b046e459918c4761eac21ff8bd87fe3904320e644d42fbba",
+        "git_blob_sha": "5bd4acdd6455d22636d506646c9630e0e14e8799"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/12B.jpg",
+        "bytes": 1116324,
+        "sha256": "f6d0642d5d882cf02d35dbe768013bdbb83ab302b11910733191ca2f35647a50",
+        "git_blob_sha": "fdb186e6c629a991f35edc8352aac693a624be19"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/12C.jpg",
+        "bytes": 841107,
+        "sha256": "5fab33e77bf942a6864e2e121a9048e762bbe9f33290be3fd716e38eab0ff39c",
+        "git_blob_sha": "76c7b25b9133a6f32283b07eec048980e99e4798"
+      },
+      {
+        "path": "水浒传/修订/023-景阳冈打虎-v2/原画/12D.jpg",
+        "bytes": 751758,
+        "sha256": "1f681c024e401b323236e3d85d06a340640ed545e0af68b73ec751f97d496fc5",
+        "git_blob_sha": "89799e277d4ef175b02826da469bb5f77f98da2f"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/023-景阳冈打虎-v2/pages/01.jpg",
+        "bytes": 553817,
+        "sha256": "b66fcda293e342bb8c88aa6f40c6b21bbccb5774ec0353b6f161d0bd0be91251",
+        "git_blob_sha": "b6948df7ca34428dc1074f8c8ed2e6441188a110"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/023-景阳冈打虎-v2/pages/02.jpg",
+        "bytes": 468332,
+        "sha256": "5b1a69864dfa991d729dee866442b46aae90a4d90eb40758e9504c8c458d478c",
+        "git_blob_sha": "b9c4623f73961948c4c2c262bb427004a967feb4"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/023-景阳冈打虎-v2/pages/03.jpg",
+        "bytes": 566835,
+        "sha256": "f4b475e058ac8f024658484b12b2111ea8e0b70afaca2f7ecea89c33fd2baae0",
+        "git_blob_sha": "a4cbeac4b715d3c5f8d61a6825b7e79b1d03895a"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/023-景阳冈打虎-v2/pages/04.jpg",
+        "bytes": 539989,
+        "sha256": "30f75ceb326e8265a8662d70f9dde5cdfd8d567b84e3074296e0afb188c0e5a8",
+        "git_blob_sha": "06b13bc700873f3f60cf4b2ceee68c4eade9357e"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/023-景阳冈打虎-v2/pages/05.jpg",
+        "bytes": 543452,
+        "sha256": "346d30f8580d2135142072d189517f302394fb794e3dcb96f2b74efcab67d840",
+        "git_blob_sha": "05c3a6753512bc13d0aeadd7828aabae1c965f81"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/023-景阳冈打虎-v2/pages/06.jpg",
+        "bytes": 523721,
+        "sha256": "2292a7822c87eb76039d6fd5a067e5d63c07e5fe1288f242a95863602bf00946",
+        "git_blob_sha": "a542fec1c91e683cdccd208edb6f642c8b4d8579"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/023-景阳冈打虎-v2/pages/07.jpg",
+        "bytes": 640276,
+        "sha256": "1c85dca19b503972b97a82336e78686c63f1cc93967409710c74b714b92d647c",
+        "git_blob_sha": "75765ff8a9f6721a72b87f8833d9f8ebdf7ebd3d"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/023-景阳冈打虎-v2/pages/08.jpg",
+        "bytes": 539619,
+        "sha256": "31199842bca4dede7b4752ab098e0d2165f0d6c89bdf8bab0ed551bf6c44f89e",
+        "git_blob_sha": "bf15b1693f167a642301e2341b876ffe8a1ce9a3"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/023-景阳冈打虎-v2/pages/09.jpg",
+        "bytes": 526511,
+        "sha256": "91d28343ce0b4f6581ae8b61dcd28cb6a254333e3f48f9ef44cc1cdcc0478832",
+        "git_blob_sha": "23ee2f5df45d881d8c3c00c569c16f1c98834e0b"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/023-景阳冈打虎-v2/pages/10.jpg",
+        "bytes": 551906,
+        "sha256": "a3d3e54fbe531012d7b29634ec0fa1580bb27696ea69af03f05203ab6cfa99e2",
+        "git_blob_sha": "d5fca8f579f7f1471efed751daa1c090b536e423"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/023-景阳冈打虎-v2/pages/11.jpg",
+        "bytes": 498477,
+        "sha256": "634a022c54fe69c583fcd76139057b2e6cb13dddfbac8ff58f005b62d367eb37",
+        "git_blob_sha": "30be626567093fc3d5f335b8b3fdae7c746ac5fb"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/023-景阳冈打虎-v2/pages/12.jpg",
+        "bytes": 533911,
+        "sha256": "63aa5d14928b8e2a3d7f2835e0033fc087597168a4ca610d00180c2999b56a89",
+        "git_blob_sha": "5a7f97487311a43921517bf0f773bd858c72402f"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/pdf/023-景阳冈打虎-v2-a4-reading.pdf",
+        "bytes": 8368640,
+        "sha256": "721724faf0a631476b174c024de88b48b65eefd74a7c64fb6d788c14e4fe8b28",
+        "git_blob_sha": "46b98b72d45cba88d60db9f6b9f700c81129c329"
+      }
+    ]
+  },
+  "reading_asset_name": "shuihu-v2-023-a4-reading.pdf",
+  "reading_file": {
+    "path": "水浒传/修订/output/03-武松行侠/pdf/023-景阳冈打虎-v2-a4-reading.pdf",
+    "bytes": 8368640,
+    "sha256": "721724faf0a631476b174c024de88b48b65eefd74a7c64fb6d788c14e4fe8b28",
+    "git_blob_sha": "46b98b72d45cba88d60db9f6b9f700c81129c329"
+  }
+}
