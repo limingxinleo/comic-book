@@ -1,0 +1,286 @@
+{
+  "schema_version": 2,
+  "episode": "022-朱仝义释宋江-v2",
+  "approved_sample_commit": "a0884a96f133cc6a396589a05d8c874c5c7b4c88",
+  "storyboard_sha256": "ba821e2bf10c395f97969ad9a80418feb11778d6dc96f5f9edbaa3d558705759",
+  "independent_rebuild_matches": true,
+  "reviewer": "水浒制作逐页目视复核",
+  "pages": [
+    {
+      "page": 1,
+      "print_sha256": "45087e69407f67d1437a7db8e55313ce570ff5336edca0a8a95ee2fc1e93c11a",
+      "panel_count": 1,
+      "layout": "封面单图",
+      "action_reaction": "宋江105B旅服、朱仝78、宋清121及柴进49成年连续形象。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 2,
+      "print_sha256": "490b13a43a7f2fe7fc80df70a4aac506c0a684d33a9e75fe3113661bfc34fcef",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "官厅阎婆申冤、唐牛儿辩解、县官态度。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 3,
+      "print_sha256": "679ec2e2b36ef645c731e0b47fb8c956a5e488699ff74c9b724d9d0e15769d45",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "张文远要求查明、官府确认命案、唐牛儿被继续责问的客观事实。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 4,
+      "print_sha256": "43a2c1542c5fa0a39b12045d5c57cd6cadc41d76cc61e8bff16283bf33dc4167",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "宋太公另籍事实、阎婆坚持申冤，县官决定复查，不展规避方法。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 5,
+      "print_sha256": "d7ca20a4214c8fe675393819c2da87423058520faecb1389c64442607572b4df",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段不等宽反应格",
+      "action_reaction": "朱仝雷横奉差与宋太公安全相见。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 6,
+      "print_sha256": "ab429edf68dc38ac35ac09a7ea63082b356a744cea0bf007f11cff53d0f93636",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "朱仝与宋江普通厅内真实会面及情义纠葛。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 7,
+      "print_sha256": "c8593084ec05973495971b7818d1daa6d3e541ba1a5222985e6c1aea1770b7d8",
+      "panel_count": 3,
+      "layout": "三横格不等高",
+      "action_reaction": "两都头回县，唐牛儿判流放的客观后果。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 8,
+      "print_sha256": "ad789fe0939d7898c02fc24600fd7fa7c531411712fcadec9681eebecdd66d21",
+      "panel_count": 4,
+      "layout": "上不等宽双竖格＋下双宽格",
+      "action_reaction": "宋太公、宋江宋清成年亲情告别，105B白衣旅装。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 9,
+      "print_sha256": "b66c8da8e3fc19dd060c707e29dddb6454d1a4d4fbea84e808bc8b3d0233174a",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "宋江宋清赴柴庄，秋末冬初景。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 10,
+      "print_sha256": "6717bcac806e899046844961afe5ef9cac597984fed09ba100fb242aecd727a5",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部并列竖格",
+      "action_reaction": "柴进等三成年相迎，宋江坦诚犯案。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 11,
+      "print_sha256": "d48de6e613767fd9148e626f0d3e996710ec7218dbde9cb772011e405733b6e3",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "宋江与陌生大汉真实误会，柴进解释，非接触无伤。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 12,
+      "print_sha256": "e1851b8b4dd869c4f44606e3e0a0c25a78c6fd7d56cda3f008b735fb0d730ac9",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "大汉识宋江并真诚道歉，宋江问大名本回不揭晓。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    }
+  ],
+  "mechanical": {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 61,
+    "narrations": 3,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 405,
+    "narration_chars": 44,
+    "page_breakdown": [
+      {
+        "type": "页",
+        "title": "县衙问案",
+        "line": 2,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 49,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "公堂偏私",
+        "line": 13,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 28,
+        "narration_chars": 15,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "阎婆申冤",
+        "line": 23,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 40,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "两都头到庄",
+        "line": 34,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 43,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "故人相见",
+        "line": 45,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 37,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "县中回话",
+        "line": 56,
+        "dialogue": 5,
+        "narration": 1,
+        "dialogue_chars": 30,
+        "narration_chars": 14,
+        "art": 3
+      },
+      {
+        "type": "页",
+        "title": "父子话别",
+        "line": 66,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 31,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "秋冬登程",
+        "line": 76,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 36,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "柴进相迎",
+        "line": 86,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 34,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "庄中误会",
+        "line": 97,
+        "dialogue": 5,
+        "narration": 1,
+        "dialogue_chars": 28,
+        "narration_chars": 15,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "不知名的大汉",
+        "line": 108,
+        "dialogue": 7,
+        "narration": 0,
+        "dialogue_chars": 49,
+        "narration_chars": 0,
+        "art": 4
+      }
+    ],
+    "failures": [],
+    "mechanical_pass": true,
+    "manual_visual_review_required": true
+  },
+  "reading_jpeg_sha256": {
+    "01.jpg": "27d770ed65af85b6a58ea1837d67f8f4095bc7eca6de3249846c4d0ce3b02b47",
+    "02.jpg": "08a5e27d8a1de4e14cc02306dffebb6291d54e519a74d7e5c8bdb78e52461628",
+    "03.jpg": "7dd0103f282f5d42676edee6500328ddd49fe76a2d6ad29e2f0ccf8f87324f79",
+    "04.jpg": "9bda1d9040a5ee3eaa5dad9b859c057e089d180a61a7e5a8727837980aa321c9",
+    "05.jpg": "7aa7ec5a7d6a1f451b2e856bc511ddb147859e59682b0d9921a048dbf72aa867",
+    "06.jpg": "08b1ba48591bec643f63e67f621649d3e5d44ae0e70ca595330e54d6b652e75b",
+    "07.jpg": "875f6ca6b91e5580fbb1508b65a933ea039c15c65b978c1d2f972009a855736f",
+    "08.jpg": "c0af08a07922f371ab94b238649456bcec68c8cb366bb421ca10b0ee2ff25190",
+    "09.jpg": "b28fa1af1b908ae64af79ae2eb6f6c8c48786257dfbc1553f179092d8e051f3a",
+    "10.jpg": "2fe35776e27a1fee048346751aa76b2c5b873f2730ca7075e33f809da535209a",
+    "11.jpg": "529860656d1431620ee6e766f8279bb371387f206065f543cc99d2f686536960",
+    "12.jpg": "93d76a22c074dabd731249542647f5aff316d0790cc0b86c239b72a006f35e17"
+  },
+  "master_sha256": "fb4b514c9d7424fc428ecd9a8032e8f6721b5a7221fbb846b590658195ced3d7",
+  "reading_pdf_sha256": "eec1ea59399b79b6c60d98f6f260fbf3a79d20d959349fbc74d9a8503f333eff",
+  "master_bytes": 52289889,
+  "reading_pdf_bytes": 8451430,
+  "root_reviewed": true,
+  "root_review_note": "主审实看四组12页；县衙问案阎婆申冤、唐牛儿问讯及县官反应、雷横朱仝宋太公各人固定脸衣、06C室内单人朱仝及07B三人县衙正确；宋江与父兄告别暖褐父衣、09秋季乡径、柴进接客、11黄昏回廊争执与调解，12夜间互认与悬念均独立动作。气泡尾、文字清楚、多个真实版式、双300DPI与阅读源严格对应，认可。"
+}

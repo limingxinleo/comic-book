@@ -1,0 +1,365 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "shuihu-v2-022-art-and-reading.zip",
+  "pack_sha256": "f57af66cf5ed16e27ac2e63585b34829f2dfaba33e8af44add468e19a80a8e3f",
+  "pack_bytes": 61510048,
+  "manifest": {
+    "schema": 1,
+    "series": "shuihu",
+    "episode": "022-朱仝义释宋江-v2",
+    "volume": "03-武松行侠",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/01.jpg",
+        "bytes": 1380190,
+        "sha256": "2dc5624c70d6fe2f1eedd30257a009bc55d0d421b1eb7df6555e2782ae361a3e",
+        "git_blob_sha": "01862155ca50471c1e307d4763740bf62e20dd93"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/02A.jpg",
+        "bytes": 1085185,
+        "sha256": "33b2d4c5770b8b8e19b78f51260de8a26d340ee1d3a41f268e90330da990d1d0",
+        "git_blob_sha": "6056a83d7adb23367a9c3071a9526b5d395fa21f"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/02B.jpg",
+        "bytes": 1019584,
+        "sha256": "ee58fa16a7dd79be701e47c80074bf11e30354a8643325413de9b76f8e97a144",
+        "git_blob_sha": "32d6a06bd1ef02520eb5b82da38f419379e98c37"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/02C.jpg",
+        "bytes": 1099527,
+        "sha256": "354533076e2162211d8c20220cd97f09c1f5f2dc7c3d15d78877b1917a1385cb",
+        "git_blob_sha": "bd50be16bf538a2c87cc107ebacac555b753e2c5"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/02D.jpg",
+        "bytes": 1122693,
+        "sha256": "d14f8f7a9cecc22bee2a3ebed5ac97d4af4fa3bb321bcb99f60ae19395da2c0f",
+        "git_blob_sha": "e336aedb6d902c7694df05cdfc24dc5f1d003628"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/03A.jpg",
+        "bytes": 1012707,
+        "sha256": "1ea560755f8b0cbd761e0e174f3efa048be43cac7ea9deedd3ddb5e5d21db5b7",
+        "git_blob_sha": "38f756d184cbd11cf10b6099b1327ad3f72e7608"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/03B.jpg",
+        "bytes": 1080513,
+        "sha256": "a94812de65f3b58aff1e8d6ee2b4fe5fc88462ab39cd6ec301895c06d4b6bfbf",
+        "git_blob_sha": "17326390d8c41dad0059952c7292c9dc3b795dd0"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/03C.jpg",
+        "bytes": 997823,
+        "sha256": "f3b9e4d2cf33791becebf10f8145a96751360409446b723d59a417f894950042",
+        "git_blob_sha": "e8c2957a4be4b363960184b87805235591d769f7"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/03D.jpg",
+        "bytes": 1089564,
+        "sha256": "d587f5ac696e8a3ab809818dd65b0c67dec6bcaf1f9aea38831647c386326e30",
+        "git_blob_sha": "72aeaad746612bf6ba5881f968f93d626939a860"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/04A.jpg",
+        "bytes": 963575,
+        "sha256": "b24f59d3e82c0983afb380f06ac9c74c092ca8d27eb80cc10c5da2d5cbcb854a",
+        "git_blob_sha": "a1da7b119fd6924a909a1800e619a41eb01a057f"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/04B.jpg",
+        "bytes": 1103066,
+        "sha256": "1426e96d5f04549d73ec8ea9388d604b6298c2090b255b83689e057961d2c21b",
+        "git_blob_sha": "22dc0ac6a42a1eae30041a19cc0fe08f1f4c6855"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/04C.jpg",
+        "bytes": 1080576,
+        "sha256": "30798b7ddf395f99ac13c0eeb731fb3ecb6400c08f03104e72e73e514d95545a",
+        "git_blob_sha": "6f3e9b7f134593158bf336dea510b60588945535"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/04D.jpg",
+        "bytes": 1052484,
+        "sha256": "b9cc0aee6fe56c736bc68f4e8658f7b2ae317de14d6c3633aaa716b581e74980",
+        "git_blob_sha": "658bf5e44e0a7588d604a6c6e996b7be1e4101ab"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/05A.jpg",
+        "bytes": 1122672,
+        "sha256": "51a28247a03a9a4eb933794eb13d3cbfa3ec8980c770e9b870e5754f7241019f",
+        "git_blob_sha": "620566ced75341be9800b967e4e1618fbe3206b4"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/05B.jpg",
+        "bytes": 1047076,
+        "sha256": "fd748e92843dc92df66b10c1d393a4a66575058105b9de836cb98317471e63e0",
+        "git_blob_sha": "913e608bb70a4f6a1eebcb47c470debd9f85abcf"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/05C.jpg",
+        "bytes": 1029803,
+        "sha256": "db03f3310ca827a1ac6352cc97c873714c950858ce4d09ec425236b345926409",
+        "git_blob_sha": "f33c6079ffb11d70cda4c47feb5f03f4f38201d9"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/05D.jpg",
+        "bytes": 1031135,
+        "sha256": "fdd4b6e64906cd00746756d84e63eab234eb8bc074890d2663f7dedde6161bab",
+        "git_blob_sha": "26a3f17b306a4f8afbdd44593e5b874ec7730f4c"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/06A.jpg",
+        "bytes": 1092409,
+        "sha256": "a0f86e18580629175f2bcf1cf2f0798c96adac2bf5bad697c353e2fa95718fae",
+        "git_blob_sha": "ab51a1e9b35dbc29cd1d6290e4105a7f86a05b32"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/06B.jpg",
+        "bytes": 815026,
+        "sha256": "8ed95c4c9e696031aaed6650c500bc048e1d59602d2792a44f3e2426f24360f9",
+        "git_blob_sha": "fdc993dc78f0f7bee7c9b3d3bdb6e6dfddba84aa"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/06C.jpg",
+        "bytes": 945654,
+        "sha256": "cce6b68f62337f6a1044992ce81756f22e6e21373688b4bd9e0ade5750c69254",
+        "git_blob_sha": "606f0c62adecac67dfde65eb02f3825dfd218f46"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/06D.jpg",
+        "bytes": 1009389,
+        "sha256": "1cc641cab552da6335ab12b8409791e79d0f7049db90701f19fe77f05ba4c127",
+        "git_blob_sha": "633e0ab2708787c5a29c5e6666b013b0cae569a8"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/07A.jpg",
+        "bytes": 1074471,
+        "sha256": "1890aa79d305d531705cd949d3d4df4d1f3ef76371b3aea346af7b652618003f",
+        "git_blob_sha": "6c0f51387582fb0040d623723f8ea99c2bdfa84d"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/07B.jpg",
+        "bytes": 1062795,
+        "sha256": "4033d89c40cba4ddcc741337ee86aca8a91a1a5745b769f0a5a98b8452b82a12",
+        "git_blob_sha": "0d86c895f9682a0e6d2511a16a55a6bcd06a4379"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/07C.jpg",
+        "bytes": 1109504,
+        "sha256": "3fb44b6768427557eeb821334fd7b30b2205188d52edd1a8be5f961f4f129214",
+        "git_blob_sha": "67397ea491e385f1a4739858c027fe9f69c9e38b"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/08A.jpg",
+        "bytes": 1017029,
+        "sha256": "76ef2b8ba3801bda8796131831506a90f594fb136cc73c07a958cbdd36f8def3",
+        "git_blob_sha": "1a3e84820dec3820c4da8c6b0938d3e3bd8664fe"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/08B.jpg",
+        "bytes": 1027620,
+        "sha256": "cddf7cfdebd42192d6e25a902568573ec0ca4ff33bd6d0a5096ef9a06f4b92d1",
+        "git_blob_sha": "59a48e892bc3b59253681c3a18ea783ee694b0ea"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/08C.jpg",
+        "bytes": 976502,
+        "sha256": "e1d7c02d73be88f2b61c244e5be368c049602cf178707eb698fe1e5fd38045f0",
+        "git_blob_sha": "f054a09853c26e20d028e48ddfc885ad3dd745fb"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/08D.jpg",
+        "bytes": 1117308,
+        "sha256": "f3b42e7f7abe7fc5fa9e3e90142a866f96a92c7c6ece587a86aaa31f9f265810",
+        "git_blob_sha": "8552126a22ede005729ff623e02a36b791f15120"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/09A.jpg",
+        "bytes": 1148004,
+        "sha256": "98b32269294c0beb8141240bfb0d3c84863986933a31611771faad9dd8ec5225",
+        "git_blob_sha": "5fb73150dc7f39716e47435a08be23e949896f2b"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/09B.jpg",
+        "bytes": 1166114,
+        "sha256": "3bc6815a1cfb97a70ca30adec7baf4bfb9d4703ffdae28d9087878ec525817ae",
+        "git_blob_sha": "960f1829d46ded4081c926192cf654d8e90b04e5"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/09C.jpg",
+        "bytes": 1069464,
+        "sha256": "4317c49dd51c9a8b4f0d9cb0ff62a6e7ce7ee74ed2ebef3f1a6fa07a1c4211a9",
+        "git_blob_sha": "7542bf7a425346866c02b40ebe1c36b5c438055b"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/09D.jpg",
+        "bytes": 986371,
+        "sha256": "f97cb451b6c9754837de9b56c4decc47f65b6beddc2d2bd94720c51bf4c28533",
+        "git_blob_sha": "0c854df86f41ef22fe2361d21e407457b26ccd1a"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/10A.jpg",
+        "bytes": 1051458,
+        "sha256": "50697b7d50d4f56d85ba0398f4199ced9d8e112ce9015000e84d6183e8347baf",
+        "git_blob_sha": "ab7e07048a8bb0083ee988179e8ef78066185870"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/10B.jpg",
+        "bytes": 1222896,
+        "sha256": "fe5ae3feab80dfa14d25af0557c1aa963a2680caa71ca5713c4c0487b5cebf3c",
+        "git_blob_sha": "af379e1caaad19e175a49fc2852132d908ce8826"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/10C.jpg",
+        "bytes": 1067080,
+        "sha256": "99d65f7da92b545e17ed6f8cd093e4e40108965b4bf063e65ec2b8c72002244b",
+        "git_blob_sha": "551eda2b86c819964468df9a80e14bc5575c4468"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/10D.jpg",
+        "bytes": 1128561,
+        "sha256": "e026d514ef136f87de4507fcabedc4024d432063dcfcc319aa91824f3f2243d9",
+        "git_blob_sha": "263935cd88960fe1bdd17f5bc1e5784d3232505f"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/11A.jpg",
+        "bytes": 1051751,
+        "sha256": "801f2aa3dfac2fe61e0cf9a5afe3a857cd31e69b618fde6b1b248c40bf4ed310",
+        "git_blob_sha": "72fdce09c6c87c68557b06863e795c878936b7fd"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/11B.jpg",
+        "bytes": 1010427,
+        "sha256": "2ce466e5ae0aa78c1d46ca8f8929a968e96280e7ac91d56b066e16071bc7ab6a",
+        "git_blob_sha": "a413e4d88fcec622b7b4aa9b1daddf1a0b79ddcc"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/11C.jpg",
+        "bytes": 1039940,
+        "sha256": "45859af0011c96e5bce9af47dc441169eadbf92ef8aa4c86f55cde8804b603a0",
+        "git_blob_sha": "0e71fb95be6af3fb2c1892964535c23756906cf8"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/11D.jpg",
+        "bytes": 964325,
+        "sha256": "f3fbbfea7b279854341bfd12f978264268ce7aea7da79bb1393f8500d0b38591",
+        "git_blob_sha": "aae55b789ee7213a6c3572dbff0d4545831be247"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/12A.jpg",
+        "bytes": 1094220,
+        "sha256": "528928508e1b58c0653fd8fd917b55816ae1f8ef42b6f95a41f0317bc4e4e3c6",
+        "git_blob_sha": "4bcf3cce5618ff6528f00bd80f7d2af2f2ff924c"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/12B.jpg",
+        "bytes": 957855,
+        "sha256": "a4ecd617f0c65208b33dface307cd6b0fd5014a116faa0871ee03134a632d66c",
+        "git_blob_sha": "6b372d67e2ceb03b1488f9f4952920492a679c2b"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/12C.jpg",
+        "bytes": 1075652,
+        "sha256": "0c88185d2e0ba94b0889aa9fc711ead009c5d79d1a0fc1a37aaa4a7a57b4b87f",
+        "git_blob_sha": "8fe8bda51a009aaaa28195dcad31579bf7c70982"
+      },
+      {
+        "path": "水浒传/修订/022-朱仝义释宋江-v2/原画/12D.jpg",
+        "bytes": 1045263,
+        "sha256": "77e7e39eb0c72b322476f72bd715609e6a57f374a1735c8981baa8ecd412f546",
+        "git_blob_sha": "cfab1fff3dd5da794d53fc3957029443398ef6f0"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/022-朱仝义释宋江-v2/pages/01.jpg",
+        "bytes": 548705,
+        "sha256": "27d770ed65af85b6a58ea1837d67f8f4095bc7eca6de3249846c4d0ce3b02b47",
+        "git_blob_sha": "89f34a269202f0175d4a6ecee77f3b67c7abf036"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/022-朱仝义释宋江-v2/pages/02.jpg",
+        "bytes": 526655,
+        "sha256": "08a5e27d8a1de4e14cc02306dffebb6291d54e519a74d7e5c8bdb78e52461628",
+        "git_blob_sha": "ae0bd164c0c7b68056433d9b1299fe653beadbde"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/022-朱仝义释宋江-v2/pages/03.jpg",
+        "bytes": 537924,
+        "sha256": "7dd0103f282f5d42676edee6500328ddd49fe76a2d6ad29e2f0ccf8f87324f79",
+        "git_blob_sha": "9325ddf80946037c9a290618426f6cc510a2673d"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/022-朱仝义释宋江-v2/pages/04.jpg",
+        "bytes": 513777,
+        "sha256": "9bda1d9040a5ee3eaa5dad9b859c057e089d180a61a7e5a8727837980aa321c9",
+        "git_blob_sha": "1e4c8be1153424c4fcbea6d6974422da41cef664"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/022-朱仝义释宋江-v2/pages/05.jpg",
+        "bytes": 546604,
+        "sha256": "7aa7ec5a7d6a1f451b2e856bc511ddb147859e59682b0d9921a048dbf72aa867",
+        "git_blob_sha": "ebab417e73e6c32dd123396af3a7727bdbf779ba"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/022-朱仝义释宋江-v2/pages/06.jpg",
+        "bytes": 475016,
+        "sha256": "08b1ba48591bec643f63e67f621649d3e5d44ae0e70ca595330e54d6b652e75b",
+        "git_blob_sha": "3dd451305664e456f6c541d33de385c61e811678"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/022-朱仝义释宋江-v2/pages/07.jpg",
+        "bytes": 545428,
+        "sha256": "875f6ca6b91e5580fbb1508b65a933ea039c15c65b978c1d2f972009a855736f",
+        "git_blob_sha": "cfb80e6fc1e9ae97561f1cf0379f1e5a919e7b4a"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/022-朱仝义释宋江-v2/pages/08.jpg",
+        "bytes": 533459,
+        "sha256": "c0af08a07922f371ab94b238649456bcec68c8cb366bb421ca10b0ee2ff25190",
+        "git_blob_sha": "1aa7be892dcc449c14e0d9898bac9378fb781c33"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/022-朱仝义释宋江-v2/pages/09.jpg",
+        "bytes": 566804,
+        "sha256": "b28fa1af1b908ae64af79ae2eb6f6c8c48786257dfbc1553f179092d8e051f3a",
+        "git_blob_sha": "7c59a8c2bbf0c90d58f51a2ba024f21d48c22b19"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/022-朱仝义释宋江-v2/pages/10.jpg",
+        "bytes": 560627,
+        "sha256": "2fe35776e27a1fee048346751aa76b2c5b873f2730ca7075e33f809da535209a",
+        "git_blob_sha": "e5af68bd07f5f6f73b1d8fcc8d333d32f8811c83"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/022-朱仝义释宋江-v2/pages/11.jpg",
+        "bytes": 513607,
+        "sha256": "529860656d1431620ee6e766f8279bb371387f206065f543cc99d2f686536960",
+        "git_blob_sha": "ccc5e1f9388c24f8cef47bb4de9f964160a26b77"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/022-朱仝义释宋江-v2/pages/12.jpg",
+        "bytes": 520346,
+        "sha256": "93d76a22c074dabd731249542647f5aff316d0790cc0b86c239b72a006f35e17",
+        "git_blob_sha": "527a4fd6c0ac965e35fcf7d7589d6b77bd3cece2"
+      },
+      {
+        "path": "水浒传/修订/output/03-武松行侠/pdf/022-朱仝义释宋江-v2-a4-reading.pdf",
+        "bytes": 8451430,
+        "sha256": "eec1ea59399b79b6c60d98f6f260fbf3a79d20d959349fbc74d9a8503f333eff",
+        "git_blob_sha": "a3dc32ec82dbbd19f59ce5092af8424d6236921e"
+      }
+    ]
+  },
+  "reading_asset_name": "shuihu-v2-022-a4-reading.pdf",
+  "reading_file": {
+    "path": "水浒传/修订/output/03-武松行侠/pdf/022-朱仝义释宋江-v2-a4-reading.pdf",
+    "bytes": 8451430,
+    "sha256": "eec1ea59399b79b6c60d98f6f260fbf3a79d20d959349fbc74d9a8503f333eff",
+    "git_blob_sha": "a3dc32ec82dbbd19f59ce5092af8424d6236921e"
+  }
+}
