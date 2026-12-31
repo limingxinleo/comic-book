@@ -1,0 +1,65 @@
+{
+  "volume": 3,
+  "verified_source_commit": "fd41f408fca1e55185e0bc9d4deba22034a1917f",
+  "legacy": {
+    "tag_sha": "d12b6e0ba56b63ef392b3f1f4af80559a037f827",
+    "release_id": 502904955,
+    "assets": [
+      {
+        "name": "shuihu-021-songjiang-yu-yanpoxi-a4-300dpi.pdf",
+        "size": 36433842,
+        "digest": "sha256:483316875547530947fe3e8c9856d21b62ab5208663747c42fbd5b5104948976"
+      },
+      {
+        "name": "shuihu-022-zhutong-yishi-songjiang-a4-300dpi.pdf",
+        "size": 39124793,
+        "digest": "sha256:a886485583d84c129038cb30277f6d05e8fd762c8bfbebbff6458de1a4b1a77c"
+      },
+      {
+        "name": "shuihu-023-jingyanggang-dahu-a4-300dpi.pdf",
+        "size": 39173076,
+        "digest": "sha256:2bc88e25ead60a7225535d95113f7270713f1dc356ce2daa2179f6bd62acea30"
+      },
+      {
+        "name": "shuihu-024-yunge-nao-chasi-a4-300dpi.pdf",
+        "size": 36803242,
+        "digest": "sha256:ffec3fb7f58a6fed9dfc621a91fd7b704bbdad278e60f5832a1e34be28567f05"
+      },
+      {
+        "name": "shuihu-025-wudalang-yuhai-a4-300dpi.pdf",
+        "size": 36008354,
+        "digest": "sha256:0987f1f5f36e390eeab0f6250056d409698513c4c12df0fe52ce2f09cfd11074"
+      },
+      {
+        "name": "shuihu-026-wusong-sheji-a4-300dpi.pdf",
+        "size": 36363872,
+        "digest": "sha256:f241c08e729728ffdde795bcbcd5f7cff362da7450092a189f6f563639597203"
+      },
+      {
+        "name": "shuihu-027-shizipo-yu-zhangqing-a4-300dpi.pdf",
+        "size": 38409336,
+        "digest": "sha256:86fd00e9e0652c2d5eb5bea51eae03dbddf309317876ee49c215692bf42b579d"
+      },
+      {
+        "name": "shuihu-028-shien-shuo-kuaihuolin-a4-300dpi.pdf",
+        "size": 35935682,
+        "digest": "sha256:e3c22e9b3d98214f0e82135f84fb2c6051a9a367780cdd4e7fd3d7fb5eaebc48"
+      },
+      {
+        "name": "shuihu-029-wusong-zuida-jiangmenshen-a4-300dpi.pdf",
+        "size": 38312207,
+        "digest": "sha256:f7baf91a6375f23612e1d7313cfba4aa4787524364f962638339ef634cc9e410"
+      },
+      {
+        "name": "shuihu-030-wusong-danao-feiyunpu-a4-300dpi.pdf",
+        "size": 38007954,
+        "digest": "sha256:f83ef88c6bb7c758c6d68a909369a20f0c97d6a89a780913f6e9e1ff94be2a4e"
+      },
+      {
+        "name": "shuihu-vol-03-a4-300dpi.pdf",
+        "size": 374547436,
+        "digest": "sha256:4ad66c74d2028a78ee8ac0b7f38b65b1cf2acb418bf3da108ab3fce31067956e"
+      }
+    ]
+  }
+}
