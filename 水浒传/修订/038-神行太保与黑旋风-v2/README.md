@@ -8,6 +8,6 @@
 - [逐页验收](日漫分镜验收.json)
 - [阅读目录](../output/04-江州聚义/038-神行太保与黑旋风-v2.md)
 
-完整本卷10集合格后按原Tag统一发布300 DPI高清打印PDF。
+本集300 DPI高清打印版已随第四卷原Tag正式同名发布：[直接下载本集打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-04/shuihu-038-shenxingtaibao-yu-heixuanfeng-a4-300dpi.pdf)。
 
 [直接阅读PDF](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-038-a4-reading.pdf) · [无损源图及阅读资源包](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-038-art-and-reading.zip) · [资源归档描述与哈希](source-pack.json)。源包恢复后可按原脚本精确再生。

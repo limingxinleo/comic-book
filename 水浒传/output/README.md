@@ -1,6 +1,6 @@
 # 水浒传 · 全集阅读目录
 
-> **第一至三卷已升级为V2，可直接打印。** 其他未完成重制的旧卷不建议打印；[质量复查报告](../../质量审查/2026-12-31/README.md)。
+> **第一至四卷已升级为V2，可直接打印。** 其他未完成重制的旧卷不建议打印；[质量复查报告](../../质量审查/2026-12-31/README.md)。
 
 [全集规划](../全集目录.md)
 
@@ -51,20 +51,20 @@
 - [030 武松大闹飞云浦 · V2](../修订/output/03-武松行侠/030-武松大闹飞云浦-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-030-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-03/shuihu-030-wusong-danao-feiyunpu-a4-300dpi.pdf)
 
 
-## 第04卷 江州聚义
+## 第04卷 江州聚义（V2已发布）
 
 [高清打印（300 DPI）：合订本及十个分集](../第四卷打印下载.md)
 
-- [031 武行者夜走蜈蚣岭](04-江州聚义/031-武行者夜走蜈蚣岭.md) · [阅读版 PDF（180 DPI）](04-江州聚义/pdf/031-武行者夜走蜈蚣岭.pdf)
-- [032 锦毛虎义释宋江](04-江州聚义/032-锦毛虎义释宋江.md) · [阅读版 PDF（180 DPI）](04-江州聚义/pdf/032-锦毛虎义释宋江.pdf)
-- [033 花荣大闹清风寨](04-江州聚义/033-花荣大闹清风寨.md) · [阅读版 PDF（180 DPI）](04-江州聚义/pdf/033-花荣大闹清风寨.pdf)
-- [034 秦明夜走瓦砾场](04-江州聚义/034-秦明夜走瓦砾场.md) · [阅读版 PDF（180 DPI）](04-江州聚义/pdf/034-秦明夜走瓦砾场.pdf)
-- [035 小李广梁山射雁](04-江州聚义/035-小李广梁山射雁.md) · [阅读版 PDF（180 DPI）](04-江州聚义/pdf/035-小李广梁山射雁.pdf)
-- [036 揭阳岭逢李俊](04-江州聚义/036-揭阳岭逢李俊.md) · [阅读版 PDF（180 DPI）](04-江州聚义/pdf/036-揭阳岭逢李俊.pdf)
-- [037 浔阳江风波](04-江州聚义/037-浔阳江风波.md) · [阅读版 PDF（180 DPI）](04-江州聚义/pdf/037-浔阳江风波.pdf)
-- [038 神行太保与黑旋风](04-江州聚义/038-神行太保与黑旋风.md) · [阅读版 PDF（180 DPI）](04-江州聚义/pdf/038-神行太保与黑旋风.pdf)
-- [039 浔阳楼题诗](04-江州聚义/039-浔阳楼题诗.md) · [阅读版 PDF（180 DPI）](04-江州聚义/pdf/039-浔阳楼题诗.pdf)
-- [040 白龙庙小聚义](04-江州聚义/040-白龙庙小聚义.md) · [阅读版 PDF（180 DPI）](04-江州聚义/pdf/040-白龙庙小聚义.pdf)
+- [031 武行者夜走蜈蚣岭 · V2](../修订/output/04-江州聚义/031-武行者夜走蜈蚣岭-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-031-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-04/shuihu-031-wuxingzhe-ye-zou-wugongling-a4-300dpi.pdf)
+- [032 锦毛虎义释宋江 · V2](../修订/output/04-江州聚义/032-锦毛虎义释宋江-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-032-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-04/shuihu-032-jinmaohu-yishi-songjiang-a4-300dpi.pdf)
+- [033 花荣大闹清风寨 · V2](../修订/output/04-江州聚义/033-花荣大闹清风寨-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-033-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-04/shuihu-033-huarong-danao-qingfengzhai-a4-300dpi.pdf)
+- [034 秦明夜走瓦砾场 · V2](../修订/output/04-江州聚义/034-秦明夜走瓦砾场-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-034-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-04/shuihu-034-qinming-ye-zou-walichang-a4-300dpi.pdf)
+- [035 小李广梁山射雁 · V2](../修订/output/04-江州聚义/035-小李广梁山射雁-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-035-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-04/shuihu-035-xiaoliguang-liangshan-sheyan-a4-300dpi.pdf)
+- [036 揭阳岭逢李俊 · V2](../修订/output/04-江州聚义/036-揭阳岭逢李俊-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-036-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-04/shuihu-036-jieyangling-feng-lijun-a4-300dpi.pdf)
+- [037 浔阳江风波 · V2](../修订/output/04-江州聚义/037-浔阳江风波-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-037-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-04/shuihu-037-xunyangjiang-fengbo-a4-300dpi.pdf)
+- [038 神行太保与黑旋风 · V2](../修订/output/04-江州聚义/038-神行太保与黑旋风-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-038-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-04/shuihu-038-shenxingtaibao-yu-heixuanfeng-a4-300dpi.pdf)
+- [039 浔阳楼题诗 · V2](../修订/output/04-江州聚义/039-浔阳楼题诗-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-039-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-04/shuihu-039-xunyanglou-tishi-a4-300dpi.pdf)
+- [040 白龙庙小聚义 · V2](../修订/output/04-江州聚义/040-白龙庙小聚义-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/shuihu-v2-040-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-04/shuihu-040-bailongmiao-xiao-juyi-a4-300dpi.pdf)
 
 ## 第05卷 三打祝家庄
 
