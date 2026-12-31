@@ -1,0 +1,65 @@
+{
+  "volume": 2,
+  "verified_source_commit": "ed2696206723f2add8316d186a9e93d854e74935",
+  "legacy": {
+    "tag_sha": "f59c5d159eb4ced897c8256b92211364bda16af4",
+    "release_id": 502722003,
+    "assets": [
+      {
+        "name": "shuihu-011-linchong-xueye-shang-liangshan-a4-300dpi.pdf",
+        "size": 37413549,
+        "digest": "sha256:0c1fec1c909aa9a0b39d2b3f8b49f9433e602f3bfae3f4b75c68fc920662209a"
+      },
+      {
+        "name": "shuihu-012-yangzhi-bianjing-maidao-a4-300dpi.pdf",
+        "size": 37021011,
+        "digest": "sha256:f9d5939fd572739cd27387e23cac7b0377ffb1ef08cd6abb29f1a68018a3f33d"
+      },
+      {
+        "name": "shuihu-013-yangzhi-beijing-douwu-a4-300dpi.pdf",
+        "size": 37115609,
+        "digest": "sha256:aa68bcd929156b72f885baa1d2d074c1bb6d795938b307147c94a21fc1c5b22a"
+      },
+      {
+        "name": "shuihu-014-chaogai-renyi-dongxicun-a4-300dpi.pdf",
+        "size": 39688120,
+        "digest": "sha256:ddeca73eb5a8250903dc7da895fb8ad2717ceddccb4657aba1d4d267ddd36fad"
+      },
+      {
+        "name": "shuihu-015-qixing-juyi-a4-300dpi.pdf",
+        "size": 40655231,
+        "digest": "sha256:c603393b1dea551729ba3ca2f5f3668be94c78be475b851aee5aa27d66d2a8ec"
+      },
+      {
+        "name": "shuihu-016-zhiqu-shengchengang-a4-300dpi.pdf",
+        "size": 38977635,
+        "digest": "sha256:d608460c9358d10bd66ec282aeb6b3b50dc029cb87bc55f70c14e3937c9fa54e"
+      },
+      {
+        "name": "shuihu-017-erlongshan-duosi-a4-300dpi.pdf",
+        "size": 37360800,
+        "digest": "sha256:ed2c82de994f91e08326e8a42a25b8cc95439802467fea7970e930561e72effe"
+      },
+      {
+        "name": "shuihu-018-songjiang-sifang-chaogai-a4-300dpi.pdf",
+        "size": 37561024,
+        "digest": "sha256:0d3daeee1fe9a8c9ba616494f5437ab0ceaf53a65214004015fc5d4771bb2852"
+      },
+      {
+        "name": "shuihu-019-chaogai-shang-liangshan-a4-300dpi.pdf",
+        "size": 38517818,
+        "digest": "sha256:875424bdbc5f1d44b46159c27b90b4c9f492f85bc9c666d79bbcbcd621ac39b4"
+      },
+      {
+        "name": "shuihu-020-yishi-zun-chaogai-a4-300dpi.pdf",
+        "size": 37389908,
+        "digest": "sha256:04334cc5b263e6cca2b2e0caab22f79d55e79396df5ead3485b7b363be6e5753"
+      },
+      {
+        "name": "shuihu-vol-02-a4-300dpi.pdf",
+        "size": 381675788,
+        "digest": "sha256:da4afd469d62b244ff1272c5380834eaccb836af31a2cb41f6304f83e7032d3d"
+      }
+    ]
+  }
+}
