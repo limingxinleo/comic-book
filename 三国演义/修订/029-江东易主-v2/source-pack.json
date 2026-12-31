@@ -1,0 +1,371 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "sanguo-v2-029-art-and-reading.zip",
+  "pack_sha256": "6e8607f05fa09620029cef8346027b6ce550268dc9813da9aa689eb404ee1e69",
+  "pack_bytes": 68646243,
+  "manifest": {
+    "schema": 1,
+    "series": "sanguo",
+    "episode": "029-江东易主-v2",
+    "volume": "03-官渡风云",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/01.jpg",
+        "bytes": 1285865,
+        "sha256": "90c9b6350445863ef38bd2f92141c886ac3e938d29901557270ac0e64b498368",
+        "git_blob_sha": "3cd7e271635901f824a55ee74ba77ae216c0ed6d"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/02A.jpg",
+        "bytes": 1152255,
+        "sha256": "f13be2cba4c3a13870464e73ce7729ed31caa5f33c76be65f3c7f5a5bc88f59b",
+        "git_blob_sha": "32515f89dbe954fe590b2edb9ed0970052affb7e"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/02B.jpg",
+        "bytes": 1007927,
+        "sha256": "c49dce0ef842e4ae9577a2d97a9e6f7b84ab57769b243d603cded927a71f945f",
+        "git_blob_sha": "a16c4d32bf7aa157a931933490d47beac581f9c3"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/02C.jpg",
+        "bytes": 1109373,
+        "sha256": "079c6be05af43e85cac1dbc7c3a4e971af3c55c5ab7166e57fba02da5b910cd4",
+        "git_blob_sha": "497261d652a0fa80c123157fc7187d4d0d729cb5"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/02D.jpg",
+        "bytes": 1157069,
+        "sha256": "e9fe5ebe952b7a7a2c327993568bfc704e9b246ce05086bf83171da4b04fd3ae",
+        "git_blob_sha": "4f3d59c6d9f57586df804a0d55d758905d6400e2"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/03A.jpg",
+        "bytes": 1324094,
+        "sha256": "e30168e328a20783d8bdf9e21311e11be6dd0964ab88ba8f829d2622dd3026c5",
+        "git_blob_sha": "6a6e5fdb844cedf549fcc40ef28498736ec4179a"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/03B.jpg",
+        "bytes": 1190986,
+        "sha256": "e4f0ca1d016d57deff0f50374958e455f3bb3c9c18575b89e360f91ceec68f2f",
+        "git_blob_sha": "6e423649ff3bc420b3c0abefd7356155fe3f49ee"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/03C.jpg",
+        "bytes": 1069816,
+        "sha256": "133558a25198bc4939d5b4675eb9ecb263aa4be2825f2553aaf97c3923e87794",
+        "git_blob_sha": "da666f735ec74b386a6f7eef97e8a159ebe6a136"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/03D.jpg",
+        "bytes": 1196866,
+        "sha256": "36e8e291a38bce896d2881198b94c91a19791fa645522c4f8414ac5745d293dc",
+        "git_blob_sha": "84457d85e31380bd457ca80f27cff619451f2958"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/04A.jpg",
+        "bytes": 1166151,
+        "sha256": "1a8df6ec8fa47f4757655da4571fb93506c8f9170b6d302ff5ddbd6d054e3546",
+        "git_blob_sha": "bfee93437efec0a7425c010e02e5bfbf6dcc5298"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/04B.jpg",
+        "bytes": 1288147,
+        "sha256": "2ab52b129ec836a81aeb54810703f9d28f88b3927a3be4523d2b2d0f16376d6d",
+        "git_blob_sha": "d137f3d7e6b04995a6014ff8d5af473189d24942"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/04C.jpg",
+        "bytes": 1265396,
+        "sha256": "dd68edeeec21221904532443b055e5e987054b56ae8e82e241bd2420a22fc404",
+        "git_blob_sha": "48488b837535f2e335faca5b7812bf4575a1bd0a"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/04D.jpg",
+        "bytes": 1189322,
+        "sha256": "f8a25c88310019dc03d9d59daf0acef6db815a7effff4623a920e72dc3666fb4",
+        "git_blob_sha": "8551378ae28e93a76193df473e3667c5eeab8456"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/05A.jpg",
+        "bytes": 1226423,
+        "sha256": "3579560142348f6849ac46f95abeeace68770eeaabf90b1c2630e62d33693c0c",
+        "git_blob_sha": "1d6433342af0e7d5a930c258b42d0cd9ab6d4801"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/05B.jpg",
+        "bytes": 1109019,
+        "sha256": "5948faf3d8ae47af071e562576396b8dc6fdb1324b917972eb5fba8d23f43e0a",
+        "git_blob_sha": "b73dc54f1e190abb7040a2115a9a10c2324976e7"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/05C.jpg",
+        "bytes": 997252,
+        "sha256": "065fdbd9ef3510723902f1c377d5827a3331c46e9e2277966298f219985e453f",
+        "git_blob_sha": "82529a2e991330a75298afffcf1523b864b6a10c"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/05D.jpg",
+        "bytes": 1102574,
+        "sha256": "732d9bf7ee2f33f45d7e10a2381c0cf22eb3dc538d2205a81754208d6ed7dead",
+        "git_blob_sha": "a2c4958debfa72cf4254bf270b09ad4967e9f002"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/06A.jpg",
+        "bytes": 994612,
+        "sha256": "524490356407a8d47be9fcb3ee5fc7abe87e53c6ff81da6c8ba6c6d2de399a9e",
+        "git_blob_sha": "3183311f84e4c2a9dd97ab9a2b77d0d668ad42e9"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/06B.jpg",
+        "bytes": 1198236,
+        "sha256": "2ba84f1881cda796239b344e3173ca82231e5f924436908bec481c18733e1418",
+        "git_blob_sha": "f25feb5574defbc6d535da64c45b3abdb3dcc2a6"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/06C.jpg",
+        "bytes": 1134766,
+        "sha256": "3828810e7c9bd7cf7d2dbb03fad91aa3dba1d40cf1b62e3fefc2d2e86fe952ba",
+        "git_blob_sha": "3a7e6bfe7b6f737ce389db2a1e41c4ab614c941c"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/06D.jpg",
+        "bytes": 1070260,
+        "sha256": "6374fb16be8b54e158dbaccabca47f3c516f95ba5ed9c830947b4ed560f003c3",
+        "git_blob_sha": "21a0ae662775402922399c7ec9378fcb1c32dd3b"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/07A.jpg",
+        "bytes": 1111513,
+        "sha256": "cd8848bea298f1bfb1adc155420263d6961d029e5d767633ee22613bde75b203",
+        "git_blob_sha": "0f83881be202cb739cf67a041586eb9abd1a6ce3"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/07B.jpg",
+        "bytes": 1030841,
+        "sha256": "f57548880703e850c0a97449b706af7f053cdb3ca5a99259201c61f5cc8a467f",
+        "git_blob_sha": "cd4c4be9ed1274e77079d74a79b55691df8c3e0d"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/07C.jpg",
+        "bytes": 1203347,
+        "sha256": "182c5aa9478caa100a3c4bcd05c23ff6f635b8fbc1bb2b4e9fec375fc63cb26a",
+        "git_blob_sha": "2787566ecab11bd23c1ebef8895918883e3e5ec9"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/07D.jpg",
+        "bytes": 1158767,
+        "sha256": "e8adf7b13aa4adf3af051346a31f2b38ae933aaa8e4a487b98e17a278ce9c624",
+        "git_blob_sha": "dfb01a8dada7dcedab9d67467109d722770f6f93"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/08A.jpg",
+        "bytes": 1076331,
+        "sha256": "fd339b26b2d4977a0b1f8267d27c5317922515b27745f33b55058bcf0f829a0a",
+        "git_blob_sha": "e127ab531fc7c46ec32da430b0355c9c546b0ef1"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/08B.jpg",
+        "bytes": 1146120,
+        "sha256": "65b2e751272950c330389cba72d5e173be6c23333004a3f8bd29d5dfab406cdf",
+        "git_blob_sha": "67c3ee5b2f0c5d4cc45bf70207403b42a9d59665"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/08C.jpg",
+        "bytes": 1211733,
+        "sha256": "a63bbdc98105530c09457904f7c1c6e45636fe77aee34f5e9670e91c62751364",
+        "git_blob_sha": "c4a79b269cc11e46874b1804c9c9e0a1908e6ff3"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/08D.jpg",
+        "bytes": 1093536,
+        "sha256": "40911349bfae3aad50db828550b6bfdee84ae53fbde98a0881445ec24456e6cf",
+        "git_blob_sha": "47836f5b6b9b5e80ca538c931131d3221bed624d"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/09A.jpg",
+        "bytes": 1223943,
+        "sha256": "8b0cd22656a046d7ff56a3796218f1579714343cf42136548f3e954b09ec5f70",
+        "git_blob_sha": "56155d4c3e7cd91e12a165cd0f633910dfc841ef"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/09B.jpg",
+        "bytes": 1221326,
+        "sha256": "ce6feb0abd14d758b5cd10ff1ae3963f5b4abc960d73a417f0087dfa67c06d0b",
+        "git_blob_sha": "472e6264a855044832f1c4defb63398f772e3b0f"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/09C.jpg",
+        "bytes": 1122655,
+        "sha256": "eac3ac6acd58b7098992fc1ac556921570e5cfed7f86bfb9de30cd454e2b24ec",
+        "git_blob_sha": "af58ea4e919ee951e4a8e6f469b8cfe68a937be8"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/09D.jpg",
+        "bytes": 1116027,
+        "sha256": "d0f82887f588fd061c7f0fc0392e0d910fc1ed2225c23ccf522c3ade884e25c4",
+        "git_blob_sha": "1ea570ae5567c4c2f297c9ffc6ff6a847d1b4acf"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/10A.jpg",
+        "bytes": 1213818,
+        "sha256": "e41d060bd096baf56df37b7c886fa3719243852aa3a621aa4c8ec9123c497d84",
+        "git_blob_sha": "77c0bd5d09f248001e0131cfcd114cdd754a9794"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/10B.jpg",
+        "bytes": 1193535,
+        "sha256": "bfa199c7173f6db532aa8aa8057068e3d3b6eccd9199757bebfad0745113f883",
+        "git_blob_sha": "92e9217ba47a3a385228b5f594805b306f7ad980"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/10C.jpg",
+        "bytes": 1150962,
+        "sha256": "7f0c92c583b5f7d94466ed18e5ff0448fbd0b7d0c9b3f1ef8f175281aae84ef5",
+        "git_blob_sha": "95cc985c8d74162dc869944230f85aa43827a936"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/10D.jpg",
+        "bytes": 1233248,
+        "sha256": "79575938762a8a0393f9d2ee341c68598af4f31b4bf593e19dbf1bb07811e6f8",
+        "git_blob_sha": "25722d855ebbbab14562645b08a13856e116ca17"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/11A.jpg",
+        "bytes": 1231298,
+        "sha256": "816a94ac0bb5fc62bd0fcf6ab7b431167e288c5f18431d0bb571d9d035a286cf",
+        "git_blob_sha": "31d57a1160874f5caee4660b990bb287f77ddd67"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/11B.jpg",
+        "bytes": 1181093,
+        "sha256": "fa3ecfd11ae61ba89cf9984e9e70c1e0c46dbb34fd9b4277eab174ad4019e48b",
+        "git_blob_sha": "58e59a7b9f23e52327758f85936a678c40985cf4"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/11C.jpg",
+        "bytes": 1182954,
+        "sha256": "8af3b7b695ce09596efe5aa01f1961ed27313ca525cf3ecd2995c5481ba470d1",
+        "git_blob_sha": "100e75da5beaa80d17de5d85e4e2789506ee4d90"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/11D.jpg",
+        "bytes": 1200066,
+        "sha256": "d3b095cebf3c94a207a1ae31245c840b072b67dfec2f7fbb89be7773df0d2570",
+        "git_blob_sha": "7e3601edc44e32d7ee03590223cad3c2492c0180"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/12A.jpg",
+        "bytes": 1115892,
+        "sha256": "ca4c479093ab8d44ee9fcd0e3ca0e5bed074b22876dda1c6b16b3889957e4e94",
+        "git_blob_sha": "0533fc2548be7f91b56aafb9678d51ff75253c1f"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/12B.jpg",
+        "bytes": 1123795,
+        "sha256": "f2d0f873094fef3749a7b1ce9ba7397cc0c752b9cece8d8e1a17fcd6c447ca3d",
+        "git_blob_sha": "5b04367c6ffde6670eacf5d259b85fc984883767"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/12C.jpg",
+        "bytes": 1210135,
+        "sha256": "fbe2e4141d518b614e70e8f9c66b6bcc51fc44d795e54d140a15f102e2921637",
+        "git_blob_sha": "3b3179086af41415938e0495ebaeddfc5985ae21"
+      },
+      {
+        "path": "三国演义/修订/029-江东易主-v2/原画/12D.jpg",
+        "bytes": 1169730,
+        "sha256": "7116117645a54e66e4de438f1a3ca18668e0e0293d0dcb345a25522c1f062d51",
+        "git_blob_sha": "7513ec711cb29034e54d6c60f4fb45cd0fa343b4"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/029-江东易主-v2/pages/01.jpg",
+        "bytes": 559049,
+        "sha256": "ff5051dfd45cc4364ea647f7a7dd0e058f56b08ddbc2533d5384f550462980f0",
+        "git_blob_sha": "c5acc3dd818b62f6297a5373897ce3ee911d0ce1"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/029-江东易主-v2/pages/02.jpg",
+        "bytes": 577804,
+        "sha256": "166ea78ad958ddda9913a6d96528ee0ac4e7931163d54b0499ec194cf972a3d0",
+        "git_blob_sha": "54d43847109e6eba4c6dc5ddbecfe5c261d796a3"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/029-江东易主-v2/pages/03.jpg",
+        "bytes": 620356,
+        "sha256": "538a9984f615087efae589670354fa70e2e599508ceea69efd3c6e765c292069",
+        "git_blob_sha": "725d83a7f09b5667dc1171352215ac9cf412b562"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/029-江东易主-v2/pages/04.jpg",
+        "bytes": 632154,
+        "sha256": "dbe74c0261873fd06c62151752ff1eeb66b5ea907c192160f8103dd2c40c0b13",
+        "git_blob_sha": "9441318b2f48eec766f809a3fbaffe63c9968ba5"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/029-江东易主-v2/pages/05.jpg",
+        "bytes": 586354,
+        "sha256": "13dac98eb8509dfb63e1cadad6c63f1a9acd401f5d495606af8069c4b7bb204a",
+        "git_blob_sha": "028691a871a232b6f2cca4dc8480920ffdc6bb1d"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/029-江东易主-v2/pages/06.jpg",
+        "bytes": 555791,
+        "sha256": "48773e7f4d656396e69a907382562dd9277736ebaae5f39aae39c94faaba7791",
+        "git_blob_sha": "8f474750ae8efbf45a86fdc41b154c6509ae5aa8"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/029-江东易主-v2/pages/07.jpg",
+        "bytes": 563963,
+        "sha256": "1f7bd312eeaea61fef5c34fa969da027ddc3f7d8b1d50b10f5b3bb72ca7f587f",
+        "git_blob_sha": "659d7d3c883f342c75fbe7f11f4038dfe9305408"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/029-江东易主-v2/pages/08.jpg",
+        "bytes": 592172,
+        "sha256": "30a772bdfd302101732a4a5f950658ce91596faf598155d360c8967a4395ff4f",
+        "git_blob_sha": "aaa76c96c02cc438d8797d87e973bd882cf73223"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/029-江东易主-v2/pages/09.jpg",
+        "bytes": 583451,
+        "sha256": "28b1f90a5ca7abb41a8c23b316eb76c894f8c13242365a95ed939859609988db",
+        "git_blob_sha": "82960488af027e9a604c54aebd87effdaa16865e"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/029-江东易主-v2/pages/10.jpg",
+        "bytes": 614132,
+        "sha256": "f4f552c354927db0c38950b25a3032ea605af71d0f4b0134d74513a180002f8d",
+        "git_blob_sha": "c3e0647c549fc8427af44959724e2c0da25b009a"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/029-江东易主-v2/pages/11.jpg",
+        "bytes": 592726,
+        "sha256": "3bd5dbb5fac95c368e7533faab66f49532cb21351618b0502a149379b3d8e3e7",
+        "git_blob_sha": "f05154f26f7794adb15d443cc0d49f07a5240013"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/029-江东易主-v2/pages/12.jpg",
+        "bytes": 581928,
+        "sha256": "e88d1c003f0603814602d2ba0b4021780093a57947436ba4a2a44ef7e91893c9",
+        "git_blob_sha": "e8e577a27540e68cefc6d7a6794fc48c718dfcfb"
+      },
+      {
+        "path": "三国演义/修订/output/03-官渡风云/pdf/029-江东易主-v2-a4-reading.pdf",
+        "bytes": 9402997,
+        "sha256": "f3e8f32cf96731646ad3faca62069566ecebc55fe714fbbb6b57615bc2669c16",
+        "git_blob_sha": "9be80fa69e42bfd75a40a2a7e638eddb6c7b28d7"
+      }
+    ]
+  },
+  "reading_asset_name": "sanguo-v2-029-a4-reading.pdf",
+  "reading_file": {
+    "path": "三国演义/修订/output/03-官渡风云/pdf/029-江东易主-v2-a4-reading.pdf",
+    "bytes": 9402997,
+    "sha256": "f3e8f32cf96731646ad3faca62069566ecebc55fe714fbbb6b57615bc2669c16",
+    "git_blob_sha": "9be80fa69e42bfd75a40a2a7e638eddb6c7b28d7"
+  }
+}
