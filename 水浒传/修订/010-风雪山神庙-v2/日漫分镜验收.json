@@ -1,0 +1,286 @@
+{
+  "schema_version": 2,
+  "episode": "010-风雪山神庙-v2",
+  "approved_sample_commit": "a0884a96f133cc6a396589a05d8c874c5c7b4c88",
+  "storyboard_sha256": "64be34b05a7bac57f9de9486855ade12459d24598d8e34b6cb9f4d8ddaee227b",
+  "independent_rebuild_matches": true,
+  "reviewer": "水浒制作逐页目视复核",
+  "pages": [
+    {
+      "page": 1,
+      "print_sha256": "6b673b90f19a6bc28c1f07538fb2417b29cc290e65f26fe08392998ecedbdf74",
+      "panel_count": 1,
+      "layout": "封面单图",
+      "action_reaction": "36C冬装林冲原脸，风雪山神庙与远处微光主题。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 2,
+      "print_sha256": "0a002f7b80302a4dc08e5e59808142acb6c5d108bc89ce4e26c754cc756a7ded",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "第009回末故人姓名本回揭晓，李小二与林冲重逢，夫妻请他入店。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 3,
+      "print_sha256": "8da4f5e655c9e04283beff4090dc26fef3967bb33179bf7545fcbbc84f0d05fb",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "夫妻照顾林冲，东京来陆谦富安与管营差拨商谈，原脸清楚。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 4,
+      "print_sha256": "d1dea33d901e8e981ca5d22de96381176a50d680364074c5af1827b4f4b14942",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "李小二夫妻相互商议并告知林冲疑虑，林冲听闻故人。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 5,
+      "print_sha256": "d71ae097ed2c663774c70280feae0f208b5832f1c44df583e78ed0af3698abdc",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段不等宽反应格",
+      "action_reaction": "空寻未遇后管营改派草料场，三成年人交代与辞别。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 6,
+      "print_sha256": "5dbea481229dd0c1ad009163fcec1dea9e74d939bbdd7c85472b84eedabfe847",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "大雪里林冲赴草料场，老军交代，冬装完整。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 7,
+      "print_sha256": "12376b481baf6bddeb5d09e3d9dac7a60299d845d645cf77c1626f881978a590",
+      "panel_count": 3,
+      "layout": "三横格不等高",
+      "action_reaction": "草厅风雪难捱，村店暂歇，雪压草厅，林冲决定宿庙。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 8,
+      "print_sha256": "c61014c28769282450336b7b2de5ff877881383ea4501e91fadc924e3437e4e2",
+      "panel_count": 4,
+      "layout": "上不等宽双竖格＋下双宽格",
+      "action_reaction": "山神庙临时歇宿，林冲忽见远方火光，惊讶反应。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 9,
+      "print_sha256": "2ac42c9e32909e14949884f947dc387936260aacccfdbfdbca01522eabd4a9f1",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "雪中远火、林冲闻声音识出陆谦等，人物表情反应，未描绘火灾方法。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 10,
+      "print_sha256": "b55fcd0bc27102d001e71a7f9597dde1d944655cb2d45e1f4b846f393a139699",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部并列竖格",
+      "action_reaction": "林冲出庙愤怒对质，三成年人惊愕，非接触文学动作主格，无伤害画面。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 11,
+      "print_sha256": "034b8684a6f1c5a69c0303477536563e47f827d2c91709a13539d2595fe9f4d4",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "三人遇害仅客观后果叙述，林冲雪中离庙，进村庄客处求歇。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 12,
+      "print_sha256": "91d460a86548c77a8307f9d318d8c7aa336c02028f0598a302c308802cbdf93f",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "村店争执成人动态反应，酒后倒地仅客观旁白，庄客带走林冲，去向未明。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    }
+  ],
+  "mechanical": {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 47,
+    "narrations": 8,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 387,
+    "narration_chars": 85,
+    "page_breakdown": [
+      {
+        "type": "页",
+        "title": "故人相逢",
+        "line": 2,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 52,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "酒店来客",
+        "line": 13,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 27,
+        "narration_chars": 9,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "倾心相告",
+        "line": 23,
+        "dialogue": 7,
+        "narration": 0,
+        "dialogue_chars": 56,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "草料场新差",
+        "line": 35,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 51,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "风雪交接",
+        "line": 46,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 26,
+        "narration_chars": 10,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "雪压草厅",
+        "line": 56,
+        "dialogue": 4,
+        "narration": 0,
+        "dialogue_chars": 38,
+        "narration_chars": 0,
+        "art": 3
+      },
+      {
+        "type": "页",
+        "title": "山神庙夜宿",
+        "line": 64,
+        "dialogue": 3,
+        "narration": 1,
+        "dialogue_chars": 21,
+        "narration_chars": 10,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "风雪惊变",
+        "line": 73,
+        "dialogue": 3,
+        "narration": 1,
+        "dialogue_chars": 39,
+        "narration_chars": 9,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "陆谦真相",
+        "line": 82,
+        "dialogue": 4,
+        "narration": 0,
+        "dialogue_chars": 33,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "雪中村店",
+        "line": 91,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 30,
+        "narration_chars": 15,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "前路未明",
+        "line": 101,
+        "dialogue": 2,
+        "narration": 3,
+        "dialogue_chars": 14,
+        "narration_chars": 32,
+        "art": 4
+      }
+    ],
+    "failures": [],
+    "mechanical_pass": true,
+    "manual_visual_review_required": true
+  },
+  "reading_jpeg_sha256": {
+    "01.jpg": "be63f830aec416804a81d0d4b37f5d1daa6ad70bc2c9d316b64835e6aec106b6",
+    "02.jpg": "a1ef8c7309ec1fa39e07eb5c96b06b97d310ddd064fbe927300278303c8b2d03",
+    "03.jpg": "95fa40fae08eaea8a9c5c894ae14cb0aebbfdac2a62ce719ee711abaea689d87",
+    "04.jpg": "99e32236cae17daab4d553e5e700de25d9448cdbffe9f1694ad0e4f9a84d18af",
+    "05.jpg": "38c73f5f186a87c608b82ffd3e401deacce659c43fffa772974deee42d4abdc0",
+    "06.jpg": "fed57de5cd8d0e01c763f49d2dbeb0c474f4ba6e1a8022bcbaadade05a9f94a9",
+    "07.jpg": "c9e8f56a7e4b79240106f43786bb9fd2d6288076b04ae00f292f00e6d9c61010",
+    "08.jpg": "21d2105814c824fee70caf6c51fa45d1a61b28e81a378904c57c3cd47963b5f5",
+    "09.jpg": "f8ab043d41892eef4992dad2420f56bcbd1cc5830eb37ded338d21518a713071",
+    "10.jpg": "9283fe27e612779ecd66f697b8726f1c7fa24a5dfce2a89f4144f5a99f26a7f8",
+    "11.jpg": "54d277262bd3122eef7fa5067f8b02d6db488a8fe08b513512b107d528609fc8",
+    "12.jpg": "673b9421b954f2dec702df044a3d448fe2bd8516ac202645b9e66259b14fbdfd"
+  },
+  "master_sha256": "f3e662da50cd5b8034ca407499cc333f4935297dc549b5ea108afa686165c515",
+  "reading_pdf_sha256": "06c8c7f4279ea9dc8dc4754ddb3a95977894c0447cb455f357cf469f11c8e2a8",
+  "master_bytes": 44997203,
+  "reading_pdf_bytes": 7705901,
+  "root_reviewed": true,
+  "root_review_note": "正式300DPI实际PDF全12页逐页复核；风雪衣着与日夜连续，山神庙塑像及草厅被雪压、远景火光、林冲出庙对质与陆谦等惊退反应均有独立场景；角色、气泡尾、故事因果与后续悬念通过。"
+}
