@@ -1,0 +1,286 @@
+{
+  "schema_version": 2,
+  "episode": "008-鲁智深救林冲-v2",
+  "approved_sample_commit": "a0884a96f133cc6a396589a05d8c874c5c7b4c88",
+  "storyboard_sha256": "8ad3bf5b9dfa7d5d74422ed7ccb7c0ece6e425ec5b7d70af86152caa6a074d57",
+  "independent_rebuild_matches": true,
+  "reviewer": "水浒制作逐页目视复核",
+  "pages": [
+    {
+      "page": 1,
+      "print_sha256": "8e3abf68df47306b6ab1cade75615402611e2caa6ecb51b601e8c72cdb63c153",
+      "panel_count": 1,
+      "layout": "封面单图",
+      "action_reaction": "成年林冲原脸灰橄榄旅衣、闭包裹赴野猪林意象。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 2,
+      "print_sha256": "78e7ffc7cb8c64d5bb2427e982c95c11182dbe29d49d3285aa5327d20f290605",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "白虎堂之后高俅责问、林冲申冤、开封府堂审。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 3,
+      "print_sha256": "0990e592884b944e6176527ba4453325a844e04b4699ba798f12fb5abf3603c4",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "滕府尹听林冲陈词，前番风波客观口述。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 4,
+      "print_sha256": "ee1bd677c743af746622447c04c6721065fe9af86d6538b532b4436e2e23f44d",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "孙孔目主持公道，府尹与高俅商议判罚。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 5,
+      "print_sha256": "a244894940523145162b969453e31aefe74a00bdd102b3ded84bfae36273a5ce",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段不等宽反应格",
+      "action_reaction": "林冲已获发配沧州判决，张教头与他在州桥酒店谈话。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 6,
+      "print_sha256": "91d3c41f481a9cf9a272a26a1d9aaf6f3bd488ca7bffa3d3f948e6e72fb695c6",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "林冲忧虑妻子，自愿休书，张教头反对又郑重承诺女儿不被逼另嫁。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 7,
+      "print_sha256": "0aece437677d221466ed1b8bbd7ede2ce1aa52cd199f7fc45c50d3602a092db4",
+      "panel_count": 3,
+      "layout": "三横格不等高",
+      "action_reaction": "林娘子独立自述，父亲宽慰，成人夫妻话别。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 8,
+      "print_sha256": "3def44842d27c50e02b8eaadd8bd6d80c893a66148d7d65c2cb36bd66b1e3af3",
+      "panel_count": 4,
+      "layout": "上不等宽双竖格＋下双宽格",
+      "action_reaction": "董薛各自反应，陆谦买通公人的客观结果，林冲离东京。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 9,
+      "print_sha256": "fb284ac84e0b0d105ae340e2f7bb4491e53e038baee70e376da2ce91e69b9030",
+      "panel_count": 4,
+      "layout": "上下宽格＋中段等宽反应格",
+      "action_reaction": "暑日三人行旅，林冲疲惫休息，投村店。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 10,
+      "print_sha256": "362a8467c8300fb6816549bb7c68ca56c25e76d739d45978c7cf07d5e431308b",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部并列竖格",
+      "action_reaction": "店中遭苛待客观结果，翌日林冲困难与董薛对白。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 11,
+      "print_sha256": "1742266cd69e7cf3718eb7e55fdedf12bca33b9f593bc0e22adb45b3258f7d0d",
+      "panel_count": 4,
+      "layout": "上宽横格＋左长竖主格＋右双反应格",
+      "action_reaction": "三人来到野猪林、林冲请求休息、景物铺陈。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    },
+    {
+      "page": 12,
+      "print_sha256": "9d21a5ca45c55bd0d01e80f2ddb289cc8452ab23bea6d8b4bb2299c4e46cc717",
+      "panel_count": 4,
+      "layout": "上下双宽格＋底部不等宽反应格",
+      "action_reaction": "成年人林冲惊知有人害他，动态面部动作和远距对话，林冲命未卜停本回，不提前第九回救援。",
+      "dialogue_tail_checked": true,
+      "text_checked": true,
+      "character_continuity_checked": true,
+      "visual_pass": true
+    }
+  ],
+  "mechanical": {
+    "storyboard": "分镜.txt",
+    "body_pages": 11,
+    "bubbles": 48,
+    "narrations": 6,
+    "pages_with_dialogue": 11,
+    "dialogue_chars": 440,
+    "narration_chars": 72,
+    "page_breakdown": [
+      {
+        "type": "页",
+        "title": "蒙冤入府",
+        "line": 2,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 37,
+        "narration_chars": 8,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "开封府陈词",
+        "line": 12,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 56,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "孙孔目辨冤",
+        "line": 22,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 55,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "州桥话别",
+        "line": 33,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 33,
+        "narration_chars": 16,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "休书难成",
+        "line": 43,
+        "dialogue": 5,
+        "narration": 0,
+        "dialogue_chars": 55,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "夫妻相别",
+        "line": 53,
+        "dialogue": 6,
+        "narration": 0,
+        "dialogue_chars": 52,
+        "narration_chars": 0,
+        "art": 3
+      },
+      {
+        "type": "页",
+        "title": "离开东京",
+        "line": 63,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 24,
+        "narration_chars": 16,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "六月暑行",
+        "line": 73,
+        "dialogue": 4,
+        "narration": 0,
+        "dialogue_chars": 36,
+        "narration_chars": 0,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "客店风波",
+        "line": 82,
+        "dialogue": 3,
+        "narration": 1,
+        "dialogue_chars": 25,
+        "narration_chars": 10,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "行至野猪林",
+        "line": 91,
+        "dialogue": 3,
+        "narration": 1,
+        "dialogue_chars": 26,
+        "narration_chars": 9,
+        "art": 4
+      },
+      {
+        "type": "页",
+        "title": "林中惊变",
+        "line": 100,
+        "dialogue": 4,
+        "narration": 1,
+        "dialogue_chars": 41,
+        "narration_chars": 13,
+        "art": 4
+      }
+    ],
+    "failures": [],
+    "mechanical_pass": true,
+    "manual_visual_review_required": true
+  },
+  "reading_jpeg_sha256": {
+    "01.jpg": "86488d9539360ef740f408f00d411cb65c03e8c18ed6f91dcd3d4455ee4ba110",
+    "02.jpg": "82b694cd990d01d0796ecc61a10a0fc8f471397acee4d2a33aad2bf5ddb6d984",
+    "03.jpg": "7423b217cdcc6730cf5d0d4c5ce3145ad341b218c6d4053ad8a5ea5cb41a2ac3",
+    "04.jpg": "67f36d6d2ef5a8068802a6445f91b477f9974a0ac46c6da4adc3e57d7e69a1f4",
+    "05.jpg": "674e860ed1ffdb5ded40637b24d258ebffa488e39fe00560b0f86e1a0c1425da",
+    "06.jpg": "cee44dd555eac7e2b7e619810566ffaf9230f8e895baca97ae19f334c9ca7846",
+    "07.jpg": "e12f9dbb5af1a5d8df0fd272b87d405db48b5c69706ee684fa4c6aea86bcecc5",
+    "08.jpg": "5fb8aa07115e778fbc1bc8c03ba08ae10afbdab8f8d471984d8fe3a17c6108a4",
+    "09.jpg": "4b3269692ce6306c2680f9e1036fc7aae6d9a5f938497fd10d10c1b75c0d8886",
+    "10.jpg": "9936a75b53caad9039122c304cc9fd94b179c10b05662564407695777370682b",
+    "11.jpg": "f5a5d24c05fee994a5714daf20a9449d6bc6c0ee1b3a58b744821981ed090b38",
+    "12.jpg": "9aeffd317c171ba7431256687e77a1ac278e783fdbdce6d7ffd7bb85522c87c8"
+  },
+  "master_sha256": "2520e50bd952712f4320d61cb2d9581288c698affc09b7825802eaaab6f23867",
+  "reading_pdf_sha256": "613a83a4eedb1184df83f3bfe9394ef7a62c68502ce7f05d3ae220ee0c34c09d",
+  "master_bytes": 47906627,
+  "reading_pdf_bytes": 8076734,
+  "root_reviewed": true,
+  "root_review_note": "正式300DPI实际十二页逐页打开；前段开封府人物对答、家人话别，末段野猪林惊变实际肢体与表情动作可辨。保留第八回原著收束，第九回开篇才有解围。角色连续、气泡归属和文字均通过。"
+}
