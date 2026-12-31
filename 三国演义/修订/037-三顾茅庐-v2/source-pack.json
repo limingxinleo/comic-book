@@ -1,0 +1,371 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "sanguo-v2-037-art-and-reading.zip",
+  "pack_sha256": "7d9fc809b613ec8130fb8df2dc43df1d9784e6857d7f7568eda9f3e44cf37ee8",
+  "pack_bytes": 64632980,
+  "manifest": {
+    "schema": 1,
+    "series": "sanguo",
+    "episode": "037-三顾茅庐-v2",
+    "volume": "04-卧龙出山",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/01.jpg",
+        "bytes": 1250862,
+        "sha256": "6f78771a8808682f589fda9b3c43ab03c33d86ca99a3bef3bf9163a271f28fe7",
+        "git_blob_sha": "f4c7ec91021349a474e0d1b1e91db5bb3f7c54b4"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/02A.jpg",
+        "bytes": 1099722,
+        "sha256": "0312356b28886a59900bde4e43d820def0f87bbf415fc892eba968c9323c3c1e",
+        "git_blob_sha": "255cc1f6a66361ff474c6869d984bef1c1d9b3c8"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/02B.jpg",
+        "bytes": 1154508,
+        "sha256": "1a330d6831cae983311671911afd26259574dc1ea2c92189ad8aad6422eeea91",
+        "git_blob_sha": "ff4ef21ee812f898cf1974c9304aa4cf497bce28"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/02C.jpg",
+        "bytes": 982310,
+        "sha256": "67748eed87e848144db7d765acde37a10329588fabe8481d3e644cae0ef24cf6",
+        "git_blob_sha": "fbd4b336a37238dcd60fb5186e82e940af8f7b0f"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/02D.jpg",
+        "bytes": 1133449,
+        "sha256": "d5a0404085ae3585f10231d8dbebcf693f5eb8a9fde7b2f6496e89611333b9bc",
+        "git_blob_sha": "ac9bbbf16d39355f0baf4628db07854d2935c6a6"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/03A.jpg",
+        "bytes": 1016879,
+        "sha256": "50224ec43ff138ea8002095879e3bdce1e210854921671d44b9570e1240fba7a",
+        "git_blob_sha": "80aa45bf6c3302fadfa16df9ec04f915b70cf772"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/03B.jpg",
+        "bytes": 1009219,
+        "sha256": "8e8f01530394a5636bd8e6ed6aaea006ef45dff36f3d85ad97990f8a9f9eb628",
+        "git_blob_sha": "d4f025f553c24ea7b68d629c49f7093576f27542"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/03C.jpg",
+        "bytes": 1022876,
+        "sha256": "d61b6032db18fa9d78f5f848ff37d02d1e5b2ffaa6a2c8e19ed90b7723a192c9",
+        "git_blob_sha": "c013f462f916080165b76b26a63f019d5d8e139a"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/03D.jpg",
+        "bytes": 1026369,
+        "sha256": "7aea02942f6d3a9b384f8a7e3f24487722d1fb3e2a9b2d51a3a884cab06607e8",
+        "git_blob_sha": "7fae99fd3d2d67e3b11184441f4251b825305c49"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/04A.jpg",
+        "bytes": 1060154,
+        "sha256": "4b8bfb24c470ca346470ac33200a1c1a7239714d0f8499f57c1269338d7a5493",
+        "git_blob_sha": "a74ac01a38977390500d7295577dfc3a01fddd6d"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/04B.jpg",
+        "bytes": 1145720,
+        "sha256": "6d53fccfde198cc022dfbc08652f1001ac8cbc4a9fc3b287f0d0d6473929c9a0",
+        "git_blob_sha": "0bbed524a53ff0b1bd56b2031c426beaef68ac6c"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/04C.jpg",
+        "bytes": 1118950,
+        "sha256": "0a65927340ae080b4f0626ed452b388cf17b1ac9b794690126e2ff2f11cd8aa9",
+        "git_blob_sha": "43e2cd107960920876b82fc00dc6644fd0fe9d32"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/04D.jpg",
+        "bytes": 1115628,
+        "sha256": "b0314293f9bdee23234f039edf84ad392bba6b6789c8283166b87bf8c64fdc62",
+        "git_blob_sha": "8c4595d33f016d048559f6dd29c3d9cb036a95fa"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/05A.jpg",
+        "bytes": 1215720,
+        "sha256": "901cb1b6313510912d82dddd44a3b9de76c877dd8f093ec830091d389790b6c0",
+        "git_blob_sha": "654b75f0f0653596b8d0bdbf3a719b0734dbd46d"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/05B.jpg",
+        "bytes": 1166740,
+        "sha256": "a98622c3711c16683b88e314c1a3b872cee19dc58de2cace086f8710e513aa5a",
+        "git_blob_sha": "422ac38581ae70c67c3bca6f4b0e5264cdc02f69"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/05C.jpg",
+        "bytes": 1345001,
+        "sha256": "77091f2286c7d59c5ded9fdf58c712e239e5f8a93df2b904a69794f1fe5637bc",
+        "git_blob_sha": "8b5eafe442bbad5cbcd94963dbe4c8cf1dc686d5"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/05D.jpg",
+        "bytes": 1289627,
+        "sha256": "78c781213008c26b2b5e8e2e16f72e0a26d8f7623322d4b2fd1444e7ee1e5b95",
+        "git_blob_sha": "f276490c825fc2aa3e521a3f7fe5eb30bc4d4169"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/06A.jpg",
+        "bytes": 1151705,
+        "sha256": "dad18ac34f63cfb85b7bea9a5d820d76a301fac6423d691a2179f8f291401543",
+        "git_blob_sha": "db554b94c3b20b0668c491ad070567661bbd002d"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/06B.jpg",
+        "bytes": 1064463,
+        "sha256": "36e569089eedfb02d75bbe10d6afe191c83635e3bb3b66943d0b776be1cf29b8",
+        "git_blob_sha": "d1d671f4cf3dffb47d60bb54c32d91cbdc1c6b19"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/06C.jpg",
+        "bytes": 1136825,
+        "sha256": "3a1985d51c618e4f58816515a7d6a859cd7402de51091fd892e387cb3be86464",
+        "git_blob_sha": "2bb71b9d54c8e8f0a16f97ec6be301168b96f965"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/06D.jpg",
+        "bytes": 1224702,
+        "sha256": "ae2ec9326615a247e9f907bf40682c732863deec12532b527a207551dae7fffb",
+        "git_blob_sha": "fce21a703c742b351d18415c6c9e9b595b615e95"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/07A.jpg",
+        "bytes": 1067187,
+        "sha256": "ca4da6254e9e658f62a32fd50bee77a12b35b1e470b8af0f3cb8a5d4d2eba30c",
+        "git_blob_sha": "23c1bd1ef26166a06b37205c9b2f456915c2de00"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/07B.jpg",
+        "bytes": 1294907,
+        "sha256": "2c4be06ac791239e730d8a7ddd4d9dc782828f5f6e10907e83341fb06e22b5d9",
+        "git_blob_sha": "7b24677caca86afe9cb1b887d9777fc960339e70"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/07C.jpg",
+        "bytes": 996159,
+        "sha256": "1123239a11d8a9c11ea39d8ed6becbc37812089e40d1dc277e5f02201cc3dced",
+        "git_blob_sha": "28d7afb09b69833e6316a03032a063bbbe69be63"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/07D.jpg",
+        "bytes": 1095167,
+        "sha256": "c93b93dcaafe18a3c664a13931298cb442959d3d3add472d063a76c0a08abe84",
+        "git_blob_sha": "bbb0531161585e809a2e9d0b25e5502934a9f816"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/08A.jpg",
+        "bytes": 1072942,
+        "sha256": "f6c2b0ac907b944ff5cef7718c175d803b113cee234cbad99b8d02ee917d1959",
+        "git_blob_sha": "e0f3bb570f5aceeb2f239766e8bdb4c28003142b"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/08B.jpg",
+        "bytes": 1137978,
+        "sha256": "e1ca6c2cf285b57c86821942946cf90330cc8e95bae65dbeef8d248364ca7afe",
+        "git_blob_sha": "7106ea42c649f96b6562e85a2a1a2996387c294d"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/08C.jpg",
+        "bytes": 1155157,
+        "sha256": "a588749f7d3b8b13db90985c818655ac17034417d520015d2145818db43c82d6",
+        "git_blob_sha": "98bface78458cf3e9cc44e7eb9ce232d1a26d3c0"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/08D.jpg",
+        "bytes": 1155053,
+        "sha256": "123b521ca8f7f596e48379873f9f0c32dc1652f2d90c9c7600ed7fbe78771eff",
+        "git_blob_sha": "f89b9e52e237f170ecc9f87ae2e242dc651ebfaf"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/09A.jpg",
+        "bytes": 922171,
+        "sha256": "71798932c32d69a37dfee37c1b02851661f4df7ae77437a37297d57facb5d4c5",
+        "git_blob_sha": "178d030ca8e8cc849ada592dc8b475fff9b9584b"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/09B.jpg",
+        "bytes": 1055238,
+        "sha256": "d1cc67cc118cd7235890053bf83826a13538978e5002b841ae3dce7a16b1e9e4",
+        "git_blob_sha": "56613bf2fa7eef1b9832da8dd7ce95ee66e433ea"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/09C.jpg",
+        "bytes": 1046721,
+        "sha256": "fc65bfa20c298ea96fdcaf9035e547f6d7c47550dc278b222fa4fdbab7ef568e",
+        "git_blob_sha": "b1cf47d7f23ed1616e49612731ecd2a390c6f34a"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/09D.jpg",
+        "bytes": 979567,
+        "sha256": "dd2effe9b6590910703410a97749338d6ae88dd632b4474cb6318b2258e573b9",
+        "git_blob_sha": "1a5517b3232d6b90f2df5113477860348d2800c2"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/10A.jpg",
+        "bytes": 1063015,
+        "sha256": "db053999b67552d45b1520bad1fe228cafc66cd29934e68879c6dba3e7dcdb42",
+        "git_blob_sha": "650b2a63a44119bebb6e59d3b79e97966e09ce6b"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/10B.jpg",
+        "bytes": 921057,
+        "sha256": "35c7f3d0f8e9b93a3b47638e8c6b9361893df48d50dd5106d8f2666cd55a69f5",
+        "git_blob_sha": "eb9e7da1b2092e3cecfa55d773e6f4a73a7ebada"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/10C.jpg",
+        "bytes": 1083252,
+        "sha256": "8f33245a008868bc0e30da295af2bb8aa3bef8974b0d0b0633a35ef7cac351ef",
+        "git_blob_sha": "687b1a52476a46c50961772bb18ba84134a1ce96"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/10D.jpg",
+        "bytes": 954446,
+        "sha256": "a01aeddf727c3201b56c835540c4f83a102aca736932a26e5dd13e2baa0be870",
+        "git_blob_sha": "029df80eb0e9e2c3662c91777e405d1fc6f068bf"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/11A.jpg",
+        "bytes": 1118502,
+        "sha256": "e01c6cac5107d4445792c10fcc5f9f5697a2829cb86630223957ba4e0623a8ea",
+        "git_blob_sha": "4ead2a5951f1193f66d31decd4b5898994a677ad"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/11B.jpg",
+        "bytes": 979648,
+        "sha256": "34ce3997f2bca1e34fc0728c6e72d502dd1562dca4cea9eb7b89667938b17f75",
+        "git_blob_sha": "58763ff6409cd26405b875f783d166d0f3ff5ca7"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/11C.jpg",
+        "bytes": 955839,
+        "sha256": "26252e1e19a220914a9f10fca8038c8741032796767bded9983ad2064aea3356",
+        "git_blob_sha": "feaf7308046654350c47f80528245f5750c19b14"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/11D.jpg",
+        "bytes": 969655,
+        "sha256": "14013f9aab424afbae6fbef22b52f1a3f0558310542b3c1c168eca892d2827af",
+        "git_blob_sha": "16c60facdf1e67e083fbd6becf0ed26ffe73b150"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/12A.jpg",
+        "bytes": 1104636,
+        "sha256": "b8f80e05b2daff93d044c5f7704cc2e74f96ad4bea81c26b1a8be3140ae5e6d8",
+        "git_blob_sha": "f7f443f825e78ed08aa3e9f84988cde4a21fe6db"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/12B.jpg",
+        "bytes": 1013665,
+        "sha256": "79a44475cfcf97e73a1e2093b5d6326faaaf09f05fae8d14381d569349d9e3f7",
+        "git_blob_sha": "a6174b822b43f57aa431e2c42eb1ba43c65c8d52"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/12C.jpg",
+        "bytes": 1267144,
+        "sha256": "103089d006ae040aa2bae5777767582a711a8f5abee93cbd749ec133b89751e8",
+        "git_blob_sha": "bcbbc939e7aeeabe8e47173388607bd86019e4f8"
+      },
+      {
+        "path": "三国演义/修订/037-三顾茅庐-v2/原画/12D.jpg",
+        "bytes": 1049475,
+        "sha256": "b2f4ad6432679f0a1cdbfc10aad4ef8b1ae369fa9a6bad371a9f2b25e1299b8a",
+        "git_blob_sha": "0bc13cf1156ad5386191b38ffe8968cfe4a6d232"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/037-三顾茅庐-v2/pages/01.jpg",
+        "bytes": 527407,
+        "sha256": "fa9591ed008a534e4b0a8db2656191ee6fad4dd1eb4eaa9f63b03c4fb4d2a640",
+        "git_blob_sha": "deee68ab5d91e51b5f1cc8878641342c5a00c17e"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/037-三顾茅庐-v2/pages/02.jpg",
+        "bytes": 533324,
+        "sha256": "e211341509de2d5ada13678e19ee4c97b016bda875294ec9a98e7c7ddbe8103b",
+        "git_blob_sha": "a25b5632d98d314963f3da38a785f5a41faf7a8d"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/037-三顾茅庐-v2/pages/03.jpg",
+        "bytes": 509700,
+        "sha256": "58495c6babaf9c4ee6aa1b9425d91b6b698eee6db14b2c6150f61ca98325ee1f",
+        "git_blob_sha": "17712298a180d52e46fb1dfb824fe458b3c9a190"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/037-三顾茅庐-v2/pages/04.jpg",
+        "bytes": 549731,
+        "sha256": "6222ab23fa324467266a0ede4f10f26be15ccf86cba8c2955cf01424b55edb11",
+        "git_blob_sha": "9f4c36cc608c35a4a1d82abe6eba75c126446ca9"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/037-三顾茅庐-v2/pages/05.jpg",
+        "bytes": 627626,
+        "sha256": "7a4ecc4722c6a21d1d081198493d5387f17a42871d8c59a579b269b3c4094178",
+        "git_blob_sha": "b7250e304197adc029d72f789bc319e622af67f2"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/037-三顾茅庐-v2/pages/06.jpg",
+        "bytes": 571398,
+        "sha256": "7dbf6aff571a1f4c4a1b7e73784d67311dcd9c52e8bba7f0e10f28e3ab68c41c",
+        "git_blob_sha": "d2b3de08b08999fdf72725775c1012715e4fd647"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/037-三顾茅庐-v2/pages/07.jpg",
+        "bytes": 558249,
+        "sha256": "9256be8061995a969babc0510bb539231545a459f102e85fd4e046f7455541cc",
+        "git_blob_sha": "7253ee65b3579167f4e1081517adef4f9b673048"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/037-三顾茅庐-v2/pages/08.jpg",
+        "bytes": 569428,
+        "sha256": "c1cd3e9364375f555f2a96b0aa9e743379e76ac1287c87823d474be1184b8a68",
+        "git_blob_sha": "b50fe1296c9f581c143869fd3b8054a4d1fdb507"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/037-三顾茅庐-v2/pages/09.jpg",
+        "bytes": 519428,
+        "sha256": "cae1afa5498967aee183fa452e1c811b61d73001dbb6edf9126b8b5c2598207f",
+        "git_blob_sha": "47107fa4dbce29e876e1252351de51f982819934"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/037-三顾茅庐-v2/pages/10.jpg",
+        "bytes": 523217,
+        "sha256": "c3f6dedc96416f80fd1144886a57216077a184a22b9a7b8433a56d15c7287ee1",
+        "git_blob_sha": "7ef9e17f5fa99f1be1a4f6ac457a1ba45992621a"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/037-三顾茅庐-v2/pages/11.jpg",
+        "bytes": 523560,
+        "sha256": "c78071600548e17c0756d0f1500db428d252e8fdd1633fa3cb3f1b7227d00b92",
+        "git_blob_sha": "71bb6579c0b0536acef78fe2a12efffe4d8961ea"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/037-三顾茅庐-v2/pages/12.jpg",
+        "bytes": 557269,
+        "sha256": "7b9f4aa87e998abdbfd533b9623faeb4b811d24464230d8ea766e982d906b26c",
+        "git_blob_sha": "26931480a08ef1031c1bdcde1f44087abe10b702"
+      },
+      {
+        "path": "三国演义/修订/output/04-卧龙出山/pdf/037-三顾茅庐-v2-a4-reading.pdf",
+        "bytes": 8848348,
+        "sha256": "2c5d825fe5b42507209ab55b534407aa96bd10df6a23ccdd2f81a34ee941e911",
+        "git_blob_sha": "86116c2cc6535529b49f803bd0c37ef801719337"
+      }
+    ]
+  },
+  "reading_asset_name": "sanguo-v2-037-a4-reading.pdf",
+  "reading_file": {
+    "path": "三国演义/修订/output/04-卧龙出山/pdf/037-三顾茅庐-v2-a4-reading.pdf",
+    "bytes": 8848348,
+    "sha256": "2c5d825fe5b42507209ab55b534407aa96bd10df6a23ccdd2f81a34ee941e911",
+    "git_blob_sha": "86116c2cc6535529b49f803bd0c37ef801719337"
+  }
+}
