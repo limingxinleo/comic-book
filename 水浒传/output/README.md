@@ -1,24 +1,24 @@
 # 水浒传 · 全集阅读目录
 
-> **旧版 V1（分镜与对白待重制），暂不建议打印。** 用户已确认V2日漫样板，正按新验收标准返工。现有下载链接保留作历史追溯，不覆盖旧文件。[质量复查报告](../../质量审查/2026-12-31/README.md)。
+> **第一卷已升级为V2，可直接打印。** 其他未完成重制的旧卷不建议打印；[质量复查报告](../../质量审查/2026-12-31/README.md)。
 
 [全集规划](../全集目录.md)
 
 
-## 第01卷 星落江湖
+## 第01卷 星落江湖（V2已发布）
 
 [高清打印（300 DPI）：合订本及十个分集](../第一卷打印下载.md)
 
-- [001 洪太尉误走妖魔](01-星落江湖/001-洪太尉误走妖魔.md) · [阅读版 PDF（180 DPI）](01-星落江湖/pdf/001-洪太尉误走妖魔.pdf)
-- [002 九纹龙闹史家村](01-星落江湖/002-九纹龙闹史家村.md) · [阅读版 PDF（180 DPI）](01-星落江湖/pdf/002-九纹龙闹史家村.pdf)
-- [003 鲁提辖拳打镇关西](01-星落江湖/003-鲁提辖拳打镇关西.md) · [阅读版 PDF（180 DPI）](01-星落江湖/pdf/003-鲁提辖拳打镇关西.pdf)
-- [004 鲁智深大闹五台山](01-星落江湖/004-鲁智深大闹五台山.md) · [阅读版 PDF（180 DPI）](01-星落江湖/pdf/004-鲁智深大闹五台山.pdf)
-- [005 花和尚闹桃花村](01-星落江湖/005-花和尚闹桃花村.md) · [阅读版 PDF（180 DPI）](01-星落江湖/pdf/005-花和尚闹桃花村.pdf)
-- [006 瓦罐寺风波](01-星落江湖/006-瓦罐寺风波.md) · [阅读版 PDF（180 DPI）](01-星落江湖/pdf/006-瓦罐寺风波.pdf)
-- [007 倒拔垂杨柳与白虎堂](01-星落江湖/007-倒拔垂杨柳与白虎堂.md) · [阅读版 PDF（180 DPI）](01-星落江湖/pdf/007-倒拔垂杨柳与白虎堂.pdf)
-- [008 鲁智深救林冲](01-星落江湖/008-鲁智深救林冲.md) · [阅读版 PDF（180 DPI）](01-星落江湖/pdf/008-鲁智深救林冲.pdf)
-- [009 林冲棒打洪教头](01-星落江湖/009-林冲棒打洪教头.md) · [阅读版 PDF（180 DPI）](01-星落江湖/pdf/009-林冲棒打洪教头.pdf)
-- [010 风雪山神庙](01-星落江湖/010-风雪山神庙.md) · [阅读版 PDF（180 DPI）](01-星落江湖/pdf/010-风雪山神庙.pdf)
+- [001 洪太尉误走妖魔 · V2](../修订/output/01-星落江湖/001-洪太尉误走妖魔-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/01-星落江湖/pdf/001-洪太尉误走妖魔-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-01/shuihu-001-hong-taiwei-wuzou-yaomo-a4-300dpi.pdf)
+- [002 九纹龙闹史家村 · V2](../修订/output/01-星落江湖/002-九纹龙闹史家村-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/01-星落江湖/pdf/002-九纹龙闹史家村-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-01/shuihu-002-jiuwenlong-nao-shijiacun-a4-300dpi.pdf)
+- [003 鲁提辖拳打镇关西 · V2](../修订/output/01-星落江湖/003-鲁提辖拳打镇关西-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/01-星落江湖/pdf/003-鲁提辖拳打镇关西-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-01/shuihu-003-lu-tixia-quanda-zhenguanxi-a4-300dpi.pdf)
+- [004 鲁智深大闹五台山 · V2](../修订/output/01-星落江湖/004-鲁智深大闹五台山-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/01-星落江湖/pdf/004-鲁智深大闹五台山-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-01/shuihu-004-lu-zhishen-nao-wutaishan-a4-300dpi.pdf)
+- [005 花和尚闹桃花村 · V2](../修订/output/01-星落江湖/005-花和尚闹桃花村-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/01-星落江湖/pdf/005-花和尚闹桃花村-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-01/shuihu-005-hua-heshang-nao-taohuacun-a4-300dpi.pdf)
+- [006 瓦罐寺风波 · V2](../修订/output/01-星落江湖/006-瓦罐寺风波-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/01-星落江湖/pdf/006-瓦罐寺风波-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-01/shuihu-006-waguansi-fengbo-a4-300dpi.pdf)
+- [007 倒拔垂杨柳与白虎堂 · V2](../修订/output/01-星落江湖/007-倒拔垂杨柳与白虎堂-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/01-星落江湖/pdf/007-倒拔垂杨柳与白虎堂-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-01/shuihu-007-daoba-chuiyangliu-baihutang-a4-300dpi.pdf)
+- [008 鲁智深救林冲 · V2](../修订/output/01-星落江湖/008-鲁智深救林冲-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/01-星落江湖/pdf/008-鲁智深救林冲-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-01/shuihu-008-lu-zhishen-jiu-linchong-a4-300dpi.pdf)
+- [009 林冲棒打洪教头 · V2](../修订/output/01-星落江湖/009-林冲棒打洪教头-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/01-星落江湖/pdf/009-林冲棒打洪教头-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-01/shuihu-009-linchong-bangda-hong-jiaotou-a4-300dpi.pdf)
+- [010 风雪山神庙 · V2](../修订/output/01-星落江湖/010-风雪山神庙-v2.md) · [阅读版 PDF（180 DPI）](../修订/output/01-星落江湖/pdf/010-风雪山神庙-v2-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/shuihu-vol-01/shuihu-010-fengxue-shanshenmiao-a4-300dpi.pdf)
 
 ## 第02卷 智取生辰纲
 
