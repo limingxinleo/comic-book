@@ -1,0 +1,371 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "sanguo-v2-050-art-and-reading.zip",
+  "pack_sha256": "915ccc786f30468b4e51dde15656fd13f5cfc5afdfdf4be4c03241183ae3bb3e",
+  "pack_bytes": 67285327,
+  "manifest": {
+    "schema": 1,
+    "series": "sanguo",
+    "episode": "050-华容道-v2",
+    "volume": "05-赤壁争锋",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/01.jpg",
+        "bytes": 1208081,
+        "sha256": "e7fb455f1ba3c05f7bc1ce6c76bf09c7e1ce719a29692f494782edaa3598f948",
+        "git_blob_sha": "38e3c8953b94703ca164d802167297b8950a2d46"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/02A.jpg",
+        "bytes": 1131585,
+        "sha256": "6a82c0aa0e0bf2abe6bd7202203060a9ddd17b9d87a8ebe75a3099df7018a076",
+        "git_blob_sha": "54fef73fd90c67eb9e2969b93b93850f1ba9a04a"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/02B.jpg",
+        "bytes": 1070338,
+        "sha256": "9e7e67d60d6e51faebba4a8b0eb27c961e1385979d550a688dea92d7a9f3c67d",
+        "git_blob_sha": "decd0d3a087ea4683cb72491f1b98a30246213d1"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/02C.jpg",
+        "bytes": 1360352,
+        "sha256": "3d9f618d1f0df25d2494f5fa3d4009cea78c5260f88155ef731d35a85d65661c",
+        "git_blob_sha": "dd521fe9be46f35580942ffc8a3774ee87f92465"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/02D.jpg",
+        "bytes": 1090381,
+        "sha256": "26f186fcb2da9821c3b2f26d9bbc7097a9f9a3172873bc7261430872187a1cc0",
+        "git_blob_sha": "afe0c6dca852ecb7ef43c7d7368387d2fb896e45"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/03A.jpg",
+        "bytes": 1098268,
+        "sha256": "62c4359171ca066d7447d09ae4d79687ff6fed595cb550adda9f8d208f1a88ac",
+        "git_blob_sha": "ad8fa2c8e4882e67d14c5d48260704516b4633a6"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/03B.jpg",
+        "bytes": 1049124,
+        "sha256": "2fb56a0147ec38407d815f96c2459ff19e3760240f6264fac538e030d2dbac7e",
+        "git_blob_sha": "0163298e4a5dbab31fbd76fc02972cd3f0b01af0"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/03C.jpg",
+        "bytes": 1115542,
+        "sha256": "132515aab69f3c42007d44f4e0ea58c66c61de2980d93c01376989f3d092a02c",
+        "git_blob_sha": "8d968d0737ecbfaeccf108e86ede87b523793cff"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/03D.jpg",
+        "bytes": 999885,
+        "sha256": "687e93f0ad94305b0f03f321a760722eafb2457027a41f9fe9ace12544c2cdff",
+        "git_blob_sha": "0910e5559c0edaec630a13bef528fb1d2e3e7934"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/04A.jpg",
+        "bytes": 1267736,
+        "sha256": "496e7420c17a62ce3a0dada6b296c16edcf95cbf3a042d64f6a5a45e0e1bef0e",
+        "git_blob_sha": "b8072b1bf334d6be316bf6ee62501afebdd8dabd"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/04B.jpg",
+        "bytes": 940969,
+        "sha256": "5d84d20b74efcca462adc43eddf53e02e84b54437972336155d4f3fab8c89229",
+        "git_blob_sha": "f5f8fa529e210f27a7243f4e4284c078047f1a70"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/04C.jpg",
+        "bytes": 1074884,
+        "sha256": "8e5987c310871e77f574388a98969a25a7edb3c46eb735d51f27383b9570691e",
+        "git_blob_sha": "3f176c08e7cd3a5f82a2b57ed113a668241e49f8"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/04D.jpg",
+        "bytes": 1102819,
+        "sha256": "d4304d10b5f8dba6d3e6e20154bb1d4928c8b8e5fbea3ec100316026a4eca08a",
+        "git_blob_sha": "bd877ee226c0bdef482f519de69c6305c9f49b39"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/05A.jpg",
+        "bytes": 950828,
+        "sha256": "87da586895ede04cd0e5eb972169bc2ad2d3f9c1eeffdfe50b209f4c2709a123",
+        "git_blob_sha": "817cafa8a638b386d94cfc25c2124404d0dc1189"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/05B.jpg",
+        "bytes": 1201153,
+        "sha256": "6ef710a8e7f1af6e7b833bc735a083e2b5e9fdbb6dd0ef5439e2fcee39d3d54c",
+        "git_blob_sha": "4d5b1dbd5ea5d6bd9bb9a838e956ea48fe4e3d94"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/05C.jpg",
+        "bytes": 1173901,
+        "sha256": "a0fc5a6004f532578dccb819b7f1d7ea5f8070b0875ce9e1cfef673d5e955134",
+        "git_blob_sha": "f04b51fea3a9898332708b50429d2667b54a8ead"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/05D.jpg",
+        "bytes": 979778,
+        "sha256": "93e0d0c197069c8153b35ebd80eafb34815e93d17b10fdb37d0c8dbbf26daad7",
+        "git_blob_sha": "b6675337d715a4a3e16e2f7c551a7d47be35803e"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/06A.jpg",
+        "bytes": 1220444,
+        "sha256": "9cb73ebd0e91a16814614edd57831a7621fad91eb9ca2f6afc08bca68d2bed38",
+        "git_blob_sha": "469bb751fcf4766a5ac0e3a0ada1d46896ca81b5"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/06B.jpg",
+        "bytes": 1260748,
+        "sha256": "44bdd89a5c74759cc60c8ef1a4b2acfd76b442598635f2b231b431722761a5be",
+        "git_blob_sha": "8578210a0f43fb46da6a0585f1c7a92779f7b0c8"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/06C.jpg",
+        "bytes": 1284291,
+        "sha256": "75d7ce97f9624c65ef162bab76e38e7da6a8e3d70d045c171ecce3466592b21e",
+        "git_blob_sha": "195492171eedcc581f22d3da3878dc4e1ad91777"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/06D.jpg",
+        "bytes": 1101742,
+        "sha256": "54f69a8f951777968433ca116922e683776c832843b638c0f8ff1aceb75dc369",
+        "git_blob_sha": "d89fc4e5b17adf5da42369fb45c69a3981c3b8b8"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/07A.jpg",
+        "bytes": 1152049,
+        "sha256": "aad569af97b46b76cdb50d9cd7692adff4531f7b659f8c2a11aefcf0b4f6f562",
+        "git_blob_sha": "20013345f54a6ec73a6c43b3bde522b56547c80e"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/07B.jpg",
+        "bytes": 1193671,
+        "sha256": "948ff17939a9508e3d3dd8d1aca7d383ebbf7726d3aa4050c2e62242e65ebde9",
+        "git_blob_sha": "05258d9e62e6de587200bec3b46633196770fd15"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/07C.jpg",
+        "bytes": 1245244,
+        "sha256": "e330e67802518f2fba75e8c287e33d810dfca1ca21a39feb75607d32d3d0e382",
+        "git_blob_sha": "8ac20dfb0bce8c67c251aeb9a1655bd8c5757801"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/07D.jpg",
+        "bytes": 1217565,
+        "sha256": "7aaad25656b51cea90766b53758f80275c534f47b31c1cb7ee4c00a1d6b6218f",
+        "git_blob_sha": "22151078603b8693b17793c542a15994426f2bbd"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/08A.jpg",
+        "bytes": 1172210,
+        "sha256": "3951cfac87fc2bd0a56818d9377d3e5dcd44d1448627f67cf220442c5cbf1070",
+        "git_blob_sha": "b0a3481ab5f187833238e76c74d239482d30b476"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/08B.jpg",
+        "bytes": 1049331,
+        "sha256": "671be15bc878dd05f9e00355baf29cc642081241c7c14b31ceb279c4867b041b",
+        "git_blob_sha": "67267daeabaf6a4d43663b7bbe06367c33ce165e"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/08C.jpg",
+        "bytes": 1256162,
+        "sha256": "d544ea6c964c67acbfc1a789bfb4c821011a5ccea265a382a5c64d6b7b6decbe",
+        "git_blob_sha": "6ac1c4b4db565da140a544420b11a70227a3c7e1"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/08D.jpg",
+        "bytes": 1217262,
+        "sha256": "a870f13432b31ca18b392b467f740580ffcfb7708459e40f27efe83324e868c4",
+        "git_blob_sha": "058007586c1903e596786921dd7e9f2dcf27e8e0"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/09A.jpg",
+        "bytes": 1210472,
+        "sha256": "ac911398262b85e72f7838a09f34011cf0cf68b31b9af5fab30c33a15448a613",
+        "git_blob_sha": "c9f7b978311d0783d631c96d35748c06a2580606"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/09B.jpg",
+        "bytes": 1225772,
+        "sha256": "5cc254e3f15b750a4a1b7c3f771b64ea21cb4f3cde17f031afa2a1b081e8cfee",
+        "git_blob_sha": "29d67498f78f7f2f36c9277e1bc66e15405dd267"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/09C.jpg",
+        "bytes": 1222671,
+        "sha256": "00768f2fd04682e230ea1dc0a2500089ce28862eac9e250685c8508006f1ae93",
+        "git_blob_sha": "4ba321cd7d4a93a54fe564b4756a851e90012d2d"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/09D.jpg",
+        "bytes": 1138045,
+        "sha256": "c0687b3f4c424bc3a1e9084da06f5238000a9cb0de8e907a6b8a5ab37e5b797f",
+        "git_blob_sha": "8c75632cd9dcace15fe62a3a3acdadb736ba17cd"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/10A.jpg",
+        "bytes": 1079116,
+        "sha256": "fb66408b5a9c022dec9ad729f467bd5b51056c1ba5c15418b2536921af3b131a",
+        "git_blob_sha": "16c65a61c57baa69a24fa2041a9976518ddfe2c1"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/10B.jpg",
+        "bytes": 1118923,
+        "sha256": "93b78a281a3095b10c0c12cd266bbc54e3d141ddb01de621172f2933d63dd9cb",
+        "git_blob_sha": "265a8abc63a4cebd44468246007a5708a2721a3c"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/10C.jpg",
+        "bytes": 1131319,
+        "sha256": "811ed67885590b18fcd88b395d44f4df92c5b20b6cd3d72f02bcc0fbe258568b",
+        "git_blob_sha": "43b7f77c257bd290b234aa6d3124ab25e8f6934b"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/10D.jpg",
+        "bytes": 1204594,
+        "sha256": "51cc16c7a95249bb3f8538a86de9d28d19eef5edd2bcfddf8734a3f351e7f0a8",
+        "git_blob_sha": "9da9fb8498559e8b0e44a25423eef8af8d02a366"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/11A.jpg",
+        "bytes": 1208684,
+        "sha256": "ebb90cb088fb501aa200a84b05041e11438278b4175f9b164be3604cf6f1ff65",
+        "git_blob_sha": "8975bda68f43814d751a7ca08659a242831357ef"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/11B.jpg",
+        "bytes": 1090910,
+        "sha256": "cfa95ebeaf044ae7b955729daba319e917f895a9d4c584fac137eec1acfc95c7",
+        "git_blob_sha": "57ec48e1fbde7c8de9230e47c3b0acc9b85fcd22"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/11C.jpg",
+        "bytes": 1063929,
+        "sha256": "e2da26c2fa612ab924715a574ad579337df87a37fb1b4fa75dab6ac4fef683b0",
+        "git_blob_sha": "b661ba549554bc36923d8c68e44ec4ea75591813"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/11D.jpg",
+        "bytes": 1166068,
+        "sha256": "38c8bb536d5919fa00ef680d3b29f643fbab0f0fc279cad19931bfeb628160e3",
+        "git_blob_sha": "d996c86ed1a1c54fadd5f37db32401e57fc92c2f"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/12A.jpg",
+        "bytes": 1169792,
+        "sha256": "7ae41770cab4e80ba29b40e038d02b44113a73b82cffb276a765af003a7a7583",
+        "git_blob_sha": "704751aa05238b787c9c8a4c80057a1acbdf3cf3"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/12B.jpg",
+        "bytes": 1203633,
+        "sha256": "a3eaf98725acb36dee3779a2613a830521a8f2cebf400f1ab356643e3bb37b31",
+        "git_blob_sha": "13ab396b14c6229caa79d1f6b69c994e5108c48c"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/12C.jpg",
+        "bytes": 1177923,
+        "sha256": "e0e4eff0e06988d754cf1e1841236cc66627a90433a75a15a3a4f717e691a6cf",
+        "git_blob_sha": "e99aa5e796cdaa7bfb0bdeec0d8098381133377a"
+      },
+      {
+        "path": "三国演义/修订/050-华容道-v2/原画/12D.jpg",
+        "bytes": 1163735,
+        "sha256": "aced7d0f3f485d70da9544a44b3bee3c7e5ec4f3858969b3b48c6330dfe38377",
+        "git_blob_sha": "5060f2b5f252e530e1ff3ba0cf78624d517517dc"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/050-华容道-v2/pages/01.jpg",
+        "bytes": 465493,
+        "sha256": "37d7d19ad4623bb37e85f30e7faa6dcd365a523ebfb7f960aa3c72c7ffd8b578",
+        "git_blob_sha": "e493f2c9887d206d61591dda94dd5e3a123eda4b"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/050-华容道-v2/pages/02.jpg",
+        "bytes": 531324,
+        "sha256": "c80789c3597e13a3860c0bcc75fcc9deedeb458363189fab02044de04b08177c",
+        "git_blob_sha": "40d58d4b3e22f47863ac531426c60081a42ae63a"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/050-华容道-v2/pages/03.jpg",
+        "bytes": 513133,
+        "sha256": "226f26b851376ba5b1303b7963daec59f397922b6c0a5f6c7961af57ba09e307",
+        "git_blob_sha": "55b5537490d1585362145ecc795f8c6c473145c5"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/050-华容道-v2/pages/04.jpg",
+        "bytes": 541956,
+        "sha256": "14b28e0e2490b675dea39f29e811c086d7b0e6785a153da179dedb165dabff0b",
+        "git_blob_sha": "e070e2e4895ef98d7a7cc52f11180af1a970115c"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/050-华容道-v2/pages/05.jpg",
+        "bytes": 518933,
+        "sha256": "3f2343d91994c6626832c90149296fdfa054351bb63cf732035cb038010164cb",
+        "git_blob_sha": "90891e9a9d9ff12f9579a05231f5eac6d33c3dd0"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/050-华容道-v2/pages/06.jpg",
+        "bytes": 582775,
+        "sha256": "1b97c8d6b2bc01f135dc725c6a886260679eba2c2e96961489977f54f31e1e22",
+        "git_blob_sha": "eb88453dbfcdc9049cc75bc06347f0d1239faf95"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/050-华容道-v2/pages/07.jpg",
+        "bytes": 587620,
+        "sha256": "273935ed727fec5fd56af978d5b98e689396695a6f3e1505ae9f2eae1ce05f07",
+        "git_blob_sha": "9a13ce1293141bf78b1f9c2715571a478a446a1b"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/050-华容道-v2/pages/08.jpg",
+        "bytes": 565383,
+        "sha256": "f1944454d89b42b9c72569056ca211cb11830996dab8eb33a1bb8f6d34b298a7",
+        "git_blob_sha": "9c2f13b3a97b36efe875512f0a0f4979f126c7ba"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/050-华容道-v2/pages/09.jpg",
+        "bytes": 584116,
+        "sha256": "54cd75050509441e226d72337b16bc20a796adcc2476b4194dce461fb0b572b2",
+        "git_blob_sha": "3b01f40813b386527b50bd9a1b7c784121648699"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/050-华容道-v2/pages/10.jpg",
+        "bytes": 559003,
+        "sha256": "177efab258b4a1e742461525db88fe8f2ece8050a9821e8cdbc9f596d9375b50",
+        "git_blob_sha": "09e779a3a49113db9941565af74195234bc23ad5"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/050-华容道-v2/pages/11.jpg",
+        "bytes": 556657,
+        "sha256": "763e3031cdb84707c61d8eb199759e154209596b1e958452b883119852192e4e",
+        "git_blob_sha": "6a7f171692b3bff11555d8e26f557acbd7e36043"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/050-华容道-v2/pages/12.jpg",
+        "bytes": 572397,
+        "sha256": "47dc2a651262c2b416dc2cb4b2a9749739f7f560f9845dd1e30b55f40ce8ddd0",
+        "git_blob_sha": "ac24a3b99efb30617682cee8bd7105c63c588492"
+      },
+      {
+        "path": "三国演义/修订/output/05-赤壁争锋/pdf/050-华容道-v2-a4-reading.pdf",
+        "bytes": 8920843,
+        "sha256": "13c5c387b8e563b8332c8868455e58fb4710750d7fc3b7ade09b37ee73a861f8",
+        "git_blob_sha": "181968b345208f1d5b36e59b3c53d758f17229e6"
+      }
+    ]
+  },
+  "reading_asset_name": "sanguo-v2-050-a4-reading.pdf",
+  "reading_file": {
+    "path": "三国演义/修订/output/05-赤壁争锋/pdf/050-华容道-v2-a4-reading.pdf",
+    "bytes": 8920843,
+    "sha256": "13c5c387b8e563b8332c8868455e58fb4710750d7fc3b7ade09b37ee73a861f8",
+    "git_blob_sha": "181968b345208f1d5b36e59b3c53d758f17229e6"
+  }
+}
