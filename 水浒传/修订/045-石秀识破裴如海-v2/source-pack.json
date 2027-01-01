@@ -1,0 +1,365 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "shuihu-v2-045-art-and-reading.zip",
+  "pack_sha256": "82d38deaa7bf8cd10c2a7dd7d5e09c1cd45950f9a7c6f1b9484156aa276b2354",
+  "pack_bytes": 53137134,
+  "manifest": {
+    "schema": 1,
+    "series": "shuihu",
+    "episode": "045-石秀识破裴如海-v2",
+    "volume": "05-三打祝家庄",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/01.jpg",
+        "bytes": 930240,
+        "sha256": "bf307c449379092c271b5f432385513f4e518514df1d503e1c9ae6e334954e5f",
+        "git_blob_sha": "eacae0cf16d5716a9585b9c5a5bd44c0672222d3"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/02A.jpg",
+        "bytes": 1054668,
+        "sha256": "9cec46c2347b3a5f48b1eadaf900ddd415fa51fffe9bcf958078d50b9636940c",
+        "git_blob_sha": "0ab4bed80cf3ef47b1da602af5023f0e1640a249"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/02B.jpg",
+        "bytes": 884903,
+        "sha256": "8db6f268f87edeba42046bda95ef99370d3813a566921601ae5af1ddb775d145",
+        "git_blob_sha": "e6df98c6b61391bfca0bf449cbc60853327bcb91"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/02C.jpg",
+        "bytes": 731902,
+        "sha256": "f7bb310a3e9c13a02b8c292eba1a4e8cfce85ad85db4815c560d6efde99fb410",
+        "git_blob_sha": "fadf2fe06af40efeafdc777dacca0272263a71e8"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/02D.jpg",
+        "bytes": 992784,
+        "sha256": "4af94cc82ed9bb46f9297d2f84c234d06a013223ebb7d4db63dc4c104fc91131",
+        "git_blob_sha": "bd69dcd0692dcea8748cc8d53f83ff33a89b3c52"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/03A.jpg",
+        "bytes": 998073,
+        "sha256": "a543b6ae0e3aaaf49b7bb5ab8c85cafd41ac14f4eda11867c093eb9f48dbaa61",
+        "git_blob_sha": "280c5371adbd91fb6432f2410dd8d7a49ae69be9"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/03B.jpg",
+        "bytes": 1077977,
+        "sha256": "bbb7e58adad349d53fede6ab8eba48943c20107b2a5d7bffbc7f3af2d45bf605",
+        "git_blob_sha": "49a9fb404e5338d7d95ef07519dcfe5ee21740d1"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/03C.jpg",
+        "bytes": 989166,
+        "sha256": "585868f1370e415db77e863637bfec0d308334a1eb14a1348619928cbe97dfb1",
+        "git_blob_sha": "9036fc8dc34201f7cbf8f6a3ba493dd74e9748aa"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/03D.jpg",
+        "bytes": 983375,
+        "sha256": "c35703140b17e05ab937e5ae08ade4b93ef703be134520bb0aae93a1c2de4f7d",
+        "git_blob_sha": "58a5f6630c9a13deb70a8bbfa8d5c5ceb3cc5291"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/04A.jpg",
+        "bytes": 889823,
+        "sha256": "ffaa53e0a2b5a5e07bf89063d5c9cd267be3fea0a53cf0e0080354d3987ed8ba",
+        "git_blob_sha": "a8d80ef39d2396f76e93df5f51555c91ac120700"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/04B.jpg",
+        "bytes": 913188,
+        "sha256": "cb14b1a2ce4319000d2d4977a73c47879fa2571c36550602aa7f20fafdf45c5b",
+        "git_blob_sha": "3eae4bc797048318446ea9c1af349bff136e00f5"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/04C.jpg",
+        "bytes": 852991,
+        "sha256": "b462f06be95eb5eec53d993d632dc1a84f11063565023433c6e6ed93eb6d83e4",
+        "git_blob_sha": "1b0a6ebf7d3ac4f75075f1e341441bc900e10611"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/04D.jpg",
+        "bytes": 970696,
+        "sha256": "3773771b958ee1dd256366a047e4d59024bc3003ae870be7a453cd64af8e1b97",
+        "git_blob_sha": "47e0b33885a3024509e905dad47161458ab7d1be"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/05A.jpg",
+        "bytes": 993039,
+        "sha256": "c7e2f15d3c27568d6f7a74374807edd1c2c7ec24dde02d660ff92c01874b3595",
+        "git_blob_sha": "de2e72d7288bdf679439473b4799f06c7ccd861a"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/05B.jpg",
+        "bytes": 922114,
+        "sha256": "51291d13be7b0dff331f2904695fff97d7842b4ab06acfe06e48495537ce76da",
+        "git_blob_sha": "f2d5190300aab780f908efc66e4a1b00b18b8ef4"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/05C.jpg",
+        "bytes": 918428,
+        "sha256": "80f1f206dc088c1fab014fed69272d79930fdfb56072fc03008403749cd000c3",
+        "git_blob_sha": "abc3bac3a6faf7a47985589d87089be85c04665b"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/05D.jpg",
+        "bytes": 836433,
+        "sha256": "37bf61ce3b6176976ccfee580065fc0e43bbdbefc8507eb27e753db4da3e9a79",
+        "git_blob_sha": "a8b5e2cd4982e1d55ef4d9d6464e57a14618ce46"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/06A.jpg",
+        "bytes": 1002910,
+        "sha256": "f896cec2a0723df8a776fe65746165d3009d06ea421424a5860c217723fab2ff",
+        "git_blob_sha": "0eb3166c05440101c15357647d05f1d2b60055f7"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/06B.jpg",
+        "bytes": 941872,
+        "sha256": "0448b8e183093ec19e87325c07899561aebf0dffb8e2add5cd146a28709a294f",
+        "git_blob_sha": "4201e2c5a0b83306b2f17379f4c29cb0c70a03fb"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/06C.jpg",
+        "bytes": 922148,
+        "sha256": "b0aedd498ec01a69c45ada3583bb7242a57ebb3d54899b814be80729679ef0bb",
+        "git_blob_sha": "acc75493539ec414fdd0fccf06ac8ccc60eb1335"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/06D.jpg",
+        "bytes": 837239,
+        "sha256": "1d4d37e82d5d5d459ef67e33a889c861611447afd86c4654ad1b2ea79ea23623",
+        "git_blob_sha": "82fbfece7695f98b985dfb7291947b8c5df803ee"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/07A.jpg",
+        "bytes": 921363,
+        "sha256": "7e889bffe17a4deaccc898db7a2d4180875755fbc77ba1e9cb84e98c219c8ea9",
+        "git_blob_sha": "8b8fc36e8b03a1c249ee1862f751af0ca5eea6f0"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/07B.jpg",
+        "bytes": 880777,
+        "sha256": "81a27b2e26aa61521e353292f241703ba7ff6e8ca5ccafb317452cc93dc0015d",
+        "git_blob_sha": "4fed9b9f967308de5ba80174b572d2b875b859ee"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/07C.jpg",
+        "bytes": 842072,
+        "sha256": "e48c987c0600f5aae78bc16a683bac17a2717a6a77b3896ba391242f1b9363c0",
+        "git_blob_sha": "6b7d743ced8d684a735f0d4bec385d56297f3eaf"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/07D.jpg",
+        "bytes": 975526,
+        "sha256": "ad23aea1b108b3e19123c9c8958f4d26481f9b884a50c4ce0e66824cfe773c69",
+        "git_blob_sha": "91e3ba0b72e7c119a14c426aa99f77b169b73cba"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/08A.jpg",
+        "bytes": 931737,
+        "sha256": "6d78edd779beb51d7bff1a033156f5049f22354ce711470f5d06359a9eb959ea",
+        "git_blob_sha": "06e0b631224cf3a706c0b28e8399522de57e7969"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/08B.jpg",
+        "bytes": 865319,
+        "sha256": "5917b3e93e3f848a268896b5a14ae21ef8f5c5835943a33ffe7229d6cfbfd047",
+        "git_blob_sha": "16e7dc9e40e4ac3f0cfbe5777d93aaf8e7a42bd0"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/08C.jpg",
+        "bytes": 912289,
+        "sha256": "41bb22d9bbf1d8d48ca4a4c7e6a9b660c88087c79f7025cc183a2e0ef8939948",
+        "git_blob_sha": "74dbdb3d3d03e89185bf1ef3af6ea2da9b1b485a"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/08D.jpg",
+        "bytes": 934443,
+        "sha256": "e97e632886b274671bcec2eca0ee2dc9397a68b14bef214f8b19c18db2d893b2",
+        "git_blob_sha": "4c768c3ecca3f9b2774717030be783c01d562113"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/09A.jpg",
+        "bytes": 1007191,
+        "sha256": "3e0a4f79a728ac4e6fa10572ba18765e473e8fde02e8976a2f073845249ed535",
+        "git_blob_sha": "05836a0443d9cdfff982bc1f71df3edc755f3663"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/09B.jpg",
+        "bytes": 1018975,
+        "sha256": "54fefa77f4efbd0e9cd5532f28f79b54861e82464b8bb8c8e22498d91299e278",
+        "git_blob_sha": "027f277762f20d8e54cfd0cacd12aa90ebf2a197"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/09C.jpg",
+        "bytes": 864028,
+        "sha256": "42bcbb3dee74fec712f3ef22e76e9f0d3053f5a7588ba23bae68361440a6f14e",
+        "git_blob_sha": "d4a609b9faa9988121befd468d61e0f0d065e354"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/09D.jpg",
+        "bytes": 768521,
+        "sha256": "4df80d53a5a3e0ff1f22577bd63bab1f3f503438d5c498f593ca94933f38c477",
+        "git_blob_sha": "7ab01a16f595e8d3d19472bebe789e3957db9bcd"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/10A.jpg",
+        "bytes": 988035,
+        "sha256": "3078da1c51874b470d561813c76e5bd87d53d041bf255652f7dfd620bef0bc28",
+        "git_blob_sha": "b5585ac2af6b9ef2e569e44cdfd7ab186fe17193"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/10B.jpg",
+        "bytes": 999471,
+        "sha256": "f967cfdc1408c3496768e3683d5537c4d805bfd32bc1de4ebf73b7cde13de0f5",
+        "git_blob_sha": "b01531bb81037989aef28d0e02fb70cbc3939c95"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/10C.jpg",
+        "bytes": 744500,
+        "sha256": "2fe8d08be2b69dd9eb7b129def71946b89b3d7231b5357b343e357740bf4c6dc",
+        "git_blob_sha": "58f2f9a4b5587e5a54974fefa8948e2416c86939"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/10D.jpg",
+        "bytes": 969196,
+        "sha256": "dda9aa0884c07d2f6d87adb0cb0e74dd016e54447090d4e7433409f7a5efeeab",
+        "git_blob_sha": "1dede93b1d7413de5d62d286643d6525fa074e70"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/11A.jpg",
+        "bytes": 771909,
+        "sha256": "d45b42032a0c33e794993f7e496e485053192a192d5d39c05970ed2eed810f4f",
+        "git_blob_sha": "aefb0a1087aeab66dc41b64c7c04bb2f1cd41105"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/11B.jpg",
+        "bytes": 747780,
+        "sha256": "dcee9ec5cf7faf8e93e230cc860584329e84b48f2953f266cbb0d76fa3762ee7",
+        "git_blob_sha": "ae34f1ba1e47add272e7bc98655837da64556cd0"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/11C.jpg",
+        "bytes": 893020,
+        "sha256": "5ed9aea80224b8acd9e758acc811f9630fe7d58b6353d523d63593518e7fd5b3",
+        "git_blob_sha": "44403ab2cd8ee5adff638e72a486473a85377dd1"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/11D.jpg",
+        "bytes": 880571,
+        "sha256": "cb5b988eb837b01c807e713b1a6b94cac7748dad15fc9af2c990a247b8d29d17",
+        "git_blob_sha": "906a3155442171e52c24cad48b0e276edbc480fc"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/12A.jpg",
+        "bytes": 998872,
+        "sha256": "3fa310134a4acdc63e66403cf1bc128f165566926ff52da6a3bde06f7203d2af",
+        "git_blob_sha": "2b628aa98c26fb1e8106c44d30b4bf8380d91016"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/12B.jpg",
+        "bytes": 945495,
+        "sha256": "04f80e6f94358f4f1a1f02aa8d643cd89e9a1618a11a4fb29cea94aca7169dbb",
+        "git_blob_sha": "15e284de913b000fbe7234423139a06c483f4948"
+      },
+      {
+        "path": "水浒传/修订/045-石秀识破裴如海-v2/原画/12C.jpg",
+        "bytes": 884309,
+        "sha256": "4d95cf2ff9defbfb0bc7bdf00235878215b156a64eea674b84e367b1b3e23fbd",
+        "git_blob_sha": "558a968edac0c5120b2351e65730601ce9fa5cbe"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/045-石秀识破裴如海-v2/pages/01.jpg",
+        "bytes": 362722,
+        "sha256": "0264256940386bfabde6d4263a9c17aaa1003450c1ed247af5fd5e36e1941052",
+        "git_blob_sha": "65fb73ce35ced97bb9845e44be58f46e2f8f99cf"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/045-石秀识破裴如海-v2/pages/02.jpg",
+        "bytes": 447923,
+        "sha256": "199439f99638236228eb12c2fa5c323fde5a5cb5f3b3529a0bbdcb68faf05700",
+        "git_blob_sha": "b742b2065e3dbc2e87595bbed2f5be6d371af180"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/045-石秀识破裴如海-v2/pages/03.jpg",
+        "bytes": 485710,
+        "sha256": "9e7111f9f64b5cf83a0cb7517571d8a58a411dfcd270031572650272f2f2308e",
+        "git_blob_sha": "959d25c3f462ee0fe1c34e2925f26190aa016fb1"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/045-石秀识破裴如海-v2/pages/04.jpg",
+        "bytes": 453515,
+        "sha256": "c326b4518065e19bc47f19a7f088d86a02ec10b0ab50a88d1819d89f4aa446eb",
+        "git_blob_sha": "a27b1e034406c3fa6927c2a985472ce6a2c214ca"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/045-石秀识破裴如海-v2/pages/05.jpg",
+        "bytes": 432068,
+        "sha256": "11c0397806fc5c993c61a9660af43fbad91cf80cc5564246c5c98c67107a0652",
+        "git_blob_sha": "a27471d8c62703396fb94fc1fc3083022eb7f609"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/045-石秀识破裴如海-v2/pages/06.jpg",
+        "bytes": 475905,
+        "sha256": "1893ca5cb595b421962e695878c1982754db07015c3cb014269f4080211020fa",
+        "git_blob_sha": "4f45aefc05f4c7d12930eaeac8bdb79732eb9be5"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/045-石秀识破裴如海-v2/pages/07.jpg",
+        "bytes": 455050,
+        "sha256": "e6674273f58e60d51e0d1a416a5feb1c61140da7628b77690338f5ddd855c18f",
+        "git_blob_sha": "639e48aabaf0d0ab46017cbf42d58af5ba11d0e8"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/045-石秀识破裴如海-v2/pages/08.jpg",
+        "bytes": 471337,
+        "sha256": "a636dcc18ffa575c4300902c8e4eed86164c4c40f6d99fb41703641b4351d3bb",
+        "git_blob_sha": "fd80d2ff376a4ca46f7c959c2f833f26857ae2a4"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/045-石秀识破裴如海-v2/pages/09.jpg",
+        "bytes": 441395,
+        "sha256": "6ef1b123f86dd2e3199a9619e7a222b8440447763e91c56644af52748d4c6185",
+        "git_blob_sha": "be1444ce38de6930d86d8b6cc6d4d94a8b053ddb"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/045-石秀识破裴如海-v2/pages/10.jpg",
+        "bytes": 472071,
+        "sha256": "310e2fe5b0fe3112e600d1804184cc0d12ce007cf55d0937153ed735b9c3f8ed",
+        "git_blob_sha": "2184550a78fb06d69a05d4db9ffd53f8615843be"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/045-石秀识破裴如海-v2/pages/11.jpg",
+        "bytes": 432074,
+        "sha256": "120a31b5d4986015b9bed3f3497f65803ae8c67025b5a56cecd8c1331f3b3289",
+        "git_blob_sha": "6e08041916824a6e442d792ec67521114ef27d6e"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/045-石秀识破裴如海-v2/pages/12.jpg",
+        "bytes": 462377,
+        "sha256": "ce57f63e956aa0c66fba712c3198c3e01c69be235c04a792ea36970e130f0a9f",
+        "git_blob_sha": "1a0652eaefc440ff27fa4f375ad782e80bedd947"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/pdf/045-石秀识破裴如海-v2-a4-reading.pdf",
+        "bytes": 7330609,
+        "sha256": "e414bfb8f4f5627daf00f16224aa2aec438ce8b5e1c0163285024b239b5344ba",
+        "git_blob_sha": "59e7532967a8014e064b4b303b1b7f077a49b771"
+      }
+    ]
+  },
+  "reading_asset_name": "shuihu-v2-045-a4-reading.pdf",
+  "reading_file": {
+    "path": "水浒传/修订/output/05-三打祝家庄/pdf/045-石秀识破裴如海-v2-a4-reading.pdf",
+    "bytes": 7330609,
+    "sha256": "e414bfb8f4f5627daf00f16224aa2aec438ce8b5e1c0163285024b239b5344ba",
+    "git_blob_sha": "59e7532967a8014e064b4b303b1b7f077a49b771"
+  }
+}
