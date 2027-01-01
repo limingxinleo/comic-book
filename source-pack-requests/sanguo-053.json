@@ -1,0 +1,372 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "sanguo-v2-053-art-and-reading.zip",
+  "pack_sha256": "54403814530c9a33174183527bb72d5b39ac3afbea88e5b65ac7a07c054f32c5",
+  "pack_bytes": 71438040,
+  "manifest": {
+    "schema": 1,
+    "series": "sanguo",
+    "episode": "053-关羽与黄忠-v2",
+    "volume": "06-荆州争衡",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/01.jpg",
+        "bytes": 1393901,
+        "sha256": "78b1d7230d33062d7e409e17271fef836c6bdd6fcf74420133517c8a0b1850ef",
+        "git_blob_sha": "1961cef111114dc1fea2af767cf5594690e3bff3"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/02A.jpg",
+        "bytes": 1126039,
+        "sha256": "19a82ab60051b87be412c70242406b69fefdaaa255534f2efae9789d7d6cc2c3",
+        "git_blob_sha": "ae2cb01f0a733fdb8e188d5553223a9ab389498d"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/02B.jpg",
+        "bytes": 1242904,
+        "sha256": "eef55c880464cc6264de35c22a0afc505394a63cd813f0dc6608359cec9373c0",
+        "git_blob_sha": "273db5295f4b2b4fc483b24da5c800263e0c7cb4"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/02C.jpg",
+        "bytes": 1267649,
+        "sha256": "e46f93867288189f6c0ea1a4626f85b2f5ff78d23384b19d84e5d984d1fe5ed8",
+        "git_blob_sha": "2c941cb217fa7ff1e9930d3f753620ca2f7930ba"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/02D.jpg",
+        "bytes": 1112264,
+        "sha256": "da15d88ee917adb124e99baf82b5f8f0fed25fed706731e08bd1221e993de4b4",
+        "git_blob_sha": "a2f3229cb81111a00f120a868c1e5be6c7fe2613"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/03A.jpg",
+        "bytes": 1273830,
+        "sha256": "be8fb0b8f5a0a29ae565d44b26f86ea37087e04f4de4302179dc1ee929a7770f",
+        "git_blob_sha": "94cfa0e364d16b7f6899ab352a0ba391df010c8d"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/03B.jpg",
+        "bytes": 1118704,
+        "sha256": "188d0a080f7bf9491c3853bcd5b4d78329c612d244fa79fef909ead9026f8945",
+        "git_blob_sha": "895c7353ded2ffbec672e79341b9a2fa9ace5bda"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/03C.jpg",
+        "bytes": 1266499,
+        "sha256": "c2dedb06317b780af42dace9495f7c095a54c650b418222f7b9afacc04dc73ae",
+        "git_blob_sha": "6dc928ad6efddb731fc97e7424eccfce0b6c8e3f"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/03D.jpg",
+        "bytes": 1204011,
+        "sha256": "7fd395aa6edd166d5413377ebde067319976624cfe995a6b8a51f15884bbebc9",
+        "git_blob_sha": "43c2380aae0627f25a1d4f48b4f43588c1cc3d3a"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/04A.jpg",
+        "bytes": 1161343,
+        "sha256": "9c89e1f439283b5a419b9deaf4bb605fd59bed631ea9aeed42b47d702b9ac76b",
+        "git_blob_sha": "8fdbe21ee189bedd619e3d722d896830ca878b08"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/04B.jpg",
+        "bytes": 1095092,
+        "sha256": "81cc912e17a1d433155e2af11f728992a48bab81340a3e2032f3df5e7155b65f",
+        "git_blob_sha": "680fb2fd10b3ae87300ce41d20b96f445e43f4e1"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/04C.jpg",
+        "bytes": 1202737,
+        "sha256": "c8c378f8fb06fe8833621dd40656015f8903048cdb0dd531cef502f4dc70d133",
+        "git_blob_sha": "0dcbf70f68e0f68ceea18e4df9cc8a3be42b308b"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/04D.jpg",
+        "bytes": 1250589,
+        "sha256": "c1b540f646c44b1b8eacf30ff27bf488a67dd6d4444da95c7b7e0066f23f9661",
+        "git_blob_sha": "a1a27bef52ba5245c63db5c6872a1a5db70d57c9"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/05A.jpg",
+        "bytes": 1256544,
+        "sha256": "e04de9ab39cbbbfb6b902532bb9a57688762ab95d1e96f1f912e0ed16a4988d8",
+        "git_blob_sha": "d8d8127ad6f60314ab610880612e1a910c01a452"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/05B.jpg",
+        "bytes": 1206870,
+        "sha256": "5b7e486fb1f060632dc7fab8d0a55f3d8e63cb5872009905ce26bc723aeb6c71",
+        "git_blob_sha": "964f720793d787b90573c7c57e6a9b728ad7c8b1"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/05C.jpg",
+        "bytes": 1277409,
+        "sha256": "9beec5e1feea4f26902d32eb8a97086f3e16fe4ab26cdec4df31556c3470978b",
+        "git_blob_sha": "5f263977318ee37c871b4a319be81cff89d41474"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/05D.jpg",
+        "bytes": 1167865,
+        "sha256": "ffd78abc84964d8bded60ad1bfa9c038c2163e56d88b9f1be4a22b0380e47153",
+        "git_blob_sha": "a04059ca785cc623a1374c5354a24756cb1aac83"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/06A.jpg",
+        "bytes": 1063492,
+        "sha256": "ce13846486919aaa860b8dcfa9c5f5e154f2364b3eb61f46bad0d4bf9602da60",
+        "git_blob_sha": "c230ff6cac32fe729618c0714e727e4e28115776"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/06B.jpg",
+        "bytes": 1315532,
+        "sha256": "2e30eb53f307b1e1334e9a9704055b2cca4415c1613e6d045047aa82573e18b3",
+        "git_blob_sha": "c630babd654f68ef5e3a35fd93f59a429f869640"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/06C.jpg",
+        "bytes": 1292035,
+        "sha256": "1a32896c42fe9c7e6993173403cda3efac6d2ff7a8ec8d1a468ce48694d4d723",
+        "git_blob_sha": "1ceb7837980d9457577581c96f659c7f6deeaf4a"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/06D.jpg",
+        "bytes": 1199043,
+        "sha256": "25e678e29d58f8c99b49f30b02e0d80c4e293c723f945bf70567db4b88833402",
+        "git_blob_sha": "118c731338827a9094a99e1d35cd7239b7192cb2"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/07A.jpg",
+        "bytes": 1151716,
+        "sha256": "628a0c9eb2136bd33806d3303ba9f7da35f37783a64d86f15afaf7a149ce5681",
+        "git_blob_sha": "269fda5abc6c7f101962173f26fc7e4c453a905f"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/07B.jpg",
+        "bytes": 1275327,
+        "sha256": "9e8b2a87f3f60affc96842c053e9f90ba1cfe175d84f630d08492d2f5624c1a9",
+        "git_blob_sha": "567881f0dbdce85eff19144ecf6c9d72801aca12"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/07C.jpg",
+        "bytes": 1197785,
+        "sha256": "27611a27700af5521634ba64ef1d9ca5a6bce791560b40d8ce1d7fcb4ded1350",
+        "git_blob_sha": "0f844152415d843eef50b3ebeb1a1249759a45f6"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/07D.jpg",
+        "bytes": 1230325,
+        "sha256": "4b41374a0f617f875ef41ee511afc74840867d6f3035fffb2b42aa8d025944c2",
+        "git_blob_sha": "9a0e1ef197cab86b6d7bcec37171fd1ee772daa9"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/08A.jpg",
+        "bytes": 1214542,
+        "sha256": "53cd5f0f535d2bfa21c82fb81216fa96d8701bc9c657814d47356913eafaa5da",
+        "git_blob_sha": "83dce2738749e1ec5b4446407c94824e87195c97"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/08B.jpg",
+        "bytes": 1227392,
+        "sha256": "fd94f5039e16fbd9f8b2f582a904d62a233a7760623029b36d8763c0b57e6def",
+        "git_blob_sha": "0f35fee234e90e395e9d91d818626e50092002f2"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/08C.jpg",
+        "bytes": 1213803,
+        "sha256": "d090c00294191d529bffa2a8bc029c54f248454aa6f249dddcb59fe52173af7a",
+        "git_blob_sha": "5e5d266f8dc3bc62f8df98177496ddae81627c32"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/08D.jpg",
+        "bytes": 1123948,
+        "sha256": "99b9aa2a666a66b4d493d0bc8d359a9355977de0db3237bd045f8ffb3684f787",
+        "git_blob_sha": "7640ea397c730b60d9df635876bc5349cc3982cd"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/09A.jpg",
+        "bytes": 1190874,
+        "sha256": "1987fdb9e6cdb4574d618d092eddf52ea65c274c2be51ea22f901a498a909512",
+        "git_blob_sha": "bcddc1399698cf2673df5d144961e9cb0b2bc1e2"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/09B.jpg",
+        "bytes": 1326426,
+        "sha256": "a9c0d59b5f212e7c62b4a3500b602d417d7cdbde75a11559500e20ee17254b7c",
+        "git_blob_sha": "f132023dec5441b2f5c35c733d170489f6a64629"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/09C.jpg",
+        "bytes": 1263821,
+        "sha256": "08d220301b9865ba78e6b2649421652c0962dad151c0f7a393896e5f5f6c53a3",
+        "git_blob_sha": "4ee1c283b0df25a653a771ba5739859a16c538f5"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/09D.jpg",
+        "bytes": 1310871,
+        "sha256": "dcdaa2aef3cd937c7c0b0508f72417cf9211a169626bf456b23ee0d2802b1ac1",
+        "git_blob_sha": "ea175fd3fa16679dced953f53b88b8ebe497a82d"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/10A.jpg",
+        "bytes": 1208307,
+        "sha256": "c17181f1f042b2ea381a490347e79924755dba546d4886f7fcce5a05089fa5fe",
+        "git_blob_sha": "b16deacafb7016c1cd2a13e8e771710197ad6847"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/10B.jpg",
+        "bytes": 1341646,
+        "sha256": "46cc7cd785d4c9b4d8466c48926ceb75c18f31a45264f993297d70f67955fdb6",
+        "git_blob_sha": "b37a53fa4124f21b74feca4fdcc17ba99233972c"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/10C.jpg",
+        "bytes": 1143348,
+        "sha256": "a1191fb8337dcf1ad1744f1a6cdd71f54bbaa663b5abe8d01707d0e83d4ea0e1",
+        "git_blob_sha": "15d0324a2d4988d26ba4413fc1f1e77c6f5e3cd1"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/10D.jpg",
+        "bytes": 1162166,
+        "sha256": "c4f7b107c8160f90d24693826ba8af1ddacfee7ffebe00ea5acbe49151adcddc",
+        "git_blob_sha": "772796a8569529a60852c53dc3c07f2a95c6ab68"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/11A.jpg",
+        "bytes": 1222122,
+        "sha256": "b065148a3e34a0aa6d5b34218bf4c4dbdaaeaee7b0435b3e65b021decc458b0b",
+        "git_blob_sha": "5a6774cecc52789347ffd582a7cd27be704f55d9"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/11B.jpg",
+        "bytes": 1280199,
+        "sha256": "d21f189c1ba7ecb1b0c92df0af0a14057c16748386b2052c41f77ce46f0f844b",
+        "git_blob_sha": "4d5308b765f6a78a6b44c1b71329b40501f2dc92"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/11C.jpg",
+        "bytes": 1183817,
+        "sha256": "b770537be4900b2cef3bc08771128bf2ebe340d9461329b22a5b3ccbeb820a63",
+        "git_blob_sha": "731b74800946e23c3b22c84183470bf30f5a681a"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/11D.jpg",
+        "bytes": 1142920,
+        "sha256": "ae0cb29e22e82640d3a0672666ec4c7a26f28de17c52ddfe7f5c6e994864183d",
+        "git_blob_sha": "f07b5259d0c54463cc36e596b62c0e7b050b9456"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/12A.jpg",
+        "bytes": 1154305,
+        "sha256": "5eb59e39eeed4aa39033b7a39fd526319d89e3b9965dad19490af1b89258546b",
+        "git_blob_sha": "6c66a35521cc86cb5b4e5a484d4c472e89b0587b"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/12B.jpg",
+        "bytes": 1230667,
+        "sha256": "cb26a52bac6f1fbd7ddaa9453a0a951b7abc46de95048ae9573fd0d99291b192",
+        "git_blob_sha": "da2649d25e5b54396fafaba0fa61e02a85cdb947"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/12C.jpg",
+        "bytes": 1149695,
+        "sha256": "2e46239ceab9595bf880c0925614ebdd597a749239bd83eec92776ebf9cdb788",
+        "git_blob_sha": "4aec5c4e2272a6255b0097d525260385b36dafd2"
+      },
+      {
+        "path": "三国演义/修订/053-关羽与黄忠-v2/原画/12D.jpg",
+        "bytes": 1181111,
+        "sha256": "0012db0f80b73203b6610fad9a1aad95dc45a06417e37d7df2f80ce75109b6f8",
+        "git_blob_sha": "6b60449bf09fe37d1ad0dbd2f404aa0ee782e706"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/053-关羽与黄忠-v2/pages/01.jpg",
+        "bytes": 559537,
+        "sha256": "d83997dc936c235d46ca90aa402ef2d70323ed033f2ebbdecd8217d3e403940f",
+        "git_blob_sha": "d2f68a6b2db8a2fb0a3a8f51c39e44ef607b96c5"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/053-关羽与黄忠-v2/pages/02.jpg",
+        "bytes": 587938,
+        "sha256": "db90f3f0a5765a716070312cf8d656850bcfa8dbafbf38ec4f8fa16a5cbf6224",
+        "git_blob_sha": "7e1117a4f91b48fd87fce51bc363aa4ff0914205"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/053-关羽与黄忠-v2/pages/03.jpg",
+        "bytes": 610130,
+        "sha256": "60db4ebf4995a2501a988a094ad6e1489628e89c333a981c6b2add91867b8b81",
+        "git_blob_sha": "6dd4822cde9f280cb79537c842446e8439dd56e9"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/053-关羽与黄忠-v2/pages/04.jpg",
+        "bytes": 612499,
+        "sha256": "4c2124b7ae2dbb88a6e2b88ee7cd366553171c4f7bed9b5f079776aabafe1eef",
+        "git_blob_sha": "ced7cfeacdc37bfc7aa74ec68acf97b239b53ec7"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/053-关羽与黄忠-v2/pages/05.jpg",
+        "bytes": 626106,
+        "sha256": "c8be3dbe07efbe15cfeea9aa4576dc51db259ba38cd9ef2252c84f2403aef40b",
+        "git_blob_sha": "2d41256f2723d1dc5823759e9ffa38d6e4a5fca7"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/053-关羽与黄忠-v2/pages/06.jpg",
+        "bytes": 599820,
+        "sha256": "079caa5d163cc6023d42ff16167f0976f9cb4e8e6ba684022105575ba748c2e5",
+        "git_blob_sha": "5a9462ff506c60e7f2cd923bbee9e9ae222fc980"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/053-关羽与黄忠-v2/pages/07.jpg",
+        "bytes": 603307,
+        "sha256": "5e63fd984113f776841a7f0b65fba353d862f0e1173b7c03b09d0b456affa6f4",
+        "git_blob_sha": "cb54d419c5842e5fa21c0a9511191ce9d40df72c"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/053-关羽与黄忠-v2/pages/08.jpg",
+        "bytes": 594604,
+        "sha256": "ec843064c715c6aa3b100aa7ed7d340d8e1acb15489c8b1773a8fba4dd82d0a5",
+        "git_blob_sha": "f4caa58d30095cb59d907794b635a5b122c2c162"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/053-关羽与黄忠-v2/pages/09.jpg",
+        "bytes": 645872,
+        "sha256": "ea7546da07b4922c2b1441364b944b5d96473bfee5a9ea37d2ff0974fa987025",
+        "git_blob_sha": "bdd6023cd95f5198e10ca048531e69300f096f21"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/053-关羽与黄忠-v2/pages/10.jpg",
+        "bytes": 618607,
+        "sha256": "e505b2b9c83d57d7151b3692dbd004d4ffbe3ebe3f5ed3d9ca16b62c8efd1f2d",
+        "git_blob_sha": "547fd98bd926ed0ac8cfdbfbd5e9e993cb47d210"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/053-关羽与黄忠-v2/pages/11.jpg",
+        "bytes": 594177,
+        "sha256": "2a84066c0706574a3b1e1fd9b9ff7ea52e2731f507be3d5a3f4cab369dbc9a60",
+        "git_blob_sha": "e722bd89c8371944256aa0ea2eb2735bf2fa10d3"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/053-关羽与黄忠-v2/pages/12.jpg",
+        "bytes": 582455,
+        "sha256": "feabdd519fcdaa42e7bda521a5fc9962942c071ee5481b657fa0e4884efe1416",
+        "git_blob_sha": "47090c03e1fa060ca552ec5bd06d6250c3e374dc"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/pdf/053-关羽与黄忠-v2-a4-reading.pdf",
+        "bytes": 9556684,
+        "sha256": "ad325e218337f22dfd05740ec227c4c044f5e8ca9e4bdfabd438b5f736da4de7",
+        "git_blob_sha": "1f8e88eafa9dfd9e8fbf68bb900e5290211283f8"
+      }
+    ]
+  },
+  "reading_asset_name": "sanguo-v2-053-a4-reading.pdf",
+  "reading_file": {
+    "path": "三国演义/修订/output/06-荆州争衡/pdf/053-关羽与黄忠-v2-a4-reading.pdf",
+    "bytes": 9556684,
+    "sha256": "ad325e218337f22dfd05740ec227c4c044f5e8ca9e4bdfabd438b5f736da4de7",
+    "git_blob_sha": "1f8e88eafa9dfd9e8fbf68bb900e5290211283f8"
+  }
+}
+
