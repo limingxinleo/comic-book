@@ -1,6 +1,6 @@
 # 三国演义 · 全集阅读目录
 
-> **第一至四卷已升级为V2，可直接打印；第095集亦有独立新版。** 其他尚未完成重制的旧卷不建议打印；[质量复查报告](../../质量审查/2026-12-31/README.md)。
+> **第一至五卷已升级为V2，可直接打印；第095集亦有独立新版。** 其他尚未完成重制的旧卷不建议打印；[质量复查报告](../../质量审查/2026-12-31/README.md)。
 
 [全集规划](../全集目录.md)
 
@@ -66,20 +66,20 @@
 - [040 火烧新野 · V2](../修订/output/04-卧龙出山/040-火烧新野-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/sanguo-v2-040-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-04/sanguo-040-huoshao-xinye-a4-300dpi.pdf)
 
 
-## 第05卷 赤壁争锋
+## 第05卷 赤壁争锋（V2已发布）
 
 [高清打印（300 DPI）：合订本及十个分集](../第五卷打印下载.md)
 
-- [041 长坂救主](05-赤壁争锋/041-长坂救主.md)（长坂坡、赵云单骑救主） · [阅读版 PDF（180 DPI）](05-赤壁争锋/pdf/041-长坂救主.pdf)
-- [042 长坂桥](05-赤壁争锋/042-长坂桥.md)（张飞大闹长坂桥） · [阅读版 PDF（180 DPI）](05-赤壁争锋/pdf/042-长坂桥.pdf)
-- [043 舌战群儒](05-赤壁争锋/043-舌战群儒.md) · [阅读版 PDF（180 DPI）](05-赤壁争锋/pdf/043-舌战群儒.pdf)
-- [044 孙刘结盟](05-赤壁争锋/044-孙刘结盟.md) · [阅读版 PDF（180 DPI）](05-赤壁争锋/pdf/044-孙刘结盟.pdf)
-- [045 群英会](05-赤壁争锋/045-群英会.md) · [阅读版 PDF（180 DPI）](05-赤壁争锋/pdf/045-群英会.pdf)
-- [046 草船借箭](05-赤壁争锋/046-草船借箭.md) · [阅读版 PDF（180 DPI）](05-赤壁争锋/pdf/046-草船借箭.pdf)
-- [047 连环战船](05-赤壁争锋/047-连环战船.md) · [阅读版 PDF（180 DPI）](05-赤壁争锋/pdf/047-连环战船.pdf)
-- [048 横槊赋诗](05-赤壁争锋/048-横槊赋诗.md) · [阅读版 PDF（180 DPI）](05-赤壁争锋/pdf/048-横槊赋诗.pdf)
-- [049 赤壁火起](05-赤壁争锋/049-赤壁火起.md)（火烧赤壁） · [阅读版 PDF（180 DPI）](05-赤壁争锋/pdf/049-赤壁火起.pdf)
-- [050 华容道](05-赤壁争锋/050-华容道.md)（败走华容道） · [阅读版 PDF（180 DPI）](05-赤壁争锋/pdf/050-华容道.pdf)
+- [041 长坂救主 · V2](../修订/output/05-赤壁争锋/041-长坂救主-v2.md)（长坂坡、赵云单骑救主） · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/sanguo-v2-041-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-05/sanguo-041-changban-jiuzhu-a4-300dpi.pdf)
+- [042 长坂桥 · V2](../修订/output/05-赤壁争锋/042-长坂桥-v2.md)（张飞大闹长坂桥） · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/sanguo-v2-042-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-05/sanguo-042-changban-qiao-a4-300dpi.pdf)
+- [043 舌战群儒 · V2](../修订/output/05-赤壁争锋/043-舌战群儒-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/sanguo-v2-043-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-05/sanguo-043-shezhan-qunru-a4-300dpi.pdf)
+- [044 孙刘结盟 · V2](../修订/output/05-赤壁争锋/044-孙刘结盟-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/sanguo-v2-044-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-05/sanguo-044-sunliu-jiemeng-a4-300dpi.pdf)
+- [045 群英会 · V2](../修订/output/05-赤壁争锋/045-群英会-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/sanguo-v2-045-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-05/sanguo-045-qunying-hui-a4-300dpi.pdf)
+- [046 草船借箭 · V2](../修订/output/05-赤壁争锋/046-草船借箭-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/sanguo-v2-046-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-05/sanguo-046-caochuan-jiejian-a4-300dpi.pdf)
+- [047 连环战船 · V2](../修订/output/05-赤壁争锋/047-连环战船-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/sanguo-v2-047-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-05/sanguo-047-lianhuan-zhanchuan-a4-300dpi.pdf)
+- [048 横槊赋诗 · V2](../修订/output/05-赤壁争锋/048-横槊赋诗-v2.md) · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/sanguo-v2-048-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-05/sanguo-048-hengshuo-fushi-a4-300dpi.pdf)
+- [049 赤壁火起 · V2](../修订/output/05-赤壁争锋/049-赤壁火起-v2.md)（借东风、火烧赤壁） · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/sanguo-v2-049-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-05/sanguo-049-chibi-huoqi-a4-300dpi.pdf)
+- [050 华容道 · V2](../修订/output/05-赤壁争锋/050-华容道-v2.md)（曹操败走华容道） · [阅读版 PDF（180 DPI）](https://github.com/limingxinleo/comic-book/releases/download/comic-source-v2/sanguo-v2-050-a4-reading.pdf) · [高清打印PDF](https://github.com/limingxinleo/comic-book/releases/download/sanguo-vol-05/sanguo-050-huarong-dao-a4-300dpi.pdf)
 
 ## 第06卷 荆州争衡
 
