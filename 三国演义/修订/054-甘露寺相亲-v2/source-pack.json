@@ -1,0 +1,371 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "sanguo-v2-054-art-and-reading.zip",
+  "pack_sha256": "4b2acc483bdcb987ca2fc53c785b1f28f63d37b9a4e0ba27ec5c18d8ccda21b3",
+  "pack_bytes": 65011533,
+  "manifest": {
+    "schema": 1,
+    "series": "sanguo",
+    "episode": "054-甘露寺相亲-v2",
+    "volume": "06-荆州争衡",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/01.jpg",
+        "bytes": 1223244,
+        "sha256": "9ef2e8d62e800b357387acceac07f29f365660e866a6beac43bb775472f21533",
+        "git_blob_sha": "b37a1ef6c50989d5447884debdf319b4cc8074e8"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/02A.jpg",
+        "bytes": 1115055,
+        "sha256": "6cf8c01ca1a3652bf131756a35ee143b92289ae05f12d9c0f0cadf05f7bfe4d3",
+        "git_blob_sha": "d4d01cb956d0316463cbd412cb197e025d8da781"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/02B.jpg",
+        "bytes": 1069843,
+        "sha256": "e3bba5f53a4f0e5ecc186ae078c0238bd3effbfeb9278f2b8822aec764be969b",
+        "git_blob_sha": "a9bef56beb67aabb975f14bb166b0f056448ec90"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/02C.jpg",
+        "bytes": 1115722,
+        "sha256": "6beebb8047379853f4fca2f4e2021e9e2082df34a2ba41e3aa2c246ac51343a7",
+        "git_blob_sha": "52785af75e4e308f347cc6f7b84bd3f69622a165"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/02D.jpg",
+        "bytes": 1032911,
+        "sha256": "aeed6202c45389610003318bb6805ceb9b80c58204176524582924e390d48584",
+        "git_blob_sha": "f4d78ff41eaf352b59ff5294567c7656e553c5e4"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/03A.jpg",
+        "bytes": 1134969,
+        "sha256": "ce8e7d6cd6150dbe87eec0c891ba68be7c7223f9fbc27bf4e8613358da3897f1",
+        "git_blob_sha": "a09bc4fe361520539c88fcec7c88caaaab9582a8"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/03B.jpg",
+        "bytes": 972744,
+        "sha256": "dd21190bb90c6a0caecdd02d4d282d2871861ab2e67a825542f10e5fbf0f93a0",
+        "git_blob_sha": "b09d72c2cc981343ac3dd5f4025e34d777d1e65a"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/03C.jpg",
+        "bytes": 1061459,
+        "sha256": "948a065ae682a0aa6b4fa8cfdb2942ed3dbe1ae8cf2d67d7d532dda383575fcb",
+        "git_blob_sha": "22c79bd4f6a9700f84724aaf13149dbca331206c"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/03D.jpg",
+        "bytes": 1072460,
+        "sha256": "13cd5bcb1c2720e4af9a33a6e16410f45c1edf7f0eb6a38a3bc1452c911d5b48",
+        "git_blob_sha": "191ff1b594e4d6b213eea0a9a5aab3c13b52e381"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/04A.jpg",
+        "bytes": 1053094,
+        "sha256": "f93a74db9c07395c0fb22d74719c1fcb214b084a688d5ebdb3295585ea514615",
+        "git_blob_sha": "a33fdcf21a2fef3a2570ba5931f4d0cdc8ead78f"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/04B.jpg",
+        "bytes": 1177546,
+        "sha256": "9622d9218690c8dd8f31e65e8842b3ba02beef02f33db63e650715ab42a98a48",
+        "git_blob_sha": "81f8c75c8fa0026d682e7afd7b9a9267c139e5b2"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/04C.jpg",
+        "bytes": 1168809,
+        "sha256": "30eb750c84bfa8332a5453362fba516158f6ddb87265e143f21df66aeb57f7b6",
+        "git_blob_sha": "a5bdaa91b468a0f7496c3e13e8497df29762205e"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/04D.jpg",
+        "bytes": 1040500,
+        "sha256": "bc41dd80ea451c06e4757e6934de7fd3401a5662c1ec13a03abe7406d3f79c77",
+        "git_blob_sha": "36cb55451f7785cef89bb144ceba8ed461021f6d"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/05A.jpg",
+        "bytes": 1138166,
+        "sha256": "3f47baf7f5abfb535c2ec8dd9ef128b3c4f9697e2463723a8cf54cb8a4f270b6",
+        "git_blob_sha": "f4642c3753495583ca7e656de80a3a1ed7dbd641"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/05B.jpg",
+        "bytes": 1114202,
+        "sha256": "3bf3165726be10f263b51e4f6d395b5cded0eac63a2950223a23060fec4823bb",
+        "git_blob_sha": "27a7a30c321a80cf9908ae63534352359cf74502"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/05C.jpg",
+        "bytes": 1165444,
+        "sha256": "08c5a63e2d0dec1b31f3e306c8217e0ac5812fbbea18a51f945d729abfb4dfaf",
+        "git_blob_sha": "87f45d310f7992e7d50e34cccd0af7e9952220f1"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/05D.jpg",
+        "bytes": 1016608,
+        "sha256": "b12cd4ea31f803c8f15b24b5eedca334a6c53069e8246bf31ed76f2b2ecf51ea",
+        "git_blob_sha": "b25fb723feadeacf1e32b4c4298ab64408aaa52a"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/06A.jpg",
+        "bytes": 1127857,
+        "sha256": "7daff6f70d8bdb6e41aff60161e22d2d54024fe750d972f8cfb86b5722896851",
+        "git_blob_sha": "e56d3bc3231b1bdc859f1862de95e14ea091ba15"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/06B.jpg",
+        "bytes": 1191566,
+        "sha256": "4af742dd7d45c4667ff2a1737dfdc8abeaffb214789425b822b6ada4ef64d095",
+        "git_blob_sha": "2c5a7ea7e47148737f1504a2f334002766dbf6e6"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/06C.jpg",
+        "bytes": 1114966,
+        "sha256": "d0669be2be05c70f394961a4722ccfeddac6d77defd07a043fe80aa92ae248e5",
+        "git_blob_sha": "c1e2459b4aec5d0a53634dfdd550e84fa8fe8355"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/06D.jpg",
+        "bytes": 1143630,
+        "sha256": "896a299d32b011db2632a0741870e0c5b3437aa4a66a9d2b6a908f03a98e82b1",
+        "git_blob_sha": "c411ac5f2f83cd5a34b023573691bed541c9e2f9"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/07A.jpg",
+        "bytes": 1038306,
+        "sha256": "5d80299f1e5058fc0b87c68b99f3ed28e902c18828a6695c4d28c3e4a19d2eb1",
+        "git_blob_sha": "a1662c78f934da6cbbe32025f44df26da0ad1728"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/07B.jpg",
+        "bytes": 1152650,
+        "sha256": "31ce656aa77cd8c016b0703af2d07a3276e237fc3ad15c55cf079a8fe2e9a8ec",
+        "git_blob_sha": "bbdee71d0149a3398ee4706bc3a19f9e3b4179d1"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/07C.jpg",
+        "bytes": 1099959,
+        "sha256": "18700de018d17606c6ef3f10644aa3b13a8c7355d61a4db277b9ba60d217b84a",
+        "git_blob_sha": "3d6491045505a6cd2a8faa2ac041971721911305"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/07D.jpg",
+        "bytes": 1079971,
+        "sha256": "2289173e38ad05590e41fd7b1315b77acd68ac3b20d5780a47cc88ba27134d33",
+        "git_blob_sha": "a7abb39e59f37d356932763794fffac30580da51"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/08A.jpg",
+        "bytes": 1103505,
+        "sha256": "34b82a6e4a5d7c7350e4017c1c7d5f65d82f295ecbdddfb7988bee22dad8a25f",
+        "git_blob_sha": "8800c2eebf02992bd01b69c8d12f387d28afebba"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/08B.jpg",
+        "bytes": 1228393,
+        "sha256": "e04ac17f19f75d72e291c4338a786fe90eaf8150be4cffaa8705a892e48f438b",
+        "git_blob_sha": "4cf29a112d16517a487c251250880150e93a80f9"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/08C.jpg",
+        "bytes": 1057156,
+        "sha256": "87cdd13172f87fda18abebd02deafd2cdc9506d2309b0f08532d5cae9c018350",
+        "git_blob_sha": "b40941fb649f28a9fef6bb56529a69f986310ce5"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/08D.jpg",
+        "bytes": 1085755,
+        "sha256": "bf424b500e783edcb31cb756f89c2b9a84f2c7ccd36d0a1786f90415a0ace4a5",
+        "git_blob_sha": "746cdbba6bacc96fc0088facabbb552a6ef3412a"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/09A.jpg",
+        "bytes": 1132914,
+        "sha256": "3fa3241369b10bb4df96ac0706e0ce67515a9a8948c53e0cb76a530d344093e2",
+        "git_blob_sha": "f7ef0ae25039012f48616f4da4a14453ac567605"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/09B.jpg",
+        "bytes": 1031864,
+        "sha256": "7fcbc8d61c59e82df51ec9c29c0a415fcf15134fc89f6447dd6bc47c0a9364ef",
+        "git_blob_sha": "c11b2e8279e4d793202b16ae209a381486264498"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/09C.jpg",
+        "bytes": 1116730,
+        "sha256": "41b69bea70b4c65283d89db05890bdf65384de0b34a7c49ffd33e74e0a3bcccc",
+        "git_blob_sha": "880e52b7837dc08d3fd9ff58de6863e20ed6aade"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/09D.jpg",
+        "bytes": 1009375,
+        "sha256": "fb4a309dbdae49161ac8891fa45cb7523e573f6fcdc8f760ca15e8ad2c8535e5",
+        "git_blob_sha": "ba509f626dd5c6f4157f6d530e5a57c9378ecda2"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/10A.jpg",
+        "bytes": 1228375,
+        "sha256": "98516174e5531bba73191754698a3eb9ba8581a5fe3557137a13916cdda43a2a",
+        "git_blob_sha": "87a2fb0087947052922540b2fc240c7626ea7456"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/10B.jpg",
+        "bytes": 1237252,
+        "sha256": "a145c1f8f6f715704b6058ff8a42a278c1e4418beb5de854715f789c645ad12e",
+        "git_blob_sha": "5dd3a18c863c4aaa65140cd208cb28648c63fa61"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/10C.jpg",
+        "bytes": 1186737,
+        "sha256": "abb51e31e37e5957173e7b839d663c73fa436efaa31aecc374f67dcc7bdf0eec",
+        "git_blob_sha": "c1781ec4c0aec67555d16426a46c49eee7434a44"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/10D.jpg",
+        "bytes": 1053209,
+        "sha256": "ad6ec32ec8cd5bcb1337dd0c5a870f7835063ae412e4e4ccfb73e74c4b410b3b",
+        "git_blob_sha": "fc89c82b2c9a9a0eff3ce65eb59c7b181c882c55"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/11A.jpg",
+        "bytes": 1069530,
+        "sha256": "43da75beeabb7f337c0f1c82c30951692b1e6c0eb4e170639d93823d4c594a53",
+        "git_blob_sha": "da89ea23c57f1e7ee1dc132bb022dc1e3f176e23"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/11B.jpg",
+        "bytes": 1072599,
+        "sha256": "d4616e2bff2b02161dd1ef2e6d218e770d727ba0085572f68e08980451031759",
+        "git_blob_sha": "c6f6172ab1b011fbdd4a1e8fa0a3e11db11f5c64"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/11C.jpg",
+        "bytes": 1094984,
+        "sha256": "6d28760e2e4d6b3e3a7ea5198e0e956b2f7bf8ae840c6c43af27ceb7bb2160fc",
+        "git_blob_sha": "424753460ecf5ef9d0110432449436c5195d14b2"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/11D.jpg",
+        "bytes": 1001949,
+        "sha256": "32c4bfb962cf6dc4ac47910febecadc2c95a6a8e36ce792de3b8eb6e697d5a88",
+        "git_blob_sha": "aff6e39a77849cfeb57c1114072d587d4edc5188"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/12A.jpg",
+        "bytes": 1077022,
+        "sha256": "4d0138f018a4fcdb177003968639236c3d8ff47a44cac7dbd6b8b7aba8c3f622",
+        "git_blob_sha": "da2ac0441829bc743b29433fe02b9095b43e245f"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/12B.jpg",
+        "bytes": 1152661,
+        "sha256": "1688cdbdd7a8d01c3de3eb8789e0407c8d9faf797b95ed17d481bee55fe1845d",
+        "git_blob_sha": "804b46b52d3c0a0eac1e589af3842e34f8ec58a9"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/12C.jpg",
+        "bytes": 1105712,
+        "sha256": "983492ce0db31a2d3eecd5ce53d7b346a6ff9431197b6d9607acd0ad538e4734",
+        "git_blob_sha": "16c9672c1be442356a8cec2361e427b6ecb77e53"
+      },
+      {
+        "path": "三国演义/修订/054-甘露寺相亲-v2/原画/12D.jpg",
+        "bytes": 1004730,
+        "sha256": "326134e34347af74dc4229c7614b03ec0f7ed2673c8a0a39dac7111c3f8d31d6",
+        "git_blob_sha": "0de0b0a3a2c188585ca84cf2b678c5d5cbe5e26f"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/054-甘露寺相亲-v2/pages/01.jpg",
+        "bytes": 489549,
+        "sha256": "93139240de9e9e24d42282b5cfcf36a823e49b141dfbd15f0bdcc651bb0925f7",
+        "git_blob_sha": "d38d08e00d9faad499b75df09cb1d22f38d4ec44"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/054-甘露寺相亲-v2/pages/02.jpg",
+        "bytes": 564010,
+        "sha256": "007ef0ab942f660ac08718b106fe2ca32c2bfeb5eb67fcd9834916aba88d7aab",
+        "git_blob_sha": "2aae0c50a74687e142065f0ca5fa9452348eaaab"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/054-甘露寺相亲-v2/pages/03.jpg",
+        "bytes": 553044,
+        "sha256": "b2eb464ea2bc337fb83c7c874ba91b6cc9b6361a5a2dfe932b10cf994d285404",
+        "git_blob_sha": "8e091def983c67d859b5e93145e2bd0d14da5636"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/054-甘露寺相亲-v2/pages/04.jpg",
+        "bytes": 578361,
+        "sha256": "61521403aa272df7c7aaa96889e612f0028fa3f75c3442c399ecc92543d8211e",
+        "git_blob_sha": "c0d00f10cd4bcacb9c5b5fa3053920b91b743254"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/054-甘露寺相亲-v2/pages/05.jpg",
+        "bytes": 555738,
+        "sha256": "fa040451f877dcd64d6b64980cbd218e444d50b9b139399eaf109395b9606e10",
+        "git_blob_sha": "ce098a7297ea35efbece2cf6dfdba31915315289"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/054-甘露寺相亲-v2/pages/06.jpg",
+        "bytes": 552948,
+        "sha256": "5f4288579ae03ad169ae26d6bee5fbe299ada3e77c383176e28d930caf922c4d",
+        "git_blob_sha": "5a6aaaf39b3d47f09aa02418a56f1428fc22ee2a"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/054-甘露寺相亲-v2/pages/07.jpg",
+        "bytes": 547963,
+        "sha256": "9eaa6c27c66263574b91296b942368077176120781a86164c8750ca4bf0d61cd",
+        "git_blob_sha": "f98cb7aedc97344523b7ffa1922ca762511f07aa"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/054-甘露寺相亲-v2/pages/08.jpg",
+        "bytes": 551221,
+        "sha256": "211033848cf778ba27b32610841346f56c500e4d886e4d762fbee6324b7bccf1",
+        "git_blob_sha": "570380f1f9759eff76208d1b9302c2a43672b85c"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/054-甘露寺相亲-v2/pages/09.jpg",
+        "bytes": 546952,
+        "sha256": "7b9579a261b169c02189b205f4a9e944c3ffbb5addeaaf57ac9216c50e4ceb54",
+        "git_blob_sha": "130fc4ec5466d6cab95aff1ab8786bd445e5afea"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/054-甘露寺相亲-v2/pages/10.jpg",
+        "bytes": 560944,
+        "sha256": "31b3242cc9d45db88ebc5728245007e1d81fc877aef1e6ed11804c92721b4f9f",
+        "git_blob_sha": "a9dba03b581ce14257306cecf9c173dcd66af11c"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/054-甘露寺相亲-v2/pages/11.jpg",
+        "bytes": 532365,
+        "sha256": "6d9b668ca9233ed87bcc51f42184141be63b6c244f51a5f17d9766ca107f0249",
+        "git_blob_sha": "85f405a131a096b4f8611ac64900d3012755881a"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/054-甘露寺相亲-v2/pages/12.jpg",
+        "bytes": 562493,
+        "sha256": "64188f03a7ca3acfcffbe7920066fcca66ec5c2a39517cc5de3fa0674919b59f",
+        "git_blob_sha": "88bfb94f58328255b9d8ec1cbd71517df9dca2a2"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/pdf/054-甘露寺相亲-v2-a4-reading.pdf",
+        "bytes": 8718994,
+        "sha256": "9ce432ecb64e13896a2203d9c7ba0c727831b379dc5f821e12c8a07c291a8fef",
+        "git_blob_sha": "09447d69a7824c975bc00beabf0f64051ef80aed"
+      }
+    ]
+  },
+  "reading_asset_name": "sanguo-v2-054-a4-reading.pdf",
+  "reading_file": {
+    "path": "三国演义/修订/output/06-荆州争衡/pdf/054-甘露寺相亲-v2-a4-reading.pdf",
+    "bytes": 8718994,
+    "sha256": "9ce432ecb64e13896a2203d9c7ba0c727831b379dc5f821e12c8a07c291a8fef",
+    "git_blob_sha": "09447d69a7824c975bc00beabf0f64051ef80aed"
+  }
+}
