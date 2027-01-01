@@ -1,0 +1,365 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "shuihu-v2-042-art-and-reading.zip",
+  "pack_sha256": "71d740ad4e62a01500141803ba566d656f78c5cae63297f35db4e067ee8bd551",
+  "pack_bytes": 57865682,
+  "manifest": {
+    "schema": 1,
+    "series": "shuihu",
+    "episode": "042-宋江遇九天玄女-v2",
+    "volume": "05-三打祝家庄",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/01.jpg",
+        "bytes": 1022690,
+        "sha256": "7a4ca26d141b983d8bb50699efd1d1901306d9e09252cc57caf086fd5b2c8687",
+        "git_blob_sha": "3568abf75d90241dfc32aad2d384122d75075ad0"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/02A.jpg",
+        "bytes": 968680,
+        "sha256": "a82b6a99e46b88b5b9da4e86f88fb3ccec585e2b857b69cf153ce9c65a3162c9",
+        "git_blob_sha": "8d697f287037578ed076355d9d3c1505cde9d235"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/02B.jpg",
+        "bytes": 1067636,
+        "sha256": "ef8bd94083dbc633e75233df4e7418e7f930daa73980a518e0c24785b4daefec",
+        "git_blob_sha": "63ad836872459721a9b136263a5a1bd458b383f4"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/02C.jpg",
+        "bytes": 1122788,
+        "sha256": "8a2f7d99c48f0c6c7db15690207aa0894cd9569e7c171a0fd904ed58e3e3dc6f",
+        "git_blob_sha": "46aedda1662ec33fa4f722d952a64bc723d4a46c"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/02D.jpg",
+        "bytes": 1050891,
+        "sha256": "105464baf157dd7f1ab4a2d131894ae525cca5821191c476118304fef514e991",
+        "git_blob_sha": "45817b692ca43ddc83e6e7ddb1d93ac1f7f039c3"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/03A.jpg",
+        "bytes": 947948,
+        "sha256": "095b9bd6dd9b454a0e602962511fd896945f27ef503598ce4ec55eb3682ff97b",
+        "git_blob_sha": "7a1744321bdcaa1cb870457d1f4ded19a1dc7916"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/03B.jpg",
+        "bytes": 992925,
+        "sha256": "8e68ea82ce27ff02c31f54f88a9bacb2c77030766f7833879aec38554ac45ab3",
+        "git_blob_sha": "3c6ba3e368a59efcaba2951fe54c70abdd497d00"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/03C.jpg",
+        "bytes": 1073137,
+        "sha256": "6f54d1295f6597ba6e3c0447474ea36b71e7c59d286ad6c422fbcef869e0a562",
+        "git_blob_sha": "c56aa9ed83bd3462229f436034ccea3dc46b9055"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/03D.jpg",
+        "bytes": 789295,
+        "sha256": "fabcfff262ef5de95a76bf15221e7f12c2e755368c66b540dacd64df108471b3",
+        "git_blob_sha": "da5464c5074193fc04d6bc24ad4039dff2f97bf3"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/04A.jpg",
+        "bytes": 1002454,
+        "sha256": "667fbe0b67528293dda0d24cbc1b0e3e729daeaf18f6b04bb10802645be0bba7",
+        "git_blob_sha": "2627457d2d5dc0bf0b2904857b13fedd7d8829a0"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/04B.jpg",
+        "bytes": 904796,
+        "sha256": "a12d29f973d9603709dcc2637b6753cbadf4a6b7be9e945ac6cfff67de8ac59d",
+        "git_blob_sha": "a06a77e9d42be6e54e9060adfa16bb64b84733bf"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/04C.jpg",
+        "bytes": 823009,
+        "sha256": "7b6449c91c191ad25b58c593f701e6d8217054f28f8e7fa320d2f1ccebb1dd76",
+        "git_blob_sha": "5b83f9bef1c9ae93405ef1c5dc784f64b112ad69"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/04D.jpg",
+        "bytes": 862437,
+        "sha256": "87dce8dddeec1bdd3faea31261d650631ec70823847534aae4e0fe43993a5af2",
+        "git_blob_sha": "d5a9be2da6b8091426312d46a10c4d57d7379eef"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/05A.jpg",
+        "bytes": 954668,
+        "sha256": "b8cd8ecdfbff01c81da243e4db3cffe2057b9b545d0b6b4108896e714ae66062",
+        "git_blob_sha": "d4ab03395508e706df76bc684840cc5f35742723"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/05B.jpg",
+        "bytes": 1032357,
+        "sha256": "313e0b79a252cc0684e3a0efb714514e85e5ec2401e5735dba9e2cfbfb6050da",
+        "git_blob_sha": "5e849c61c418a188919c733cbf64ea43b39e0254"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/05C.jpg",
+        "bytes": 1013975,
+        "sha256": "b1110ba186efb4592d772d64acb94f4c0bfcf35e7402c9bccae724d4d09a64f8",
+        "git_blob_sha": "9b0ca1e39e80daa360dffda2da341965a6ed42b8"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/05D.jpg",
+        "bytes": 1123428,
+        "sha256": "9dd99b4f74b9d10eebfb5b808ae0b3d7bda68bf3979cace6bfe9714262648ecd",
+        "git_blob_sha": "11f488aa5f3c4a7d1ba80fea29dc87b25f4b7220"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/06A.jpg",
+        "bytes": 1222178,
+        "sha256": "5ed2f95837e20ee12f1d8c2b31ddc3a47961bc2037b00e1d67528d49780c8732",
+        "git_blob_sha": "f5d4c8a016231e48418a66e23e2c049f65cf9c1b"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/06B.jpg",
+        "bytes": 1038072,
+        "sha256": "4256a7f359b78799223c4f48c10c83fb3562dfa4dd49d2ba691fcf3cab2d3a34",
+        "git_blob_sha": "f7261290b1c7dc727645226898bccc41bbd31958"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/06C.jpg",
+        "bytes": 882553,
+        "sha256": "0cd8267ac129499ecaef8939dc3b000596f9b6f0759ffbceaf29d599fd1a00fd",
+        "git_blob_sha": "6bc05cee76b326e06ad9cd8bd65e5ceb2a6e91cf"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/06D.jpg",
+        "bytes": 1002754,
+        "sha256": "b507377379d862ab12604eff3ebc8ef71df96ccfdd779b698652b929145e66f6",
+        "git_blob_sha": "9698f46c76bd4f159aa6ce3aa602a5a511d75fc2"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/07A.jpg",
+        "bytes": 696138,
+        "sha256": "c49cefd0799bc1b70c7aab197b63b4c6ed23b728e5585b7d62bffebab6b0dfa0",
+        "git_blob_sha": "622ca859737b97554fa67fd96fe46f7d4c5ed1d5"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/07B.jpg",
+        "bytes": 1101851,
+        "sha256": "4b6012eafa0d8576efa844d2d8c33717db0236c89d0c1edaed3843c047f8c609",
+        "git_blob_sha": "b10a221b7c892d70ccec924c138ecc56b0337a66"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/07C.jpg",
+        "bytes": 1009490,
+        "sha256": "9de604c03aff1490ce8615ee48e114db9310acd27354c500971ad3791be1d4d4",
+        "git_blob_sha": "ccc25ebf326361f4d69cd3ecffdef16f63dbe2ef"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/07D.jpg",
+        "bytes": 972544,
+        "sha256": "1b8016cd79d958f53179d2229f2f6325419328f9d973797fc456fe1009b05896",
+        "git_blob_sha": "24701172ce5b01dc2ce9966d2fd6e7b0e3646ad2"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/08A.jpg",
+        "bytes": 1021164,
+        "sha256": "a4bbc55af4553e81bbf1b00ad588830bc5016eb3bef6e280bb5e35a4e645b5bd",
+        "git_blob_sha": "2d22f3ffa18b3114e827e3c9414aca9d0b4d643e"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/08B.jpg",
+        "bytes": 957434,
+        "sha256": "f268adecb05050f477511ea3b16d20282efefb70eaad8e5da96e059e9e71b11d",
+        "git_blob_sha": "f51c1a804347d773dabe623086a4d2fbcbd0f378"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/08C.jpg",
+        "bytes": 929077,
+        "sha256": "247cf39327593141824deb7844b23a0c7e465071c450328ef9b3c8958f30a20d",
+        "git_blob_sha": "a54c0601c6cf5b64cc87b2cc48d72c16e3f59ebb"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/08D.jpg",
+        "bytes": 1009351,
+        "sha256": "908ffdf14aa6e4224381975a93d5b990e89b907786dd9e4602e4c3f516021f44",
+        "git_blob_sha": "8caebb4d177cd015b34d6b1c0267b2c3b3f1ff84"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/09A.jpg",
+        "bytes": 915053,
+        "sha256": "23627a6b6fae070dcc6d45e9a52753d02fa2f134aa147601be1095932695f30b",
+        "git_blob_sha": "fd3f162a4583b2ae40f7673272c283c45b5c1146"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/09B.jpg",
+        "bytes": 1186444,
+        "sha256": "e09541c74296c19628bde4cf44f3063cad555a2da5a6ca8393cff307ec025801",
+        "git_blob_sha": "926400a80702d3172cdbc5b78d62c115414ce14f"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/09C.jpg",
+        "bytes": 1095862,
+        "sha256": "ee84502bd61b919f5621524e6a885a2b5463923d1e6721dbe5b71d53030fd9c0",
+        "git_blob_sha": "2bbad4e7f211f84c761c64cc84b964055fc7c074"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/09D.jpg",
+        "bytes": 1043262,
+        "sha256": "817a6ae646bc158188a94b512b3f4559541b1ec6ac9e459ab2e58dff919ac6af",
+        "git_blob_sha": "8fc88b4e81b6bb33f34e91bcbbc5ebddbdb53ded"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/10A.jpg",
+        "bytes": 973593,
+        "sha256": "1cff0ead8f8b9a6e799480328a885c67499a07f1c04fb64709145ad0071da182",
+        "git_blob_sha": "9e981c3fd3394fa315938650e17bd9ef8bebe38e"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/10B.jpg",
+        "bytes": 1017372,
+        "sha256": "4359b9959f5781c7a3005c6e827229a81f8429de5bfb4599829f01413cd73773",
+        "git_blob_sha": "c3899ffdaa11575b8935353b835dedef0a6a2b0c"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/10C.jpg",
+        "bytes": 1146960,
+        "sha256": "a39d0a7de1f38c5bc52d71b2184de6739c74ae1d142388ba7d3dd1a798941532",
+        "git_blob_sha": "946d80325acf7ce356f437d37bd97c5b4a06b8ac"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/10D.jpg",
+        "bytes": 1005052,
+        "sha256": "7819103a8dde3146fa9aa7ca1b0477b5d9f62bd434cc25e6ffffa7f3dfd36e8d",
+        "git_blob_sha": "dead307b3f6d025767d848ff076c0499f83a8f3c"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/11A.jpg",
+        "bytes": 997361,
+        "sha256": "7cb1e434408f83286e9b3f1e9ba0bbb40f878b66860c4cbbcca72d8f81881649",
+        "git_blob_sha": "1738b353cbcfcfb1eff55c7e0c0a9a7b9e4ed862"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/11B.jpg",
+        "bytes": 1084701,
+        "sha256": "92d67287c1e5cfd5d0f1d9ed99aa01e813a110ead2986574124906eb59fb6339",
+        "git_blob_sha": "c7c6182b4575478457bc2997937bff0696efed17"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/11C.jpg",
+        "bytes": 1105833,
+        "sha256": "cf4bf1856e1bd90bc3edcf4ad3f02096fd905cec54b89511afc8f36a46acd473",
+        "git_blob_sha": "3ebfb9e3087ae831d1502138f184cee7b430eef3"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/11D.jpg",
+        "bytes": 1111387,
+        "sha256": "f19dfb0f5ab5c5f61c5165bd18d300ca45cda570960af2cdc3592bd9f8f83202",
+        "git_blob_sha": "16e972c362a8f36d06b139fc0b4e521ffca3faac"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/12A.jpg",
+        "bytes": 932455,
+        "sha256": "8ac3bf75ff186016536923ff3dbe4a8a5ecc53db892964b2b712c1cf64a049a9",
+        "git_blob_sha": "6e89709cb9e3f2ac89dc6770946651f3d150a0c6"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/12B.jpg",
+        "bytes": 1012022,
+        "sha256": "9c57f92d7ceeb21088398c172a60827a86812bc931950fd9460b9b423c196eb6",
+        "git_blob_sha": "bbfa9106671e20df3206bfd51055053519b889fd"
+      },
+      {
+        "path": "水浒传/修订/042-宋江遇九天玄女-v2/原画/12C.jpg",
+        "bytes": 850698,
+        "sha256": "803ea75ae86ee39c9e17be730a6c9d8165326902cc1d92087cb388cacd311c11",
+        "git_blob_sha": "b9700ac56afeda36c8ee2055d576bca36b56cc13"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/042-宋江遇九天玄女-v2/pages/01.jpg",
+        "bytes": 444017,
+        "sha256": "5c5ea129aa36a8ce0037c120ee94d433e63cf13d26e04d7a22d5672b3de11c38",
+        "git_blob_sha": "06826cda3a06c6dba7fa0879898a4ab602176e7f"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/042-宋江遇九天玄女-v2/pages/02.jpg",
+        "bytes": 524829,
+        "sha256": "5feda7481457b85f16b3acac853587888128b9d9e0bcc72b6f517827c2bff118",
+        "git_blob_sha": "1de3bc9d2e41aa5b22a7f464495360576bd64f0a"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/042-宋江遇九天玄女-v2/pages/03.jpg",
+        "bytes": 472049,
+        "sha256": "2c1e0f9264163473394ecee5684df7d1f847ec419ff5f3d9f71d46eb45425dfc",
+        "git_blob_sha": "4214fc3da03c21dde74896fd879c6c61fadadc06"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/042-宋江遇九天玄女-v2/pages/04.jpg",
+        "bytes": 450592,
+        "sha256": "a0c54d06b79ab0bd2002d1d82c4063501ab5d73e1587cb256ce6dff7472ce2e3",
+        "git_blob_sha": "81401cd3af4e9283153155049a8dbe96e1c913f6"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/042-宋江遇九天玄女-v2/pages/05.jpg",
+        "bytes": 536745,
+        "sha256": "d1df8d329d511e3d5ba1578a4b781617568e11b16c8a9ab95a72067aa82fea16",
+        "git_blob_sha": "a1c807852273b35cb98d5f932944bc80f0bfe1ce"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/042-宋江遇九天玄女-v2/pages/06.jpg",
+        "bytes": 557160,
+        "sha256": "9324c7d81ff2e7a8def93daeaf9c265fa796e548b423e399f04a2ca4f1ccfa29",
+        "git_blob_sha": "5f38be302f08a829d9ba1bfda6c6ae68cd65655d"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/042-宋江遇九天玄女-v2/pages/07.jpg",
+        "bytes": 472170,
+        "sha256": "60fa0981bf26b995c200bac65c28e2bfd7cfed70cc9b9f2151b2d471f651f20d",
+        "git_blob_sha": "a28c7991078e7af5424a2b9670fd050bad5fba44"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/042-宋江遇九天玄女-v2/pages/08.jpg",
+        "bytes": 503112,
+        "sha256": "5b1e32b75731d4c2a5a022efaabcb3acb680158299ed9a8b0f7413dc9af44987",
+        "git_blob_sha": "92480cca09ee432c756fc7c6a81c2d1b714604f8"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/042-宋江遇九天玄女-v2/pages/09.jpg",
+        "bytes": 535583,
+        "sha256": "2f0670329066482b3f26bf623d33ef2e0be1e51896b3cf0b0d0b94a9486a1292",
+        "git_blob_sha": "b390dc761d485f10ba3dd25a7017461363a09138"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/042-宋江遇九天玄女-v2/pages/10.jpg",
+        "bytes": 529286,
+        "sha256": "2e4bce78ae0b5960f4472aa90a7fca3ad98c6acdade63fffb7f92d95531d8628",
+        "git_blob_sha": "4a1368e49abbbb1745a72e4627715524e34e086b"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/042-宋江遇九天玄女-v2/pages/11.jpg",
+        "bytes": 550645,
+        "sha256": "96ad76d639f5fe6fd056eea3698de28695031b3aa96f3f03caaaed302b014193",
+        "git_blob_sha": "58c20087def2316fa6b9bab5fa9ad4eefac91f38"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/042-宋江遇九天玄女-v2/pages/12.jpg",
+        "bytes": 495598,
+        "sha256": "74d19b7049b776088f9398f417500d7463234e486eb23758f48789311793d737",
+        "git_blob_sha": "9d9be321360615983875777e373448be0b0556e3"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/pdf/042-宋江遇九天玄女-v2-a4-reading.pdf",
+        "bytes": 7695090,
+        "sha256": "6edc9020d402a85f1c440779964d1222cda3c994958bcdc28ac567a9cb91f18f",
+        "git_blob_sha": "60c6ace2fe06fa8474e631c7c812dec4b86b8a60"
+      }
+    ]
+  },
+  "reading_asset_name": "shuihu-v2-042-a4-reading.pdf",
+  "reading_file": {
+    "path": "水浒传/修订/output/05-三打祝家庄/pdf/042-宋江遇九天玄女-v2-a4-reading.pdf",
+    "bytes": 7695090,
+    "sha256": "6edc9020d402a85f1c440779964d1222cda3c994958bcdc28ac567a9cb91f18f",
+    "git_blob_sha": "60c6ace2fe06fa8474e631c7c812dec4b86b8a60"
+  }
+}
