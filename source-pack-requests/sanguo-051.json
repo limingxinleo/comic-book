@@ -1,0 +1,372 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "sanguo-v2-051-art-and-reading.zip",
+  "pack_sha256": "11d2ab13a9630fe7575a9280703d66538447fdf8d608e3a3b66674c9b28f12cf",
+  "pack_bytes": 67759509,
+  "manifest": {
+    "schema": 1,
+    "series": "sanguo",
+    "episode": "051-南郡之争-v2",
+    "volume": "06-荆州争衡",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/01.jpg",
+        "bytes": 1188296,
+        "sha256": "1cee456d6d05718eeaf6af88197bbc8f0a920ee6eadc0ff65e5961aaf52c8611",
+        "git_blob_sha": "3c55865013bd54bb184d899a4007ceaee844bfd9"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/02A.jpg",
+        "bytes": 1064915,
+        "sha256": "e1f3f196fdbcce09d67bb154a8ec61375c401d42b68053b57faed5017b8fcfac",
+        "git_blob_sha": "2da7d3c15e1e1d8fe5fa65f40100f6fb29134963"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/02B.jpg",
+        "bytes": 1139576,
+        "sha256": "9fe879aa3b3af4030d5da8dc650d887369d7aeca8da9370f360a6db592adb424",
+        "git_blob_sha": "e71e128ce6fac6b811c81e9a5ae59f4b6bbbbb6c"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/02C.jpg",
+        "bytes": 961671,
+        "sha256": "6b66e38a95789905e6c6b8fa1476e2a21ecfe75ee2bf3c288eca0fe4c340bb2c",
+        "git_blob_sha": "43c7b97343bae910e09fc599093e13535d65e187"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/02D.jpg",
+        "bytes": 1143516,
+        "sha256": "dbc76c200d01077cf4610d8e89d259a64ad04267cb088414aa6ba9647404227e",
+        "git_blob_sha": "c1282bdc9509c1930df27578361c94bb5ee31232"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/03A.jpg",
+        "bytes": 1256064,
+        "sha256": "83c67d0fcc525f7990c5fe094b8992b1e78393f453709b0cd0605a16b29dfe4c",
+        "git_blob_sha": "4e1b25abf43dd0d4da6343945fd2397c14bfe9fd"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/03B.jpg",
+        "bytes": 1118661,
+        "sha256": "13d3a0885d388d070c4eb6c646854f7e4ec662a1b5b75608430fa99bf81cfc14",
+        "git_blob_sha": "1121e5959a691a75c0cbe0260b6da6f23ad8f09e"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/03C.jpg",
+        "bytes": 1093925,
+        "sha256": "4c83d6c59d580984a619a460abf1a4a0bfb38a1935c7a69c58a8ba8f8e226350",
+        "git_blob_sha": "c340d552c0dc0c025f47dfd35bd6f43805671bf0"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/03D.jpg",
+        "bytes": 1135494,
+        "sha256": "88823bf36c1c97fac0f88dc3c926871988f2dda592fd5859ae1b9bf7e57b2033",
+        "git_blob_sha": "0bb4804184bd5be4c10ed23967f8c8207fac382b"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/04A.jpg",
+        "bytes": 1250979,
+        "sha256": "7925c0878f4ffe42972fbc3451be5f40031aba253f2686194ac8d3668967370e",
+        "git_blob_sha": "b06bfe3df4bba26a124dcd084265ce65c599d789"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/04B.jpg",
+        "bytes": 931343,
+        "sha256": "fde4741e5fcf3a6ce41c47bb6703c38ccfe950a2610d843017cac482c06cc5d6",
+        "git_blob_sha": "e0dfb435729a287fa7bbe70ce339a608a41c1f95"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/04C.jpg",
+        "bytes": 1267143,
+        "sha256": "9e968da7f1e1deef82e4a473cbd15dd43936ad8fb4166bc285c3c3c2393b485e",
+        "git_blob_sha": "7583518c4cc9d6805ffe0487d1024bcd9b1d653c"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/04D.jpg",
+        "bytes": 1150163,
+        "sha256": "7a2ac45db937b9304b5faa7f4485d1621243e86aab167a4f5d2318f1e3b3b6ee",
+        "git_blob_sha": "9ea8b34b7a35b26b6b4014cfc99a0fdf5052933f"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/05A.jpg",
+        "bytes": 1152204,
+        "sha256": "3d710320063109bcee2984bbb20bc34c3b6e47c5654f709e35540a0ffb2872aa",
+        "git_blob_sha": "c4704789e51dc95cda6ec7ebf2c7b8cb9b6f8706"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/05B.jpg",
+        "bytes": 1098918,
+        "sha256": "89e46d47a32413b3aab7e63fa027aac9af4c80decdd092d14cd93e5c2314b87f",
+        "git_blob_sha": "61e6cd7405620152bfb78ca4269e646395e13755"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/05C.jpg",
+        "bytes": 1278009,
+        "sha256": "114323c2ed76f184818780c9c49ba970c343b5e946db197d0ed88cf38214fe74",
+        "git_blob_sha": "2b33f1216e5f9c2f3403f640ec7b2866587136a4"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/05D.jpg",
+        "bytes": 1111743,
+        "sha256": "3a24b2195f4fab7d50c024ece2f7b234b41ede699c542866bd6b9e057612da34",
+        "git_blob_sha": "60a421ea3303b90b05a14373e53291926158e66c"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/06A.jpg",
+        "bytes": 1081679,
+        "sha256": "c6116f41704f3b157145f98cbfefb39d0e2731d5de96eeaa66658e8bdb575813",
+        "git_blob_sha": "33b705504be386a153686bf849ac7a0e1ea86721"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/06B.jpg",
+        "bytes": 1217252,
+        "sha256": "58177f1a02768c116a7bf2559a597b0da251e880882f3fd50bdbecab97dcb7e6",
+        "git_blob_sha": "a5466c4bea68974f18cbd28974b61c4532e165f8"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/06C.jpg",
+        "bytes": 1211921,
+        "sha256": "a97cbe2463cfe02b438164afbdfc945c487a0f9ea0467c2e7d44112947103dc3",
+        "git_blob_sha": "4acd12eb9bf95c1641315f34dbe48d69409c27c3"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/06D.jpg",
+        "bytes": 1073395,
+        "sha256": "ddc25c9c10cfac6cff99802ccaf98f625a50b897370e769682cb2a7684e4fa33",
+        "git_blob_sha": "db351c795e102db8c88f0013d73bd9c2a905750b"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/07A.jpg",
+        "bytes": 1045983,
+        "sha256": "5105091b6832b4025bbc35ae9a3267b8e775f7f0687e57adc58dd4bed59b36dd",
+        "git_blob_sha": "3fa57c1792409d4709010fed7995c4721b853d25"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/07B.jpg",
+        "bytes": 1108436,
+        "sha256": "0e94936c2df4dcbebfb3d8ba6d4f8eddf38e61f95779a21c87641dfb391ff1a7",
+        "git_blob_sha": "1b0778ae64d852e6a8cb3221bea0228297f95022"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/07C.jpg",
+        "bytes": 1306940,
+        "sha256": "94936f102c69c6c4bdc7a2344b6ab49c05c6398251999434b537c35afa277912",
+        "git_blob_sha": "ea5ec8b709ca71e6438d2d2f6833ccd8c77e842a"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/07D.jpg",
+        "bytes": 1054685,
+        "sha256": "42a3c43ebf153a575de80a0d7797162ad061cd6a7249c0b003f330f5f7950824",
+        "git_blob_sha": "f5b57ace93bdb91253a633d9ea266e2177fefc41"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/08A.jpg",
+        "bytes": 1185460,
+        "sha256": "ac4b6634ad63fe3d56071dc07eeb89064f21f513fe78104b476c47c8324342b3",
+        "git_blob_sha": "b8e78f6374b03659c1898d58869465ea36a9893d"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/08B.jpg",
+        "bytes": 1242563,
+        "sha256": "c2e00ac5aa9a936d38e516cd40db74c90e46bc9196314446216eed7db0d832f4",
+        "git_blob_sha": "58176c8de546c38e468d528f85b0c73258b0661a"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/08C.jpg",
+        "bytes": 1314903,
+        "sha256": "9f37aca618a98c170f029d52bf3b8993d51101ebdee9896a95dd282ddf552458",
+        "git_blob_sha": "23df08954387dc1cf7064a7df67f2bbae747e1e2"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/08D.jpg",
+        "bytes": 1173520,
+        "sha256": "b268b4c2c18ef1f58a23709312488a2f5935778110d8a6c557b17e5a541e7961",
+        "git_blob_sha": "bf57d81a9594206c67cacaf024a44ee88a22b186"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/09A.jpg",
+        "bytes": 1199333,
+        "sha256": "28d63fe873ba9f5f85b701911dd28df2973994d28a1995e05e6144e2403bcbd9",
+        "git_blob_sha": "56b4187d5e57af2bc81555d5c4617e649e5b0554"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/09B.jpg",
+        "bytes": 1252462,
+        "sha256": "b66d042539656a6d0397704e23a93eae88e50fbc50e82fcce57bd9c3aeb44148",
+        "git_blob_sha": "83f90f4ce83ddd6ba2402b129a8ec62b12615e61"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/09C.jpg",
+        "bytes": 1043846,
+        "sha256": "66c16ea14288b7b8426735cca33f83b73862887f3833c7bff3979f5d7c78df1f",
+        "git_blob_sha": "229a0e6e441525ee672da4eecf4c1a35cec04c82"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/09D.jpg",
+        "bytes": 1033456,
+        "sha256": "51377aea1ccdececde004e0345ca8b092a68f3a85e2929a9cb4bbe61f90959d5",
+        "git_blob_sha": "a4259c32c4e983b44fb437a8bff6cef0d3f82c1d"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/10A.jpg",
+        "bytes": 1200368,
+        "sha256": "ebbbc3e3d9f89c357140c7f897f0939c1655a4500af091ea6186579d05c7d64b",
+        "git_blob_sha": "409711a85d2b8d3589d4bf59ce7b294bd79d6d9b"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/10B.jpg",
+        "bytes": 1035246,
+        "sha256": "e121fc1313c1157c08b40939a618a520e37f23ba73600092e77dff5b2a91c041",
+        "git_blob_sha": "54a2e7d721896f612e5b51281c4d45412c9282a2"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/10C.jpg",
+        "bytes": 1168007,
+        "sha256": "69b9b6908d608ee5603cf244816fc6f967e0b395ac77fc1533eaeeb4e04b8737",
+        "git_blob_sha": "d38f186b7b3ae0f98785a8d63e4e5cc9cd99e0b0"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/10D.jpg",
+        "bytes": 1207247,
+        "sha256": "14777279371825779d2506a7b10391c49ec18133057808b6d7c097f277013921",
+        "git_blob_sha": "51bf250dc4d1a4c590c9027f03afd168f7d321f8"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/11A.jpg",
+        "bytes": 1200398,
+        "sha256": "d200d8f6b66925653e1bd9748e8310e39fa29a1fa1ab6955b077305ae6a08798",
+        "git_blob_sha": "b41a84737fe9ff2859b91538b9decf8ecb9ea42b"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/11B.jpg",
+        "bytes": 1295045,
+        "sha256": "9d842c29441ae9b445d033dd91d55a2925bdf7e182b173f7b6fe7d5162c8c220",
+        "git_blob_sha": "186f9b73a03fc858beb8bf2fdef580a15c0b3497"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/11C.jpg",
+        "bytes": 1247504,
+        "sha256": "a0db9b3e87957682fc8270ecd3db4ac314000adc9e52dd1464075522e958f80c",
+        "git_blob_sha": "b752e3fcb40defa07653593c2d61e256d864d9e6"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/11D.jpg",
+        "bytes": 1189912,
+        "sha256": "9d6b7b531353cac625dd53efb9b387f362d977e83372a326fa184604f8606cb1",
+        "git_blob_sha": "92b5ed76fa0aa20d7f770bac1921a457a9708cad"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/12A.jpg",
+        "bytes": 1086358,
+        "sha256": "ea45bd978a227fdacf27dd79f2e2a806231e5068ae6d94e551664114559928c9",
+        "git_blob_sha": "7fa3ea3a9f4de44fb4e9c283291f96a2fd452cdd"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/12B.jpg",
+        "bytes": 1181128,
+        "sha256": "90e02c1520994a84d33a3b28791c557fb09c1597a1c410e3d05305a24b495dca",
+        "git_blob_sha": "d2a18a7b0fdd16bac388182a34cf94b71430900d"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/12C.jpg",
+        "bytes": 1260517,
+        "sha256": "0fe06ba12d8b9d6ace528d3396566face935ae5dd92e7640b6c5d8ec50241e84",
+        "git_blob_sha": "4e942da91265f96433c320ecf515696961f16af4"
+      },
+      {
+        "path": "三国演义/修订/051-南郡之争-v2/原画/12D.jpg",
+        "bytes": 1123219,
+        "sha256": "ec330a4e8dfc245c0896e6b15a84383559e27580ad83409051447d82278cd679",
+        "git_blob_sha": "666f6345136a5b9ded0e20f2ca6b5a9300f6856b"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/051-南郡之争-v2/pages/01.jpg",
+        "bytes": 466859,
+        "sha256": "cf175ce008d5e63b38ebeeb54b0973f22dc35bc1b54a8e5feea63c69d6d7452a",
+        "git_blob_sha": "c5c5a9e80ca4d33226b292622aeb706743997d39"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/051-南郡之争-v2/pages/02.jpg",
+        "bytes": 539733,
+        "sha256": "4b527bb5fb6db52ab725d9e5a848a4e31ea5127f13d2a53dbc1b2d1c3de8432d",
+        "git_blob_sha": "fb837485f87b19bbb847e91d56500bf074292708"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/051-南郡之争-v2/pages/03.jpg",
+        "bytes": 568154,
+        "sha256": "b60a2a463aedede01738fea4b0b0419ccf499c6ba1885b26411e0a7615b8f306",
+        "git_blob_sha": "7b15150f30a3adfca22c153cc5ee2f94933430dd"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/051-南郡之争-v2/pages/04.jpg",
+        "bytes": 582396,
+        "sha256": "098adb813cc8b9186ee21a782bc5292584bda9534364edd2011acc8d1acc4084",
+        "git_blob_sha": "f3258ad6c4ae7988c13a9e4ff59ac80e304dfede"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/051-南郡之争-v2/pages/05.jpg",
+        "bytes": 566440,
+        "sha256": "2c26ac534abc0f10729a50d4513d8ad4d5ddfb8064cdf35ca3faf31f45704969",
+        "git_blob_sha": "45296435aff59bdedd9ac23c4fe3510939a8705a"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/051-南郡之争-v2/pages/06.jpg",
+        "bytes": 539759,
+        "sha256": "c345d08d28e559156d93459311cf1b2064aa21620b6f15c179b97f88a3b1ed8b",
+        "git_blob_sha": "122f09a59702c3ca1accb76c1bb4ba7c988b0e77"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/051-南郡之争-v2/pages/07.jpg",
+        "bytes": 547595,
+        "sha256": "24bfc6d0b2ea453bb3b14556634cdf3849f7ee93320a5b5d9464fb368c83f0ca",
+        "git_blob_sha": "8ef1ed82c11efc2a57085775bf17c268546b633a"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/051-南郡之争-v2/pages/08.jpg",
+        "bytes": 572163,
+        "sha256": "5462eb87b7283dca87da93df6cb7c0fc606f0e77f548d5d71be985df85cc9bb9",
+        "git_blob_sha": "0f252ff4c6971ad4b811576d45e67613301310fb"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/051-南郡之争-v2/pages/09.jpg",
+        "bytes": 538090,
+        "sha256": "afbee95312a3a1341178e2f1c57baad8864bfe69bb9fa8377a9e9702f2c6c35d",
+        "git_blob_sha": "8b2a2ae0c4e46165b4083b12ba40a526206a1b60"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/051-南郡之争-v2/pages/10.jpg",
+        "bytes": 568833,
+        "sha256": "e2ed26a2490213e44d264d8338dff367571a08291a6f1d5d4d8fcc74adb460e4",
+        "git_blob_sha": "067cb7a5b486d8ec5a0f3cecc62aeb347bb82f9e"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/051-南郡之争-v2/pages/11.jpg",
+        "bytes": 591226,
+        "sha256": "389839670f498e2d9a556f6abce05376640f3c168c595979c605a9821fe0d086",
+        "git_blob_sha": "7b1510aa3ccd0d0e32fcb1ffc15272a2cf019c94"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/051-南郡之争-v2/pages/12.jpg",
+        "bytes": 565798,
+        "sha256": "513b0bba0461c260ac09107ce0c7507c90753a97e48be0e4c5dfcfa0015b39a9",
+        "git_blob_sha": "0fe486e2a13f951c7d3218a5a2057a216ced4942"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/pdf/051-南郡之争-v2-a4-reading.pdf",
+        "bytes": 9004768,
+        "sha256": "f843acb5d8d6cda62a5cffbba2168fdf0f0287395b1e60c36954cfb0af6a368a",
+        "git_blob_sha": "2dc5f2e4ef523981012492e18b25f00b0bdc52d5"
+      }
+    ]
+  },
+  "reading_asset_name": "sanguo-v2-051-a4-reading.pdf",
+  "reading_file": {
+    "path": "三国演义/修订/output/06-荆州争衡/pdf/051-南郡之争-v2-a4-reading.pdf",
+    "bytes": 9004768,
+    "sha256": "f843acb5d8d6cda62a5cffbba2168fdf0f0287395b1e60c36954cfb0af6a368a",
+    "git_blob_sha": "2dc5f2e4ef523981012492e18b25f00b0bdc52d5"
+  }
+}
+
