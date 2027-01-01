@@ -1,0 +1,371 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "sanguo-v2-052-art-and-reading.zip",
+  "pack_sha256": "37c12fc7aeffe79c6d9df1282f46e90deb4e9965282dadd9507db4bec1e7637b",
+  "pack_bytes": 67015613,
+  "manifest": {
+    "schema": 1,
+    "series": "sanguo",
+    "episode": "052-孔明辞鲁肃-v2",
+    "volume": "06-荆州争衡",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/01.jpg",
+        "bytes": 1147924,
+        "sha256": "a81ce33d719bb4ee34682e0974b5b2b9ba754693c1f7984e57915d0fc60d5f52",
+        "git_blob_sha": "980e5fb8434a1b9cfc944d537f1466e28e1a2949"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/02A.jpg",
+        "bytes": 1104187,
+        "sha256": "6fc4312d616bdc7b8d4b44caafa6b95b99c53e422969d9eff5a6d870539453ea",
+        "git_blob_sha": "a0b25ed946fb02df50e0f7ba66ce035c7e3b4747"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/02B.jpg",
+        "bytes": 1183376,
+        "sha256": "2b46acc4949acabe5c613a653e2a255e80efbc20a00e5bfb3a1b26c824fae356",
+        "git_blob_sha": "8f46eb8b6597b1636c5efcafb193ceeff17b31f2"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/02C.jpg",
+        "bytes": 1076342,
+        "sha256": "74a0aa647f5ea6002e35e4cab1336787db98f7fe2dedd9d608ab0e5772ec6078",
+        "git_blob_sha": "3c16a28e1937ed693cd688cd90a6735bd3798b1d"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/02D.jpg",
+        "bytes": 1142544,
+        "sha256": "f7e441f08673cb3a539876ef359bbed7d3fc59cf329e87d181c1aeb46c5c295a",
+        "git_blob_sha": "478d209b1199d7f55a7647c20b65ce2ff900af42"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/03A.jpg",
+        "bytes": 1182402,
+        "sha256": "c69003f0af1a6b4de34926895825664e92573c448cd6b4a96f202b88ce611762",
+        "git_blob_sha": "d1dc823e63bba48f96f92939d69badd7e38cb293"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/03B.jpg",
+        "bytes": 1205730,
+        "sha256": "9975b9921eb6646c3ff6b9b1639bfeb22381e854e8eb98f30a5202fb8eb543bc",
+        "git_blob_sha": "4efc0ac8f95fd865486ca19e9a468a856cc66c83"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/03C.jpg",
+        "bytes": 1074935,
+        "sha256": "b118186c17e519b9171d0d786b9f7996fd0b29cfdd7d76988a0ec6bb0f55886f",
+        "git_blob_sha": "af0b7f493046655c57dd86d6f093f4d011849744"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/03D.jpg",
+        "bytes": 969143,
+        "sha256": "ab8332a725ca9fdc09008846e125125409660e1a3e79b7f5935e9434f6735aea",
+        "git_blob_sha": "836831405afafd57f09994a7b31bb774d71803c6"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/04A.jpg",
+        "bytes": 1248373,
+        "sha256": "53e8c8387b6755b130a621dc8ee1a1dd7224c05e6a46751aef3c6e0e13bd12ee",
+        "git_blob_sha": "3459882bb1591862b2c4f14a8561b97a55510bf4"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/04B.jpg",
+        "bytes": 1056284,
+        "sha256": "633d8d9011953478e4e71417477c8c4262d91e74d0e0bd3a5346b67ecf952534",
+        "git_blob_sha": "f716ad24e4ad2ca7938e227786ff97f7d3b12493"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/04C.jpg",
+        "bytes": 1189681,
+        "sha256": "af5fa5cecc6f731b5ff525bb2c5c2c66636514bf1841f100ff6637a4a48b6dd6",
+        "git_blob_sha": "cedf27824d875e217eb4a996ffc23eaa67469894"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/04D.jpg",
+        "bytes": 1216207,
+        "sha256": "2952addb91ca38a4c24a6df6548937cd80c80187d8c6734da7e50bcab2ed123f",
+        "git_blob_sha": "1df8dff24ee9b8ddc91e876470ad701d4d88b35d"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/05A.jpg",
+        "bytes": 945453,
+        "sha256": "1e46da15500736d86a01dd904972fce1925e19764d103fdf75468a28a4c6af50",
+        "git_blob_sha": "7ca2e6db6030c2b489de10bca83d4e2a14fd4ccb"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/05B.jpg",
+        "bytes": 1018957,
+        "sha256": "3b91c1ed832149eb97eecee813c65b857c08b9c7d2272a46b1bbb205c878e8d1",
+        "git_blob_sha": "77f28f5641f5821f87b5db02d38753779372f65c"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/05C.jpg",
+        "bytes": 1131241,
+        "sha256": "bb56a26a46e7d96ddacf1646b5416306381ee31d61c2406e7c22548721660962",
+        "git_blob_sha": "db76a0b3e471b5de686e574f88020fb2c97a372d"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/05D.jpg",
+        "bytes": 1128211,
+        "sha256": "3598138ce82c700f690d48f82c08255544ecdb22f06649e85f22139fbca7e8c9",
+        "git_blob_sha": "771421712addd030de65c2bb94b9c5d81bbd5812"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/06A.jpg",
+        "bytes": 1182638,
+        "sha256": "9a7fb7ac78a08f34795ee70289b280eab51dd0b4e28584d68b57d7e6b922eada",
+        "git_blob_sha": "856afaa710642539e8a62cacf97e6144bfb971db"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/06B.jpg",
+        "bytes": 1178866,
+        "sha256": "d9ae2bf6dd00a53d3c550b399d39e44f60f24b6c9fed2f633999d715ee1c2c8f",
+        "git_blob_sha": "a43957b422d3e9803294a5a1835b69eb03f13264"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/06C.jpg",
+        "bytes": 1117490,
+        "sha256": "ef70b38ae34ba71523582b0179523463dbf759a723734787ebf0844d37d4d8ce",
+        "git_blob_sha": "5624d48f75e125299d98274a94a2ac88540621cc"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/06D.jpg",
+        "bytes": 1032704,
+        "sha256": "8671b27e56de753d07dbbe134166c3cedaca5e8f69957017da9791a73c9310bd",
+        "git_blob_sha": "1a68f9788eb17be093a5d1b00e4debaee3fa29c7"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/07A.jpg",
+        "bytes": 1095884,
+        "sha256": "25770dd5ab1f3e0bc25a569ef744c723de87ec13ca265aeb718e8bc006f4c89b",
+        "git_blob_sha": "db38914834a51b258c5c094236ccc30c902a14d0"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/07B.jpg",
+        "bytes": 1193336,
+        "sha256": "a3b312fa45afa12d11fea9c3f3ff0bbd28486a2a5c866e2f63fc3c9d0e906f94",
+        "git_blob_sha": "bd1dc2f3254ff59a7397061fd903193cef8ec54b"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/07C.jpg",
+        "bytes": 1057232,
+        "sha256": "7d2c8b7aeca650b98b7c3eb8aba67887587114aedfd6d5bdbc202b605ddda6f6",
+        "git_blob_sha": "69b0dcedcdc9590c52fa3f2a2e7ed71612579eb5"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/07D.jpg",
+        "bytes": 1154662,
+        "sha256": "5c72192849a9a7ff2fe296e539fec3ed053ed63dd3de0f1eebf71a385fd0b587",
+        "git_blob_sha": "d49b14b92f5521a69e5b0d943dddf455726d4d4e"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/08A.jpg",
+        "bytes": 1161680,
+        "sha256": "aa08807cda5f25b4bbc0f97cb39e497bfcb1fca25742f8cfeb61820bbf7e8603",
+        "git_blob_sha": "463b093f6b1ded1bc83de7777d5e7bded0d73ed2"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/08B.jpg",
+        "bytes": 1239559,
+        "sha256": "c17c63485d95d5b486aca2e3408d87e6881a28aa7203389a1e6e427ff3e33b0d",
+        "git_blob_sha": "a03efea0187b6789c57e977921d9875e6c02da02"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/08C.jpg",
+        "bytes": 1213853,
+        "sha256": "6ae8364b46da5be2fc0774b5d78fd99ea6f00a1c5c35acb57218c31cbcb0b130",
+        "git_blob_sha": "923ec25e8f3e5931b7e11003db302b6f331bb6c5"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/08D.jpg",
+        "bytes": 1146737,
+        "sha256": "a751d80a8a39e6994875c90b2053c914946c9ef52479be5fffb1f4f8b59a6b92",
+        "git_blob_sha": "2498e809b79d24610ef46bf6c5f10da88bfeb8fb"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/09A.jpg",
+        "bytes": 1221516,
+        "sha256": "3577c5b60c62c54fd3bf084626b3f0700949e5ba1cea16f6f686ea130f5a7d36",
+        "git_blob_sha": "09420201752a1710df499d7a4464080ed8bf143b"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/09B.jpg",
+        "bytes": 1264068,
+        "sha256": "44450f1607fbc80e516775bcbfc556a8a45289d00bc1e863bc33e3d6b56ddb75",
+        "git_blob_sha": "b249b92b1774b8240f00dec1f65f49b5dcb389f4"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/09C.jpg",
+        "bytes": 1173540,
+        "sha256": "f124197fba6a521346e700a77e48dddec0e4256a4c7c6c5a9f047f2ccd832ad4",
+        "git_blob_sha": "af8c68ccdcc7b9e7e7a5383b6dcc99f3a9be3eaa"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/09D.jpg",
+        "bytes": 1000484,
+        "sha256": "08e301e036a85a49de5b5280428707beb0158ec5d0299278d0f35b4a2fbe54de",
+        "git_blob_sha": "4069c384eb8e686377dad7f753bd3cbb13dcb8b5"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/10A.jpg",
+        "bytes": 1189058,
+        "sha256": "ace76abb2320ac4842f64d79f607102d9db27682cdcb5c199bd2b606d5539c0b",
+        "git_blob_sha": "4016549dca05a3e3e496a60fc860a15842aff3c4"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/10B.jpg",
+        "bytes": 1133780,
+        "sha256": "75a20a1b65f603b11f2cdcfe3a905204a2837df8d89679a936b59d64c9142cea",
+        "git_blob_sha": "ae632267811fa67b1eed3a6127bfcaed727f2fd1"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/10C.jpg",
+        "bytes": 1142003,
+        "sha256": "0509558f9885afb614863350cd2b35a4ce34ff7136bae6cea8d5111424e68501",
+        "git_blob_sha": "eecc982e07419bfd17bfe1ab849011819333297d"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/10D.jpg",
+        "bytes": 1150775,
+        "sha256": "aa2f2d9a377faf508dcd33190c1dce405370aee02c98fb62c4694eff1b6439fa",
+        "git_blob_sha": "a3b0405062e6a761a3cce17d820ed62c9db8d3e8"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/11A.jpg",
+        "bytes": 1211944,
+        "sha256": "b6324e9736d0eda113a6f424fe71b6ac9061cdf9969b22aad773454391d61d13",
+        "git_blob_sha": "4241008c4a939ce2d6deba3c98c83c7f49398d0a"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/11B.jpg",
+        "bytes": 1259848,
+        "sha256": "4feb7cbb10b892b6835b653bd799990e2a3b21f9131fb8ff60ecbde8658ffc54",
+        "git_blob_sha": "f37e822e9a02f711737ea541d56a48e315f200a0"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/11C.jpg",
+        "bytes": 1218635,
+        "sha256": "d6d387b70da90a241e21996b5d5c87580246a7bb9025df9c54b2b80f89e49c5e",
+        "git_blob_sha": "83ca9c2c82a67e8159985605cf749ccafdfddf01"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/11D.jpg",
+        "bytes": 1066364,
+        "sha256": "fbc179a4e7b59f1b909f3d3dbea2bf9b22dca6b665bf08b7a99ce699d103430f",
+        "git_blob_sha": "1b1de62728fdb864d950cd34abd014b76e9b94fd"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/12A.jpg",
+        "bytes": 1162325,
+        "sha256": "8364b6434d9c546071230c162efb3c21d74c3255ab8e8ec62ec6b2033aca3c06",
+        "git_blob_sha": "b31e57bbb30e368c185da0daa9320bf0c10fecd6"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/12B.jpg",
+        "bytes": 1158607,
+        "sha256": "a8645436407a6ae25df69efe9ee43f022415e3469b05bc75b54991cba66f65b4",
+        "git_blob_sha": "ce26c1dd28c7e3e95b5720fd0702f479b7ff458f"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/12C.jpg",
+        "bytes": 1033151,
+        "sha256": "817faa1f889767ded2f71987682cc9003f17ad9ac440e95482af7b75211df489",
+        "git_blob_sha": "98cf4d5ae7e9311792ea14eee8fb04ee16d5124b"
+      },
+      {
+        "path": "三国演义/修订/052-孔明辞鲁肃-v2/原画/12D.jpg",
+        "bytes": 1186593,
+        "sha256": "fbc51d075e0a2bf5bca807b4e589e259fa6aad01cd8c5e729d11a0bc11697a9a",
+        "git_blob_sha": "e664e39b17d0829cd2c0027f3194b3b049a9576a"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/052-孔明辞鲁肃-v2/pages/01.jpg",
+        "bytes": 471929,
+        "sha256": "56127e4f03784d60b0bbc1c7e6e28735e14e8e9bd7ff555489a038597e772144",
+        "git_blob_sha": "8898c223f03e2cc12fcd552d93f6805051318c60"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/052-孔明辞鲁肃-v2/pages/02.jpg",
+        "bytes": 562896,
+        "sha256": "78583f90cdba6e95f01d6becd6fb128e7c6be6062b613d630fc06931457869f0",
+        "git_blob_sha": "fd7183a7d5476c1f06a2ea314c4e861464e32701"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/052-孔明辞鲁肃-v2/pages/03.jpg",
+        "bytes": 543214,
+        "sha256": "c883ce3cae44d90c6e331595cb7344351b3d8bd4f93a05093328170956d20d74",
+        "git_blob_sha": "5ac949b2c45278a77eee2d77de7af54f348b381d"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/052-孔明辞鲁肃-v2/pages/04.jpg",
+        "bytes": 585434,
+        "sha256": "8af3af467d19380692cfff9e427d5e3ee5499546c99a4290fe0ebae91f72ebe3",
+        "git_blob_sha": "90d41ad1830a4d508ea473c65fc85abaf7bc0045"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/052-孔明辞鲁肃-v2/pages/05.jpg",
+        "bytes": 521424,
+        "sha256": "c3b2b1842cc67e34e263352ed119c79fb573a74935da3faa7bd0a216c3cb1901",
+        "git_blob_sha": "c506e3fe9b96039e7cf5fbe7dc2cbda7859ee56e"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/052-孔明辞鲁肃-v2/pages/06.jpg",
+        "bytes": 550412,
+        "sha256": "11e5a0fbd178979a450e6bcf1969744ff47bed1205b6f18b225629ba4c92c8c6",
+        "git_blob_sha": "041b5b3582dc59160baa4faf99bd4644d1689f11"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/052-孔明辞鲁肃-v2/pages/07.jpg",
+        "bytes": 560955,
+        "sha256": "aa1cc9d3ab8081e74d761066374d6e007b903936586f2f5d44fb6acfa62333be",
+        "git_blob_sha": "f0c4f6186117fb42414cd61cdb80216e999d2596"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/052-孔明辞鲁肃-v2/pages/08.jpg",
+        "bytes": 569963,
+        "sha256": "007c819afe6285eafc45406253c1c89dd2d98203d3d275124be98cfdda4906ae",
+        "git_blob_sha": "0c1c7e9097a36017df4b736ca255a47b4dd166fe"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/052-孔明辞鲁肃-v2/pages/09.jpg",
+        "bytes": 565695,
+        "sha256": "8397ca918d1f1ded665a4af575ceb3e8f4fb6d323a0ab237e0c3cd8c383dbf7a",
+        "git_blob_sha": "ca4189cd1390518a833de3de98c635e90bc5c692"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/052-孔明辞鲁肃-v2/pages/10.jpg",
+        "bytes": 567939,
+        "sha256": "5edbc25e07190aa43a574f85848b89754f21491fb8f262335efe806171933e6b",
+        "git_blob_sha": "c70e2743a4697ad9274d324ecc7cf5e49dac1847"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/052-孔明辞鲁肃-v2/pages/11.jpg",
+        "bytes": 575268,
+        "sha256": "8813c46251d2efe3c13158f81214c995c894cd9e918c15ecf719ed01454359a4",
+        "git_blob_sha": "52a2b4ad15be39a2e0b9ab0da3feac1e60d37a42"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/052-孔明辞鲁肃-v2/pages/12.jpg",
+        "bytes": 565842,
+        "sha256": "eeef4c7efbb54b605dc3ef89559d64993896b55143fa65ee6e3017834b69ff0b",
+        "git_blob_sha": "207d2660b5f022e702fce12a1bca953f52012458"
+      },
+      {
+        "path": "三国演义/修订/output/06-荆州争衡/pdf/052-孔明辞鲁肃-v2-a4-reading.pdf",
+        "bytes": 8981503,
+        "sha256": "f54dda5805c4ef269104256012c63befffd7ab4b04e626c1484eabe925627003",
+        "git_blob_sha": "61d7afae2cb3be5db036a459778abdf556ca6ea0"
+      }
+    ]
+  },
+  "reading_asset_name": "sanguo-v2-052-a4-reading.pdf",
+  "reading_file": {
+    "path": "三国演义/修订/output/06-荆州争衡/pdf/052-孔明辞鲁肃-v2-a4-reading.pdf",
+    "bytes": 8981503,
+    "sha256": "f54dda5805c4ef269104256012c63befffd7ab4b04e626c1484eabe925627003",
+    "git_blob_sha": "61d7afae2cb3be5db036a459778abdf556ca6ea0"
+  }
+}
