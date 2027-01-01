@@ -1,0 +1,65 @@
+{
+  "volume": 5,
+  "verified_source_commit": "7da1488d9ae1f9b2d866f82f3f828f2122a5c5f3",
+  "legacy": {
+    "tag_sha": "05199e51a8132eae576656e3cbe2542af2fd6acf",
+    "release_id": 503114360,
+    "assets": [
+      {
+        "name": "sanguo-041-changban-jiuzhu-a4-300dpi.pdf",
+        "size": 38048834,
+        "digest": "sha256:cff1d14f6fa350cfbb3409af34fcce57da63671091d84bbe63b79fb3ce71e8dc"
+      },
+      {
+        "name": "sanguo-042-changban-qiao-a4-300dpi.pdf",
+        "size": 37586424,
+        "digest": "sha256:13a9c96b791e8033b0d675308547109c83e084cb9602e5bd856ab2b9fa33a074"
+      },
+      {
+        "name": "sanguo-043-shezhan-qunru-a4-300dpi.pdf",
+        "size": 39828177,
+        "digest": "sha256:d11b9efb76a584ad5ca351aa532e692d0fd2e887d5e19f5fc2a3f999cda84a00"
+      },
+      {
+        "name": "sanguo-044-sunliu-jiemeng-a4-300dpi.pdf",
+        "size": 39576964,
+        "digest": "sha256:a6b7f1f1c82eeae414626b95f8ea12682f9fa728da0964514364b733c4711f6e"
+      },
+      {
+        "name": "sanguo-045-qunying-hui-a4-300dpi.pdf",
+        "size": 37795256,
+        "digest": "sha256:8cf57566b40488f1b9c8fbb4c8c90b7c7eb804ba8b078a6cf5419d1534d9374b"
+      },
+      {
+        "name": "sanguo-046-caochuan-jiejian-a4-300dpi.pdf",
+        "size": 35789562,
+        "digest": "sha256:7cc89952f3ad8efad6cf5e38ef85a96ff0bb513fd7dd2e167215240a22de6c3a"
+      },
+      {
+        "name": "sanguo-047-lianhuan-zhanchuan-a4-300dpi.pdf",
+        "size": 36010909,
+        "digest": "sha256:6c102bc46073d77785f078833be36e2aebbc5d65f0bba1e068d96ef9e209c026"
+      },
+      {
+        "name": "sanguo-048-hengshuo-fushi-a4-300dpi.pdf",
+        "size": 35413669,
+        "digest": "sha256:005bd92897cdb064bd13f57a3196d2fd02e939026e569649016dc715f720dbcd"
+      },
+      {
+        "name": "sanguo-049-chibi-huoqi-a4-300dpi.pdf",
+        "size": 36664576,
+        "digest": "sha256:660e238532d8e4a4714483c20bf6420b644b72fb9298418d7ffa37ca5a7b08c7"
+      },
+      {
+        "name": "sanguo-050-huarong-dao-a4-300dpi.pdf",
+        "size": 38320854,
+        "digest": "sha256:cf1853468379d6757590b7589f7a8c2821b2c17bcfc120786dd504f4e976067c"
+      },
+      {
+        "name": "sanguo-vol-05-a4-300dpi.pdf",
+        "size": 375010307,
+        "digest": "sha256:a9508145b964e90053ec1deac984d72c24d902c8d281a3757d9341a8640face2"
+      }
+    ]
+  }
+}
