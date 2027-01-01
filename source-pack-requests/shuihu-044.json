@@ -1,0 +1,366 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "shuihu-v2-044-art-and-reading.zip",
+  "pack_sha256": "6ce9933daad0bae0e055123d0fa3d5e52c2f9607ed946d548e86015e1faebac9",
+  "pack_bytes": 59021988,
+  "manifest": {
+    "schema": 1,
+    "series": "shuihu",
+    "episode": "044-杨雄长街遇石秀-v2",
+    "volume": "05-三打祝家庄",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/01.jpg",
+        "bytes": 977623,
+        "sha256": "a5b56e4e215566bdd8ba33207ed57ac21ef17a0e683d581200b1955cde0517e9",
+        "git_blob_sha": "699404438cbf2b92c5d9e2259ce9e712af44b86a"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/02A.jpg",
+        "bytes": 970330,
+        "sha256": "efa1b3aae2c306996e4ea269c944a4836cd1b867678343e242c2b579999dd2ac",
+        "git_blob_sha": "b61c18b33de4abf8fbb9eb87e333a75878e2e264"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/02B.jpg",
+        "bytes": 950433,
+        "sha256": "191b588a173097e32f8145652aa6490ff25c7f24e801f8dbef5189fe3703083f",
+        "git_blob_sha": "b06d5f462ca6d3ea97dc8f81cb990490374df4dd"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/02C.jpg",
+        "bytes": 1123288,
+        "sha256": "9a3886d2004253b58105d5e0694fa9efbc58adf8bce3821dcf5cf69ad9937bda",
+        "git_blob_sha": "bcc8ca57f5994b624bb6505d9043ca8ec80440b7"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/02D.jpg",
+        "bytes": 972511,
+        "sha256": "933a2cd147394725b99cccc318933a0960f895485c5f658e8ebac90a12a36e9d",
+        "git_blob_sha": "a0a52c9a9b06798970601be5cc98222017153006"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/03A.jpg",
+        "bytes": 1083092,
+        "sha256": "4b4644db8cae5917778e574c21d33d517aa7dd2c149f81aeb8bd8a90e34ce692",
+        "git_blob_sha": "319673e63d6de9822715d7a705a022d4901644c1"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/03B.jpg",
+        "bytes": 1001985,
+        "sha256": "b942ed6ede88f38c686039f1167be33908eeaef69352f3ee55349f62f50e5e25",
+        "git_blob_sha": "3507257ef9027a4e05e200910a7103a2228206bb"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/03C.jpg",
+        "bytes": 1055880,
+        "sha256": "7d97272d9fc9eb4389a6bc945e621f14bb1ae8aa76c67c9ed7600b1de21716a2",
+        "git_blob_sha": "8d07e7fb6f0b6b1523982263d012f4c7d3cf211b"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/03D.jpg",
+        "bytes": 1077627,
+        "sha256": "9a2a3724ff7363f6f2d3c5a767191d383a7d4ea0f43e01bedd33969628dfe121",
+        "git_blob_sha": "403b3184656aa034d06f4cc77101d908b3a05844"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/04A.jpg",
+        "bytes": 1098870,
+        "sha256": "5e73b662d00d790916cca224a255e258a144ac328d6a73c1aeef68062eea0a0e",
+        "git_blob_sha": "72d94afa2bdef00dc362073d953f6b4c31c20056"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/04B.jpg",
+        "bytes": 1088897,
+        "sha256": "7d32371d9ba058bb2030645d5d6a445e833a0ed8ded585fcca247edc6e0076d7",
+        "git_blob_sha": "ec76979787192f1293f3b7adbed6f726b3c5e073"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/04C.jpg",
+        "bytes": 1193524,
+        "sha256": "8fd33f1c4489ba81a831d1e7b2118c1eb61087984286e8faa5461200f4eabfd9",
+        "git_blob_sha": "4010872f17028028171fdcb70259847ae4b69d87"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/04D.jpg",
+        "bytes": 1053750,
+        "sha256": "069659a1f30d8c63b92f428e814a4603bc46cf5ee99413f8d29dad9f7c6a4a6b",
+        "git_blob_sha": "4508b50c7d3841ad7af9c2e048eca95d8b36e37b"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/05A.jpg",
+        "bytes": 973095,
+        "sha256": "f3f4a5a5ef5f18882b5ae447958c5b2205b4f2f89a90ed6f7dab9d58f83b222b",
+        "git_blob_sha": "8b88081c8db228223aa7db607c436c8cf58e205e"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/05B.jpg",
+        "bytes": 1146866,
+        "sha256": "f07972f2ef749a8b7befba15999d16592521a599b904c2f5818810da9467ca0d",
+        "git_blob_sha": "f7ffe64381ded4c0d9b6cc0b28bb0926eef574dc"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/05C.jpg",
+        "bytes": 1098003,
+        "sha256": "e3c64882bcab0f3c04403c80c2606af2070c2f0e992f99ec9239305dab313a3a",
+        "git_blob_sha": "6a69b8d1f06bb00b6f4c840aa8f4b89ccc51a4b2"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/05D.jpg",
+        "bytes": 974169,
+        "sha256": "4745878952503e3639537a7ef4da85a87b41c29aaaa20d87a7a0983ceb8e53cc",
+        "git_blob_sha": "c7dbf5242134f5d05fe985ccf1d87f868baeffa4"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/06A.jpg",
+        "bytes": 1017340,
+        "sha256": "f41f1414316a0218e96fa66f2ede0706f5718d91083ec4a9056cccd78d31bc98",
+        "git_blob_sha": "9268a793b8249254015f4e1232cc936f44e99d0c"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/06B.jpg",
+        "bytes": 1151624,
+        "sha256": "94ea1d59768c0b22a611c394c2f1a88940eeeada2936bfde56b9cdfbcecba2e4",
+        "git_blob_sha": "0e6fcce74656465cea392f38408f1903d20618dc"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/06C.jpg",
+        "bytes": 1113258,
+        "sha256": "81602d3475657568f7457856f43c5ebd072427eed3f86e3ccf9ca1c6451d68dc",
+        "git_blob_sha": "68664f8c97efe26e2c3ad0f75f41d8c8678cd7ee"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/06D.jpg",
+        "bytes": 1188318,
+        "sha256": "e71934907599daba1852348c52b17b8e4b0c69661636538cdea594d37b313b38",
+        "git_blob_sha": "d65e027dc9d48f34bdf64eb672d09ce8b5ac0bca"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/07A.jpg",
+        "bytes": 971680,
+        "sha256": "94918321b26b9437793ecc90f75f17e3b0b7bcd23ef53fff6ba609864ef841fc",
+        "git_blob_sha": "974d59bddbe49b14e5905b9c24e5ce2cc1b191f1"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/07B.jpg",
+        "bytes": 859969,
+        "sha256": "09bc5a57fb83e6345f0900f9c6398afa18afc1db77d1d6a61517542d535ea43f",
+        "git_blob_sha": "8aefcf6633211fee4f1af67bf580b4f2da28517a"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/07C.jpg",
+        "bytes": 933675,
+        "sha256": "bfbbd15067a3fdce660f8f2bc888f7b49679bac7da834de94f47789c9f2f7d11",
+        "git_blob_sha": "8f9bdde56e6c9697451e2e52e0c0e07b85e49df3"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/07D.jpg",
+        "bytes": 929725,
+        "sha256": "1868f91e8813956172df2fc32a07bc772feb282bc3c2c52bc3088fced20015fa",
+        "git_blob_sha": "4bb27a60deadab42d549d4387601023ae29cf328"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/08A.jpg",
+        "bytes": 1085519,
+        "sha256": "c09303a49b8e55d24e5152c423f22ef219b1b3b4c6b9201ba4d8d4f9a8cddd9d",
+        "git_blob_sha": "4a0f3f7267c8007d930f5a6b1183257ab41c3768"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/08B.jpg",
+        "bytes": 991579,
+        "sha256": "4c04c3beff8a5ac3de8d8e88b69d21e645d3303516329dbf077c4e10a786b899",
+        "git_blob_sha": "a8f1291a437f9674a41d6acab01048eb041ce1be"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/08C.jpg",
+        "bytes": 1139435,
+        "sha256": "4d246b68c77f3905314a0a35f8fd75e27e7001e007e78e1a8a062c6727d0477d",
+        "git_blob_sha": "5e987923fd7a4d343105e2faecc0f7e2bc671ca4"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/08D.jpg",
+        "bytes": 1048798,
+        "sha256": "60e854ec0c6ef579df808d7839ee61f5d99e0652f19553ea3aa40f9573baa850",
+        "git_blob_sha": "72946f417cc012dec58a54b0079cbefbd678d70f"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/09A.jpg",
+        "bytes": 928712,
+        "sha256": "ce11f56616e910a2f2a02c49c0288767b2134b26df526fff85ac5a187e30f8cf",
+        "git_blob_sha": "936c876ade6205f8cdd6b592dd8243e51a0a19b7"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/09B.jpg",
+        "bytes": 1038388,
+        "sha256": "0dfc9baae76138464962265dceee268ee2263e0133c11a585a289754e6fbe3db",
+        "git_blob_sha": "21105f6a15f833549bce9fdbe3119a55604f6b65"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/09C.jpg",
+        "bytes": 1027189,
+        "sha256": "c0f1ad36971909ee7d197669ea7130298b4ec6f2f77eab1a6f13c84670d4745a",
+        "git_blob_sha": "6165201f0b67f2d4445a301cfcd1951b24c3c936"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/09D.jpg",
+        "bytes": 1048865,
+        "sha256": "ee0494c8122606d0e7eea994f2a9720c8a7e5d5848199c046d92e03c129c719a",
+        "git_blob_sha": "1f2315e4fa66e7b68555dc31a50d76a169723aba"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/10A.jpg",
+        "bytes": 1052427,
+        "sha256": "111ff732758f77a864c2feb321c1c1c3aad80d4013c259a30aa2307bd20b6abb",
+        "git_blob_sha": "82ba5dac40314a52a7f6944f172c2f06b829dbf0"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/10B.jpg",
+        "bytes": 1096336,
+        "sha256": "2fc40e4c76bc499ec41877c284f07fac7d712ac28e28066f802f2bdf2ae9bf2f",
+        "git_blob_sha": "94dca7443a7581224bda6fa71eaf09961fee2b7d"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/10C.jpg",
+        "bytes": 892905,
+        "sha256": "e4613d87c6a2255cfcf721bbf7db30f0fde2ee991a5b3dc6394e316b941ceafc",
+        "git_blob_sha": "85fa63f9f9913c41ab0ad79054e90d7884c42846"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/10D.jpg",
+        "bytes": 1024959,
+        "sha256": "552ba5dc48f40f1d5d26adfae1ba81d47729e7934c65efb7feb1c8f533eed8f1",
+        "git_blob_sha": "980dba6b08fa128704bfa3f2de987c53a3f76202"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/11A.jpg",
+        "bytes": 781245,
+        "sha256": "c0341f91eb270ee28987b3750d53ae2a805add431d9cd411c24ec54427a45907",
+        "git_blob_sha": "94b1824c05183cc3b7901ca8c3e10d674f6caab2"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/11B.jpg",
+        "bytes": 979850,
+        "sha256": "2e781051cb2c1fc0d982100bf087a2280e510bcf0622c96fa0b204aac25ca5fb",
+        "git_blob_sha": "aa0f5d338dcddfe2714fdc79de1ab2b94efecdab"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/11C.jpg",
+        "bytes": 1000059,
+        "sha256": "98bd71baa5617d89cee8ee9eb650d483b7b7f164aec167764bead029ca0328c3",
+        "git_blob_sha": "8b8a56f5478e2ee5b045c88cb5fc3785bad6c94f"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/11D.jpg",
+        "bytes": 1016497,
+        "sha256": "ed27beff81b402bac0f7e779560cdd4caf8ff83ecc399baae54d8c93ac394a88",
+        "git_blob_sha": "573aa64d5da401d2098e872e75e07febca75bd76"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/12A.jpg",
+        "bytes": 872759,
+        "sha256": "ffea8d78533a9df5a3877409921e0b5bc3dd616b8cb65441c91716439396452b",
+        "git_blob_sha": "aa08b8a2a201ea1191777508e2bb9892d215570c"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/12B.jpg",
+        "bytes": 905854,
+        "sha256": "6748f49a8275a733b56b931cdbe53eef8277052e8691c8e74643d827b7297d59",
+        "git_blob_sha": "9506308e32e47659e3a081a3ba641ff611e9186d"
+      },
+      {
+        "path": "水浒传/修订/044-杨雄长街遇石秀-v2/原画/12C.jpg",
+        "bytes": 1025590,
+        "sha256": "474a0a91e950b354687e586996ea1d04fe94f9311966b52063ecbed5d730bdec",
+        "git_blob_sha": "1532e87b39a1dde800af27850881ae83582cf689"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/044-杨雄长街遇石秀-v2/pages/01.jpg",
+        "bytes": 395038,
+        "sha256": "39a9a771b99b235f2d5c5e6e92d4e1044ce8acba15cf16ae7cbd295cfcf2b473",
+        "git_blob_sha": "120b04aee0ef4181729c9468e534a7a2cd048ec2"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/044-杨雄长街遇石秀-v2/pages/02.jpg",
+        "bytes": 493849,
+        "sha256": "25c8ffb3bd0bd12c9d1d32501d97273ffb010365dec6afa5c278a0a4dc5beafd",
+        "git_blob_sha": "2b3dfa751f6530933c9666cc1ab6eee3ed239c94"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/044-杨雄长街遇石秀-v2/pages/03.jpg",
+        "bytes": 545486,
+        "sha256": "edc4a157168a1553ecad714d5ad376379b1ddc7f13d9428eca9d85f7566572a1",
+        "git_blob_sha": "0aed684f6e68e694f638f821b7041cc239755859"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/044-杨雄长街遇石秀-v2/pages/04.jpg",
+        "bytes": 561961,
+        "sha256": "2377bd082d4da0981bb1970b4c7dc3ff83817d5bed64f2161846b021d4a49d20",
+        "git_blob_sha": "e3c4b440b71a573aefeef7eec9fb565b2b229e4a"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/044-杨雄长街遇石秀-v2/pages/05.jpg",
+        "bytes": 528151,
+        "sha256": "69776e0b40c8a05d72a29ad21b448f5b86b711708632dcc5e96f902fb4db5ca2",
+        "git_blob_sha": "fb7267eab29775e42ada34be416c0fa2aa629eb6"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/044-杨雄长街遇石秀-v2/pages/06.jpg",
+        "bytes": 568529,
+        "sha256": "6a86722a87f1ce2217d172d1de9be8e732484267fc693abf32acdb079783dee6",
+        "git_blob_sha": "45ef57008b940684859ef1b83debd0948e99e508"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/044-杨雄长街遇石秀-v2/pages/07.jpg",
+        "bytes": 483588,
+        "sha256": "443a7bbda235464652da13d332e8dd49de87380c83aca863097850f1f1a53397",
+        "git_blob_sha": "5fc330360c6f122629f042ceb7edf0831a839d7d"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/044-杨雄长街遇石秀-v2/pages/08.jpg",
+        "bytes": 554132,
+        "sha256": "f431a54154b43558c824bed264ab5a33f12921b28141b3d417086fb0c2a8939f",
+        "git_blob_sha": "a97861a3ac4ee2cbeb3eb6466e8b9bb1ff3914d9"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/044-杨雄长街遇石秀-v2/pages/09.jpg",
+        "bytes": 524266,
+        "sha256": "0b24b3fba5a99fffdfc473181b823db3e432ac6b5bfcad34bc4cdaca559af563",
+        "git_blob_sha": "00e6639b0e00c3becb90d120a57a8b0f58996556"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/044-杨雄长街遇石秀-v2/pages/10.jpg",
+        "bytes": 540063,
+        "sha256": "1be5b2a3cff619af46aaf13bcf52c342103d925ba71f82b9c75353ac783fe900",
+        "git_blob_sha": "e701f67da3ce0c8a64b2f99de258541495a21601"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/044-杨雄长街遇石秀-v2/pages/11.jpg",
+        "bytes": 514593,
+        "sha256": "61cb6690e3c0878d2b788791537c55d4210fe35f7086a0ead5ee9f22c6b43fb3",
+        "git_blob_sha": "670f2e684dd61fa8bb93716fee904b314904c445"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/044-杨雄长街遇石秀-v2/pages/12.jpg",
+        "bytes": 474814,
+        "sha256": "6c31a65a019f6dea7fe723c2aff6020264cdd64b0a81453896ecce8109c260ba",
+        "git_blob_sha": "7e373e07b5ff26bb4fda039655b0c6e99a88391c"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/pdf/044-杨雄长街遇石秀-v2-a4-reading.pdf",
+        "bytes": 7849988,
+        "sha256": "c409eb6cb156108fced12a40031bec8ac1c8644bcf164f648f6710fdba08794b",
+        "git_blob_sha": "6279dd132b455f1b1cec70679a3208b90fa3bc4a"
+      }
+    ]
+  },
+  "reading_asset_name": "shuihu-v2-044-a4-reading.pdf",
+  "reading_file": {
+    "path": "水浒传/修订/output/05-三打祝家庄/pdf/044-杨雄长街遇石秀-v2-a4-reading.pdf",
+    "bytes": 7849988,
+    "sha256": "c409eb6cb156108fced12a40031bec8ac1c8644bcf164f648f6710fdba08794b",
+    "git_blob_sha": "6279dd132b455f1b1cec70679a3208b90fa3bc4a"
+  }
+}
+
