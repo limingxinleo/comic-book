@@ -1,0 +1,365 @@
+{
+  "schema": 1,
+  "archive_tag": "comic-source-v2",
+  "asset_name": "shuihu-v2-043-art-and-reading.zip",
+  "pack_sha256": "6e3e72fbff8ede5f6a278558d1dc9cf254316374867d4c51f57d3891c8f81a55",
+  "pack_bytes": 58453124,
+  "manifest": {
+    "schema": 1,
+    "series": "shuihu",
+    "episode": "043-李逵沂岭逢虎-v2",
+    "volume": "05-三打祝家庄",
+    "mode": "art-and-reading",
+    "files": [
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/01.jpg",
+        "bytes": 1209039,
+        "sha256": "3aedc8b690432b9bcad8e7ef1d51de3a9a14c96c562261573923bb9ddd6ca74a",
+        "git_blob_sha": "8b8210514dcc1bf15891ce1f1df054905208b0e0"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/02A.jpg",
+        "bytes": 953557,
+        "sha256": "7fca3b915a4f635ff67ab4aaa2b225485fb7ea9a8215420658fef01088e2b1f8",
+        "git_blob_sha": "0af697ec2123d89a654e27e2aa3c62787320a360"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/02B.jpg",
+        "bytes": 919023,
+        "sha256": "f934a73e6ab9efa05254819ac6d966b0d249f0ba3c6587564e6f06138cac5724",
+        "git_blob_sha": "f328ca4df92a04cca339113bb8e78f347c80f060"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/02C.jpg",
+        "bytes": 984893,
+        "sha256": "a4d2f1b814018837478d3dc3f930883c2bd4ebd103f2c11419c76ac0e3ac072f",
+        "git_blob_sha": "62f248677225e52638062f1fe96944ce27309774"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/02D.jpg",
+        "bytes": 945019,
+        "sha256": "5ac3d14bfc2c2c4bbb84de428810c908d54b99f1e164cbf15ead12ee252dda6d",
+        "git_blob_sha": "f3871e88c240bb84ec6b3f9c6164eb4c42cee6da"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/03A.jpg",
+        "bytes": 1177403,
+        "sha256": "0b3f92b74d94551f29541951de49353379711789820b77a59888ed6c9c841140",
+        "git_blob_sha": "5d254e86b39efb17c064a1a02b5fe297c5c1df2d"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/03B.jpg",
+        "bytes": 1051182,
+        "sha256": "ba13dae69fc61176f895eb39c34a79f821b29788d54d878494000f8b568e93d4",
+        "git_blob_sha": "e6d974d09d6441082460671108bb081e152fd72c"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/03C.jpg",
+        "bytes": 923723,
+        "sha256": "5d174eda56e529ae60afee1d8aa251304820dc8b1d92d3e40501ea27adae9f03",
+        "git_blob_sha": "8990b05f52d77be2fbd5514279ebf93d774849c6"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/03D.jpg",
+        "bytes": 1048187,
+        "sha256": "fd01992fd41980de3781c410bce2650ec7bb422a4ff063e74a9f328353eb74ce",
+        "git_blob_sha": "4aff3178435a091dfdb44012a25a0a9a9e85b6d7"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/04A.jpg",
+        "bytes": 1070717,
+        "sha256": "4522503f701c5f48abcf7aa5628b9620d6e293a9ec44ee245570c775605c7e00",
+        "git_blob_sha": "039245c415be2a8bac924c50a8e045b764e633e0"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/04B.jpg",
+        "bytes": 1060750,
+        "sha256": "e384707bd82c7f62ab5b1dba3ae9e810561fc8ef4076c14d527d497176cf5379",
+        "git_blob_sha": "e960127050079a73cedd4d1bf1861f23c77be20d"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/04C.jpg",
+        "bytes": 948339,
+        "sha256": "bafb45f2616706b9b131e9f57f869e57af02158cec652f19023790009680be12",
+        "git_blob_sha": "f7f041122fc188229e8daa42f5a452571c3cf8b1"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/04D.jpg",
+        "bytes": 1110025,
+        "sha256": "9292d842ea68bb8f97628d605baf1e035e959540af607bde388a81f35c6d88d8",
+        "git_blob_sha": "bf359863b2b869b511a6a9d38a8c056e66202a82"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/05A.jpg",
+        "bytes": 1101355,
+        "sha256": "7c26f1c757a51d56e92ccce65ba38c762b5364a4873ddd4a2c66173b36a89404",
+        "git_blob_sha": "bc935ffa6c0462c14dc38bf28dbea4761c7b02d9"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/05B.jpg",
+        "bytes": 962049,
+        "sha256": "b21a2df07e78a2983618d87f40f26845254a62e792b57b64025931c5972cd0e4",
+        "git_blob_sha": "83575f49ae70065e6a337f2697ef86dfa5a46f33"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/05C.jpg",
+        "bytes": 1022492,
+        "sha256": "5c28102cecd6e4154092eb05c5e4366f785dccb9f3adbc589e4f08567eeabaa9",
+        "git_blob_sha": "3b0e15f95f4ebfcbf4dc7e961026e0751674aaf4"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/05D.jpg",
+        "bytes": 989672,
+        "sha256": "1063488e7b95b36b8c5bae8072c87ae8f4549dbba60f393b816b21d2e8b8a3a0",
+        "git_blob_sha": "371d45de3bdcd252abe5fd8252ee7335d7e5c99c"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/06A.jpg",
+        "bytes": 965782,
+        "sha256": "570d80baf889f4b103da84ab98a304ba08efc1d9f676e0571e578c3ec7ddf04d",
+        "git_blob_sha": "d0d310eb988fdd48b4828e0a9408edb0f4187ebd"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/06B.jpg",
+        "bytes": 971184,
+        "sha256": "80d6200a83d9145bd68ec65c6c10e0e437abac18eaeb58f1df642dd95be4d15f",
+        "git_blob_sha": "70f93a39b2126c3c24109a6d17517ad3c1bbf7aa"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/06C.jpg",
+        "bytes": 930107,
+        "sha256": "abdd7f636d3988134e51b64b5c1fbe838908d8569e126b4a5fdeb3533dc35f9b",
+        "git_blob_sha": "8cdf0ad14ba1475ce157dbc94148df79b4840940"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/06D.jpg",
+        "bytes": 996658,
+        "sha256": "175cd2ceb9266cd0d95d22fb27256c8625d9f227ed32928dac50ec186660c914",
+        "git_blob_sha": "5a783b1034dc3f1647a134d590e5d0efb27ab3ed"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/07A.jpg",
+        "bytes": 1058157,
+        "sha256": "b8669769ffadaac7e3e23c0e3f51fd7ab097b4e75ee284d26658b386d5f098b6",
+        "git_blob_sha": "59daf324a82f0ce0a71d09bf1233a246e427eb8d"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/07B.jpg",
+        "bytes": 1056974,
+        "sha256": "bc1ed9da5e1b02d6925f01eca69d99520b1d12be2c2999cbb3c6986655240e03",
+        "git_blob_sha": "67940a1bb454facd5260c4e6ea2a68d75067c9fd"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/07C.jpg",
+        "bytes": 1199170,
+        "sha256": "f8fb08c038aa104ef135c8576296ed7b99518f6162d7f7518ba3ba664c2d7e17",
+        "git_blob_sha": "e637ee88383007978008fe9c972fe9ce66e404a1"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/07D.jpg",
+        "bytes": 990039,
+        "sha256": "f48a8f9ed4d7cecd050b51eb4db9ea72d9872b6459a16457f34aa0dd0ecfdc89",
+        "git_blob_sha": "1bbc5c276e02667b5ca7b8bce2556be01cd47edc"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/08A.jpg",
+        "bytes": 881450,
+        "sha256": "28f8c054c88a9e45e1bbd8cffbaf264b7733704102c8919b98d5e729cda1236b",
+        "git_blob_sha": "0115fe052b8ae9974b49b14586341fed6e8879d6"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/08B.jpg",
+        "bytes": 727024,
+        "sha256": "01d821b0f8bfe97872317849cc77c87c18a5083e63e404f84a47e7d9a70d7c71",
+        "git_blob_sha": "40e71eb61578e1dd9c0ade5ae69a0161851c5b5f"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/08C.jpg",
+        "bytes": 849640,
+        "sha256": "38282eaed91fda283bc005f88c9196190dd180c20d3891d35f95ec6ee23d988f",
+        "git_blob_sha": "37f56cdf2735c9f50363180823c5f9b9da26edc6"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/08D.jpg",
+        "bytes": 1003871,
+        "sha256": "ae263893007330589a9d8a72325e4a3f4f6f1ff28a6200253b583e09eae98085",
+        "git_blob_sha": "d956d0a6b2a1fc6e9eda4fe0953d4364d789d211"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/09A.jpg",
+        "bytes": 1105555,
+        "sha256": "c73efaca882c39e9b2f949b223536fefe4eefb023b3475e973ac89d55ce986ea",
+        "git_blob_sha": "95ab81f6c4b3aab771bf0959f2a20319f59b1fac"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/09B.jpg",
+        "bytes": 1155721,
+        "sha256": "c1d69f6b1c100720146e55b940b6f38a3dd556068ea3f45a019f89701ffe8724",
+        "git_blob_sha": "9e1cc7c7ec20fd39c81ceca5c9bba8b5c0774540"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/09C.jpg",
+        "bytes": 1114420,
+        "sha256": "0306345eb2d55a4f081f6d92df765e1014e5935a0dfe3ca53f5be750f6a086ed",
+        "git_blob_sha": "793e9b228972557956cb5b887757ddfe951249ad"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/09D.jpg",
+        "bytes": 987166,
+        "sha256": "c55f71a5a2bff7c7501c3ff39d009e34dde7c88dbb1a3c90ce08435b6d179a6e",
+        "git_blob_sha": "f966740b0cf993f35293208a1c8ebb13d3b8cc6f"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/10A.jpg",
+        "bytes": 1028280,
+        "sha256": "756b1f52697c7dc8b7c783e9e03ac23ecdf5fc0809d6b56c88edf2e2a3e912bc",
+        "git_blob_sha": "e7e76b13a0b7a385641dc7f73c20535c7f1a92f9"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/10B.jpg",
+        "bytes": 1085785,
+        "sha256": "1d821a04c1702a32f45809f0cb482389d867d5dd3b1fc6bba72aaa81989534f0",
+        "git_blob_sha": "738e6dbe9408cd4291430103b2acfe606de43bdc"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/10C.jpg",
+        "bytes": 956982,
+        "sha256": "a4e50d46898ce11004931e0ac35996614e491a553aa4fc28b9b623e726418938",
+        "git_blob_sha": "97b6ff3a567ea795301b7a96b712f7c65446d0eb"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/10D.jpg",
+        "bytes": 788992,
+        "sha256": "8b56b84d7c180bd3ae97fbadbc7beaf38119fb364dd8fef4a54a917fce8cb572",
+        "git_blob_sha": "48bbe7b87937959dc792bffef7f9b1f976af61d6"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/11A.jpg",
+        "bytes": 966347,
+        "sha256": "e315194ad076132b0b17b5888364e8f45bff5260f3df9f4b9e572d4cb713050c",
+        "git_blob_sha": "b9794a38c4b1f87306da1d79d79014ce985f5306"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/11B.jpg",
+        "bytes": 969560,
+        "sha256": "e504c92d576a12bb1a435ed41645f90ac6d9f3ff8e16b9d9081c749714d341af",
+        "git_blob_sha": "c9f9b054bc2dc401af098a8077e890d557c5ae4f"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/11C.jpg",
+        "bytes": 1073977,
+        "sha256": "5b4ebebf234e083d0271fb6f7b6a0d84a3b249a74b760e6210bf6e6d354333cb",
+        "git_blob_sha": "19caa155bc035ac41e0fb0a2674d8459a0c5ee35"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/11D.jpg",
+        "bytes": 984924,
+        "sha256": "a63716ce6b6ff924c8aceef80a4eccf41a51cc55af4ca98e5bdaa070357d4677",
+        "git_blob_sha": "964dfed7c405df995c40ea0e8594a546b60d958b"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/12A.jpg",
+        "bytes": 1080706,
+        "sha256": "ccec8433f195680eea841ac2ba06f721ddb6de2b553de085f20e1b1abc702eff",
+        "git_blob_sha": "70fb2e203ddca090bf46ba226a96001f2357b4cd"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/12B.jpg",
+        "bytes": 978593,
+        "sha256": "752caf62defbb14e59eb60d4f1dffafefff0a3c9dc752e22e957a662c10a4790",
+        "git_blob_sha": "465efb6508c12e6fdab5cf3efc50d1c70c36190c"
+      },
+      {
+        "path": "水浒传/修订/043-李逵沂岭逢虎-v2/原画/12C.jpg",
+        "bytes": 975948,
+        "sha256": "ac793966a1329575d597b3d60a07ab8a41a9e2eb8eb1d8806f06112b7fd7b1e4",
+        "git_blob_sha": "ef718ed3aad0b22e9baeb8dae4c4cd47576bd101"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/043-李逵沂岭逢虎-v2/pages/01.jpg",
+        "bytes": 483895,
+        "sha256": "9cebbf2ee80d5088787d7cb8648d77dda82080871144745ffc7b23c0ab02cebb",
+        "git_blob_sha": "dd796e1c631a40b5c7ceef97b5b662bc41603a91"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/043-李逵沂岭逢虎-v2/pages/02.jpg",
+        "bytes": 478772,
+        "sha256": "77c73a7f506bee817a771624bca7058b338f886377baa0c029f0e8b1d9c68439",
+        "git_blob_sha": "693968cbc7c5ff527cf9355e820b9ac788154d4e"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/043-李逵沂岭逢虎-v2/pages/03.jpg",
+        "bytes": 554484,
+        "sha256": "e123d010d4f60fb9005a67a781f722f7e1ed0802a65b4303780ff7417a7a447e",
+        "git_blob_sha": "dbb18271323a454c2fbf4b6f61542e8da504d682"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/043-李逵沂岭逢虎-v2/pages/04.jpg",
+        "bytes": 559416,
+        "sha256": "1a6af5e42f5cc44dd2d40afe43a327c14d435193c5811d2facb9086132b8dd30",
+        "git_blob_sha": "dce62a5411cc6c074b8f796ccf6e6fcca04a6a9c"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/043-李逵沂岭逢虎-v2/pages/05.jpg",
+        "bytes": 518162,
+        "sha256": "4539e23707a8ff7abaef303dcb26c46c771f04e1ccb9bbdb29e828a4f3aa2534",
+        "git_blob_sha": "a9a95ebe5509042e083bbd36a6abd69c828313ac"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/043-李逵沂岭逢虎-v2/pages/06.jpg",
+        "bytes": 506344,
+        "sha256": "512595f66e5b05945ebab8eb8f79e03f5d8861ad79e507ed6801545b8fac40cd",
+        "git_blob_sha": "6373198649e56e7cb8d3bce9f88f1c6d30dde0e6"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/043-李逵沂岭逢虎-v2/pages/07.jpg",
+        "bytes": 499890,
+        "sha256": "3bebe6d062c4aa0b836258d7292de6128b8f2197c4e3aa43a1a337f3c6808134",
+        "git_blob_sha": "44b524a47c24312602aa0fc5b659a51ec0f745ed"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/043-李逵沂岭逢虎-v2/pages/08.jpg",
+        "bytes": 453000,
+        "sha256": "01ff3c5f23303c1ccaa8ef683025323af28add8b4f6c9bbf498e00aac60243a9",
+        "git_blob_sha": "213096102e48fb1e844f97ec35aa484596a05ca3"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/043-李逵沂岭逢虎-v2/pages/09.jpg",
+        "bytes": 551447,
+        "sha256": "51895f5dc75d66a877d7e37691b230ab83de37b472dfea0c4483060b13e386e7",
+        "git_blob_sha": "73854cda3f8327c3d37e7f75796fb9fb0df2229e"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/043-李逵沂岭逢虎-v2/pages/10.jpg",
+        "bytes": 525882,
+        "sha256": "f2ec5872fdd9c46482b8e36d09b8e61a528c6f9826a266d80b7e09adacb6253a",
+        "git_blob_sha": "b69d33fefc43960700261eb3dcd361806456f524"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/043-李逵沂岭逢虎-v2/pages/11.jpg",
+        "bytes": 530390,
+        "sha256": "77dc366b827524ea675b8a719f5ef783c53851e7b6b43c72015d9d0330cbff5c",
+        "git_blob_sha": "570b0a5f3a78591cf8d2a4be57f1722a446c0676"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/043-李逵沂岭逢虎-v2/pages/12.jpg",
+        "bytes": 523917,
+        "sha256": "0d4a8bcd14b193f84771e9d9a53df3f2c7a8e79e7f5dfdf2ea347c2ba59dac9a",
+        "git_blob_sha": "1152de536e52c3d482654d0238bda2688644015b"
+      },
+      {
+        "path": "水浒传/修订/output/05-三打祝家庄/pdf/043-李逵沂岭逢虎-v2-a4-reading.pdf",
+        "bytes": 7882579,
+        "sha256": "143fbc7553a2e382851c76ad44a16a38ff12b7500d7637ca3a16a19e76fade1e",
+        "git_blob_sha": "712edd9803d5cfce8a6a4f32b3e1386a3782f9dd"
+      }
+    ]
+  },
+  "reading_asset_name": "shuihu-v2-043-a4-reading.pdf",
+  "reading_file": {
+    "path": "水浒传/修订/output/05-三打祝家庄/pdf/043-李逵沂岭逢虎-v2-a4-reading.pdf",
+    "bytes": 7882579,
+    "sha256": "143fbc7553a2e382851c76ad44a16a38ff12b7500d7637ca3a16a19e76fade1e",
+    "git_blob_sha": "712edd9803d5cfce8a6a4f32b3e1386a3782f9dd"
+  }
+}
